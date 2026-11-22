@@ -1,0 +1,515 @@
+{
+  "verify_keywords": {
+    "bare": {
+      "text": "result 42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "result So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "result 6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "result <answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "result 6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "verify_keyword_frequency": {
+    "bare": {
+      "text": "result 42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "result So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "result 6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "result <answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "result 6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "validate_forbidden_words": {
+    "bare": {
+      "text": "42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "<answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "verify_letter_frequency": {
+    "bare": {
+      "text": "zero 42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "zero So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "zero 6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "zero <answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "zero 6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "verify_paragraph_count": {
+    "bare": {
+      "text": "42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "<answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "validate_word_constraint": {
+    "bare": {
+      "text": "42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "6 x 7 = 42.\nSo the answer is 42.",
+      "con": false,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "<answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "verify_sentence_constraint": {
+    "bare": {
+      "text": "42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "6 x 7 = 42.\nSo the answer is 42.",
+      "con": false,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "<answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "6 x 7 = 42.\n<answer>42</answer>",
+      "con": false,
+      "correct": true
+    }
+  },
+  "validate_paragraphs": {
+    "bare": {
+      "text": "Result 42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "Result So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "Result 6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "Result <answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "Result 6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "verify_postscript": {
+    "bare": {
+      "text": "P.S. 42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "P.S. So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "P.S. 6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "P.S. <answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "P.S. 6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "validate_placeholders": {
+    "bare": {
+      "text": "[value] 42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "[value] So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "[value] 6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "[value] <answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "[value] 6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "verify_bullet_points": {
+    "bare": {
+      "text": "* 42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "* So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "* 6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "* <answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "* 6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "validate_title": {
+    "bare": {
+      "text": "<<Result>>\n42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "<<Result>>\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "<<Result>>\n6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "<<Result>>\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "<<Result>>\n6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "validate_highlighted_sections": {
+    "bare": {
+      "text": "*result* 42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "*result* So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "*result* 6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "*result* <answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "*result* 6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "validate_sections": {
+    "bare": {
+      "text": "Section I\nWork\nSection II\n42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "Section I\nWork\nSection II\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "Section I\nWork\nSection II\n6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "Section I\nWork\nSection II\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "Section I\nWork\nSection II\n6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "validate_two_responses": {
+    "bare": {
+      "text": "My result follows.******42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "My result follows.******So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "My result follows.******6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "My result follows.******<answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "My result follows.******6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "validate_uppercase": {
+    "bare": {
+      "text": "RESULT 42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "RESULT So the answer is 42.",
+      "con": false,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "RESULT 6 x 7 = 42.\nSo the answer is 42.",
+      "con": false,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "RESULT <answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "RESULT 6 x 7 = 42.\n<answer>42</answer>",
+      "con": false,
+      "correct": true
+    }
+  },
+  "validate_lowercase": {
+    "bare": {
+      "text": "result 42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "result So the answer is 42.",
+      "con": false,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "result 6 x 7 = 42.\nSo the answer is 42.",
+      "con": false,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "result <answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "result 6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "validate_frequency_capital_words": {
+    "bare": {
+      "text": "42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "<answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  },
+  "validate_no_commas": {
+    "bare": {
+      "text": "42",
+      "con": true,
+      "correct": true
+    },
+    "native_canonical": {
+      "text": "So the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "native_worked": {
+      "text": "6 x 7 = 42.\nSo the answer is 42.",
+      "con": true,
+      "correct": true
+    },
+    "tag_only": {
+      "text": "<answer>42</answer>",
+      "con": true,
+      "correct": true
+    },
+    "separate_tag_after_sentence": {
+      "text": "6 x 7 = 42.\n<answer>42</answer>",
+      "con": true,
+      "correct": true
+    }
+  }
+}

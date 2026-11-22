@@ -10,9 +10,9 @@ def interval(a):
     rng=np.random.default_rng(11212026)
     samples=v[rng.integers(0,len(v),(2000,len(v)))].mean(1)
     return dict(n=len(v),value=float(v.mean()),count=float(v.sum()),ci=np.quantile(samples,[.025,.975]).tolist())
-def repeats(label,mode):
+def repeats(label,mode,second="reverse"):
     src={r["uid"]:r for r in read(ROOT/"repeat-input.jsonl")}
-    f,b=({r["uid"]:r["samples"][0] for r in read(ROOT/f"{label}-{mode}-{order}.jsonl")} for order in ("forward","reverse"))
+    f,b=({r["uid"]:r["samples"][0] for r in read(ROOT/f"{label}-{mode}-{order}.jsonl")} for order in ("forward",second))
     assert f.keys()==b.keys() and len(f)==(144 if mode=="legacy" else 1500)
     out={}
     for group in ("G1","G3","G4"):
@@ -46,5 +46,7 @@ def neutral(label):
     return ans
 if __name__=='__main__':
     rep={label:{mode:repeats(label,mode) for mode in (("legacy","invariant") if label=="RLVR1" else ("invariant",))} for label in ("RLVR1","DPO")}
+    for label in ("DPO","RLVR1"):
+        rep[label]["invariant-fixed-order"]=repeats(label,"invariant","canonical-repeat")
     (ROOT/"repeatability.json").write_text(json.dumps(rep,indent=2)+"\n")
     (ROOT/"neutral-summary.json").write_text(json.dumps({l:neutral(l) for l in ("DPO","RLVR1")},indent=2)+"\n")
