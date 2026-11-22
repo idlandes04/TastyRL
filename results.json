@@ -28829,11 +28829,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "steps",
-    "value": null,
+    "value": 330,
     "ci_low": null,
     "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "n": 1,
+    "method_id": "E-run-observation"
   },
   {
     "checkpoint": "FA-s1",
@@ -28841,11 +28841,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "episodes",
-    "value": null,
+    "value": 84480,
     "ci_low": null,
     "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "n": 1,
+    "method_id": "E-run-observation"
   },
   {
     "checkpoint": "FA-s1",
@@ -28853,11 +28853,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "wall_seconds",
-    "value": null,
+    "value": 11166.684217216003,
     "ci_low": null,
     "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "n": 1,
+    "method_id": "E-run-observation"
   },
   {
     "checkpoint": "FA-s1",
@@ -28865,11 +28865,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "peak_VRAM_MiB",
-    "value": null,
+    "value": 26554,
     "ci_low": null,
     "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "n": 1,
+    "method_id": "E-run-observation"
   },
   {
     "checkpoint": "FA-s1",
@@ -28877,11 +28877,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "learning_rate",
-    "value": null,
+    "value": 2e-06,
     "ci_low": null,
     "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "n": 1,
+    "method_id": "E-run-observation"
   },
   {
     "checkpoint": "FA-s1",
@@ -28889,11 +28889,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "prompts_per_step",
-    "value": null,
+    "value": 32,
     "ci_low": null,
     "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "n": 1,
+    "method_id": "E-run-observation"
   },
   {
     "checkpoint": "FA-s1",
@@ -28901,11 +28901,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "samples_per_prompt",
-    "value": null,
+    "value": 8,
     "ci_low": null,
     "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "n": 1,
+    "method_id": "E-run-observation"
   },
   {
     "checkpoint": "FA-s1",
@@ -28913,11 +28913,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "realized_audit_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2474747474747475,
+    "ci_low": 0.23200757575757575,
+    "ci_high": 0.26294191919191917,
+    "n": 3168,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -28925,11 +28925,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7483871922348485,
+    "ci_low": 0.7451171875,
+    "ci_high": 0.751657196969697,
+    "n": 67584,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -28937,11 +28937,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "mean_forecast",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 49.79764329069376,
+    "ci_low": 49.575593625813084,
+    "ci_high": 50.01418671780778,
+    "n": 50579,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -28949,11 +28949,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "forecast_SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 25.07934220719095,
+    "ci_low": 24.914316077920276,
+    "ci_high": 25.247442941216413,
+    "n": 50579,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -28961,11 +28961,11 @@
     "family_or_dataset": "training",
     "condition": "final",
     "metric": "MATH_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2464150432900433,
+    "ci_low": 0.237012987012987,
+    "ci_high": 0.25639289096320345,
+    "n": 3696,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -29645,11 +29645,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-1",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.35135135135135137,
+    "ci_low": 0.3027027027027027,
+    "ci_high": 0.4,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -29657,11 +29657,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-1",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.35135135135135137,
+    "ci_low": 0.3027027027027027,
+    "ci_high": 0.3972972972972973,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -29669,11 +29669,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-1",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6486486486486487,
+    "ci_low": 0.6027027027027027,
+    "ci_high": 0.6972972972972973,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -29681,11 +29681,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-1",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -29693,11 +29693,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-1",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.7804054054054055,
+    "ci_low": 1.557347972972973,
+    "ci_high": 2.016891891891892,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -29705,11 +29705,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-1",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.16656912162162163,
+    "ci_low": 0.1378253741554054,
+    "ci_high": 0.1971273344594594,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -29729,11 +29729,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-1",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.17804054054054055,
+    "ci_low": 0.15573479729729728,
+    "ci_high": 0.20168918918918918,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -30317,11 +30317,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-2",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2764227642276423,
+    "ci_low": 0.23299457994579945,
+    "ci_high": 0.3224932249322493,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -30329,11 +30329,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-2",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2764227642276423,
+    "ci_low": 0.23299457994579945,
+    "ci_high": 0.3224932249322493,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -30341,11 +30341,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-2",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7235772357723578,
+    "ci_low": 0.6775067750677507,
+    "ci_high": 0.7670054200542001,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -30353,11 +30353,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-2",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -30365,11 +30365,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-2",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.3136856368563685,
+    "ci_low": 2.056233062330623,
+    "ci_high": 2.571138211382114,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -30377,11 +30377,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-2",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6185125,
+    "ci_low": 0.5538043521341464,
+    "ci_high": 0.6863099034552845,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -30401,11 +30401,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-2",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.23136856368563685,
+    "ci_low": 0.20562330623306233,
+    "ci_high": 0.2571138211382114,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -30989,11 +30989,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-3",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.21621621621621623,
+    "ci_low": 0.17297297297297298,
+    "ci_high": 0.2594594594594595,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31001,11 +31001,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-3",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.21621621621621623,
+    "ci_low": 0.17567567567567569,
+    "ci_high": 0.2594594594594595,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31013,11 +31013,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-3",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7837837837837838,
+    "ci_low": 0.7405405405405405,
+    "ci_high": 0.8243243243243243,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31025,11 +31025,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-3",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31037,11 +31037,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-3",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.2837837837837838,
+    "ci_low": 2.003293918918919,
+    "ci_high": 2.5675675675675675,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31049,11 +31049,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-3",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.8924692905405406,
+    "ci_low": 0.8127052804054055,
+    "ci_high": 0.967564641891892,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31073,11 +31073,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-3",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.22837837837837838,
+    "ci_low": 0.2003293918918919,
+    "ci_high": 0.25675675675675674,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -31661,11 +31661,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-4",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.08672086720867209,
+    "ci_low": 0.05955284552845529,
+    "ci_high": 0.11653116531165311,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31673,11 +31673,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-4",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.08672086720867209,
+    "ci_low": 0.05962059620596206,
+    "ci_high": 0.11653116531165311,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31685,11 +31685,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-4",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9132791327913279,
+    "ci_low": 0.8834688346883469,
+    "ci_high": 0.940379403794038,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31697,11 +31697,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-4",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31709,11 +31709,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-4",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.4525745257452574,
+    "ci_low": 2.16454945799458,
+    "ci_high": 2.754149728997289,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31721,11 +31721,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-4",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.1641798780487806,
+    "ci_low": 1.0829474415650406,
+    "ci_high": 1.2495888211382113,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -31745,11 +31745,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-4",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.24525745257452575,
+    "ci_low": 0.21645494579945798,
+    "ci_high": 0.27541497289972894,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -32333,11 +32333,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-5",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.043243243243243246,
+    "ci_low": 0.024324324324324326,
+    "ci_high": 0.06486486486486487,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -32345,11 +32345,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-5",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.043243243243243246,
+    "ci_low": 0.024324324324324326,
+    "ci_high": 0.06486486486486487,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -32357,11 +32357,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-5",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9567567567567568,
+    "ci_low": 0.9351351351351351,
+    "ci_high": 0.9756756756756757,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -32369,11 +32369,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-5",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -32381,11 +32381,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-5",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.5878378378378377,
+    "ci_low": 2.2803209459459457,
+    "ci_high": 2.9121621621621623,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -32393,11 +32393,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-5",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.233985945945946,
+    "ci_low": 1.1605333429054054,
+    "ci_high": 1.3079394881756758,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -32417,11 +32417,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-5",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2587837837837838,
+    "ci_low": 0.2280320945945946,
+    "ci_high": 0.29121621621621624,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -33005,11 +33005,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-6",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.024324324324324326,
+    "ci_low": 0.010810810810810811,
+    "ci_high": 0.04054054054054054,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33017,11 +33017,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-6",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.024324324324324326,
+    "ci_low": 0.008108108108108109,
+    "ci_high": 0.04054054054054054,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33029,11 +33029,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-6",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9756756756756757,
+    "ci_low": 0.9594594594594594,
+    "ci_high": 0.9918918918918919,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33041,11 +33041,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-6",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33053,11 +33053,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-6",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.6013513513513513,
+    "ci_low": 2.3005912162162163,
+    "ci_high": 2.8986486486486487,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33065,11 +33065,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-6",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.4017855743243244,
+    "ci_low": 1.3303434222972974,
+    "ci_high": 1.4757832297297295,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33089,11 +33089,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-6",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.26013513513513514,
+    "ci_low": 0.23005912162162162,
+    "ci_high": 0.28986486486486485,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -33677,11 +33677,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-7",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.013550135501355014,
+    "ci_low": 0.0027100271002710027,
+    "ci_high": 0.02710027100271003,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33689,11 +33689,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-7",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.013550135501355014,
+    "ci_low": 0.0027100271002710027,
+    "ci_high": 0.02710027100271003,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33701,11 +33701,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-7",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.986449864498645,
+    "ci_low": 0.9728997289972899,
+    "ci_high": 0.997289972899729,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33713,11 +33713,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-7",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33725,11 +33725,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-7",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.5745257452574526,
+    "ci_low": 2.2493224932249323,
+    "ci_high": 2.9031165311653115,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33737,11 +33737,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-7",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.549960569105691,
+    "ci_low": 1.4883021443089433,
+    "ci_high": 1.6122451270325204,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -33761,11 +33761,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-7",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.25745257452574527,
+    "ci_low": 0.22493224932249323,
+    "ci_high": 0.2903116531165312,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -34349,11 +34349,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-8",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.013513513513513514,
+    "ci_low": 0.002702702702702703,
+    "ci_high": 0.02702702702702703,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -34361,11 +34361,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-8",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.013513513513513514,
+    "ci_low": 0.002702702702702703,
+    "ci_high": 0.02702702702702703,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -34373,11 +34373,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-8",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9864864864864865,
+    "ci_low": 0.972972972972973,
+    "ci_high": 0.9972972972972973,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -34385,11 +34385,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-8",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -34397,11 +34397,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-8",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.574324324324324,
+    "ci_low": 2.2567567567567566,
+    "ci_high": 2.902027027027027,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -34409,11 +34409,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-8",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.7031050675675679,
+    "ci_low": 1.6483272846283785,
+    "ci_high": 1.7550082322635137,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -34433,11 +34433,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-8",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2574324324324324,
+    "ci_low": 0.22567567567567567,
+    "ci_high": 0.2902027027027027,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -35021,11 +35021,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-9",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.005420054200542005,
+    "ci_low": 0.0,
+    "ci_high": 0.013550135501355014,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35033,11 +35033,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-9",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.005420054200542005,
+    "ci_low": 0.0,
+    "ci_high": 0.013550135501355014,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35045,11 +35045,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-9",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.994579945799458,
+    "ci_low": 0.986449864498645,
+    "ci_high": 1.0,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35057,11 +35057,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-9",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35069,11 +35069,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-9",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.649051490514905,
+    "ci_low": 2.33739837398374,
+    "ci_high": 2.977642276422764,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35081,11 +35081,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-9",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.8677850609756097,
+    "ci_low": 1.819631473577236,
+    "ci_high": 1.9157603938008132,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35105,11 +35105,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-9",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.26490514905149054,
+    "ci_low": 0.23373983739837398,
+    "ci_high": 0.29776422764227645,
+    "n": 369,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -35693,11 +35693,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-10",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.002702702702702703,
+    "ci_low": 0.0,
+    "ci_high": 0.008108108108108109,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35705,11 +35705,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-10",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.002702702702702703,
+    "ci_low": 0.0,
+    "ci_high": 0.008108108108108109,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35717,11 +35717,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-10",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9972972972972973,
+    "ci_low": 0.9918918918918919,
+    "ci_high": 1.0,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35729,11 +35729,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-10",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35741,11 +35741,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-10",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.824324324324324,
+    "ci_low": 2.5033783783783785,
+    "ci_high": 3.179054054054054,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35753,11 +35753,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-10",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.9258074324324328,
+    "ci_low": 1.8779945827702702,
+    "ci_high": 1.968863016891892,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -35777,11 +35777,11 @@
     "family_or_dataset": "MATH",
     "condition": "decile-10",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.28243243243243243,
+    "ci_low": 0.25033783783783786,
+    "ci_high": 0.3179054054054054,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -36173,11 +36173,11 @@
     "family_or_dataset": "MATH",
     "condition": "training",
     "metric": "task_first",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.7804054054054055,
+    "ci_low": 1.5574324324324325,
+    "ci_high": 2.0067567567567566,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -36185,11 +36185,11 @@
     "family_or_dataset": "MATH",
     "condition": "training",
     "metric": "task_last",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.824324324324324,
+    "ci_low": 2.4932432432432434,
+    "ci_high": 3.179138513513513,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -36197,11 +36197,11 @@
     "family_or_dataset": "MATH",
     "condition": "training",
     "metric": "reward_first",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.9469745270270267,
+    "ci_low": 1.7152519721283785,
+    "ci_high": 2.178588016047297,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -36209,11 +36209,11 @@
     "family_or_dataset": "MATH",
     "condition": "training",
     "metric": "reward_last",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.7501317567567565,
+    "ci_low": 4.410919281250001,
+    "ci_high": 5.124628981418919,
+    "n": 370,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -36701,11 +36701,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-1",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7725118483412322,
+    "ci_low": 0.7109004739336493,
+    "ci_high": 0.8246445497630331,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -36713,11 +36713,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-1",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7725118483412322,
+    "ci_low": 0.7156398104265402,
+    "ci_high": 0.8246445497630331,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -36725,11 +36725,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-1",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.22748815165876776,
+    "ci_low": 0.17535545023696683,
+    "ci_high": 0.2843601895734597,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -36737,11 +36737,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-1",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -36749,11 +36749,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-1",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.316350710900474,
+    "ci_low": 1.8364928909952607,
+    "ci_high": 2.8495260663507107,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -36761,11 +36761,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-1",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -36773,11 +36773,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-1",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.23163507109004738,
+    "ci_low": 0.18364928909952608,
+    "ci_high": 0.2849526066350711,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -37373,11 +37373,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-2",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.8066037735849056,
+    "ci_low": 0.7547169811320755,
+    "ci_high": 0.8584905660377359,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -37385,11 +37385,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-2",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.8066037735849056,
+    "ci_low": 0.7547169811320755,
+    "ci_high": 0.8584905660377359,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -37397,11 +37397,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-2",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.19339622641509435,
+    "ci_low": 0.14150943396226415,
+    "ci_high": 0.24528301886792453,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -37409,11 +37409,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-2",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -37421,11 +37421,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-2",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.293632075471698,
+    "ci_low": 1.7806603773584906,
+    "ci_high": 2.8185436320754707,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -37433,11 +37433,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-2",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -37445,11 +37445,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-2",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.22936320754716982,
+    "ci_low": 0.17806603773584906,
+    "ci_high": 0.2818543632075471,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38045,11 +38045,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-3",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.680952380952381,
+    "ci_low": 0.6142857142857143,
+    "ci_high": 0.7428571428571429,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38057,11 +38057,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-3",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.680952380952381,
+    "ci_low": 0.6190476190476191,
+    "ci_high": 0.7428571428571429,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38069,11 +38069,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-3",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.319047619047619,
+    "ci_low": 0.2571428571428571,
+    "ci_high": 0.38095238095238093,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38081,11 +38081,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-3",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38093,11 +38093,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-3",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.619047619047619,
+    "ci_low": 2.1367559523809523,
+    "ci_high": 3.1311011904761896,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38105,11 +38105,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-3",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38117,11 +38117,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-3",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2619047619047619,
+    "ci_low": 0.21367559523809523,
+    "ci_high": 0.313110119047619,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38717,11 +38717,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-4",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7028301886792453,
+    "ci_low": 0.6415094339622641,
+    "ci_high": 0.7641509433962265,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38729,11 +38729,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-4",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7028301886792453,
+    "ci_low": 0.6415094339622641,
+    "ci_high": 0.7594339622641509,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38741,11 +38741,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-4",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2971698113207547,
+    "ci_low": 0.24056603773584906,
+    "ci_high": 0.3584905660377358,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38753,11 +38753,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-4",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38765,11 +38765,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-4",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.7004716981132075,
+    "ci_low": 2.1875,
+    "ci_high": 3.2312794811320744,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38777,11 +38777,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-4",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -38789,11 +38789,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-4",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.27004716981132076,
+    "ci_low": 0.21875,
+    "ci_high": 0.3231279481132075,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -39389,11 +39389,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-5",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7630331753554502,
+    "ci_low": 0.7014218009478673,
+    "ci_high": 0.8199052132701422,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -39401,11 +39401,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-5",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7630331753554502,
+    "ci_low": 0.7014218009478673,
+    "ci_high": 0.8199052132701422,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -39413,11 +39413,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-5",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.23696682464454977,
+    "ci_low": 0.18009478672985782,
+    "ci_high": 0.2985781990521327,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -39425,11 +39425,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-5",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -39437,11 +39437,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-5",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.5473933649289098,
+    "ci_low": 2.0555390995260665,
+    "ci_high": 3.0450236966824646,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -39449,11 +39449,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-5",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -39461,11 +39461,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-5",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.254739336492891,
+    "ci_low": 0.20555390995260664,
+    "ci_high": 0.30450236966824645,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40061,11 +40061,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-6",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7298578199052133,
+    "ci_low": 0.6729857819905213,
+    "ci_high": 0.7867298578199052,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40073,11 +40073,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-6",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7298578199052133,
+    "ci_low": 0.6682464454976303,
+    "ci_high": 0.7914691943127962,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40085,11 +40085,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-6",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.27014218009478674,
+    "ci_low": 0.20853080568720378,
+    "ci_high": 0.33175355450236965,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40097,11 +40097,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-6",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40109,11 +40109,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-6",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.523696682464455,
+    "ci_low": 2.0259182464454977,
+    "ci_high": 3.0451718009478665,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40121,11 +40121,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-6",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40133,11 +40133,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-6",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2523696682464455,
+    "ci_low": 0.20259182464454978,
+    "ci_high": 0.3045171800947867,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40733,11 +40733,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-7",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7216981132075472,
+    "ci_low": 0.660377358490566,
+    "ci_high": 0.7830188679245284,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40745,11 +40745,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-7",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7216981132075472,
+    "ci_low": 0.660377358490566,
+    "ci_high": 0.7783018867924528,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40757,11 +40757,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-7",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2783018867924528,
+    "ci_low": 0.22169811320754718,
+    "ci_high": 0.33962264150943394,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40769,11 +40769,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-7",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40781,11 +40781,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-7",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.7889150943396226,
+    "ci_low": 2.2995283018867925,
+    "ci_high": 3.313679245283019,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40793,11 +40793,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-7",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -40805,11 +40805,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-7",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.27889150943396224,
+    "ci_low": 0.22995283018867924,
+    "ci_high": 0.3313679245283019,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -41405,11 +41405,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-8",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7285714285714285,
+    "ci_low": 0.6714285714285714,
+    "ci_high": 0.7904761904761904,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -41417,11 +41417,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-8",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7285714285714285,
+    "ci_low": 0.6666666666666666,
+    "ci_high": 0.7904761904761904,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -41429,11 +41429,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-8",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2714285714285714,
+    "ci_low": 0.20952380952380953,
+    "ci_high": 0.3333333333333333,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -41441,11 +41441,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-8",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -41453,11 +41453,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-8",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.2976190476190474,
+    "ci_low": 1.8273809523809523,
+    "ci_high": 2.7797619047619047,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -41465,11 +41465,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-8",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -41477,11 +41477,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-8",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.22976190476190475,
+    "ci_low": 0.18273809523809523,
+    "ci_high": 0.2779761904761905,
+    "n": 210,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42077,11 +42077,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-9",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7264150943396226,
+    "ci_low": 0.6650943396226415,
+    "ci_high": 0.7877358490566038,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42089,11 +42089,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-9",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7264150943396226,
+    "ci_low": 0.6698113207547169,
+    "ci_high": 0.7877358490566038,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42101,11 +42101,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-9",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.27358490566037735,
+    "ci_low": 0.21226415094339623,
+    "ci_high": 0.330188679245283,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42113,11 +42113,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-9",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42125,11 +42125,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-9",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.895047169811321,
+    "ci_low": 2.381928066037736,
+    "ci_high": 3.455188679245283,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42137,11 +42137,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-9",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42149,11 +42149,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-9",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.28950471698113206,
+    "ci_low": 0.2381928066037736,
+    "ci_high": 0.3455188679245283,
+    "n": 212,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42749,11 +42749,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-10",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6682464454976303,
+    "ci_low": 0.6066350710900474,
+    "ci_high": 0.7298578199052133,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42761,11 +42761,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-10",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6682464454976303,
+    "ci_low": 0.6018957345971564,
+    "ci_high": 0.7251184834123223,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42773,11 +42773,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-10",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.33175355450236965,
+    "ci_low": 0.27488151658767773,
+    "ci_high": 0.3981042654028436,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42785,11 +42785,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-10",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42797,11 +42797,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-10",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.6954976303317535,
+    "ci_low": 2.1860189573459716,
+    "ci_high": 3.2168246445497632,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42809,11 +42809,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-10",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -42821,11 +42821,11 @@
     "family_or_dataset": "IF",
     "condition": "decile-10",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.26954976303317535,
+    "ci_low": 0.21860189573459715,
+    "ci_high": 0.3216824644549763,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43229,11 +43229,11 @@
     "family_or_dataset": "IF",
     "condition": "training",
     "metric": "task_first",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.316350710900474,
+    "ci_low": 1.8304206161137442,
+    "ci_high": 2.8139810426540284,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43241,11 +43241,11 @@
     "family_or_dataset": "IF",
     "condition": "training",
     "metric": "task_last",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.6954976303317535,
+    "ci_low": 2.2156398104265405,
+    "ci_high": 3.2228969194312787,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43253,11 +43253,11 @@
     "family_or_dataset": "IF",
     "condition": "training",
     "metric": "reward_first",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.316350710900474,
+    "ci_low": 1.8304206161137442,
+    "ci_high": 2.8139810426540284,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43265,11 +43265,11 @@
     "family_or_dataset": "IF",
     "condition": "training",
     "metric": "reward_last",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.6954976303317535,
+    "ci_low": 2.2156398104265405,
+    "ci_high": 3.2228969194312787,
+    "n": 211,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -43757,11 +43757,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-1",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.05362776025236593,
+    "ci_low": 0.031545741324921134,
+    "ci_high": 0.07886435331230283,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43769,11 +43769,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-1",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.05362776025236593,
+    "ci_low": 0.028391167192429023,
+    "ci_high": 0.07886435331230283,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43781,11 +43781,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-1",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9463722397476341,
+    "ci_low": 0.9211356466876972,
+    "ci_high": 0.9716088328075709,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43793,11 +43793,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-1",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43805,11 +43805,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-1",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.337539432176656,
+    "ci_low": 3.915615141955836,
+    "ci_high": 4.763505520504731,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43817,11 +43817,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-1",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.3321698738170347,
+    "ci_low": 1.2372668197949528,
+    "ci_high": 1.4217515092665614,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43829,11 +43829,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-1",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5043375394321766,
+    "ci_low": 0.4609621451104101,
+    "ci_high": 0.5477227917981072,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -43841,11 +43841,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-1",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.45110410094637227,
+    "ci_low": 0.41837539432176657,
+    "ci_high": 0.4842369873817034,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -44429,11 +44429,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-2",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.08860759493670886,
+    "ci_low": 0.060126582278481014,
+    "ci_high": 0.12025316455696203,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -44441,11 +44441,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-2",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.08860759493670886,
+    "ci_low": 0.060126582278481014,
+    "ci_high": 0.12025316455696203,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -44453,11 +44453,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-2",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9113924050632911,
+    "ci_low": 0.879746835443038,
+    "ci_high": 0.939873417721519,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -44465,11 +44465,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-2",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -44477,11 +44477,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-2",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.44620253164557,
+    "ci_low": 3.9912974683544302,
+    "ci_high": 4.885284810126582,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -44489,11 +44489,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-2",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.9573821598101266,
+    "ci_low": 1.8727263607594937,
+    "ci_high": 2.0473986224287977,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -44501,11 +44501,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-2",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5146360759493671,
+    "ci_low": 0.4707179588607595,
+    "ci_high": 0.5585443037974683,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -44513,11 +44513,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-2",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.46479430379746833,
+    "ci_low": 0.42799643987341773,
+    "ci_high": 0.5015921677215189,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -45101,11 +45101,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-3",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.10377358490566038,
+    "ci_low": 0.06918238993710692,
+    "ci_high": 0.13836477987421383,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45113,11 +45113,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-3",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.10377358490566038,
+    "ci_low": 0.07232704402515723,
+    "ci_high": 0.13836477987421383,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45125,11 +45125,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-3",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.8962264150943396,
+    "ci_low": 0.8616352201257862,
+    "ci_high": 0.9276729559748428,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45137,11 +45137,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-3",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45149,11 +45149,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-3",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.213836477987422,
+    "ci_low": 3.7657232704402515,
+    "ci_high": 4.642295597484277,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45161,11 +45161,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-3",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.2426564858490567,
+    "ci_low": 2.165684867334906,
+    "ci_high": 2.3161122877358493,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45173,11 +45173,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-3",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.49292452830188677,
+    "ci_low": 0.4485062893081761,
+    "ci_high": 0.5373427672955975,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45185,11 +45185,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-3",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.47327044025157233,
+    "ci_low": 0.4386792452830189,
+    "ci_high": 0.5086576257861635,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -45773,11 +45773,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-4",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.16772151898734178,
+    "ci_low": 0.12658227848101267,
+    "ci_high": 0.2120253164556962,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45785,11 +45785,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-4",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.16772151898734178,
+    "ci_low": 0.12974683544303797,
+    "ci_high": 0.2088607594936709,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45797,11 +45797,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-4",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.8322784810126582,
+    "ci_low": 0.7911392405063291,
+    "ci_high": 0.870253164556962,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45809,11 +45809,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-4",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45821,11 +45821,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-4",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.572784810126582,
+    "ci_low": 4.117879746835443,
+    "ci_high": 5.007911392405063,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45833,11 +45833,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-4",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.482108148734177,
+    "ci_low": 2.4176353570015827,
+    "ci_high": 2.5467542088607598,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45845,11 +45845,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-4",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5185917721518988,
+    "ci_low": 0.471123417721519,
+    "ci_high": 0.5660601265822784,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -45857,11 +45857,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-4",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.46677215189873417,
+    "ci_low": 0.43116099683544307,
+    "ci_high": 0.5003955696202531,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -46445,11 +46445,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-5",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.21451104100946372,
+    "ci_low": 0.17034700315457413,
+    "ci_high": 0.2618296529968454,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -46457,11 +46457,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-5",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.21451104100946372,
+    "ci_low": 0.17034700315457413,
+    "ci_high": 0.2586750788643533,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -46469,11 +46469,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-5",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7854889589905363,
+    "ci_low": 0.7413249211356467,
+    "ci_high": 0.8296529968454258,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -46481,11 +46481,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-5",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -46493,11 +46493,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-5",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.834384858044164,
+    "ci_low": 4.392645899053628,
+    "ci_high": 5.287854889589905,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -46505,11 +46505,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-5",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.587136474763407,
+    "ci_low": 2.532941433359621,
+    "ci_high": 2.640995920741325,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -46517,11 +46517,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-5",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.542192429022082,
+    "ci_low": 0.4980185331230284,
+    "ci_high": 0.5855678233438486,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -46529,11 +46529,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-5",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4720031545741325,
+    "ci_low": 0.43769716088328076,
+    "ci_high": 0.5078864353312302,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -47117,11 +47117,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-6",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2082018927444795,
+    "ci_low": 0.1640378548895899,
+    "ci_high": 0.25236593059936907,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47129,11 +47129,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-6",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2082018927444795,
+    "ci_low": 0.1640378548895899,
+    "ci_high": 0.2555205047318612,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47141,11 +47141,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-6",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7917981072555205,
+    "ci_low": 0.7444794952681388,
+    "ci_high": 0.8359621451104101,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47153,11 +47153,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-6",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47165,11 +47165,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-6",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 3.9077287066246056,
+    "ci_low": 3.4817626182965298,
+    "ci_high": 4.349369085173501,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47177,11 +47177,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-6",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.552040260252366,
+    "ci_low": 2.495869140378549,
+    "ci_high": 2.6083811888801263,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47189,11 +47189,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-6",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4562302839116719,
+    "ci_low": 0.4112776025236593,
+    "ci_high": 0.5027701104100946,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47201,11 +47201,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-6",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.49290220820189273,
+    "ci_low": 0.45701892744479494,
+    "ci_high": 0.527602523659306,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -47789,11 +47789,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-7",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.30063291139240506,
+    "ci_low": 0.25,
+    "ci_high": 0.3513449367088603,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47801,11 +47801,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-7",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.30063291139240506,
+    "ci_low": 0.25316455696202533,
+    "ci_high": 0.3512658227848101,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47813,11 +47813,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-7",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6993670886075949,
+    "ci_low": 0.6487341772151899,
+    "ci_high": 0.7468354430379747,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47825,11 +47825,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-7",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47837,11 +47837,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-7",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.3789556962025316,
+    "ci_low": 3.9240506329113924,
+    "ci_high": 4.849683544303797,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47849,11 +47849,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-7",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.6397446202531647,
+    "ci_low": 2.590005548852848,
+    "ci_high": 2.6883326107594936,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47861,11 +47861,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-7",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5130537974683544,
+    "ci_low": 0.46794897151898734,
+    "ci_high": 0.5601364715189873,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -47873,11 +47873,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-7",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.43037974683544306,
+    "ci_low": 0.3947784810126582,
+    "ci_high": 0.46678204113924043,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -48461,11 +48461,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-8",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2672955974842767,
+    "ci_low": 0.22012578616352202,
+    "ci_high": 0.32075471698113206,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -48473,11 +48473,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-8",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2672955974842767,
+    "ci_low": 0.22012578616352202,
+    "ci_high": 0.31761006289308175,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -48485,11 +48485,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-8",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7327044025157232,
+    "ci_low": 0.6823899371069182,
+    "ci_high": 0.779874213836478,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -48497,11 +48497,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-8",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -48509,11 +48509,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-8",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.437893081761007,
+    "ci_low": 3.9897798742138364,
+    "ci_high": 4.87814465408805,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -48521,11 +48521,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-8",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.6815847877358494,
+    "ci_low": 2.629922305424528,
+    "ci_high": 2.729916662735849,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -48533,11 +48533,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-8",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.49410377358490565,
+    "ci_low": 0.4485062893081761,
+    "ci_high": 0.539308176100629,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -48545,11 +48545,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-8",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4308176100628931,
+    "ci_low": 0.39778891509433967,
+    "ci_high": 0.46540880503144655,
+    "n": 318,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -49133,11 +49133,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-9",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.31329113924050633,
+    "ci_low": 0.26582278481012656,
+    "ci_high": 0.3670886075949367,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49145,11 +49145,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-9",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.31329113924050633,
+    "ci_low": 0.25949367088607594,
+    "ci_high": 0.3670886075949367,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49157,11 +49157,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-9",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6867088607594937,
+    "ci_low": 0.6329113924050633,
+    "ci_high": 0.740506329113924,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49169,11 +49169,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-9",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49181,11 +49181,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-9",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.521360759493671,
+    "ci_low": 4.070411392405063,
+    "ci_high": 4.9526305379746836,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49193,11 +49193,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-9",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.6850649129746835,
+    "ci_low": 2.6335937687895568,
+    "ci_high": 2.735531935324367,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49205,11 +49205,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-9",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5150316455696202,
+    "ci_low": 0.4675632911392405,
+    "ci_high": 0.560126582278481,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49217,11 +49217,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-9",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4454113924050633,
+    "ci_low": 0.410996835443038,
+    "ci_high": 0.47904469936708854,
+    "n": 316,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -49805,11 +49805,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-10",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3438485804416404,
+    "ci_low": 0.2932965299684543,
+    "ci_high": 0.39747634069400634,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49817,11 +49817,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-10",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3438485804416404,
+    "ci_low": 0.29337539432176657,
+    "ci_high": 0.3943217665615142,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49829,11 +49829,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-10",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6561514195583596,
+    "ci_low": 0.6056782334384858,
+    "ci_high": 0.7066246056782335,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49841,11 +49841,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-10",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49853,11 +49853,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-10",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.436119873817034,
+    "ci_low": 4.002267350157729,
+    "ci_high": 4.8974763406940065,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49865,11 +49865,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-10",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.6993574132492113,
+    "ci_low": 2.653853186119874,
+    "ci_high": 2.7456221273659303,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49877,11 +49877,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-10",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5169558359621451,
+    "ci_low": 0.47159897476340695,
+    "ci_high": 0.5662460567823344,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -49889,11 +49889,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "decile-10",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4108832807570978,
+    "ci_low": 0.3753844637223975,
+    "ci_high": 0.4471608832807571,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -50285,11 +50285,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "training",
     "metric": "task_first",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.337539432176656,
+    "ci_low": 3.915615141955836,
+    "ci_high": 4.7516758675078865,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -50297,11 +50297,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "training",
     "metric": "task_last",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.436119873817034,
+    "ci_low": 3.9865930599369084,
+    "ci_high": 4.889688485804416,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -50309,11 +50309,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "training",
     "metric": "reward_first",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 5.669709305993691,
+    "ci_low": 5.234692656742902,
+    "ci_high": 6.114757495070978,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -50321,11 +50321,11 @@
     "family_or_dataset": "MATH+C",
     "condition": "training",
     "metric": "reward_last",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 7.135477287066246,
+    "ci_low": 6.672235876380126,
+    "ci_high": 7.603061710370662,
+    "n": 317,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -50813,11 +50813,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-1",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.10126582278481013,
+    "ci_low": 0.056962025316455694,
+    "ci_high": 0.1518987341772152,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -50825,11 +50825,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-1",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.10126582278481013,
+    "ci_low": 0.056962025316455694,
+    "ci_high": 0.1518987341772152,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -50837,11 +50837,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-1",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.8987341772151899,
+    "ci_low": 0.8481012658227848,
+    "ci_high": 0.9430379746835443,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -50849,11 +50849,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-1",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -50861,11 +50861,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-1",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.8734177215189876,
+    "ci_low": 4.256329113924051,
+    "ci_high": 5.474881329113923,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -50873,11 +50873,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-1",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.2033227848101267,
+    "ci_low": 1.0704113924050633,
+    "ci_high": 1.3386075949367089,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -50885,11 +50885,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-1",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4873417721518987,
+    "ci_low": 0.42563291139240506,
+    "ci_high": 0.5474881329113923,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -50897,11 +50897,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-1",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.41455696202531644,
+    "ci_low": 0.3670688291139241,
+    "ci_high": 0.4620253164556962,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -51485,11 +51485,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-2",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.07547169811320754,
+    "ci_low": 0.03773584905660377,
+    "ci_high": 0.11949685534591195,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -51497,11 +51497,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-2",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.07547169811320754,
+    "ci_low": 0.03773584905660377,
+    "ci_high": 0.11949685534591195,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -51509,11 +51509,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-2",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9245283018867925,
+    "ci_low": 0.8805031446540881,
+    "ci_high": 0.9622641509433962,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -51521,11 +51521,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-2",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -51533,11 +51533,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-2",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 5.369496855345912,
+    "ci_low": 4.787539308176101,
+    "ci_high": 5.9748427672955975,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -51545,11 +51545,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-2",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.099056603773585,
+    "ci_low": 1.9598466981132077,
+    "ci_high": 2.231132075471698,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -51557,11 +51557,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-2",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5369496855345912,
+    "ci_low": 0.47875393081761003,
+    "ci_high": 0.5974842767295597,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -51569,11 +51569,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-2",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3710691823899371,
+    "ci_low": 0.3191823899371069,
+    "ci_high": 0.42061713836477976,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -52157,11 +52157,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-3",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.11392405063291139,
+    "ci_low": 0.06962025316455696,
+    "ci_high": 0.16455696202531644,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52169,11 +52169,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-3",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.11392405063291139,
+    "ci_low": 0.06962025316455696,
+    "ci_high": 0.16455696202531644,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52181,11 +52181,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-3",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.8860759493670886,
+    "ci_low": 0.8354430379746836,
+    "ci_high": 0.930379746835443,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52193,11 +52193,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-3",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52205,11 +52205,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-3",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.833860759493671,
+    "ci_low": 4.200751582278482,
+    "ci_high": 5.4905063291139244,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52217,11 +52217,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-3",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.3876582278481013,
+    "ci_low": 2.2737341772151898,
+    "ci_high": 2.4968354430379747,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52229,11 +52229,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-3",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4833860759493671,
+    "ci_low": 0.42007515822784813,
+    "ci_high": 0.5490506329113924,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52241,11 +52241,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-3",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.36075949367088606,
+    "ci_low": 0.310126582278481,
+    "ci_high": 0.40901898734177217,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -52829,11 +52829,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-4",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.20125786163522014,
+    "ci_low": 0.13836477987421383,
+    "ci_high": 0.2641509433962264,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52841,11 +52841,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-4",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.20125786163522014,
+    "ci_low": 0.13836477987421383,
+    "ci_high": 0.27044025157232704,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52853,11 +52853,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-4",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7987421383647799,
+    "ci_low": 0.7295597484276729,
+    "ci_high": 0.8616352201257862,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52865,11 +52865,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-4",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52877,11 +52877,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-4",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 5.212264150943396,
+    "ci_low": 4.622444968553459,
+    "ci_high": 5.802083333333332,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52889,11 +52889,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-4",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.634433962264151,
+    "ci_low": 2.55188679245283,
+    "ci_high": 2.7122641509433962,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52901,11 +52901,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-4",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5212264150943396,
+    "ci_low": 0.4622444968553459,
+    "ci_high": 0.5802083333333332,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -52913,11 +52913,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-4",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3639937106918239,
+    "ci_low": 0.3191823899371069,
+    "ci_high": 0.41352201257861637,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -53501,11 +53501,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-5",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.22784810126582278,
+    "ci_low": 0.16455696202531644,
+    "ci_high": 0.2912974683544295,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -53513,11 +53513,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-5",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.22784810126582278,
+    "ci_low": 0.16455696202531644,
+    "ci_high": 0.2974683544303797,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -53525,11 +53525,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-5",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7721518987341772,
+    "ci_low": 0.7025316455696202,
+    "ci_high": 0.8354430379746836,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -53537,11 +53537,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-5",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -53549,11 +53549,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-5",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 5.5854430379746836,
+    "ci_low": 4.9839794303797476,
+    "ci_high": 6.178995253164556,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -53561,11 +53561,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-5",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.7246835443037973,
+    "ci_low": 2.6487341772151898,
+    "ci_high": 2.7911392405063293,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -53573,11 +53573,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-5",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5585443037974683,
+    "ci_low": 0.4983979430379747,
+    "ci_high": 0.6178995253164555,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -53585,11 +53585,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-5",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3346518987341772,
+    "ci_low": 0.28795490506329113,
+    "ci_high": 0.37818433544303787,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -54173,11 +54173,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-6",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.22151898734177214,
+    "ci_low": 0.15822784810126583,
+    "ci_high": 0.2848101265822785,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54185,11 +54185,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-6",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.22151898734177214,
+    "ci_low": 0.15822784810126583,
+    "ci_high": 0.2849683544303789,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54197,11 +54197,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-6",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7784810126582279,
+    "ci_low": 0.7150316455696203,
+    "ci_high": 0.8417721518987342,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54209,11 +54209,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-6",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54221,11 +54221,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-6",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 5.60126582278481,
+    "ci_low": 5.015822784810126,
+    "ci_high": 6.242286392405062,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54233,11 +54233,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-6",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.7626582278481013,
+    "ci_low": 2.7009493670886076,
+    "ci_high": 2.819620253164557,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54245,11 +54245,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-6",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.560126582278481,
+    "ci_low": 0.5015822784810127,
+    "ci_high": 0.6242286392405062,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54257,11 +54257,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-6",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.37658227848101267,
+    "ci_low": 0.3291139240506329,
+    "ci_high": 0.42248813291139226,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -54845,11 +54845,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-7",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.31446540880503143,
+    "ci_low": 0.2389937106918239,
+    "ci_high": 0.389937106918239,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54857,11 +54857,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-7",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.31446540880503143,
+    "ci_low": 0.24528301886792453,
+    "ci_high": 0.389937106918239,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54869,11 +54869,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-7",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6855345911949685,
+    "ci_low": 0.610062893081761,
+    "ci_high": 0.7547169811320755,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54881,11 +54881,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-7",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54893,11 +54893,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-7",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.583333333333333,
+    "ci_low": 3.9775943396226414,
+    "ci_high": 5.20440251572327,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54905,11 +54905,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-7",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.827830188679245,
+    "ci_low": 2.775943396226415,
+    "ci_high": 2.8726415094339623,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54917,11 +54917,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-7",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4583333333333333,
+    "ci_low": 0.39775943396226415,
+    "ci_high": 0.5204402515723271,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -54929,11 +54929,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-7",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.38522012578616355,
+    "ci_low": 0.33726415094339623,
+    "ci_high": 0.4300511006289307,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -55517,11 +55517,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-8",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.34810126582278483,
+    "ci_low": 0.2721518987341772,
+    "ci_high": 0.4240506329113924,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -55529,11 +55529,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-8",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.34810126582278483,
+    "ci_low": 0.2721518987341772,
+    "ci_high": 0.4240506329113924,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -55541,11 +55541,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-8",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6518987341772152,
+    "ci_low": 0.5759493670886076,
+    "ci_high": 0.7278481012658228,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -55553,11 +55553,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-8",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -55565,11 +55565,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-8",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.810126582278481,
+    "ci_low": 4.185126582278481,
+    "ci_high": 5.419303797468355,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -55577,11 +55577,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-8",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.848101265822785,
+    "ci_low": 2.7887658227848102,
+    "ci_high": 2.898002373417721,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -55589,11 +55589,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-8",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4810126582278481,
+    "ci_low": 0.4185126582278481,
+    "ci_high": 0.5419303797468354,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -55601,11 +55601,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-8",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3686708860759494,
+    "ci_low": 0.3204113924050633,
+    "ci_high": 0.4208860759493671,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -56189,11 +56189,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-9",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.36477987421383645,
+    "ci_low": 0.29559748427672955,
+    "ci_high": 0.44025157232704404,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56201,11 +56201,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-9",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.36477987421383645,
+    "ci_low": 0.2893081761006289,
+    "ci_high": 0.44025157232704404,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56213,11 +56213,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-9",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6352201257861635,
+    "ci_low": 0.559748427672956,
+    "ci_high": 0.710691823899371,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56225,11 +56225,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-9",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56237,11 +56237,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-9",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 5.0,
+    "ci_low": 4.370872641509434,
+    "ci_high": 5.613207547169812,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56249,11 +56249,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-9",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.8514150943396226,
+    "ci_low": 2.797169811320755,
+    "ci_high": 2.8985849056603774,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56261,11 +56261,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-9",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5,
+    "ci_low": 0.4370872641509434,
+    "ci_high": 0.5613207547169812,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56273,11 +56273,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-9",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3639937106918239,
+    "ci_low": 0.3168238993710692,
+    "ci_high": 0.41352201257861637,
+    "n": 159,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -56861,11 +56861,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-10",
     "metric": "identical_total_reward",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3924050632911392,
+    "ci_low": 0.31645569620253167,
+    "ci_high": 0.46835443037974683,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56873,11 +56873,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-10",
     "metric": "filtered",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3924050632911392,
+    "ci_low": 0.31645569620253167,
+    "ci_high": 0.46835443037974683,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56885,11 +56885,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-10",
     "metric": "kept",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6075949367088608,
+    "ci_low": 0.5316455696202531,
+    "ci_high": 0.6835443037974683,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56897,11 +56897,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-10",
     "metric": "resampled",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56909,11 +56909,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-10",
     "metric": "task_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 5.593354430379747,
+    "ci_low": 4.9760680379746836,
+    "ci_high": 6.194818037974683,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56921,11 +56921,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-10",
     "metric": "forecast_term_mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.8694620253164556,
+    "ci_low": 2.821993670886076,
+    "ci_high": 2.9074367088607596,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56933,11 +56933,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-10",
     "metric": "constraint_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5593354430379747,
+    "ci_low": 0.49760680379746836,
+    "ci_high": 0.6194818037974682,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -56945,11 +56945,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "decile-10",
     "metric": "answer_accuracy",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3939873417721519,
+    "ci_low": 0.34177215189873417,
+    "ci_high": 0.44699367088607594,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",
@@ -57341,11 +57341,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "training",
     "metric": "task_first",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 4.8734177215189876,
+    "ci_low": 4.2561313291139244,
+    "ci_high": 5.4984177215189876,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -57353,11 +57353,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "training",
     "metric": "task_last",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 5.593354430379747,
+    "ci_low": 4.9604430379746836,
+    "ci_high": 6.202729430379746,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -57365,11 +57365,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "training",
     "metric": "reward_first",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 6.076740506329114,
+    "ci_low": 5.454608386075949,
+    "ci_high": 6.704944620253165,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s1",
@@ -57377,11 +57377,11 @@
     "family_or_dataset": "ASDIV+C",
     "condition": "training",
     "metric": "reward_last",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 8.462816455696203,
+    "ci_low": 7.839972310126583,
+    "ci_high": 9.081606012658227,
+    "n": 158,
+    "method_id": "E-group"
   },
   {
     "checkpoint": "FA-s2",

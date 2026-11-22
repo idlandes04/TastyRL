@@ -35,3 +35,7 @@ C-s1, 330 steps, LR 2e-06, full-weight DPO start. Run directory runs/C-s1.
 C-s1, 330 steps completed in 10578.2 seconds, whole-device peak 26551 MiB.
 
 Control training reward passed the pre-evaluation stability check. Retained the predeclared learning rate.
+
+FA-s1, 330 steps, LR 2e-06, full-weight DPO start. Run directory runs/FA-s1.
+
+FA-s1, 330 steps completed in 11166.7 seconds, whole-device peak 26554 MiB.
