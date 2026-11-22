@@ -5,3 +5,6 @@ models/
 vendor/
 __pycache__/
 .t/
+
+runs/*/weights/
+runs/*/native-state/

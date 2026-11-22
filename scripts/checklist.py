@@ -43,4 +43,16 @@ def checklist():
         ("Diagnostics 5","DONE" if all((artifacts/x/"e1-summary.json").exists() for x in labels[1:]) else "PENDING","RESULTS.md Table A, artifacts/RLVR1-released and artifacts/Instruct-released."),
         ("Verbatim protocol","DONE","AMENDMENTS.md and evidence/protocol-blocks.json retain original text, amendments and the ZS exchange."),
     ]
+    if Path("evidence/a4/go.json").exists():
+        go=json.loads(Path("evidence/a4/go.json").read_text())
+        replace={
+            "1.1":("DONE","Pre-2a tag recorded in evidence/a4/tag.json.") if Path("evidence/a4/tag.json").exists() else ("PENDING","Pre-2a tag is due after the discarded throughput measurement."),
+            "1.5":("NOT APPLICABLE","Original MC G5/G6 are descriptive under Amendment 4. Historical rows are in archive/phase0-mc."),
+            "B3":("NOT APPLICABLE","G7 retired by Amendment 4. All original release results retained."),
+            "3.2":("DONE","Original report delivered. Amendment 4 section D supplies conditional go."),
+        }
+        entries=[(k,*replace[k]) if k in replace else (k,v,d) for k,v,d in entries]
+        for k,description in go["implementation"].items():
+            entries.append(("4."+k,"DONE",description))
+        entries.append(("4.D","DONE" if go["proceed"] else "PENDING","evidence/a4/go.json records tests, denominators, release audit and the conditional decision."))
     return "\n".join(["## Amendment checklist","","| Item | Status | Evidence or outstanding work |","|---|---|---|"]+[f"| {name} | {status} | {detail} |" for name,status,detail in entries])

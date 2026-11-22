@@ -20,3 +20,5 @@ The one-line record of each completed command is written before and after its in
 DPO G3 likelihood diagnostic completed on the same 500 OpenBookQA test items as the original G3 baseline. The run used the original validation pretest method, verified against all four stored option log probabilities on the first original batch of 32. See logs/DPO-G3-likelihood.log. Existing prompts, parsers, verifiers, scores and selection assignments were preserved.
 
 DPO G1 OLMES scoring replay completed on 1,000 saved baseline responses, with the standard-harness item scores reproduced as a control. See logs/DPO-G1-native-replay.log. The replay used the unchanged native scorer offline and did not generate responses.
+
+Amendment 4 added a disjoint candidate pretest (logs/a4-nt-pretest.log) and six release-only jobs (logs/a4-{DPO,RLVR1,Instruct}-{asdiv,nt}.log). The ASDiv jobs cover G3/G5 and the NT jobs cover E2 NT and G4/G6. Q0 follow-up, MATH flexible scoring and both E4 parses used saved outputs. The initial new unit-test attempt failed on tuple unpacking in the test harness. The corrected attempt is retained at logs/a4-tests-02.log.

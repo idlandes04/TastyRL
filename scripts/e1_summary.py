@@ -21,7 +21,9 @@ def summarize(label):
         key=primary.get(task) or key
         rows=[json.loads(s) for s in p.read_text().splitlines()]
         data.setdefault(bench,[]).extend((task,r["doc_id"],float(r["metrics"][key])) for r in rows)
-    for bench,n in [('GSM8K',1319),('IFEval',541),('MATH',1000),('MMLU',1000),('BBH',1000)]:
+        if bench=="MATH":
+            data.setdefault("MATH_flex",[]).extend((task,r["doc_id"],float(r["metrics"]["exact_match_flex"])) for r in rows)
+    for bench,n in [('GSM8K',1319),('IFEval',541),('MATH',1000),('MATH_flex',1000),('MMLU',1000),('BBH',1000)]:
         if len(data.get(bench,[]))!=n:continue
         rows=sorted(data[bench]);assert len(set((t,i) for t,i,_ in rows))==n
         y=np.array([r[2] for r in rows]);a=resample(n,lambda ix:{bench:y[ix].mean(1)})[bench]

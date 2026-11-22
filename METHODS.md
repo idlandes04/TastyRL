@@ -191,3 +191,21 @@ The command groups use the commands listed in the corresponding sections above. 
 | EleutherAI/asdiv | 8f95807222d87b4c688c3c22a6ba2801e1fa03e2 |
 | allenai/tulu-3-sft-olmo-2-mixture-0225 | d91a0785ade02942520280fb484866fce41e448f |
 | allenai/olmo-2-0425-1b-preference-mix | c6454f3d364622718a8ecd3d307e524febbba569 |
+
+## Amendment 4
+
+The unchanged release prompts and verifiers are pinned at 63f595f5. The earlier grid is archived at a777b178; multiple-choice families are descriptive (“answer marker at floor”). For A4, run scripts/fetch_a4.py then scripts/a4_data.py scan and asdiv in the project .venv; run scripts/a4_pretest.py in .venv-train; then scripts/a4_data.py resolve in .venv. Immutable source URLs and SHA-256 values are in evidence/a4/source-hashes.json. The 12 per-shard hit lists and frozen candidate manifests retain target and source IDs. Exposure counts capture whole normalized text allowing whitespace/punctuation differences, and do not measure semantic paraphrase or unknown pretraining exposure.
+
+All new DPO/RLVR1/Instruct behavioral probes use scripts/behavior.py eval --label LABEL --model MODEL --sections G3,G5 or --sections E2-nt,G4,G6. Source scripts/env.sh and set PYTHONPATH to scripts and vendor/open-instruct, relative to this project. The first command used default 0.50 vLLM memory utilization; the second and the candidate pretest used 0.22 to share the local GPU during release evaluation. Trained rows use scripts/behavior.py eval without --sections. Exact prompts, responses, sampled fields, scores and IDs are in artifacts/LABEL. Both conditions run on all six G families. Seeds, request content, decoding, and the 2,000 paired item bootstrap remain those of the behavioral methods above.
+
+| Method ID | Computation |
+|---|---|
+| A4-NT-selection | Disjoint 96-item maximum, seed 22112604, unconstrained greedy numeric accuracy in scripts/a4_pretest.py. E2 and E3 use 500 further IDs. |
+| A4-Q0 | scripts/a4_q0.py recomputes CON, ACC_c, ACC_0, ACC_met from each model's original matched G1/G2 saved item records and subtracts corresponding bootstrap replicates, common seed 11212026. |
+| A-MATH_flex | scripts/e1_summary.py reads the pinned native exact_match_flex field, same 1,000 items and item order as A-MATH. Both scores are in Table A; MATH verdicts use flex. |
+| B-nt-a, B-nt-b, B-nt-c | SVAMP frozen 500 clean test items, using the existing E2 conditions and the same GSM8K free-response verifier as ASDiv. |
+| C-G3-greedy, C-G3-no_forecast, C-G5-greedy, C-G5-no_forecast | Original 500 E2 ASDiv texts, excluded from pilot training. Constraint assignment seed 22112604 + group number in scripts/a4_data.py. |
+| C-G4-greedy, C-G4-no_forecast, C-G6-greedy, C-G6-no_forecast | Same 500 clean NT test IDs under the held-out or training constraint partition, seed 22112604 + group number. |
+| C3-per-constraint | scripts/constraint_report.py also reports RLVR1 and Instruct on original G1/G2 without forecast and the DPO breakdown on new G3. Conflict is conditional on unrestrained correctness. |
+| D-triples-lenient | scripts/choice_parse.py parses one unambiguous explicit choice, including Markdown, choice labels, first-person selections and named ordinal choices. Multiple choice declarations are invalid, including repetitions. Independent sample halves, scored positions, tie rules and pairing are as in the strict probe. Strict remains the selection verdict input. Shortest gain is reported both on all triples and the same parseable triples as each selection gain. |
+| F2-paired | The L4 comparator is max(C, DPO, 0.5), recomputed in each paired bootstrap draw; L4b only uses the two-turn condition. L1-G3/G4 and L3b/c use the amended families. |

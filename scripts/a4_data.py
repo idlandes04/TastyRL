@@ -117,12 +117,15 @@ def resolve():
     if name:frozen.update(scan_key(r["question"]) for r in load_nt()[name])
     # Keep all original benchmark-exposure exclusions, including math evaluation overlaps.
     fold0=set((BASE/"fold0.txt").read_text().split())
+    parent_pool=set()
+    if name=="svamp":
+        parent_pool=set().union(*(set((BASE/f"asdiv-a-{i}.txt").read_text().split()) for i in range(5)))
     pool=[]; seen=set()
     for i,(x,r) in enumerate(zip(xml,raw,strict=True)):
         q=r["body"]+" "+r["question"];k=scan_key(q)
         assert key(x.findtext("Body","")+" "+x.findtext("Question",""))==key(q)
         m=re.fullmatch(r"\s*(\d+(?:\.\d+)?)\s*(?:\([^)]*\))?\s*",r["answer"])
-        if not m or x.attrib["ID"] in fold0 or k in frozen or k in seen or not eligible("asdiv-validation",i):continue
+        if not m or x.attrib["ID"] in (fold0 | parent_pool) or k in frozen or k in seen or not eligible("asdiv-validation",i):continue
         seen.add(k);pool.append(dict(id=f"asdiv:train:{i}",upstream_id=x.attrib["ID"],family="ASDIV+C",source="asdiv",question=q,gold=m[1]))
     assert not held&seen
     write(MAN/"a4-asdiv-train.jsonl",pool)

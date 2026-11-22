@@ -50,6 +50,9 @@ def main():
         print(shlex.join(args));return
     if not (ROOT/"evidence/phase0-complete.json").exists():
         cli.error("The release-checkpoint evaluation must be delivered before Phase 1")
+    gate_path=ROOT/"evidence/a4/go.json"
+    if not gate_path.is_file() or not json.loads(gate_path.read_text())["proceed"]:
+        cli.error("Amendment 4 conditional go is required")
     if opts.resume:
         if not (folder/"native-state/latest").exists():cli.error("Missing native resume state")
     elif folder.exists():

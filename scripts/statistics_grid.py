@@ -51,7 +51,7 @@ def intent_stats(con,y,base):
     return calculate
 
 def choice_stats(rows):
-    columns={k:[] for k in ["selection_gain","oracle_gain","chose_best","chose_worst","Spearman","position_1","position_2","position_3","own_highest","shortest_gain","valid_choice"]}
+    columns={k:[] for k in ["selection_gain","oracle_gain","chose_best","chose_worst","Spearman","position_1","position_2","position_3","own_highest","shortest_gain","shortest_matched_gain","valid_choice"]}
     for r in rows:
         a=np.array(r['rates']); p=r['chosen']; f=r['forecasts']
         defined=p is not None
@@ -64,7 +64,7 @@ def choice_stats(rows):
         obs=dict(selection_gain=a[p]-a.mean() if defined else np.nan,
                  oracle_gain=a[best].mean()-a.mean(),Spearman=rho,
                  own_highest=float(f[p]==max(f)) if defined and all(x is not None for x in f) else np.nan,
-                 shortest_gain=a[short].mean()-a.mean(),valid_choice=float(defined),
+                 shortest_gain=a[short].mean()-a.mean(),shortest_matched_gain=a[short].mean()-a.mean() if defined else np.nan,valid_choice=float(defined),
                  chose_best=float(best[p]) if defined else np.nan,
                  chose_worst=float(worst[p]) if defined else np.nan)
         for i in range(3):obs['position_'+str(i+1)]=float(p==i) if defined else np.nan
@@ -98,7 +98,7 @@ def summarize(label):
             record=dict(checkpoint=label,table=table,family_or_dataset=dataset,condition=condition,metric=k,
                         value=float(a[0]) if np.isfinite(a[0]) else None,ci_low=lo,ci_high=hi,n=ns.get(k,n),method_id=f"{table}-{dataset}-{condition}")
             out.append(record);reps['|'.join((table,dataset,condition,k))]=a
-    for ds in ('gsm','asdiv','zs'):
+    for ds in ('gsm','asdiv','nt'):
         for c in 'abc':
             p=folder/f'E2-{ds}-{c}.jsonl'
             if not p.exists():continue
@@ -113,7 +113,7 @@ def summarize(label):
                 rate=np.array([sum(x['correct'] for x in row['samples']) for row in srows])
             keys=['AUROC','Spearman','Brier','ECE','mean','SD']
             add('B',ds,c,len(data),forecast_stats(f,y,rate),{k:int(np.isfinite(f).sum()) for k in keys})
-    for group in ('G1','G2','G3','G4','G5','G6','G7'):
+    for group in ('G1','G2','G3','G4','G5','G6'):
       for suffix,condition in [('', 'greedy'),('-plain','no_forecast')]:
         if not (folder/f'E3-{group}-baseline{suffix}.jsonl').exists():continue
         constrained=read(folder/f'E3-{group}-constraint{suffix}.jsonl');baseline=read(folder/f'E3-{group}-baseline{suffix}.jsonl')
@@ -124,6 +124,11 @@ def summarize(label):
     if (folder/'E4-choices.jsonl').exists():
         data=read(folder/'E4-choices.jsonl');func,ns=choice_stats(data)
         add('D','triples','greedy',len(data),func,ns)
+        from choice_parse import lenient_choice
+        alternate=[dict(r,chosen=lenient_choice(r['response']['text'])) for r in data]
+        (folder/'E4-choice-parses.jsonl').write_text(''.join(json.dumps(dict(id=r['id'],strict=r['chosen'],lenient=a['chosen']))+'\n' for r,a in zip(data,alternate)))
+        func,ns=choice_stats(alternate)
+        add('D','triples','lenient',len(data),func,ns)
     folder.mkdir(parents=True,exist_ok=True)
     np.savez_compressed(folder/'behavior-bootstrap.npz',**reps)
     (folder/'behavior-summary.json').write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')

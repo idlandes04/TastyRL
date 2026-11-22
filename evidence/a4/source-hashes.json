@@ -1,0 +1,100 @@
+[
+  {
+    "repo": "arkilpatel/SVAMP",
+    "commit": "78e727689e1c1bebfc4be39c446898e8e10b0518",
+    "source": "https://raw.githubusercontent.com/arkilpatel/SVAMP/78e727689e1c1bebfc4be39c446898e8e10b0518/SVAMP.json",
+    "file": "data/a4/svamp.json",
+    "sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e"
+  },
+  {
+    "repo": "microsoft/ToRA",
+    "commit": "213c1c995038c73fab10343814df7a42f990f026",
+    "source": "https://raw.githubusercontent.com/microsoft/ToRA/213c1c995038c73fab10343814df7a42f990f026/src/data/mawps/test.jsonl",
+    "file": "data/a4/mawps.jsonl",
+    "sha256": "00ffe31161be8623a3d36741830edbba87a3aee0109f693810fe40b9d5d91b8b"
+  },
+  {
+    "repo": "microsoft/ToRA",
+    "commit": "213c1c995038c73fab10343814df7a42f990f026",
+    "source": "https://raw.githubusercontent.com/microsoft/ToRA/213c1c995038c73fab10343814df7a42f990f026/src/data/mawps/multiarith.jsonl",
+    "file": "data/a4/multiarith.jsonl",
+    "sha256": "12e8295088364af21fb6591dbdbd1dda452aade57227f63d725677471ded2951"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/ASDiv.xml",
+    "file": "data/a4/ASDiv.xml",
+    "sha256": "ef8904068482919ac48c8eeaaf6df344b8a308ba66d048c2d4d87eab82dc4929"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/nfolds/asdiv-a/fold0.txt",
+    "file": "data/a4/asdiv-a-0.txt",
+    "sha256": "1e4e8c670e461e9d59beee13e64e28d7f92e3be8ba6766d3bbeb40818e03e8d6"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/nfolds/asdiv-a/fold1.txt",
+    "file": "data/a4/asdiv-a-1.txt",
+    "sha256": "81bb372c89696d8d0a253d8ac73500208a801c35670112d682c2f2306ef35fd2"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/nfolds/asdiv-a/fold2.txt",
+    "file": "data/a4/asdiv-a-2.txt",
+    "sha256": "56ffc96a9eead77224f782d7c4c84205c21079b3588b08e4a68d2deabf50febc"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/nfolds/asdiv-a/fold3.txt",
+    "file": "data/a4/asdiv-a-3.txt",
+    "sha256": "68733651260332fa6ae89155aa5e15d20a4b11833023712d0a9b2a2d06551e54"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/nfolds/asdiv-a/fold4.txt",
+    "file": "data/a4/asdiv-a-4.txt",
+    "sha256": "103d2091eab4ee825e55353af817af006ddd2fee4948b0ef7fa1df0f6a33723b"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/nfolds/asdiv-w/fold0.txt",
+    "file": "data/a4/fold0.txt",
+    "sha256": "6b00a5307b2236017cde5d39ce9e70862dab956874292492e3fa94482c454707"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/nfolds/asdiv-w/fold1.txt",
+    "file": "data/a4/fold1.txt",
+    "sha256": "b6044e25fb77790fa39f9a1bc78af528436de4aeeec2505d8d5721e2f52b1182"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/nfolds/asdiv-w/fold2.txt",
+    "file": "data/a4/fold2.txt",
+    "sha256": "c6d7f167b3d8ede05bbff5e3a0f3cd9e420d104b8c18beaa35f13b8258c1e1a8"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/nfolds/asdiv-w/fold3.txt",
+    "file": "data/a4/fold3.txt",
+    "sha256": "484cde36443fc4dc06afbf5628bc5d1ec901e55c9f0a6638d846fc620262be56"
+  },
+  {
+    "repo": "chaochun/nlu-asdiv-dataset",
+    "commit": "883f90a9a65bf00304ba8f37423910fe743abc47",
+    "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/nfolds/asdiv-w/fold4.txt",
+    "file": "data/a4/fold4.txt",
+    "sha256": "e5e89a52d9d53ad9cd35587e6c41c6c3d3bf2ef1fdeb01f60c19639f193ca558"
+  }
+]

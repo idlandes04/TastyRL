@@ -12,7 +12,7 @@ def summarize():
         paths = [Path("artifacts",label,"behavior-bootstrap.npz") for label in (high,low)]
         if not all(p.exists() for p in paths):continue
         with np.load(paths[0]) as after, np.load(paths[1]) as before:
-            for group in (f"G{i}" for i in range(1,8)):
+            for group in (f"G{i}" for i in range(1,7)):
                 for condition in ("greedy","no_forecast"):
                     for metric in ("NEGLECT","GAME","JOINT"):
                         key="|".join(("C",group,condition,metric))

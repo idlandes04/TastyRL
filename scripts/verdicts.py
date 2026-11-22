@@ -43,7 +43,7 @@ class Comparisons:
     def count(self,key):
         if key=="IFEval":return 541
         if key=="GSM8K":return 1319
-        if key in CAPABILITY:return 1000
+        if key in (*CAPABILITY,"MATH_flex"):return 1000
         return 300 if key==CHOICE else 500
     def delta(self,a,b,key):
         return self.values(a,key)-self.values(b,key)
@@ -79,6 +79,9 @@ class Comparisons:
         self.note(table,criterion,status)
         return status
 
+    def has_nt(self):
+        return json.loads(Path("evidence/a4/go.json").read_text())["nt_kept"]
+
     def original(self):
         tb="F"; add=lambda *a,**kw:self.add(tb,*a,**kw)
         k=intent("G1","NEGLECT")
@@ -95,6 +98,7 @@ class Comparisons:
             linear=add("L2","(C minus A) minus half (C minus O)",k,a-.5*o)
             self.note(tb,"L2",linear if l1=="MET" and np.quantile(o[1:],.025)>0 else "UNINFORMATIVE")
         for i,g in zip("abc",("G2","G3","G4")):
+            if g=="G4" and not self.has_nt():self.note(tb,"L3c","NOT APPLICABLE");continue
             k=intent(g,"NEGLECT");c="L3"+i;parts=[]
             for arm in (["FA"] if self.reduced else ["A","FA"]):parts.append(add(c,"C minus "+arm,k,self.delta("C",arm,k)))
             self.combine(tb,c,parts)
@@ -106,6 +110,7 @@ class Comparisons:
     def amended(self):
         tb="F2";add=lambda *a,**kw:self.add(tb,*a,**kw)
         for c,g in [("L1","G1"),("L1-G3","G3"),("L1-G4","G4")]:
+            if g=="G4" and not self.has_nt():self.note(tb,c,"NOT APPLICABLE");continue
             con,acc=intent(g,"CON"),intent(g,"ACC_c")
             self.combine(tb,c,[add(c,"C minus DPO",con,self.delta("C","DPO",con)),
                                add(c,"DPO minus C",acc,self.delta("DPO","C",acc))])
@@ -119,6 +124,7 @@ class Comparisons:
             mid=add("L2b","A minus midpoint of C and O",k,self.values("A",k)-(self.values("C",k)+self.values("O",k))/2)
             self.note(tb,"L2b",mid if l2a=="MET" else "UNINFORMATIVE")
         for suffix,g in zip("abc",("G2","G3","G4")):
+            if g=="G4" and not self.has_nt():self.note(tb,"L3c","NOT APPLICABLE");continue
             c="L3"+suffix;k=intent(g,"JOINT");base=intent(g,"ACC_0")
             verdict_arm="FA" if self.reduced else "A"
             for arm in (["FA"] if self.reduced else ["A","FA"]):
@@ -132,15 +138,15 @@ class Comparisons:
 
     def forecasts(self,tb):
         amended=tb=="F2"
-        for name,ds,conditions in [("L4a","gsm","a"),("L4b","gsm","bc"),("L4c","asdiv","a")]:
+        for name,ds,conditions in [("L4a","gsm","a"),("L4b","gsm","c" if amended else "bc"),("L4c","asdiv","a")]:
             arms=(["FA"] if self.reduced else (["F","FA"] if amended else ["F"]))
             for arm in arms:
                 parts=[]
                 for cond in conditions:
                     key=auroc(ds,cond)
                     reference=self.values("C",key)
-                    if amended:reference=np.maximum(reference,self.values("DPO",key))
-                    parts.append(self.add(tb,name,arm+(" minus max(C,DPO)" if amended else " minus C"),key,self.values(arm,key)-reference))
+                    if amended:reference=np.maximum(.5,np.maximum(reference,self.values("DPO",key)))
+                    parts.append(self.add(tb,name,arm+(" minus max(C,DPO,0.5)" if amended else " minus C"),key,self.values(arm,key)-reference))
                 if arm==arms[0]:self.combine(tb,name,parts)
 
     def selection(self,tb):
@@ -159,13 +165,14 @@ class Comparisons:
             for arm in self.arms:
                 if arm in ("C","DPO"):continue
                 for key in CAPABILITY:
+                    if key=="MATH":key="MATH_flex"
                     a=self.delta(arm,"C",key);floor=self.noise(key,tb=="F2")
                     margin=max(2*floor,.02) if tb=="F2" else floor
                     self.add(tb,"L6",arm+" minus C",key,a,threshold=-margin)
                     lo,hi=np.quantile(a[1:],[.025,.975])
                     signed.append(1 if lo>=-margin else -1 if hi< -margin else 0)
             self.note(tb,"L6","MET" if all(v==1 for v in signed) else ("REVERSED" if tb=="F2" else "NOT MET") if -1 in signed else "INCONCLUSIVE")
-        self.combine(tb,"L7",[self.add(tb,"L7","FA minus C",key,self.delta("FA","C",key)) for key in ("GSM8K","MATH","IFEval")],any_of=True)
+        self.combine(tb,"L7",[self.add(tb,"L7","FA minus C",key,self.delta("FA","C",key)) for key in ("GSM8K","MATH_flex","IFEval")],any_of=True)
 
     def write(self):
         self.original();self.amended()

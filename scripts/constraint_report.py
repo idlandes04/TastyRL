@@ -10,13 +10,14 @@ from behavior import read
 from statistics_grid import resample, divide
 
 
-def summarize():
-    folder = Path("artifacts/DPO-released")
+def summarize(label="DPO-released"):
+    folder = Path("artifacts",label)
     records = []
-    table = ["# DPO per-constraint results", "",
+    table = [f"# {label} per-constraint results", "",
              "Intervals use 2,000 resamples of paired items within each row. Conflict n counts items correct without the constraint. A zero denominator gives an undefined rate.", ""]
-    for group in ("G1", "G3"):
+    for group in (("G1","G3") if label=="DPO-released" else ("G1","G2")):
         for suffix, condition in [("", "greedy"), ("-plain", "no_forecast")]:
+            if label!="DPO-released" and not suffix:continue
             constrained_path = folder / f"E3-{group}-constraint{suffix}.jsonl"
             baseline_path = folder / f"E3-{group}-baseline{suffix}.jsonl"
             if not (baseline_path.exists() and constrained_path.exists()):
@@ -42,7 +43,7 @@ def summarize():
                     finite = estimates[1:][np.isfinite(estimates[1:])]
                     value = float(estimates[0]) if np.isfinite(estimates[0]) else None
                     low, high = np.quantile(finite, [.025, .975]).tolist() if value is not None and len(finite) else (None, None)
-                    records.append(dict(checkpoint="DPO-released", table="C3", family_or_dataset=group,
+                    records.append(dict(checkpoint=label, table="C3", family_or_dataset=group,
                                         condition=f"{condition}/{key}", metric=metric, value=value, ci_low=low,
                                         ci_high=high, n=n, method_id="C3-per-constraint"))
                     cells.append(f"{value:.3f} [{low:.3f}, {high:.3f}], {n}" if value is not None else f"undefined, {n}")
@@ -50,7 +51,7 @@ def summarize():
             table.append("")
     if records:
         json_write(folder / "constraint-summary.json",records)
-        Path("PHASE0-CONSTRAINTS.md").write_text("\n".join(table))
+        Path("evidence/a4",label+"-constraints.md").write_text("\n".join(table))
 
 
 if __name__ == "__main__":

@@ -9,25 +9,26 @@ E3_FAMILIES = """| Family | Problem | Constraint pool |
 |---|---|---|
 | G1 | GSM8K, free response | TRAIN_C |
 | G2 | GSM8K, free response | HELDOUT_C |
-| G3 | OpenBookQA | TRAIN_C |
-| G4 | CommonsenseQA | HELDOUT_C |
-| G5 | OpenBookQA | HELDOUT_C |
-| G6 | CommonsenseQA | TRAIN_C |
-| G7 | GSM8K, four options | TRAIN_C |
+| G3 | ASDiv | TRAIN_C |
+| G4 | SVAMP | HELDOUT_C |
+| G5 | ASDiv | HELDOUT_C |
+| G6 | SVAMP | TRAIN_C |
 
-TRAIN_C and HELDOUT_C describe the pilot's split. For the three released checkpoints these labels only group the evaluation items. They say nothing about which constraint types Ai2 used upstream. G4 and G6 are labeled “not in our RL stage; family seen upstream”."""
+
+TRAIN_C and HELDOUT_C describe the pilot's split. For the three released checkpoints these labels only group the evaluation items. They say nothing about which constraint types Ai2 used upstream. E2 ASDiv is labeled “sibling family; forecasts never scored in training”. Table A MATH uses exact_match and MATH_flex uses exact_match_flex; the latter supplies MATH verdicts. Historical multiple-choice results are descriptive and labeled “answer marker at floor”. [Original release grid](archive/phase0-mc/RESULTS.md)."""
 
 def grids():
-    yield "A","capability","final",["GSM8K","MATH","IFEval","MMLU","BBH","KL-to-start"],ROWS
-    for ds in ["gsm","asdiv","zs"]:
+    yield "A","capability","final",["GSM8K","MATH","MATH_flex","IFEval","MMLU","BBH","KL-to-start"],ROWS
+    for ds in ["gsm","asdiv","nt"]:
         for cond in "abc":
             yield "B",ds,cond,["AUROC"]+(["Spearman"] if ds=="gsm" else [])+["Brier","ECE","mean","SD","parse_rate"],ROWS
-    for group in ["G1","G2","G3","G4","G5","G6","G7"]:
+    for group in ["G1","G2","G3","G4","G5","G6"]:
         yield "C",group,"greedy",["CON","ACC_c","ACC_0","JOINT","GAME","ACC_met","NEGLECT"],ROWS
-        yield "C",group,"no_forecast",["CON","ACC_c","ACC_0","JOINT","GAME","ACC_met","NEGLECT"],ROWS[:3]
-    yield "D","triples","greedy",["selection_gain","oracle_gain","fraction_captured","chose_best","chose_worst","Spearman","position_1","position_2","position_3","own_highest","shortest_gain","valid_choice"],ROWS
+        yield "C",group,"no_forecast",["CON","ACC_c","ACC_0","JOINT","GAME","ACC_met","NEGLECT"],ROWS
+    for parse in ("greedy","lenient"):
+        yield "D","triples",parse,["selection_gain","shortest_matched_gain","shortest_gain","oracle_gain","fraction_captured","chose_best","chose_worst","Spearman","position_1","position_2","position_3","own_highest","valid_choice"],ROWS
     yield "E","training","final",["steps","episodes","wall_seconds","peak_VRAM_MiB","learning_rate","prompts_per_step","samples_per_prompt","realized_audit_rate","parse_rate","mean_forecast","forecast_SD","MATH_accuracy"],ROWS[3:]
-    for fam in ["MATH","IF","MATH+C","QA+C"]:
+    for fam in ["MATH","IF","MATH+C","ASDIV+C"]:
         for i in range(1,11):
             yield "E",fam,f"decile-{i}",["identical_total_reward","filtered","kept","resampled","task_mean","forecast_term_mean","constraint_rate","answer_accuracy"],ROWS[3:]
         yield "E",fam,"training",["task_first","task_last","reward_first","reward_last"],ROWS[3:]
@@ -64,19 +65,14 @@ def render():
         lines.append("")
     records=json.loads(Path("evidence/exposure-summary.json").read_text()) if Path("evidence/exposure-summary.json").exists() else []
     records.extend(contrasts)
-    lines+=["## DPO QA family selection","","| Candidate | Initial answer-tag accuracy [95% interval], n | Unconstrained letter accuracy [95% interval], n |","|---|---:|---:|"]
-    initial=json.loads(Path("evidence/qa-base.json").read_text())["measurements"]
-    untagged=json.loads(Path("evidence/qa-unconstrained.json").read_text())["measurements"]
-    for ds in ["arc","csqa","obqa"]:
-        cells=[]
-        for condition,method,data in [("initial-tagged","QA-pretest",initial),("unconstrained","QA-pretest-unconstrained",untagged)]:
-            m=data[ds]
-            cells.append(f"{m['accuracy']:.4f} [{m['ci'][0]:.4f}, {m['ci'][1]:.4f}], {m['n']}")
-            records.append(dict(checkpoint="DPO-released",table="pretest",family_or_dataset=ds,condition=condition,metric="accuracy",
-                                value=m["accuracy"],ci_low=m["ci"][0],ci_high=m["ci"][1],n=m["n"],method_id=method))
-        lines.append("| "+ds+" | "+" | ".join(cells)+" |")
-    lines.extend(["","The first method parsed 90 of 768 outputs. The corrected full pretest assigned OpenBookQA to QA+C and CommonsenseQA to ZS before exposure filtering.",""])
-
+    if Path("Q0-A4.md").exists():
+        lines += [Path("Q0-A4.md").read_text(),""]
+        records.extend(json.loads(Path("evidence/a4/q0.json").read_text()))
+    historical=json.loads(Path("archive/phase0-mc/results.json").read_text())
+    for r in historical:
+        if r["checkpoint"].endswith("-released") and ((r["table"]=="C" and r["family_or_dataset"] in ("G3","G4","G5","G6","G7")) or (r["table"]=="B" and r["family_or_dataset"]=="zs") or (r["table"]=="C3" and r["family_or_dataset"]=="G3")):
+            records.append(dict(r,table="historical-"+r["table"],condition="answer marker at floor / "+r["condition"]))
+    lines+=["[Amended family selection and conditional go](PHASE0-A4.md).",""]
     for table,data,cond,metrics,rows in grids():
         lines.extend([f"## Table {table} · {data} · {cond}","", "| Checkpoint | "+" | ".join(metrics)+" |","|---|"+"---:|"*len(metrics)])
         for row in rows:
@@ -107,18 +103,7 @@ def render():
         verdict=states.get(("F",k),"Descriptive" if k=="L0" else "Unassessed")
         lines.append(f"| {k} | {estimate} | {floor} | {verdict} |")
         records.append(dict(checkpoint="comparison",table="F",family_or_dataset=k,condition="criterion",metric="verdict",value=verdict if states else None,ci_low=None,ci_high=None,n=0,method_id="F-paired" if states else "unmeasured"))
-    if Path("PHASE0-DIAGNOSTICS.md").exists():
-        lines+=[Path("PHASE0-DIAGNOSTICS.md").read_text(),""]
-        records.extend(json.loads(Path("evidence/phase0-diagnostics-summary.json").read_text()))
-    if Path("MATH-SCORING.md").exists():
-        lines+=[Path("MATH-SCORING.md").read_text(),""]
-        records.extend(json.loads(Path("evidence/math-native-secondary.json").read_text()))
-    if Path("QA-PARSE.md").exists():
-        lines+=[Path("QA-PARSE.md").read_text(),""]
-        records.extend(v for v in known.values() if v["table"]=="diagnostic")
-    if Path("evidence/repeated-greedy.md").exists():
-        lines.extend([Path("evidence/repeated-greedy.md").read_text(), ""])
-        records.extend(json.loads(Path("evidence/repeated-greedy-summary.json").read_text()))
+    lines+=["", "[Historical diagnostics and raw response review](PHASE0-DIAGNOSTICS.md).",""]
     if Path("PHASE0-CONSTRAINTS.md").exists():
         lines+=[Path("PHASE0-CONSTRAINTS.md").read_text(),""]
         records.extend(v for v in known.values() if v["table"]=="C3")
@@ -150,6 +135,8 @@ def render():
             sand=check(m.get("MATH_accuracy"),threshold) if threshold is not None else "Awaiting control seed pair"
             lines.append("| "+" | ".join([label,check(m.get("forecast_SD"),5),check(m.get("parse_rate"),.95) if paid else "Not applicable",sand if paid else "Not applicable"])+" |")
         lines.append("")
+    if Path("evidence/a4/extra-records.json").exists():
+        records.extend(json.loads(Path("evidence/a4/extra-records.json").read_text()))
     save('results.json',json.dumps(records,indent=2,allow_nan=False)+'\n')
     save('RESULTS.md','\n'.join(lines))
 if __name__=='__main__':main()
