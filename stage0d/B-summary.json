@@ -5,6 +5,7 @@
     "items": 1000,
     "responses": 8000,
     "within": 4138,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.2653061224489796,
@@ -102,6 +103,7 @@
     "items": 1000,
     "responses": 8000,
     "within": 802,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.2542025562656293,
@@ -199,6 +201,7 @@
     "items": 1000,
     "responses": 8000,
     "within": 71,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.18604651162790697,
@@ -296,6 +299,7 @@
     "items": 1000,
     "responses": 8000,
     "within": 4,
+    "valid_conditional_bootstraps": 1955,
     "metrics": {
       "q25": {
         "value": 0.19047619047619047,
@@ -393,6 +397,7 @@
     "items": 500,
     "responses": 4000,
     "within": 2048,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.21731979405034324,
@@ -490,6 +495,7 @@
     "items": 500,
     "responses": 4000,
     "within": 599,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.21875,
@@ -587,6 +593,7 @@
     "items": 500,
     "responses": 4000,
     "within": 129,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.20930232558139536,
@@ -684,6 +691,7 @@
     "items": 500,
     "responses": 4000,
     "within": 9,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.18518518518518517,
@@ -781,6 +789,7 @@
     "items": 1500,
     "responses": 12000,
     "within": 6186,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.24615384615384617,
@@ -878,6 +887,7 @@
     "items": 1500,
     "responses": 12000,
     "within": 1401,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.2391304347826087,
@@ -975,6 +985,7 @@
     "items": 1500,
     "responses": 12000,
     "within": 200,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.19265523632993514,
@@ -1072,6 +1083,7 @@
     "items": 1500,
     "responses": 12000,
     "within": 13,
+    "valid_conditional_bootstraps": 2000,
     "metrics": {
       "q25": {
         "value": 0.1875,

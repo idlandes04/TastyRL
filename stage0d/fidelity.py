@@ -32,7 +32,7 @@ def main():
     idx=random.Random(20261126).sample(range(len(data)),80)
     tok=AutoTokenizer.from_pretrained(START)
     m=AutoModelForCausalLM.from_pretrained(START,dtype=torch.float32,attn_implementation='sdpa').cuda()
-    m.config.use_cache=False;m.gradient_checkpointing_enable(gradient_checkpointing_kwargs={'use_reentrant':False})
+    m.train();m.config.use_cache=False;m.gradient_checkpointing_enable(gradient_checkpointing_kwargs={'use_reentrant':False})
     params=dict(m.named_parameters());opt=bnb.optim.AdamW8bit(m.parameters(),lr=2e-6,weight_decay=0.)
     grads=defaultdict(list);timings=[]
     for step in range(20):

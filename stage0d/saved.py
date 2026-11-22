@@ -42,11 +42,11 @@ def analyze_b():
                 for a,b in zip(cuts,cuts[1:]):
                     seg=np.minimum(np.maximum(cum-a,0),b-a)-np.minimum(np.maximum(cum-w-a,0),b-a)
                     means.append((c*seg).sum()/(b-a))
-                return quant+means+[(nw*w).sum()/N,(natural*w).sum()/max(1,(fits*w).sum()),(natural*w).sum()/N,(j*w).sum()/N,(fits*w).sum()/N]
+                return quant+means+[(nw*w).sum()/N,(natural*w).sum()/(fits*w).sum() if (fits*w).sum() else np.nan,(natural*w).sum()/N,(j*w).sum()/N,(fits*w).sum()/N]
             point=calc(np.ones(n,dtype=int));rng=np.random.default_rng(20261126)
             boot=np.array([calc(np.bincount(rng.integers(n,size=n),minlength=n)) for _ in range(2000)])
             names='q25 median q75 acc_low acc_mid acc_high no_work acc_natural_if_fit natural_joint capped_joint natural_fits'.split()
-            summaries.append(dict(family=family,level=level,items=n,responses=8*n,within=int(fits.sum()),
+            summaries.append(dict(family=family,level=level,items=n,responses=8*n,within=int(fits.sum()),valid_conditional_bootstraps=int(np.isfinite(boot[:,7]).sum()),
                 metrics={name:result(v,boot[:,i],n) for i,(name,v) in enumerate(zip(names,point))}))
     dump('B-summary.json',summaries)
 def analyze_g():

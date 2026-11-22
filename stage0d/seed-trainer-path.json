@@ -1,0 +1,12 @@
+{
+  "groups": 32,
+  "samples_each": 8,
+  "two_seeds_shared": 0,
+  "two_steps_shared": 0,
+  "replayed_seed_identical": true,
+  "entry_points": [
+    "train_hooks.enqueue_step",
+    "data_loader.add_prompt_to_generator",
+    "vllm_utils.add_request"
+  ]
+}
