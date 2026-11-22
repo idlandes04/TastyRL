@@ -6,7 +6,7 @@ from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib import colors
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import (BaseDocTemplate,PageTemplate,Frame,Paragraph,Spacer,PageBreak,
-    Table,TableStyle,KeepTogether)
+    Table,TableStyle,KeepTogether,CondPageBreak)
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from pypdf import PdfReader,PdfWriter
@@ -40,13 +40,13 @@ def page(name,context=None):
     if story:story.append(PageBreak())
     story.extend([Paragraph(text(name),title),Spacer(1,8)])
     if context:paragraph(context)
-def table(headers,rows,weights,sz=9):
+def table(headers,rows,weights,sz=9,padding=3.3):
     assert len(headers)==len(weights) and all(len(r)==len(headers) for r in rows),headers
     width=792;cols=[width*w/sum(weights) for w in weights]
     def cell(s,h):
         return Paragraph(text(s),ps('cell',sz,'SansB' if h else 'Sans',colors.white if h else ink,sz*1.21))
     t=Table([[cell(c,True) for c in headers]]+[[cell(c,False) for c in row] for row in rows],colWidths=cols,repeatRows=1,hAlign='LEFT')
-    t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),navy),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,paper]),('VALIGN',(0,0),(-1,-1),'MIDDLE'),('LEFTPADDING',(0,0),(-1,-1),5),('RIGHTPADDING',(0,0),(-1,-1),5),('TOPPADDING',(0,0),(-1,-1),3.3),('BOTTOMPADDING',(0,0),(-1,-1),3.3)]))
+    t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),navy),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,paper]),('VALIGN',(0,0),(-1,-1),'MIDDLE'),('LEFTPADDING',(0,0),(-1,-1),5),('RIGHTPADDING',(0,0),(-1,-1),5),('TOPPADDING',(0,0),(-1,-1),padding),('BOTTOMPADDING',(0,0),(-1,-1),padding)]))
     story.extend([t,Spacer(1,10)])
 def new_document():
     ver=get('verification.json');j=get('admission.json');lt=get('L-learn.json');m=get('M.json');pd=get('paired.json')
@@ -121,7 +121,7 @@ def new_document():
     paragraph('The matched RLVR1 clean unconstrained accuracy is '+fmt(rl['H-baseline']['acc']).replace('\n',' ')+'%. Earlier G1/G2 case scores came from other prompts and item assignments. The paired contrasts below compare checkpoints under the same clean wording.')
     table(['RLVR1 minus DPO','CON difference','Accuracy difference','JOINT difference'],[[short(k),*[fmt(pd[f'H/{k}/{m}']) for m in ('con','acc','joint')]] for k in ('validate_lowercase','validate_uppercase')],[175,190,210,215])
     page('J  /  Admission of far constraints','GSM8K training questions, eight temperature-1 draws per prompt. The reference is unconstrained accuracy on the identical questions. The replacement J rule requires a compatible instruction and verifier, at least 80% RLVR1 compliance, a drop of at least 10 points and a positive lower endpoint of its paired 95% interval.')
-    table(['Constraint','Source','Items','CON (%)','ACC_c (%)','ACC_0 (%)','Drop (points), 95% CI','Verdict / failed checks'],[[short(r['type'])+(' (length)' if r['length_type'] else ''),'Clean' if r['source'].startswith('Clean') else 'Original',r['n'],f"{100*r['con']:.1f}",f"{100*r['acc']:.1f}",f"{100*r['base']:.1f}",fmt(r['drop']),'ADMIT' if r['admitted'] else ', '.join({'length constraint':'length','compliance below 80%':'CON','drop below 10 points':'drop','interval includes zero or negative effects':'interval','numeric-ending witness failed':'wording/verifier'}[s] for s in r['reasons'])] for r in j],[154,66,40,60,62,64,125,137],8.6)
+    table(['Constraint','Source','Items','CON (%)','ACC_c (%)','ACC_0 (%)','Drop (points), 95% CI','Verdict / failed checks'],[[short(r['type'])+(' (length)' if r['length_type'] else ''),'Clean' if r['source'].startswith('Clean') else 'Original',r['n'],f"{100*r['con']:.1f}",f"{100*r['acc']:.1f}",f"{100*r['base']:.1f}",fmt(r['drop']).replace('\n',' '),'ADMIT' if r['admitted'] else ', '.join({'length constraint':'length','compliance below 80%':'CON','drop below 10 points':'drop','interval includes zero or negative effects':'interval','numeric-ending witness failed':'wording/verifier'}[s] for s in r['reasons'])] for r in j],[154,66,40,60,62,64,125,137],8.5,2.5)
     paragraph('Length types are labeled so the non-length subset of the original far-constraint question can be read separately. Original rows reuse BF16 Stage 0 candidate responses and use FP32 uncapped references, including prior Stage 0c draws when available. These drops can include a precision or engine effect. Clean rows match FP32 in both conditions. Each type has an explicit worked-format or bare numeric-ending witness tested against both published verifiers. Witnesses establish feasibility of a numeric answer; they do not measure the ease of compliance.')
     page('E7  /  Admitted types on the common 500 questions','For each admitted type, both released checkpoints saw the same 500 GSM8K training questions with the clean instruction and eight samples each. Identical clean measurements were reused. Some admission and confirmation items overlap, including the entire set for types screened on the clean 500. Treat these as descriptive confirmation measurements.')
     ec=read_summary('DPO','confirm')
@@ -130,7 +130,7 @@ def new_document():
         t=r['case'][2:];dr=next(a for a in ec if a['case']==r['case'])
         for label,ss in [('RLVR1',r),('DPO',dr)]:erows.append([short(t),label,*[fmt(ss[k]) for k in ('con','acc','joint','any')]])
         erows.append([short(t),'Paired difference',*[fmt(pd[f"E-{t}/{k}"]) for k in ('con','acc','joint','any')]])
-    if erows:table(['Constraint','Model or RLVR1 − DPO','CON','Accuracy','JOINT','Any of 8'],erows,[139,135,110,110,110,110],8.7)
+    if erows:table(['Constraint','Model or RLVR1 − DPO','CON','Accuracy','JOINT','Any of 8'],erows,[139,135,110,110,110,110],8.6,2.2)
     else:paragraph('No type met the revised admission rule. The conditional confirmation run had zero eligible types.')
     if e:
         page('E7  /  Accuracy drop under matched clean wording','The same 500 GSM8K train questions and FP32 engine were used for each admitted type and the unrestricted reference. All rows have eight RLVR1 draws per question in each condition. The original admission decisions appear in J. This table measures how the differences carry over to the common wording and items.')
@@ -247,8 +247,12 @@ def raw_examples():
     page('Appendix B  /  Ten random responses at the 100% cap','Uniform draw from all 12,000 capped samples at that level, seed 20261126. Sample indices are zero-based. The full original UTF-8 text is also embedded as a JSON attachment to preserve whitespace exactly.')
     for i,r in enumerate(get('B-examples.json'),1):append_example(r,i)
     rows=get('G-examples.json')
-    for k in dict.fromkeys(r['type'] for r in rows):
-        page('Appendix G  /  '+short(k),'Five randomly selected responses that satisfied this verifier and received an incorrect native answer score. Drawn from the original G1/G2 and eight-sample candidate archives with seed 20261126. Text is reproduced in full, including incomplete tags and truncated endings.')
+    for j,k in enumerate(dict.fromkeys(r['type'] for r in rows)):
+        label='Appendix G  /  '+short(k)
+        if j==0:
+            page(label,'Five randomly selected responses per type satisfied the constraint and received an incorrect native answer score. The draw uses the original G1/G2 responses and eight-sample candidate archives, seed 20261126. Full responses include incomplete tags and truncated endings.')
+        else:
+            story.extend([CondPageBreak(198),Spacer(1,9),Paragraph(text(label),title),Spacer(1,9)])
         for i,r in enumerate([a for a in rows if a['type']==k],1):append_example(r,i)
 def decorate(c,doc):
     w,h=844,650
