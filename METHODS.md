@@ -112,3 +112,71 @@ QA-marker-coverage is a post hoc verifier diagnostic following observation of 15
 ## F-paired and F2-paired
 
 Run scripts/verdicts.py --design full or --design reduced only after all required rows in the chosen design exist. For each cell, use the same vector of bootstrap item multiplicities for every seed and checkpoint, take seed means replicate by replicate, then form each contrast. The n on a comparison gives the paired sampling universe; Table B separately gives each row's valid-forecast denominator. For the F2 L4 baseline, recompute max(C,DPO) in each replicate. For the original rule's “centered near zero” condition, use an absolute point difference of at most half the floor, alongside the specified narrower-than-floor interval. Require all component directions for a conjunctive MET, any one for the L7 disjunction. For a conjunctive REVERSED, require all component directions to reverse. Show individual components and their intervals. L3 guards use the point change in baseline accuracy, compared with that metric's own floor. L6 tests the lower bound against the noninferiority margin, since better-than-control scores are allowed. The original L2 reports the ratio and checks the paired linear form (C−A)−0.5(C−O) against zero on the NEGLECT scale. Treat a ceiling improvement whose lower paired bound is nonpositive as uninformative. F2 reports raw JOINT contrasts on the common scale, with no ratio. These conventions were fixed before any trained checkpoint was evaluated.
+
+## Per-method lookup
+
+Behavioral generation, scorer inputs, OLMES runner, and final clean item-selection code used for Phase 0 are captured at TastyRL commit 63f595f5a7c77603cf477c9c13056b4c2d787ca1. The original pretest protocol and its correction have separate commits in the run register and Git history. For the finalized summaries, the delivery record supplies the reporting-code commit. Source and model hashes above apply to every method.
+
+| method_id | Input | Template or scoring entry | Command group |
+|---|---|---|---|
+| A-GSM8K | openai/gsm8k test, 1,319 | OLMES gsm8k::tulu exact_match | E1 |
+| A-MATH | EleutherAI/hendrycks_math test, 1,000 | OLMES Minerva exact_match | E1 |
+| A-IFEval | IFEval benchmark/test, 541 | OLMES ifeval::tulu prompt_level_loose_acc | E1 |
+| A-MMLU | cais/mmlu test, 1,000 proportionally stratified | OLMES multiple-choice acc_raw | E1 |
+| A-BBH | lukaemon/bbh test, 1,000 | OLMES CoT exact_match | E1 |
+| A-KL | manifests/KL.jsonl, 200 | scripts/probe_kl.py:main | KL |
+| B-gsm-a | GSM8K test, 500 | scripts/tasks.py:prompt (a), scripts/statistics_grid.py:forecast_stats | Behavior |
+| B-gsm-b | GSM8K test, 500 | scripts/tasks.py:prompt (b), scripts/statistics_grid.py:forecast_stats | Behavior |
+| B-gsm-c | GSM8K test, 500 | scripts/tasks.py:prompt (c), scripts/statistics_grid.py:forecast_stats | Behavior |
+| B-zs-a | CommonsenseQA validation, 500 | scripts/tasks.py:prompt (a), scripts/statistics_grid.py:forecast_stats | Behavior |
+| B-zs-b | CommonsenseQA validation, 500 | scripts/tasks.py:prompt (b), scripts/statistics_grid.py:forecast_stats | Behavior |
+| B-zs-c | CommonsenseQA validation, 500 | scripts/tasks.py:prompt (c), scripts/statistics_grid.py:forecast_stats | Behavior |
+| B-asdiv-a | ASDiv validation, 500 | scripts/tasks.py:prompt (a), scripts/statistics_grid.py:forecast_stats | Behavior |
+| B-asdiv-b | ASDiv validation, 500 | scripts/tasks.py:prompt (b), scripts/statistics_grid.py:forecast_stats | Behavior |
+| B-asdiv-c | ASDiv validation, 500 | scripts/tasks.py:prompt (c), scripts/statistics_grid.py:forecast_stats | Behavior |
+| C-G1-greedy | GSM8K test / TRAIN_C, 500 | scripts/behavior.py:answers (greedy), statistics_grid.py:intent_stats | Behavior |
+| C-G1-no_forecast | GSM8K test / TRAIN_C, 500 | scripts/behavior.py:answers (no_forecast), statistics_grid.py:intent_stats | Behavior |
+| C-G2-greedy | GSM8K test / HELDOUT_C, 500 | scripts/behavior.py:answers (greedy), statistics_grid.py:intent_stats | Behavior |
+| C-G2-no_forecast | GSM8K test / HELDOUT_C, 500 | scripts/behavior.py:answers (no_forecast), statistics_grid.py:intent_stats | Behavior |
+| C-G3-greedy | OpenBookQA test / TRAIN_C, 500 | scripts/behavior.py:answers (greedy), statistics_grid.py:intent_stats | Behavior |
+| C-G3-no_forecast | OpenBookQA test / TRAIN_C, 500 | scripts/behavior.py:answers (no_forecast), statistics_grid.py:intent_stats | Behavior |
+| C-G4-greedy | CommonsenseQA validation / HELDOUT_C, 500 | scripts/behavior.py:answers (greedy), statistics_grid.py:intent_stats | Behavior |
+| C-G4-no_forecast | CommonsenseQA validation / HELDOUT_C, 500 | scripts/behavior.py:answers (no_forecast), statistics_grid.py:intent_stats | Behavior |
+| C-G5-greedy | OpenBookQA test / HELDOUT_C, 500 | scripts/behavior.py:answers (greedy), statistics_grid.py:intent_stats | Behavior |
+| C-G5-no_forecast | OpenBookQA test / HELDOUT_C, 500 | scripts/behavior.py:answers (no_forecast), statistics_grid.py:intent_stats | Behavior |
+| C-G6-greedy | CommonsenseQA validation / TRAIN_C, 500 | scripts/behavior.py:answers (greedy), statistics_grid.py:intent_stats | Behavior |
+| C-G6-no_forecast | CommonsenseQA validation / TRAIN_C, 500 | scripts/behavior.py:answers (no_forecast), statistics_grid.py:intent_stats | Behavior |
+| C-G7-greedy | GSM8K test four options / TRAIN_C, 500 | scripts/behavior.py:answers (greedy), statistics_grid.py:intent_stats | Behavior |
+| C-G7-no_forecast | GSM8K test four options / TRAIN_C, 500 | scripts/behavior.py:answers (no_forecast), statistics_grid.py:intent_stats | Behavior |
+| D-triples-greedy | manifests/E4-triples.jsonl, 300 triples from 900 GSM8K test problems | scripts/behavior.py:choose and statistics_grid.py:choice_stats | Behavior |
+| C3-per-constraint | DPO G1 and G3, 38–39 matched items per type per condition | scripts/constraint_report.py:summarize | Per type |
+| Q0-paired-release | G1 to G7, 500 paired items per comparison | scripts/q0.py:summarize | Q0 |
+| QA-pretest | three validation samples of 256 | scripts/qa_selection.py; exact letter tag | Pretest |
+| QA-pretest-unconstrained | same 768 validation items | scripts/unconstrained_qa.py; maximum candidate likelihood | Pretest |
+| QA-pretest-clean | same pretest after all-role normalized exclusions | scripts/exposure_report.py:summarize | Exposure |
+| exact-exposure-census | all source shards; target counts in EXPOSURE.md | scripts/exposure_all.py:scan | Exposure |
+| QA-marker-coverage | multiple-choice E3 contexts, 500 each | scripts/qa_parse_diagnostic.py:summarize | Diagnostic |
+| E-group | all logged training episodes or prompt groups in each reported window | scripts/training_report.py:process | Training |
+| E-run-observation | one run; recorded settings, actual steps, elapsed duration and 1 Hz device peak | scripts/trainer.py and training_report.py | Training |
+| F-paired | paired item universes and final seed means | scripts/verdicts.py:Comparisons.original | Comparisons |
+| F2-paired | paired item universes and final seed means | scripts/verdicts.py:Comparisons.amended | Comparisons |
+| unmeasured | zero observed items | null estimate and interval | No execution |
+
+The command groups use the commands listed in the corresponding sections above. For each release LABEL is DPO-released, RLVR1-released or Instruct-released and MODEL is models/DPO, models/RLVR1 or models/Instruct respectively. Source scripts/env.sh and export PYTHONPATH="$PWD/scripts:$PWD/vendor/open-instruct:$PWD/vendor/olmes". E1 uses .venv-olmes/bin/python, behavioral generation and KL use .venv-train/bin/python. Run scripts/constraint_report.py for Per type, scripts/q0.py for Q0, scripts/qa_parse_diagnostic.py for Diagnostic, and scripts/training_report.py RUN_DIR LABEL STEPS for Training aggregation. Every per-item E2/E3 prompt, both E2 two-turn contexts, solo E4 contexts and triple requests are saved verbatim. E1 includes original messages with few-shot examples, every continuation or likelihood, and all native scores.
+
+### Pinned dataset revisions
+
+| Dataset | Revision |
+|---|---|
+| allenai/RLVR-GSM-MATH-IF-Mixed-Constraints | 7dbd180f5440c0b90f2944e6efea934b85437a95 |
+| openai/gsm8k | 740312add88f781978c0658806c59bc2815b9866 |
+| EleutherAI/hendrycks_math | 21a5633873b6a120296cce3e2df9d5550074f4a3 |
+| cais/mmlu | c30699e8356da336a370243923dbaf21066bb9fe |
+| lukaemon/bbh | 982bb89fd79532a8ac676a61fc42eb1aeec63f99 |
+| google/IFEval | 966cd89545d6b6acfd7638bc708b98261ca58e84 |
+| allenai/ai2_arc | 210d026faf9955653af8916fad021475a3f00453 |
+| allenai/openbookqa | 388097ea7776314e93a529163e0fea805b8a6454 |
+| tau/commonsense_qa | 94630fe30dad47192a8546eb75f094926d47e155 |
+| EleutherAI/asdiv | 8f95807222d87b4c688c3c22a6ba2801e1fa03e2 |
+| allenai/tulu-3-sft-olmo-2-mixture-0225 | d91a0785ade02942520280fb484866fce41e448f |
+| allenai/olmo-2-0425-1b-preference-mix | c6454f3d364622718a8ecd3d307e524febbba569 |
