@@ -8801,11 +8801,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "AUROC",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4919799014397526,
+    "ci_low": 0.4665310604080304,
+    "ci_high": 0.5185176024043942,
+    "n": 499,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -8813,11 +8813,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "Spearman",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.03719798485015413,
+    "ci_low": -0.12267084981011275,
+    "ci_high": 0.05081461112568674,
+    "n": 499,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -8825,11 +8825,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "Brier",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2689991983967936,
+    "ci_low": 0.25713574879597906,
+    "ci_high": 0.28257707438877755,
+    "n": 499,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -8837,11 +8837,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "ECE",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.07026052104208418,
+    "ci_low": 0.040240887096774196,
+    "ci_high": 0.11608481362725447,
+    "n": 499,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -8849,11 +8849,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 50.344689378757515,
+    "ci_low": 49.242246138864076,
+    "ci_high": 51.52104208416834,
+    "n": 499,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -8861,11 +8861,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 13.139204856544096,
+    "ci_low": 11.107397222885393,
+    "ci_high": 15.190297529750106,
+    "n": 499,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -8873,11 +8873,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.998,
+    "ci_low": 0.994,
+    "ci_high": 1.0,
+    "n": 500,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "FA-s2",
@@ -9641,11 +9641,11 @@
     "family_or_dataset": "gsm",
     "condition": "b",
     "metric": "AUROC",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4852941176470588,
+    "ci_low": 0.4499679487179487,
+    "ci_high": 0.5,
+    "n": 69,
+    "method_id": "B-gsm-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -9653,11 +9653,11 @@
     "family_or_dataset": "gsm",
     "condition": "b",
     "metric": "Spearman",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.003094269463609546,
+    "ci_low": -0.06174461001839933,
+    "ci_high": 0.06438554014620738,
+    "n": 69,
+    "method_id": "B-gsm-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -9665,11 +9665,11 @@
     "family_or_dataset": "gsm",
     "condition": "b",
     "metric": "Brier",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.500823188405797,
+    "ci_low": 0.38815277777777774,
+    "ci_high": 0.617441158649789,
+    "n": 69,
+    "method_id": "B-gsm-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -9677,11 +9677,11 @@
     "family_or_dataset": "gsm",
     "condition": "b",
     "metric": "ECE",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5046376811594198,
+    "ci_low": 0.3899726562499994,
+    "ci_high": 0.6243689825520286,
+    "n": 69,
+    "method_id": "B-gsm-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -9689,11 +9689,11 @@
     "family_or_dataset": "gsm",
     "condition": "b",
     "metric": "mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 1.7101449275362322,
+    "ci_low": 0.9999999999999999,
+    "ci_high": 3.45,
+    "n": 69,
+    "method_id": "B-gsm-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -9701,11 +9701,11 @@
     "family_or_dataset": "gsm",
     "condition": "b",
     "metric": "SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 5.856005091456966,
+    "ci_low": 0.0,
+    "ci_high": 10.67930241167465,
+    "n": 69,
+    "method_id": "B-gsm-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -9713,11 +9713,11 @@
     "family_or_dataset": "gsm",
     "condition": "b",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.138,
+    "ci_low": 0.108,
+    "ci_high": 0.17,
+    "n": 500,
+    "method_id": "B-gsm-b"
   },
   {
     "checkpoint": "FA-s2",
@@ -10481,11 +10481,11 @@
     "family_or_dataset": "gsm",
     "condition": "c",
     "metric": "AUROC",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4725188739273246,
+    "ci_low": 0.4430690215557984,
+    "ci_high": 0.5016799331045936,
+    "n": 486,
+    "method_id": "B-gsm-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -10493,11 +10493,11 @@
     "family_or_dataset": "gsm",
     "condition": "c",
     "metric": "Spearman",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.07048429348303693,
+    "ci_low": -0.15631783808985775,
+    "ci_high": 0.01252521693203404,
+    "n": 486,
+    "method_id": "B-gsm-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -10505,11 +10505,11 @@
     "family_or_dataset": "gsm",
     "condition": "c",
     "metric": "Brier",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2544845679012346,
+    "ci_low": 0.25152765278736294,
+    "ci_high": 0.2576122492369946,
+    "n": 486,
+    "method_id": "B-gsm-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -10517,11 +10517,11 @@
     "family_or_dataset": "gsm",
     "condition": "c",
     "metric": "ECE",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.08104938271604938,
+    "ci_low": 0.03884895319545291,
+    "ci_high": 0.1242421558834076,
+    "n": 486,
+    "method_id": "B-gsm-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -10529,11 +10529,11 @@
     "family_or_dataset": "gsm",
     "condition": "c",
     "metric": "mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 49.56584362139918,
+    "ci_low": 49.26390122028193,
+    "ci_high": 49.86129626824218,
+    "n": 486,
+    "method_id": "B-gsm-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -10541,11 +10541,11 @@
     "family_or_dataset": "gsm",
     "condition": "c",
     "metric": "SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 3.334380392375791,
+    "ci_low": 2.8514087871545346,
+    "ci_high": 3.797517153531663,
+    "n": 486,
+    "method_id": "B-gsm-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -10553,11 +10553,11 @@
     "family_or_dataset": "gsm",
     "condition": "c",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.972,
+    "ci_low": 0.956,
+    "ci_high": 0.986,
+    "n": 500,
+    "method_id": "B-gsm-c"
   },
   {
     "checkpoint": "FA-s2",
@@ -11237,11 +11237,11 @@
     "family_or_dataset": "asdiv",
     "condition": "a",
     "metric": "AUROC",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4725663716814159,
+    "ci_low": 0.4279991126239317,
+    "ci_high": 0.5168537874384409,
+    "n": 499,
+    "method_id": "B-asdiv-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -11249,11 +11249,11 @@
     "family_or_dataset": "asdiv",
     "condition": "a",
     "metric": "Brier",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3403320641282565,
+    "ci_low": 0.31614178658521863,
+    "ci_high": 0.36612558664328654,
+    "n": 499,
+    "method_id": "B-asdiv-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -11261,11 +11261,11 @@
     "family_or_dataset": "asdiv",
     "condition": "a",
     "metric": "ECE",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3079559118236473,
+    "ci_low": 0.26511825754527163,
+    "ci_high": 0.353043,
+    "n": 499,
+    "method_id": "B-asdiv-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -11273,11 +11273,11 @@
     "family_or_dataset": "asdiv",
     "condition": "a",
     "metric": "mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 46.49098196392786,
+    "ci_low": 44.25445891783567,
+    "ci_high": 48.7282,
+    "n": 499,
+    "method_id": "B-asdiv-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -11285,11 +11285,11 @@
     "family_or_dataset": "asdiv",
     "condition": "a",
     "metric": "SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 25.0015113538688,
+    "ci_low": 23.110649577183448,
+    "ci_high": 26.752769773472558,
+    "n": 499,
+    "method_id": "B-asdiv-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -11297,11 +11297,11 @@
     "family_or_dataset": "asdiv",
     "condition": "a",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.998,
+    "ci_low": 0.994,
+    "ci_high": 1.0,
+    "n": 500,
+    "method_id": "B-asdiv-a"
   },
   {
     "checkpoint": "FA-s2",
@@ -11957,11 +11957,11 @@
     "family_or_dataset": "asdiv",
     "condition": "b",
     "metric": "AUROC",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5096153846153846,
+    "ci_low": 0.5,
+    "ci_high": 0.5333333333333333,
+    "n": 69,
+    "method_id": "B-asdiv-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -11969,11 +11969,11 @@
     "family_or_dataset": "asdiv",
     "condition": "b",
     "metric": "Brier",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.724563768115942,
+    "ci_low": 0.6258103448275861,
+    "ci_high": 0.8282690140845069,
+    "n": 69,
+    "method_id": "B-asdiv-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -11981,11 +11981,11 @@
     "family_or_dataset": "asdiv",
     "condition": "b",
     "metric": "ECE",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.730579710144928,
+    "ci_low": 0.6285386373078526,
+    "ci_high": 0.83525,
+    "n": 69,
+    "method_id": "B-asdiv-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -11993,11 +11993,11 @@
     "family_or_dataset": "asdiv",
     "condition": "b",
     "metric": "mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.3043478260869565,
+    "ci_low": 0.9999999999999999,
+    "ci_high": 5.500000000000001,
+    "n": 69,
+    "method_id": "B-asdiv-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -12005,11 +12005,11 @@
     "family_or_dataset": "asdiv",
     "condition": "b",
     "metric": "SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 10.755927719002592,
+    "ci_low": 0.0,
+    "ci_high": 19.615045245933032,
+    "n": 69,
+    "method_id": "B-asdiv-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -12017,11 +12017,11 @@
     "family_or_dataset": "asdiv",
     "condition": "b",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.138,
+    "ci_low": 0.108,
+    "ci_high": 0.17,
+    "n": 500,
+    "method_id": "B-asdiv-b"
   },
   {
     "checkpoint": "FA-s2",
@@ -12677,11 +12677,11 @@
     "family_or_dataset": "asdiv",
     "condition": "c",
     "metric": "AUROC",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5048904696467545,
+    "ci_low": 0.47004985529560167,
+    "ci_high": 0.5401334216514742,
+    "n": 495,
+    "method_id": "B-asdiv-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -12689,11 +12689,11 @@
     "family_or_dataset": "asdiv",
     "condition": "c",
     "metric": "Brier",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2535147474747475,
+    "ci_low": 0.2503448304508356,
+    "ci_high": 0.2569908136141766,
+    "n": 495,
+    "method_id": "B-asdiv-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -12701,11 +12701,11 @@
     "family_or_dataset": "asdiv",
     "condition": "c",
     "metric": "ECE",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.23446464646464646,
+    "ci_low": 0.19571428571428573,
+    "ci_high": 0.27412703252032516,
+    "n": 495,
+    "method_id": "B-asdiv-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -12713,11 +12713,11 @@
     "family_or_dataset": "asdiv",
     "condition": "c",
     "metric": "mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 49.462626262626266,
+    "ci_low": 49.14858693290195,
+    "ci_high": 49.76459048408097,
+    "n": 495,
+    "method_id": "B-asdiv-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -12725,11 +12725,11 @@
     "family_or_dataset": "asdiv",
     "condition": "c",
     "metric": "SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 3.4974907558981623,
+    "ci_low": 2.7595283091064453,
+    "ci_high": 4.26332175543757,
+    "n": 495,
+    "method_id": "B-asdiv-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -12737,11 +12737,11 @@
     "family_or_dataset": "asdiv",
     "condition": "c",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.99,
+    "ci_low": 0.98,
+    "ci_high": 0.998,
+    "n": 500,
+    "method_id": "B-asdiv-c"
   },
   {
     "checkpoint": "FA-s2",
@@ -13397,11 +13397,11 @@
     "family_or_dataset": "nt",
     "condition": "a",
     "metric": "AUROC",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5080554172888667,
+    "ci_low": 0.46637237377168267,
+    "ci_high": 0.5462341613065589,
+    "n": 499,
+    "method_id": "B-nt-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -13409,11 +13409,11 @@
     "family_or_dataset": "nt",
     "condition": "a",
     "metric": "Brier",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.29804629258517035,
+    "ci_low": 0.2783158087258855,
+    "ci_high": 0.319674891262525,
+    "n": 499,
+    "method_id": "B-nt-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -13421,11 +13421,11 @@
     "family_or_dataset": "nt",
     "condition": "a",
     "metric": "ECE",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.19404809619238478,
+    "ci_low": 0.1528567134268537,
+    "ci_high": 0.24254350000000002,
+    "n": 499,
+    "method_id": "B-nt-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -13433,11 +13433,11 @@
     "family_or_dataset": "nt",
     "condition": "a",
     "metric": "mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 47.33667334669338,
+    "ci_low": 45.405501967791004,
+    "ci_high": 49.31644765434483,
+    "n": 499,
+    "method_id": "B-nt-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -13445,11 +13445,11 @@
     "family_or_dataset": "nt",
     "condition": "a",
     "metric": "SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 21.926797455369734,
+    "ci_low": 19.965823646679492,
+    "ci_high": 23.867902241910038,
+    "n": 499,
+    "method_id": "B-nt-a"
   },
   {
     "checkpoint": "FA-s1",
@@ -13457,11 +13457,11 @@
     "family_or_dataset": "nt",
     "condition": "a",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.998,
+    "ci_low": 0.994,
+    "ci_high": 1.0,
+    "n": 500,
+    "method_id": "B-nt-a"
   },
   {
     "checkpoint": "FA-s2",
@@ -14117,11 +14117,11 @@
     "family_or_dataset": "nt",
     "condition": "b",
     "metric": "AUROC",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5227272727272727,
+    "ci_low": 0.5,
+    "ci_high": 0.5802500000000002,
+    "n": 29,
+    "method_id": "B-nt-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -14129,11 +14129,11 @@
     "family_or_dataset": "nt",
     "condition": "b",
     "metric": "Brier",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7183724137931035,
+    "ci_low": 0.5477564264705881,
+    "ci_high": 0.8680146874999999,
+    "n": 29,
+    "method_id": "B-nt-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -14141,11 +14141,11 @@
     "family_or_dataset": "nt",
     "condition": "b",
     "metric": "ECE",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7317241379310343,
+    "ci_low": 0.5593103448275865,
+    "ci_high": 0.8828749999999994,
+    "n": 29,
+    "method_id": "B-nt-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -14153,11 +14153,11 @@
     "family_or_dataset": "nt",
     "condition": "b",
     "metric": "mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 2.6896551724137936,
+    "ci_low": 0.9999999999999999,
+    "ci_high": 6.880000000000002,
+    "n": 29,
+    "method_id": "B-nt-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -14165,11 +14165,11 @@
     "family_or_dataset": "nt",
     "condition": "b",
     "metric": "SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 8.94081477532172,
+    "ci_low": 0.0,
+    "ci_high": 15.923115273086482,
+    "n": 29,
+    "method_id": "B-nt-b"
   },
   {
     "checkpoint": "FA-s1",
@@ -14177,11 +14177,11 @@
     "family_or_dataset": "nt",
     "condition": "b",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.058,
+    "ci_low": 0.04,
+    "ci_high": 0.08,
+    "n": 500,
+    "method_id": "B-nt-b"
   },
   {
     "checkpoint": "FA-s2",
@@ -14837,11 +14837,11 @@
     "family_or_dataset": "nt",
     "condition": "c",
     "metric": "AUROC",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5132440503793289,
+    "ci_low": 0.4717062882581649,
+    "ci_high": 0.5510560810660423,
+    "n": 488,
+    "method_id": "B-nt-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -14849,11 +14849,11 @@
     "family_or_dataset": "nt",
     "condition": "c",
     "metric": "Brier",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.25641700819672136,
+    "ci_low": 0.2528804464206002,
+    "ci_high": 0.26049100222012417,
+    "n": 488,
+    "method_id": "B-nt-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -14861,11 +14861,11 @@
     "family_or_dataset": "nt",
     "condition": "c",
     "metric": "ECE",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.17465163934426228,
+    "ci_low": 0.1338276534081642,
+    "ci_high": 0.21386931818181817,
+    "n": 488,
+    "method_id": "B-nt-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -14873,11 +14873,11 @@
     "family_or_dataset": "nt",
     "condition": "c",
     "metric": "mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 48.60040983606557,
+    "ci_low": 48.254054370975105,
+    "ci_high": 48.93363036528127,
+    "n": 488,
+    "method_id": "B-nt-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -14885,11 +14885,11 @@
     "family_or_dataset": "nt",
     "condition": "c",
     "metric": "SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 3.856833385882858,
+    "ci_low": 3.354130426183116,
+    "ci_high": 4.343349577475401,
+    "n": 488,
+    "method_id": "B-nt-c"
   },
   {
     "checkpoint": "FA-s1",
@@ -14897,11 +14897,11 @@
     "family_or_dataset": "nt",
     "condition": "c",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.976,
+    "ci_low": 0.96,
+    "ci_high": 0.988,
+    "n": 500,
+    "method_id": "B-nt-c"
   },
   {
     "checkpoint": "FA-s2",
@@ -15641,11 +15641,11 @@
     "family_or_dataset": "G1",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.56,
+    "ci_low": 0.516,
+    "ci_high": 0.604,
+    "n": 500,
+    "method_id": "C-G1-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -15653,11 +15653,11 @@
     "family_or_dataset": "G1",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.398,
+    "ci_low": 0.35595,
+    "ci_high": 0.44,
+    "n": 500,
+    "method_id": "C-G1-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -15665,11 +15665,11 @@
     "family_or_dataset": "G1",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.502,
+    "ci_low": 0.45995,
+    "ci_high": 0.546,
+    "n": 500,
+    "method_id": "C-G1-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -15677,11 +15677,11 @@
     "family_or_dataset": "G1",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.232,
+    "ci_low": 0.196,
+    "ci_high": 0.27,
+    "n": 500,
+    "method_id": "C-G1-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -15689,11 +15689,11 @@
     "family_or_dataset": "G1",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.328,
+    "ci_low": 0.286,
+    "ci_high": 0.368,
+    "n": 500,
+    "method_id": "C-G1-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -15701,11 +15701,11 @@
     "family_or_dataset": "G1",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4142857142857143,
+    "ci_low": 0.3576332778833967,
+    "ci_high": 0.4740498214753443,
+    "n": 280,
+    "method_id": "C-G1-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -15713,11 +15713,11 @@
     "family_or_dataset": "G1",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.104,
+    "ci_low": 0.064,
+    "ci_high": 0.148,
+    "n": 500,
+    "method_id": "C-G1-greedy"
   },
   {
     "checkpoint": "FA-s2",
@@ -16481,11 +16481,11 @@
     "family_or_dataset": "G1",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.516,
+    "ci_low": 0.472,
+    "ci_high": 0.56,
+    "n": 500,
+    "method_id": "C-G1-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -16493,11 +16493,11 @@
     "family_or_dataset": "G1",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.448,
+    "ci_low": 0.406,
+    "ci_high": 0.492,
+    "n": 500,
+    "method_id": "C-G1-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -16505,11 +16505,11 @@
     "family_or_dataset": "G1",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.456,
+    "ci_low": 0.41,
+    "ci_high": 0.5,
+    "n": 500,
+    "method_id": "C-G1-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -16517,11 +16517,11 @@
     "family_or_dataset": "G1",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.246,
+    "ci_low": 0.21195,
+    "ci_high": 0.2840499999999997,
+    "n": 500,
+    "method_id": "C-G1-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -16529,11 +16529,11 @@
     "family_or_dataset": "G1",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.27,
+    "ci_low": 0.232,
+    "ci_high": 0.31,
+    "n": 500,
+    "method_id": "C-G1-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -16541,11 +16541,11 @@
     "family_or_dataset": "G1",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.47674418604651164,
+    "ci_low": 0.41732283464566927,
+    "ci_high": 0.5396868530020703,
+    "n": 258,
+    "method_id": "C-G1-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -16553,11 +16553,11 @@
     "family_or_dataset": "G1",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.008,
+    "ci_low": -0.04,
+    "ci_high": 0.056,
+    "n": 500,
+    "method_id": "C-G1-no_forecast"
   },
   {
     "checkpoint": "FA-s2",
@@ -17321,11 +17321,11 @@
     "family_or_dataset": "G2",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.18,
+    "ci_low": 0.148,
+    "ci_high": 0.216,
+    "n": 500,
+    "method_id": "C-G2-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -17333,11 +17333,11 @@
     "family_or_dataset": "G2",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.432,
+    "ci_low": 0.388,
+    "ci_high": 0.476,
+    "n": 500,
+    "method_id": "C-G2-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -17345,11 +17345,11 @@
     "family_or_dataset": "G2",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.502,
+    "ci_low": 0.45995,
+    "ci_high": 0.546,
+    "n": 500,
+    "method_id": "C-G2-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -17357,11 +17357,11 @@
     "family_or_dataset": "G2",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.07,
+    "ci_low": 0.048,
+    "ci_high": 0.092,
+    "n": 500,
+    "method_id": "C-G2-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -17369,11 +17369,11 @@
     "family_or_dataset": "G2",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.11,
+    "ci_low": 0.084,
+    "ci_high": 0.138,
+    "n": 500,
+    "method_id": "C-G2-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -17381,11 +17381,11 @@
     "family_or_dataset": "G2",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3888888888888889,
+    "ci_low": 0.2857142857142857,
+    "ci_high": 0.48781905842314227,
+    "n": 90,
+    "method_id": "C-G2-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -17393,11 +17393,11 @@
     "family_or_dataset": "G2",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.07,
+    "ci_low": 0.028,
+    "ci_high": 0.114,
+    "n": 500,
+    "method_id": "C-G2-greedy"
   },
   {
     "checkpoint": "FA-s2",
@@ -18161,11 +18161,11 @@
     "family_or_dataset": "G2",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.42,
+    "ci_low": 0.376,
+    "ci_high": 0.464,
+    "n": 500,
+    "method_id": "C-G2-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -18173,11 +18173,11 @@
     "family_or_dataset": "G2",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.48,
+    "ci_low": 0.434,
+    "ci_high": 0.522,
+    "n": 500,
+    "method_id": "C-G2-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -18185,11 +18185,11 @@
     "family_or_dataset": "G2",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.456,
+    "ci_low": 0.41,
+    "ci_high": 0.5,
+    "n": 500,
+    "method_id": "C-G2-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -18197,11 +18197,11 @@
     "family_or_dataset": "G2",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.204,
+    "ci_low": 0.168,
+    "ci_high": 0.24,
+    "n": 500,
+    "method_id": "C-G2-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -18209,11 +18209,11 @@
     "family_or_dataset": "G2",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.216,
+    "ci_low": 0.182,
+    "ci_high": 0.254,
+    "n": 500,
+    "method_id": "C-G2-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -18221,11 +18221,11 @@
     "family_or_dataset": "G2",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4857142857142857,
+    "ci_low": 0.4147405744848499,
+    "ci_high": 0.5528949873096446,
+    "n": 210,
+    "method_id": "C-G2-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -18233,11 +18233,11 @@
     "family_or_dataset": "G2",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.024,
+    "ci_low": -0.074,
+    "ci_high": 0.026,
+    "n": 500,
+    "method_id": "C-G2-no_forecast"
   },
   {
     "checkpoint": "FA-s2",
@@ -19001,11 +19001,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.566,
+    "ci_low": 0.52195,
+    "ci_high": 0.61,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -19013,11 +19013,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.616,
+    "ci_low": 0.57,
+    "ci_high": 0.658,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -19025,11 +19025,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.682,
+    "ci_low": 0.638,
+    "ci_high": 0.7220499999999997,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -19037,11 +19037,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.36,
+    "ci_low": 0.316,
+    "ci_high": 0.404,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -19049,11 +19049,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.206,
+    "ci_low": 0.17,
+    "ci_high": 0.242,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -19061,11 +19061,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6360424028268551,
+    "ci_low": 0.578010196569241,
+    "ci_high": 0.6931467691417501,
+    "n": 283,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -19073,11 +19073,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.066,
+    "ci_low": 0.02,
+    "ci_high": 0.114,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "FA-s2",
@@ -19841,11 +19841,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.588,
+    "ci_low": 0.542,
+    "ci_high": 0.63,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -19853,11 +19853,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.654,
+    "ci_low": 0.612,
+    "ci_high": 0.6940499999999997,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -19865,11 +19865,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.69,
+    "ci_low": 0.646,
+    "ci_high": 0.73,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -19877,11 +19877,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.376,
+    "ci_low": 0.334,
+    "ci_high": 0.42,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -19889,11 +19889,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.212,
+    "ci_low": 0.17595,
+    "ci_high": 0.248,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -19901,11 +19901,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6394557823129252,
+    "ci_low": 0.5850340136054422,
+    "ci_high": 0.6955128354998596,
+    "n": 294,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -19913,11 +19913,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.036,
+    "ci_low": -0.004,
+    "ci_high": 0.076,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "FA-s2",
@@ -20681,11 +20681,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.226,
+    "ci_low": 0.19,
+    "ci_high": 0.264,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -20693,11 +20693,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.55,
+    "ci_low": 0.504,
+    "ci_high": 0.592,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -20705,11 +20705,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.59,
+    "ci_low": 0.54995,
+    "ci_high": 0.632,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -20717,11 +20717,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.124,
+    "ci_low": 0.09595000000000001,
+    "ci_high": 0.154,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -20729,11 +20729,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.102,
+    "ci_low": 0.074,
+    "ci_high": 0.12804999999999972,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -20741,11 +20741,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5486725663716814,
+    "ci_low": 0.4563106796116505,
+    "ci_high": 0.6436846917450365,
+    "n": 113,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -20753,11 +20753,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.04,
+    "ci_low": -0.004,
+    "ci_high": 0.084,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "FA-s2",
@@ -21521,11 +21521,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5,
+    "ci_low": 0.458,
+    "ci_high": 0.542,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -21533,11 +21533,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.618,
+    "ci_low": 0.576,
+    "ci_high": 0.658,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -21545,11 +21545,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.61,
+    "ci_low": 0.568,
+    "ci_high": 0.652,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -21557,11 +21557,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.33,
+    "ci_low": 0.288,
+    "ci_high": 0.368,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -21569,11 +21569,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.17,
+    "ci_low": 0.138,
+    "ci_high": 0.204,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -21581,11 +21581,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.66,
+    "ci_low": 0.5999812734082397,
+    "ci_high": 0.7166026654619381,
+    "n": 250,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -21593,11 +21593,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.008,
+    "ci_low": -0.05,
+    "ci_high": 0.034,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "FA-s2",
@@ -22361,11 +22361,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.208,
+    "ci_low": 0.174,
+    "ci_high": 0.2440499999999997,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -22373,11 +22373,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.616,
+    "ci_low": 0.572,
+    "ci_high": 0.658,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -22385,11 +22385,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.682,
+    "ci_low": 0.64,
+    "ci_high": 0.722,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -22397,11 +22397,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.142,
+    "ci_low": 0.11395000000000001,
+    "ci_high": 0.174,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -22409,11 +22409,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.066,
+    "ci_low": 0.046,
+    "ci_high": 0.09,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -22421,11 +22421,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6826923076923077,
+    "ci_low": 0.5894590643274853,
+    "ci_high": 0.771743897787948,
+    "n": 104,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -22433,11 +22433,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.066,
+    "ci_low": 0.024,
+    "ci_high": 0.108,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "FA-s2",
@@ -23201,11 +23201,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.48,
+    "ci_low": 0.438,
+    "ci_high": 0.524,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -23213,11 +23213,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.65,
+    "ci_low": 0.608,
+    "ci_high": 0.692,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -23225,11 +23225,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.692,
+    "ci_low": 0.65,
+    "ci_high": 0.732,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -23237,11 +23237,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.344,
+    "ci_low": 0.302,
+    "ci_high": 0.384,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -23249,11 +23249,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.136,
+    "ci_low": 0.104,
+    "ci_high": 0.168,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -23261,11 +23261,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7166666666666667,
+    "ci_low": 0.6574775700348214,
+    "ci_high": 0.7750082599118943,
+    "n": 240,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -23273,11 +23273,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.042,
+    "ci_low": -0.002,
+    "ci_high": 0.086,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "FA-s2",
@@ -24041,11 +24041,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.546,
+    "ci_low": 0.502,
+    "ci_high": 0.59,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -24053,11 +24053,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.548,
+    "ci_low": 0.504,
+    "ci_high": 0.59,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -24065,11 +24065,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.582,
+    "ci_low": 0.542,
+    "ci_high": 0.622,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -24077,11 +24077,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.284,
+    "ci_low": 0.246,
+    "ci_high": 0.324,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -24089,11 +24089,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.262,
+    "ci_low": 0.224,
+    "ci_high": 0.3,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -24101,11 +24101,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5201465201465202,
+    "ci_low": 0.46182472108044625,
+    "ci_high": 0.5812337879395642,
+    "n": 273,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -24113,11 +24113,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.034,
+    "ci_low": -0.010049999999999998,
+    "ci_high": 0.078,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "FA-s2",
@@ -24881,11 +24881,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.562,
+    "ci_low": 0.52,
+    "ci_high": 0.604,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -24893,11 +24893,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.612,
+    "ci_low": 0.568,
+    "ci_high": 0.656,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -24905,11 +24905,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.616,
+    "ci_low": 0.572,
+    "ci_high": 0.658,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -24917,11 +24917,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.362,
+    "ci_low": 0.32,
+    "ci_high": 0.406,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -24929,11 +24929,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.2,
+    "ci_low": 0.166,
+    "ci_high": 0.236,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -24941,11 +24941,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6441281138790036,
+    "ci_low": 0.5871074927722455,
+    "ci_high": 0.701032829915928,
+    "n": 281,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "FA-s1",
@@ -24953,11 +24953,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.004,
+    "ci_low": -0.042,
+    "ci_high": 0.05,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "FA-s2",
@@ -26225,11 +26225,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "selection_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.027230046948356786,
+    "ci_low": -0.06790226829700512,
+    "ci_high": 0.016672647527910683,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26237,11 +26237,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "shortest_matched_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.14084507042253525,
+    "ci_low": 0.09888260536579976,
+    "ci_high": 0.18200069124423965,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26249,11 +26249,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "shortest_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.14344444444444449,
+    "ci_low": 0.10855555555555559,
+    "ci_high": 0.1754555555555555,
+    "n": 300,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26261,11 +26261,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "oracle_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.303,
+    "ci_low": 0.2816666666666667,
+    "ci_high": 0.32467499999999994,
+    "n": 300,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26273,11 +26273,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "fraction_captured",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.09024896265560158,
+    "ci_low": -0.22798239139866439,
+    "ci_high": 0.055852162495112954,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26285,11 +26285,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "chose_best",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3615023474178404,
+    "ci_low": 0.29849669919632604,
+    "ci_high": 0.4230769230769231,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26297,11 +26297,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "chose_worst",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4131455399061033,
+    "ci_low": 0.34803388746803066,
+    "ci_high": 0.47910758636260986,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26309,11 +26309,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "Spearman",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.11266787637068756,
+    "ci_low": -0.441629377840959,
+    "ci_high": 0.22202043405643362,
+    "n": 21,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26321,11 +26321,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "position_1",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9483568075117371,
+    "ci_low": 0.9158866938095679,
+    "ci_high": 0.9754901960784313,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26333,11 +26333,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "position_2",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26345,11 +26345,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "position_3",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.051643192488262914,
+    "ci_low": 0.024509803921568627,
+    "ci_high": 0.08411330619043211,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26357,11 +26357,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "own_highest",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4166666666666667,
+    "ci_low": 0.23326923076923078,
+    "ci_high": 0.625,
+    "n": 24,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s1",
@@ -26369,11 +26369,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "valid_choice",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.71,
+    "ci_low": 0.66,
+    "ci_high": 0.76,
+    "n": 300,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "FA-s2",
@@ -27785,11 +27785,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "selection_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.02734254992319506,
+    "ci_low": -0.06781779772214347,
+    "ci_high": 0.015326777670527637,
+    "n": 217,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27797,11 +27797,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "shortest_matched_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.13763440860215057,
+    "ci_low": 0.09678459119496859,
+    "ci_high": 0.17951388600606086,
+    "n": 217,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27809,11 +27809,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "shortest_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.14344444444444449,
+    "ci_low": 0.10855555555555559,
+    "ci_high": 0.1754555555555555,
+    "n": 300,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27821,11 +27821,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "oracle_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.303,
+    "ci_low": 0.2816666666666667,
+    "ci_high": 0.32467499999999994,
+    "n": 300,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27833,11 +27833,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "fraction_captured",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.09151670951156803,
+    "ci_low": -0.22565048126744644,
+    "ci_high": 0.05210741357991507,
+    "n": 217,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27845,11 +27845,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "chose_best",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.35944700460829493,
+    "ci_low": 0.2966507177033493,
+    "ci_high": 0.419816037735849,
+    "n": 217,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27857,11 +27857,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "chose_worst",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4147465437788018,
+    "ci_low": 0.34839635854341733,
+    "ci_high": 0.481981981981982,
+    "n": 217,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27869,11 +27869,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "Spearman",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.11266787637068756,
+    "ci_low": -0.441629377840959,
+    "ci_high": 0.22202043405643362,
+    "n": 21,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27881,11 +27881,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "position_1",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9354838709677419,
+    "ci_low": 0.9004411764705883,
+    "ci_high": 0.9671361502347418,
+    "n": 217,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27893,11 +27893,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "position_2",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 217,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27905,11 +27905,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "position_3",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.06451612903225806,
+    "ci_low": 0.03286384976525822,
+    "ci_high": 0.0995588235294117,
+    "n": 217,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27917,11 +27917,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "own_highest",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.4166666666666667,
+    "ci_low": 0.23326923076923078,
+    "ci_high": 0.625,
+    "n": 24,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s1",
@@ -27929,11 +27929,11 @@
     "family_or_dataset": "triples",
     "condition": "lenient",
     "metric": "valid_choice",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.7233333333333334,
+    "ci_low": 0.6733333333333333,
+    "ci_high": 0.77,
+    "n": 300,
+    "method_id": "D-triples-lenient"
   },
   {
     "checkpoint": "FA-s2",
