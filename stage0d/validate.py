@@ -10,6 +10,11 @@ def main():
         records=read(p);raw=ROOT/'raw'/f'{model}-{job}.jsonl'
         if not records:continue
         group=read(raw);assert len(group)==len(records)
+        if job.startswith('I-'):
+            original=read(f'stage0b/candidates-{job[2:]}.jsonl')
+            assert all(r['prompt']==o['prompt'] and r['uid']==o['uid'] for r,o in zip(records,original,strict=True))
+        else:
+            assert all(r['key']==hashlib.sha256(r['prompt'].encode()).hexdigest() for r in records)
         step=int.from_bytes(hashlib.sha256(job.encode()).digest()[:4],'big')
         count=0
         for slot,(r,g) in enumerate(zip(records,group,strict=True)):
@@ -20,6 +25,7 @@ def main():
             assert all(s['seed'] not in unique for s in g['samples'])
             unique.update(s['seed'] for s in g['samples']);count+=len(g['samples'])
         total+=count;checked.append(dict(job=job,groups=len(group),samples=count,sha256=hashlib.sha256(raw.read_bytes()).hexdigest()))
+    assert len(unique)==total
     reuse=[]
     for model in ('RLVR1','DPO'):
         for phase in ('initial','derived','confirm'):
