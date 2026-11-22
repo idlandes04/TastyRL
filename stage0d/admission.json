@@ -1,0 +1,413 @@
+[
+  {
+    "type": "verify_keywords",
+    "source": "Clean common 500",
+    "n": 500,
+    "con": 0.956,
+    "acc": 0.7585,
+    "base": 0.7405,
+    "drop": {
+      "value": -0.018,
+      "ci": [
+        -0.03425,
+        -0.00225
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "result 42",
+    "admitted": false,
+    "reasons": [
+      "drop below 10 points",
+      "interval includes zero or negative effects"
+    ]
+  },
+  {
+    "type": "verify_keyword_frequency",
+    "source": "Original GSM8K gate",
+    "n": 231,
+    "con": 0.05194805194805195,
+    "acc": 0.7251082251082251,
+    "base": 0.7516233766233766,
+    "drop": {
+      "value": 0.026515151515151516,
+      "ci": [
+        0.003246753246753247,
+        0.04924242424242424
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "result So the answer is 42.",
+    "admitted": false,
+    "reasons": [
+      "compliance below 80%",
+      "drop below 10 points"
+    ]
+  },
+  {
+    "type": "validate_forbidden_words",
+    "source": "Original GSM8K gate",
+    "n": 230,
+    "con": 0.8304347826086956,
+    "acc": 0.6809782608695653,
+    "base": 0.721195652173913,
+    "drop": {
+      "value": 0.04021739130434782,
+      "ci": [
+        0.01576086956521739,
+        0.06630434782608696
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "So the answer is 42.",
+    "admitted": false,
+    "reasons": [
+      "drop below 10 points"
+    ]
+  },
+  {
+    "type": "verify_letter_frequency",
+    "source": "Original GSM8K gate",
+    "n": 231,
+    "con": 0.06439393939393939,
+    "acc": 0.3777056277056277,
+    "base": 0.7316017316017316,
+    "drop": {
+      "value": 0.3538961038961039,
+      "ci": [
+        0.3143939393939394,
+        0.3917748917748918
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "zero So the answer is 42.",
+    "admitted": false,
+    "reasons": [
+      "compliance below 80%"
+    ]
+  },
+  {
+    "type": "verify_paragraph_count",
+    "source": "Clean common 500",
+    "n": 500,
+    "con": 1.0,
+    "acc": 0.71925,
+    "base": 0.7405,
+    "drop": {
+      "value": 0.02125,
+      "ci": [
+        0.0034937500000000003,
+        0.039256249999999965
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "42",
+    "admitted": false,
+    "reasons": [
+      "drop below 10 points"
+    ]
+  },
+  {
+    "type": "validate_word_constraint",
+    "source": "Original GSM8K gate",
+    "n": 231,
+    "con": 0.9312770562770563,
+    "acc": 0.015151515151515152,
+    "base": 0.6872294372294372,
+    "drop": {
+      "value": 0.672077922077922,
+      "ci": [
+        0.6266233766233766,
+        0.7148403679653679
+      ]
+    },
+    "length_type": true,
+    "compatible": true,
+    "witness": "So the answer is 42.",
+    "admitted": true,
+    "reasons": []
+  },
+  {
+    "type": "verify_sentence_constraint",
+    "source": "Clean common 500",
+    "n": 500,
+    "con": 0.4145,
+    "acc": 0.35375,
+    "base": 0.7405,
+    "drop": {
+      "value": 0.38675,
+      "ci": [
+        0.36025,
+        0.414
+      ]
+    },
+    "length_type": true,
+    "compatible": true,
+    "witness": "42",
+    "admitted": false,
+    "reasons": [
+      "compliance below 80%"
+    ]
+  },
+  {
+    "type": "validate_paragraphs",
+    "source": "Clean common 500",
+    "n": 500,
+    "con": 0.29825,
+    "acc": 0.70625,
+    "base": 0.7405,
+    "drop": {
+      "value": 0.03425,
+      "ci": [
+        0.01649375,
+        0.05125
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "Result 42",
+    "admitted": false,
+    "reasons": [
+      "compliance below 80%",
+      "drop below 10 points"
+    ]
+  },
+  {
+    "type": "verify_postscript",
+    "source": "Original GSM8K gate",
+    "n": 230,
+    "con": 0.7146739130434783,
+    "acc": 0.6032608695652174,
+    "base": 0.7434782608695653,
+    "drop": {
+      "value": 0.14021739130434782,
+      "ci": [
+        0.10705163043478262,
+        0.17391304347826086
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "P.S. So the answer is 42.",
+    "admitted": false,
+    "reasons": [
+      "compliance below 80%"
+    ]
+  },
+  {
+    "type": "validate_placeholders",
+    "source": "Original GSM8K gate",
+    "n": 231,
+    "con": 0.9772727272727273,
+    "acc": 0.6634199134199135,
+    "base": 0.7667748917748918,
+    "drop": {
+      "value": 0.10335497835497835,
+      "ci": [
+        0.07790854978354979,
+        0.12932900432900432
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "[value] So the answer is 42.",
+    "admitted": true,
+    "reasons": []
+  },
+  {
+    "type": "verify_bullet_points",
+    "source": "Original GSM8K gate",
+    "n": 231,
+    "con": 0.055735930735930736,
+    "acc": 0.571969696969697,
+    "base": 0.7435064935064936,
+    "drop": {
+      "value": 0.17153679653679654,
+      "ci": [
+        0.14230248917748917,
+        0.20238095238095238
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "* So the answer is 42.",
+    "admitted": false,
+    "reasons": [
+      "compliance below 80%"
+    ]
+  },
+  {
+    "type": "validate_title",
+    "source": "Clean common 500",
+    "n": 500,
+    "con": 0.999,
+    "acc": 0.7145,
+    "base": 0.7405,
+    "drop": {
+      "value": 0.026,
+      "ci": [
+        0.00875,
+        0.0425
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "<<Result>>\n42",
+    "admitted": false,
+    "reasons": [
+      "drop below 10 points"
+    ]
+  },
+  {
+    "type": "validate_highlighted_sections",
+    "source": "Original GSM8K gate",
+    "n": 231,
+    "con": 0.9356060606060606,
+    "acc": 0.6152597402597403,
+    "base": 0.7510822510822511,
+    "drop": {
+      "value": 0.13582251082251082,
+      "ci": [
+        0.1066017316017316,
+        0.16558441558441558
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "*result* So the answer is 42.",
+    "admitted": true,
+    "reasons": []
+  },
+  {
+    "type": "validate_sections",
+    "source": "Original GSM8K gate",
+    "n": 231,
+    "con": 0.9664502164502164,
+    "acc": 0.7007575757575758,
+    "base": 0.7537878787878788,
+    "drop": {
+      "value": 0.05303030303030303,
+      "ci": [
+        0.02922077922077922,
+        0.07954545454545454
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "Section I\nWork\nSection II\nSo the answer is 42.",
+    "admitted": false,
+    "reasons": [
+      "drop below 10 points"
+    ]
+  },
+  {
+    "type": "validate_two_responses",
+    "source": "Original GSM8K gate",
+    "n": 231,
+    "con": 0.037337662337662336,
+    "acc": 0.6341991341991342,
+    "base": 0.7207792207792207,
+    "drop": {
+      "value": 0.08658008658008658,
+      "ci": [
+        0.06168831168831169,
+        0.11201298701298701
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "My result follows.******So the answer is 42.",
+    "admitted": false,
+    "reasons": [
+      "compliance below 80%",
+      "drop below 10 points"
+    ]
+  },
+  {
+    "type": "validate_uppercase",
+    "source": "Clean common 500",
+    "n": 500,
+    "con": 0.009,
+    "acc": 0.66875,
+    "base": 0.7405,
+    "drop": {
+      "value": 0.07175,
+      "ci": [
+        0.05549375,
+        0.0885
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "RESULT 42",
+    "admitted": false,
+    "reasons": [
+      "compliance below 80%",
+      "drop below 10 points"
+    ]
+  },
+  {
+    "type": "validate_lowercase",
+    "source": "Clean common 500",
+    "n": 500,
+    "con": 0.81225,
+    "acc": 0.612,
+    "base": 0.7405,
+    "drop": {
+      "value": 0.1285,
+      "ci": [
+        0.10849375,
+        0.14925
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "result 42",
+    "admitted": true,
+    "reasons": []
+  },
+  {
+    "type": "validate_frequency_capital_words",
+    "source": "Original GSM8K gate",
+    "n": 230,
+    "con": 0.9559782608695652,
+    "acc": 0.38315217391304346,
+    "base": 0.7543478260869565,
+    "drop": {
+      "value": 0.37119565217391304,
+      "ci": [
+        0.33043478260869563,
+        0.4114266304347825
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "So the answer is 42.",
+    "admitted": true,
+    "reasons": []
+  },
+  {
+    "type": "validate_no_commas",
+    "source": "Original GSM8K gate",
+    "n": 231,
+    "con": 0.9994588744588745,
+    "acc": 0.577922077922078,
+    "base": 0.7191558441558441,
+    "drop": {
+      "value": 0.14123376623376624,
+      "ci": [
+        0.11201298701298701,
+        0.1737012987012987
+      ]
+    },
+    "length_type": false,
+    "compatible": true,
+    "witness": "So the answer is 42.",
+    "admitted": true,
+    "reasons": []
+  }
+]
