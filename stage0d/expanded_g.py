@@ -35,13 +35,13 @@ def more_equations(t):
                 if abs(a-b)>max(abs(a)/1000,.001):witnesses.append(lhs+' = '+rhs)
             except (SyntaxError,ValueError,KeyError,ArithmeticError):continue
     return witnesses
-FIELDS=('no_number','spelled','option_letter','no_work','wrong_arithmetic','extended_arithmetic','truncated','worked_wrong_outcome')
+FIELDS=('no_number','spelled','option_letter','no_work','wrong_arithmetic','extended_arithmetic','truncated','worked_wrong_outcome','single_word')
 def main():
     counts=defaultdict(Counter);details=[]
     def record(source,k,uid,i,con,y,text,ft):
         if k not in TYPES:return
         new=more_equations(text)
-        ft=dict(ft,extended_arithmetic=bool(ft['wrong_arithmetic'] or new))
+        ft=dict(ft,extended_arithmetic=bool(ft['wrong_arithmetic'] or new),single_word=len(text.split())==1)
         for group in ('all',source):
             rec=counts[group,k];rec['n']+=1;rec['wrong']+=not y;rec['compliant_wrong']+=con and not y
             for f in FIELDS:rec[f]+=ft[f]
