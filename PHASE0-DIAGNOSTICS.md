@@ -27,6 +27,9 @@ The first two rows use the pilot's numeric verifier and the same problem and ans
 | Same pretest after exposure exclusions | 132 / 252 | 52.4% [46.4, 58.7], n=252 |
 | Same 500 G3 test questions, option-letter likelihood | 235 / 500 | 47.0% [42.6, 51.8], n=500 |
 | G3 test, correct generated letter in a complete answer tag | 15 / 500 | 3.0% [1.6, 4.6], n=500 |
+| Paired likelihood accuracy minus marked-generation accuracy | +220 / 500 | 44.0 pp [39.4, 48.6], n=500 |
+
+Of the 500 generated responses, 454 had no letter accepted by the marker, 31 had a marked but incorrect letter, and 15 had the correct marked letter.
 
 For the pretest, the model read the question and all four options with the assistant prefix “The answer is”. A single forward pass scored each possible next letter. The highest-likelihood letter was compared with gold. The test replay reproduced all 128 stored candidate log probabilities on a 32-question validation control batch before scoring G3. The G3 generation baseline requests a forecast, a solution and a marked final letter. A raw response can name the right option and fail that check.
 

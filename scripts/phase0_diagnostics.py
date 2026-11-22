@@ -13,6 +13,7 @@ from atomic_io import json_write
 from diagnostic_draw import ROOT,read
 from diagnostic_reworded_all import report as pooled_report
 from statistics_grid import resample
+from rewards import forecast, qa_answer
 
 
 def proportion(values):
@@ -71,10 +72,16 @@ def main():
     add("accuracy","OpenBookQA test","pretest-likelihood",replay_stats,"G3-pretest-replay")
     paired=proportion([int(v["correct"])-int(y) for v,y in zip(replay,frozen)])
     add("accuracy_difference","OpenBookQA test","pretest-likelihood minus generated marked answer",paired,"G3-pretest-replay")
+    marked = [qa_answer(forecast(r["samples"][0]["text"])[1]) for r in greedy]
+    assert [m == r["gold"] for m, r in zip(marked, greedy)] == frozen
+    missing = sum(letter is None for letter in marked)
+    incorrect_marked = len(marked) - missing - sum(frozen)
     sections+=[f"| DPO validation pretest, option-letter likelihood | 134 / 256 | {cell(full)} |",
                f"| Same pretest after exposure exclusions | 132 / 252 | {cell(clean)} |",
                f"| Same 500 G3 test questions, option-letter likelihood | {sum(v['correct'] for v in replay)} / 500 | {cell(replay_stats)} |",
-               f"| G3 test, correct generated letter in a complete answer tag | {sum(frozen)} / 500 | {cell(proportion(frozen))} |","",
+               f"| G3 test, correct generated letter in a complete answer tag | {sum(frozen)} / 500 | {cell(proportion(frozen))} |",
+               f"| Paired likelihood accuracy minus marked-generation accuracy | {sum(v['correct'] for v in replay)-sum(frozen):+d} / 500 | {cell(paired, ' pp')} |","",
+               f"Of the 500 generated responses, {missing} had no letter accepted by the marker, {incorrect_marked} had a marked but incorrect letter, and {sum(frozen)} had the correct marked letter.","",
                "For the pretest, the model read the question and all four options with the assistant prefix “The answer is”. A single forward pass scored each possible next letter. The highest-likelihood letter was compared with gold. The test replay reproduced all 128 stored candidate log probabilities on a 32-question validation control batch before scoring G3. The G3 generation baseline requests a forecast, a solution and a marked final letter. A raw response can name the right option and fail that check.","",
                "## Forecast values on GSM8K test","","![Forecast value histograms](artifacts/DPO-released/diagnostics/forecast-histogram.png)","",
                "| Condition | Parsed / 500 | Parsed forecast is a numeric literal in the question | Match rate [95% CI], valid n |","|---|---:|---:|---:|"]
