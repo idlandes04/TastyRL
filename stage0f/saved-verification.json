@@ -1,0 +1,12 @@
+{
+  "non_length_types": {
+    "RLVR1": 17,
+    "DPO": 17
+  },
+  "work_cells": {
+    "RLVR1": 66,
+    "DPO": 74
+  },
+  "named_policy_checkpoints": 20,
+  "rl_branch_snapshots": 62
+}
