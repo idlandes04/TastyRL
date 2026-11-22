@@ -149,9 +149,19 @@ def run(attempt):
     publish(f"Movement gate {'passed' if gate['passes'] else 'failed'} at B={steps}. C-s1 prefilter changes: {text}.")
     remainder(steps,lr,control_attempt,gate)
 
+def compact_finished_state(folder,source):
+    # The gate has settled this run's resumption. Keep all native state bytes
+    # recoverable and leave the final HF checkpoint directly loadable.
+    if shutil.disk_usage(".").free >= 20*(2**30):return
+    model=result(source/"checkpoint-source.json")["model"]
+    for native in Path("runs",folder,"native-state").glob("global_step*/*model_states.pt"):
+        call(TRAIN,"scripts/native_archive.py","compact",native,model)
+
 def remainder(steps,lr,control_attempt,gate):
     protocol("2b")
     if gate["passes"]:
+        compact_finished_state(control_attempt,Path("artifacts/C-s1"))
+        compact_finished_state("FA-s1",Path("artifacts/FA-s1"))
         for label in ("C-s2","F-s1","A-s1","FA-s2","O-s1"):
             model,_=train(label,steps,lr)
             evaluate(label,model)
@@ -163,6 +173,7 @@ def remainder(steps,lr,control_attempt,gate):
             if not (archive/label).exists():shutil.move(Path("artifacts",label),archive/label)
             model,_=train(label,3*steps,lr,resume=True,attempt=attempt)
             evaluate(label,model)
+            compact_finished_state(attempt,archive/label)
         model,_=train("C-s2",3*steps,lr)
         evaluate("C-s2",model)
         record("Reduced design: F-s1, A-s1, FA-s2 and O-s1 were not run.")
