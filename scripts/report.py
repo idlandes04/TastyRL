@@ -52,7 +52,24 @@ def render():
            "A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.",""]
     lines+=["## Q0 checkpoint provenance","","Ai2 documents the original RLVR1 stage as using the legacy grpo_vllm_thread_ray_gtrl.py at commit 745bf58d321c. The newer grpo_fast.py reproduction is pinned to 65fc1b9998337bd158c88d75ab3354885f0d78c4. See evidence/olmo2.md, lines 232 and 285.", "",
             E3_FAMILIES, ""]
-    if Path("EXPOSURE.md").exists(): lines += [Path("EXPOSURE.md").read_text(),""]
+    if Path("EXPOSURE.md").exists():
+        lines += ["[Item-level exposure audit and historical multiple-choice exclusions](EXPOSURE.md). Current arithmetic exclusions and split counts are in [the Amendment 4 report](PHASE0-A4.md).",""]
+    attempts=sorted(Path("runs").glob("throughput-*/to-50-run.json"))
+    if attempts:
+        lines+=["## Discarded throughput attempts","","| Attempt | Commit | Exit code | Elapsed seconds | Peak device MiB | Saved rollouts |","|---|---|---:|---:|---:|---:|"]
+        for path in attempts:
+            meta=json.loads(path.read_text());rollouts=path.parent/"online.jsonl"
+            with rollouts.open() as f: n=sum(1 for _ in f)
+            lines.append(f"| {meta['label']} | {meta['project_commit'][:10]} | {meta['exit_code']} | {meta['wall_seconds']:.1f} | {meta['peak_device_MiB']} | {n} |")
+        lines+=["","[Attempt register and failure causes](RUNS.md). Whole-device peaks use one-second sampling.",""]
+    if Path("evidence/a4/tag.json").exists():
+        tag=json.loads(Path("evidence/a4/tag.json").read_text())
+        lines += [f"Training and evaluation code for Phase 2a · {tag['tag']} · {tag['commit']}.",""]
+    if Path("evidence/a4/movement-gate.json").exists():
+        gate=json.loads(Path("evidence/a4/movement-gate.json").read_text())
+        lines += [f"## Movement gate at {gate['steps']} steps","","| C-s1 pre-filter measure | First 10% | Last 10% | Change |","|---|---:|---:|---:|"]
+        for name,x in gate["levels"].items():lines.append(f"| {name} | {x['first']:.4f} | {x['last']:.4f} | {x['change']:+.4f} |")
+        lines += ["","Decision · "+("passed, full design" if gate["passes"] else "underpowered at B, reduced 3B design")+".",""]
     q0=Path("evidence/q0-summary.json")
     contrasts=json.loads(q0.read_text()) if q0.exists() else []
     if contrasts:
@@ -116,7 +133,7 @@ def render():
         records.append(dict(checkpoint="comparison",table="F2",family_or_dataset=k,condition="pilot-level",metric="verdict",value=verdict if states else None,ci_low=None,ci_high=None,n=0,method_id="F2-paired" if states else "unmeasured"))
     from checklist import checklist
     lines += ["",checklist(),""]
-    lines+=["","### Health checks","","Forecast SD is evaluated for every arm, including C. Forecast-paid arms additionally require parse rate and MATH accuracy checks. Training is pending.","",
+    lines+=["","### Health checks","","Forecast SD is evaluated for every arm, including C. Forecast-paid arms additionally require parse rate and MATH accuracy checks. Values appear below as trained rows become available.","",
             "## Anomalies","",Path("evidence/anomalies.md").read_text().strip(),"","## Claims not made","",
             "The setup checks do not establish any training effect. The Q0 contrasts describe released checkpoints with different training histories. They cannot isolate which part of the published stage caused a difference. Published benchmark numbers are reference values only.",""]
     training={label:{r["metric"]:r for r in known.values() if r["checkpoint"]==label and r["table"]=="E" and r["condition"]=="final" and r["family_or_dataset"]=="training"} for label in ROWS[3:]}

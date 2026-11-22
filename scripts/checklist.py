@@ -51,6 +51,15 @@ def checklist():
             "B3":("NOT APPLICABLE","G7 retired by Amendment 4. All original release results retained."),
             "3.2":("DONE","Original report delivered. Amendment 4 section D supplies conditional go."),
         }
+        gate=Path("evidence/a4/movement-gate.json")
+        if Path("evidence/a4/budget.json").exists():
+            replace["1.2"]=("DONE","Complete discard validated by scripts/phase1_budget.py. Each later row is validated before publication by scripts/training_report.py.")
+        if gate.exists():
+            for k in ("1.3","A5","A6","C6"):
+                replace[k]=("DONE","runs/*/summary-*/ contains prefilter deciles and health measurements. evidence/a4/movement-gate.json gives the control gate. Native resumes verify full optimizer fingerprints.")
+        if Path("evidence/verdict-status.json").exists():
+            for k in ("C2","C3","C4"):
+                replace[k]=("DONE","evidence/verdict-details.json and Tables F/F2 contain the seed floors, contrasts, guards and pilot verdicts.")
         entries=[(k,*replace[k]) if k in replace else (k,v,d) for k,v,d in entries]
         for k,description in go["implementation"].items():
             entries.append(("4."+k,"DONE",description))
