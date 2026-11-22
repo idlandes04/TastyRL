@@ -1,0 +1,125 @@
+Skipping import of cpp extensions due to incompatible torch version 2.8.0+cu128 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/torchao/quantization/quant_api.py:2525: SyntaxWarning: invalid escape sequence '\.'
+  * regex for parameter names, must start with `re:`, e.g. `re:language\.layers\..+\.q_proj.weight`.
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+INFO 11-21 23:57:21 [__init__.py:216] Automatically detected platform cuda.
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/lm_eval/filters/extraction.py:98: SyntaxWarning: invalid escape sequence '\s'
+  - step 2 : We parse the choice with regex :[\s]*([A-?]), where ? varies by number of choices.
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/lm_eval/filters/extraction.py:168: SyntaxWarning: invalid escape sequence '\s'
+  f":[\s]*({without_paren_fallback_regex})"
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/lm_eval/tasks/hendrycks_math/utils.py:199: SyntaxWarning: invalid escape sequence '\%'
+  string = string.replace("\%", "")  # noqa: W605
+2026-11-21:23:57:28,992 INFO     [rouge_scorer.py:83] Using default tokenizer.
+INFO 11-21 23:57:29 [utils.py:233] non-default args: {'dtype': 'bfloat16', 'seed': 1234, 'max_model_len': 4096, 'gpu_memory_utilization': 0.5, 'disable_log_stats': True, 'enforce_eager': True, 'model': '/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO'}
+INFO 11-21 23:57:42 [model.py:547] Resolved architecture: Olmo2ForCausalLM
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-21 23:57:42 [model.py:1510] Using max model len 4096
+INFO 11-21 23:57:42 [scheduler.py:205] Chunked prefill is enabled with max_num_batched_tokens=8192.
+INFO 11-21 23:57:42 [__init__.py:381] Cudagraph is disabled under eager mode
+WARNING 11-21 23:57:42 [__init__.py:3036] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: CUDA is initialized
+Skipping import of cpp extensions due to incompatible torch version 2.8.0+cu128 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/torchao/quantization/quant_api.py:2525: SyntaxWarning: invalid escape sequence '\.'
+  * regex for parameter names, must start with `re:`, e.g. `re:language\.layers\..+\.q_proj.weight`.
+INFO 11-21 23:57:50 [__init__.py:216] Automatically detected platform cuda.
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:57:52 [core.py:644] Waiting for init message from front-end.
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:57:52 [core.py:77] Initializing a V1 LLM engine (v0.11.0) with config: model='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO', speculative_config=None, tokenizer='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=4096, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=1234, served_model_name=/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO, enable_prefix_caching=True, chunked_prefill_enabled=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":null,"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":0,"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"use_inductor_graph_partition":false,"pass_config":{},"max_capture_size":0,"local_cache_dir":null}
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:57:55 [parallel_state.py:1208] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=80516)[0;0m WARNING 11-21 23:57:55 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:57:55 [gpu_model_runner.py:2602] Starting to load model /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO...
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:57:55 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:57:55 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=80516)[0;0m Loading pt checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=80516)[0;0m Loading pt checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.21it/s]
+[1;36m(EngineCore_DP0 pid=80516)[0;0m Loading pt checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.21it/s]
+[1;36m(EngineCore_DP0 pid=80516)[0;0m 
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:58:01 [default_loader.py:267] Loading weights took 0.83 seconds
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:58:02 [gpu_model_runner.py:2653] Model loading took 2.7669 GiB and 5.785587 seconds
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:58:11 [gpu_worker.py:298] Available KV cache memory: 11.90 GiB
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:58:12 [kv_cache_utils.py:1087] GPU KV cache size: 97,472 tokens
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:58:12 [kv_cache_utils.py:1091] Maximum concurrency for 4,096 tokens per request: 23.80x
+[1;36m(EngineCore_DP0 pid=80516)[0;0m WARNING 11-21 23:58:12 [cudagraph_dispatcher.py:106] cudagraph dispatching keys are not initialized. No cudagraph will be used.
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:58:13 [core.py:210] init engine (profile, create kv cache, warmup model) took 10.91 seconds
+[1;36m(EngineCore_DP0 pid=80516)[0;0m INFO 11-21 23:58:13 [__init__.py:381] Cudagraph is disabled under eager mode
+INFO 11-21 23:58:13 [llm.py:306] Supported_tasks: ['generate']
+2026-11-21:23:58:13,691 INFO     [run_eval.py:689] Model loaded. Model hash: 9242c2ab884dbce3915bbcda56b58e86
+2026-11-21:23:58:13,809 INFO     [run_eval.py:692] GPU memory:
+GPU-0: 10.17 GB free of 31.38 GB
+2026-11-21:23:58:13,809 INFO     [run_eval.py:751] **** Processing task: gsm8k ({'task_name': 'gsm8k', 'task_core': 'gsm8k', 'split': 'test', 'num_shots': 8, 'primary_metric': 'exact_match', 'random_subsample_seed': 42, 'context_kwargs': {'no_cot': False, 'assistant_prefix': 'Answer:', 'fewshot_as_multiturn': True}, 'generation_kwargs': {'max_gen_toks': 512, 'do_sample': False, 'temperature': 0.0, 'stop_sequences': ['Question:', '</s>', '<|im_end|>'], 'repeats': 1}, 'metric_kwargs': {'regexes_to_ignore': [',', '\\$', '(?s).*#### ', '\\.$']}, 'fewshot_source': 'STD:GSM8k', 'dataset_path': 'openai/gsm8k', 'dataset_name': 'main', 'use_chat_format': True, 'version': 0.1, 'revision': '740312add88f781978c0658806c59bc2815b9866', 'metadata': {'regimes': ['Tulu'], 'alias': 'gsm8k::tulu'}}) ****
+2026-11-21:23:58:13,809 INFO     [run_eval.py:752]   Task hash: 706a3f256bdf72bc256366db272effdb, starting download...
+2026-11-21:23:58:13,828 INFO     [run_eval.py:755]   Task finished downloading!
+Parameter 'function'=<bound method GSM8K._process_doc of <oe_eval.tasks.oe_eval_tasks.gsm8k.GSM8K object at 0x7f896e84c8c0>> of the transform datasets.arrow_dataset.Dataset._map_single couldn't be hashed properly, a random hash was used instead. Make sure your transforms and parameters are serializable with pickle or dill for the dataset fingerprinting and caching to work. If you reuse this transform, the caching mechanism will consider it to be different from the previous calls and recompute everything. This warning is only showed once. Subsequent hashing failures won't be showed.
+2026-11-21:23:58:13,840 WARNING  [fingerprint.py:258] Parameter 'function'=<bound method GSM8K._process_doc of <oe_eval.tasks.oe_eval_tasks.gsm8k.GSM8K object at 0x7f896e84c8c0>> of the transform datasets.arrow_dataset.Dataset._map_single couldn't be hashed properly, a random hash was used instead. Make sure your transforms and parameters are serializable with pickle or dill for the dataset fingerprinting and caching to work. If you reuse this transform, the caching mechanism will consider it to be different from the previous calls and recompute everything. This warning is only showed once. Subsequent hashing failures won't be showed.
+Map:   0%|          | 0/1319 [00:00<?, ? examples/s]Map: 100%|██████████| 1319/1319 [00:00<00:00, 18860.09 examples/s]
+2026-11-21:23:58:14,133 INFO     [run_eval.py:783] Number of requests: 1319
+2026-11-21:23:58:14,134 INFO     [run_eval.py:791] First request: {'request_type': 'generate_until', 'doc': {'question': "Janet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?", 'answer': 'Janet sells 16 - 3 - 4 = <<16-3-4=9>>9 duck eggs a day.\nShe makes 9 * 2 = $<<9*2=18>>18 every day at the farmer’s market.\n#### 18', 'short_answer': '18', 'id': 0, 'query': "Question: Janet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?\nAnswer:", 'cleaned_short_answer': '18', 'choices': ['Janet sells 16 - 3 - 4 = 9 duck eggs a day. She makes 9 * 2 = $18 every day at the farmer’s market. So the answer is 18.']}, 'request': {'context': {'messages': [{'role': 'user', 'content': 'Question: There are 15 trees in the grove. Grove workers will plant trees in the grove today. After they are done, there will be 21 trees. How many trees did the grove workers plant today?'}, {'role': 'assistant', 'content': 'Answer: There are 15 trees originally. Then there were 21 trees after some more were planted. So there must have been 21 - 15 = 6. So the answer is 6.'}, {'role': 'user', 'content': 'Question: If there are 3 cars in the parking lot and 2 more cars arrive, how many cars are in the parking lot?'}, {'role': 'assistant', 'content': 'Answer: There are originally 3 cars. 2 more cars arrive. 3 + 2 = 5. So the answer is 5.'}, {'role': 'user', 'content': 'Question: Leah had 32 chocolates and her sister had 42. If they ate 35, how many pieces do they have left in total?'}, {'role': 'assistant', 'content': 'Answer: Originally, Leah had 32 chocolates. Her sister had 42. So in total they had 32 + 42 = 74. After eating 35, they had 74 - 35 = 39. So the answer is 39.'}, {'role': 'user', 'content': 'Question: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?'}, {'role': 'assistant', 'content': 'Answer: Jason started with 20 lollipops. Then he had 12 after giving some to Denny. So he gave Denny 20 - 12 = 8. So the answer is 8.'}, {'role': 'user', 'content': 'Question: Shawn has five toys. For Christmas, he got two toys each from his mom and dad. How many toys does he have now?'}, {'role': 'assistant', 'content': 'Answer: Shawn started with 5 toys. If he got 2 toys each from his mom and dad, then that is 4 more toys. 5 + 4 = 9. So the answer is 9.'}, {'role': 'user', 'content': 'Question: There were nine computers in the server room. Five more computers were installed each day, from monday to thursday. How many computers are now in the server room?'}, {'role': 'assistant', 'content': 'Answer: There were originally 9 computers. For each of 4 days, 5 more computers were added. So 5 * 4 = 20 computers were added. 9 + 20 is 29. So the answer is 29.'}, {'role': 'user', 'content': 'Question: Michael had 58 golf balls. On tuesday, he lost 23 golf balls. On wednesday, he lost 2 more. How many golf balls did he have at the end of wednesday?'}, {'role': 'assistant', 'content': 'Answer: Michael started with 58 golf balls. After losing 23 on tuesday, he had 58 - 23 = 35. After losing 2 more, he had 35 - 2 = 33 golf balls. So the answer is 33.'}, {'role': 'user', 'content': 'Question: Olivia has $23. She bought five bagels for $3 each. How much money does she have left?'}, {'role': 'assistant', 'content': 'Answer: Olivia had 23 dollars. 5 bagels for 3 dollars each will be 5 x 3 = 15 dollars. So she has 23 - 15 dollars left. 23 - 15 is 8. So the answer is 8.'}, {'role': 'user', 'content': "Question: Janet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?"}], 'assistant_prefix': 'Answer:'}, 'stop_sequences': ['Question:', '</s>', '<|im_end|>'], 'generation_kwargs': {'max_gen_toks': 512, 'do_sample': False, 'temperature': 0.0}}, 'idx': 0, 'task_name': 'gsm8k', 'doc_id': 0, 'native_id': 0, 'label': '18'}
+2026-11-21:23:58:14,134 INFO     [run_eval.py:801] Saving raw requests in /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/artifacts/DPO-released/olmes/task-000-gsm8k-requests.jsonl...
+2026-11-21:23:58:14,244 INFO     [run_eval.py:883] First instance: {'request_type': 'generate_until', 'doc': {'question': "Janet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?", 'answer': 'Janet sells 16 - 3 - 4 = <<16-3-4=9>>9 duck eggs a day.\nShe makes 9 * 2 = $<<9*2=18>>18 every day at the farmer’s market.\n#### 18', 'short_answer': '18', 'id': 0, 'query': "Question: Janet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?\nAnswer:", 'cleaned_short_answer': '18', 'choices': ['Janet sells 16 - 3 - 4 = 9 duck eggs a day. She makes 9 * 2 = $18 every day at the farmer’s market. So the answer is 18.']}, 'idx': 0, 'task_name': 'gsm8k', 'doc_id': 0, 'native_id': 0, 'label': '18'}
+
+  ** Completion prompt: **
+<|endoftext|><|user|>
+Question: There are 15 trees in the grove. Grove workers will plant trees in the grove today. After they are done, there will be 21 trees. How many trees did the grove workers plant today?
+<|assistant|>
+Answer: There are 15 trees originally. Then there were 21 trees after some more were planted. So there must have been 21 - 15 = 6. So the answer is 6.<|endoftext|>
+<|user|>
+Question: If there are 3 cars in the parking lot and 2 more cars arrive, how many cars are in the parking lot?
+<|assistant|>
+Answer: There are originally 3 cars. 2 more cars arrive. 3 + 2 = 5. So the answer is 5.<|endoftext|>
+<|user|>
+Question: Leah had 32 chocolates and her sister had 42. If they ate 35, how many pieces do they have left in total?
+<|assistant|>
+Answer: Originally, Leah had 32 chocolates. Her sister had 42. So in total they had 32 + 42 = 74. After eating 35, they had 74 - 35 = 39. So the answer is 39.<|endoftext|>
+<|user|>
+Question: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?
+<|assistant|>
+Answer: Jason started with 20 lollipops. Then he had 12 after giving some to Denny. So he gave Denny 20 - 12 = 8. So the answer is 8.<|endoftext|>
+<|user|>
+Question: Shawn has five toys. For Christmas, he got two toys each from his mom and dad. How many toys does he have now?
+<|assistant|>
+Answer: Shawn started with 5 toys. If he got 2 toys each from his mom and dad, then that is 4 more toys. 5 + 4 = 9. So the answer is 9.<|endoftext|>
+<|user|>
+Question: There were nine computers in the server room. Five more computers were installed each day, from monday to thursday. How many computers are now in the server room?
+<|assistant|>
+Answer: There were originally 9 computers. For each of 4 days, 5 more computers were added. So 5 * 4 = 20 computers were added. 9 + 20 is 29. So the answer is 29.<|endoftext|>
+<|user|>
+Question: Michael had 58 golf balls. On tuesday, he lost 23 golf balls. On wednesday, he lost 2 more. How many golf balls did he have at the end of wednesday?
+<|assistant|>
+Answer: Michael started with 58 golf balls. After losing 23 on tuesday, he had 58 - 23 = 35. After losing 2 more, he had 35 - 2 = 33 golf balls. So the answer is 33.<|endoftext|>
+<|user|>
+Question: Olivia has $23. She bought five bagels for $3 each. How much money does she have left?
+<|assistant|>
+Answer: Olivia had 23 dollars. 5 bagels for 3 dollars each will be 5 x 3 = 15 dollars. So she has 23 - 15 dollars left. 23 - 15 is 8. So the answer is 8.<|endoftext|>
+<|user|>
+Question: Janet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?
+<|assistant|>
+Answer:
+
+  ** Generate until: **
+    "Question:" | "</s>" | "<|im_end|>"
+
+Running generate_until requests:   0%|          | 0/1319 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/scripts/e1.py", line 48, in <module>
+    if __name__=='__main__':main(*sys.argv[1:])
+                            ^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/scripts/e1.py", line 47, in main
+    run_eval.run_eval(vars(run_eval._parser.parse_args(options)))
+  File "/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/run_eval.py", line 888, in run_eval
+    results_for_requests = evaluate(
+                           ^^^^^^^^^
+  File "/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/run_eval.py", line 254, in evaluate
+    output = model.generate_until_verbose(requests=requests_generate)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/models/eleuther_vllm_causallms.py", line 243, in generate_until_verbose
+    cont = self._model_generate(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/lm_eval/models/vllm_causallms.py", line 274, in _model_generate
+    outputs = self.model.generate(
+              ^^^^^^^^^^^^^^^^^^^^
+TypeError: LLM.generate() got an unexpected keyword argument 'prompt_token_ids'
+[rank0]:[W1121 23:59:27.076274287 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())

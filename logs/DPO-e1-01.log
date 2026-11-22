@@ -1,0 +1,25 @@
+Skipping import of cpp extensions due to incompatible torch version 2.8.0+cu128 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/torchao/quantization/quant_api.py:2525: SyntaxWarning: invalid escape sequence '\.'
+  * regex for parameter names, must start with `re:`, e.g. `re:language\.layers\..+\.q_proj.weight`.
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+INFO 11-21 23:55:22 [__init__.py:216] Automatically detected platform cuda.
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/lm_eval/filters/extraction.py:98: SyntaxWarning: invalid escape sequence '\s'
+  - step 2 : We parse the choice with regex :[\s]*([A-?]), where ? varies by number of choices.
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/lm_eval/filters/extraction.py:168: SyntaxWarning: invalid escape sequence '\s'
+  f":[\s]*({without_paren_fallback_regex})"
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-olmes/lib/python3.12/site-packages/lm_eval/tasks/hendrycks_math/utils.py:199: SyntaxWarning: invalid escape sequence '\%'
+  string = string.replace("\%", "")  # noqa: W605
+2026-11-21:23:55:30,755 INFO     [rouge_scorer.py:83] Using default tokenizer.
+Traceback (most recent call last):
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/scripts/e1.py", line 47, in <module>
+    if __name__=='__main__':main(*sys.argv[1:])
+                            ^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/scripts/e1.py", line 46, in main
+    run_eval.run_eval(vars(run_eval._parser.parse_args(options)))
+  File "/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/run_eval.py", line 604, in run_eval
+    model_hash = hash_dict(model_config, MODEL_DEFAULTS)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/utils.py", line 203, in hash_dict
+    raise ValueError(f"Hashing error! Key {k} not in defaults!")
+ValueError: Hashing error! Key enforce_eager not in defaults!

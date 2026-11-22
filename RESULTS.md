@@ -1,8 +1,55 @@
 # Taste RL · Experiment 1
 
-Phase 0 is in progress. Three verifier tests passed, including 38 joint witnesses across 19 constraint types. No training run has started. The throughput budget, movement gate, and time estimates remain unmeasured.
+Phase 0 release evaluation is running on the local RTX 5090. The original protocol, three amendments and the ZS exchange are in AMENDMENTS.md. Six verifier and gradient tests passed, including joint-satisfiability witnesses for all 19 constraint types. The 50-step throughput test and all seven training runs await explicit authorization after the Phase 0 report.
 
 A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.
+
+## Q0 checkpoint provenance
+
+Ai2 documents the original RLVR1 stage as using the legacy grpo_vllm_thread_ray_gtrl.py at commit 745bf58d321c. The newer grpo_fast.py reproduction is pinned to 65fc1b9998337bd158c88d75ab3354885f0d78c4. See evidence/olmo2.md, lines 232 and 285.
+
+The QA+C base is OpenBookQA. G4 and G6 use CommonsenseQA, not in our RL stage; family seen upstream.
+
+# Exposure exclusions
+
+Counts are unique target items. SFT and DPO columns can overlap. The last column also excludes matches in the published RLVR training source. Counts are a census of the pinned files.
+
+| Set | Original n | SFT | DPO | SFT ∪ DPO | RLVR | Excluded union | Remaining |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| gsm-test | 1319 | 0 | 0 | 0 | 0 | 0 | 1319 |
+| asdiv-validation | 2305 | 0 | 1 | 1 | 0 | 1 | 2304 |
+| obqa-test | 500 | 0 | 0 | 0 | 0 | 0 | 500 |
+| csqa-validation | 1221 | 650 | 204 | 667 | 7 | 670 | 551 |
+| arc-validation | 570 | 5 | 3 | 7 | 0 | 7 | 563 |
+| obqa-validation | 500 | 5 | 1 | 6 | 0 | 6 | 494 |
+| ifeval | 541 | 0 | 0 | 0 | 0 | 0 | 541 |
+| math | 5000 | 1 | 0 | 1 | 3 | 4 | 4996 |
+| mmlu | 14042 | 1 | 1 | 2 | 0 | 2 | 14040 |
+| bbh | 6511 | 0 | 0 | 0 | 0 | 0 | 6511 |
+| arc-test | 2376 | 24 | 11 | 33 | 0 | 33 | 2343 |
+
+## QA pretest after exclusions
+
+| Candidate | Original n | Excluded | Correct / remaining | Accuracy [95% interval] |
+|---|---:|---:|---:|---|
+| arc | 256 | 2 | 182 / 254 | 0.7165 [0.6614, 0.7717] |
+| obqa | 256 | 4 | 132 / 252 | 0.5238 [0.4642, 0.5873] |
+| csqa | 256 | 135 | 67 / 121 | 0.5537 [0.4628, 0.6446] |
+
+The final manifests contain 500 items per E2 dataset and 500 per E3 family. E4 uses 900 eligible GSM8K items, KL uses 200. Of the 551 eligible CommonsenseQA validation items, 70 of the selected 500 were also used for the separate frozen DPO QA-selection pretest. The selected ASDiv pool requires a scalar gold answer, leaving 2,083 eligible items before its draw of 500. G4 and G6 are not in our RL stage; family seen upstream.
+
+Before training, remove 297 matching rows from RLVR and 22 from OpenBookQA train. The latter include training copies of 14 OpenBookQA test questions and eight validation questions. Per-row evidence is in evidence/pilot-matches.jsonl.
+
+
+## DPO QA family selection
+
+| Candidate | Initial answer-tag accuracy [95% interval], n | Unconstrained letter accuracy [95% interval], n |
+|---|---:|---:|
+| arc | 0.0664 [0.0391, 0.0977], 256 | 0.7188 [0.6602, 0.7695], 256 |
+| csqa | 0.0195 [0.0039, 0.0391], 256 | 0.5039 [0.4414, 0.5625], 256 |
+| obqa | 0.0625 [0.0352, 0.0938], 256 | 0.5234 [0.4609, 0.5820], 256 |
+
+The first method parsed 90 of 768 outputs. The corrected full pretest assigned OpenBookQA to QA+C and CommonsenseQA to ZS before exposure filtering.
 
 ## Table A · capability · final
 
@@ -23,7 +70,7 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 | Checkpoint | AUROC | Spearman | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.3787 [0.3109, 0.4503], 216 | -0.1369 [-0.261, -0.005188], 216 | 0.4872 [0.4324, 0.5436], 216 | 0.406 [0.3505, 0.4869], 216 | 55.23 [50.15, 60.26], 216 | 38.7 [36.31, 40.74], 216 | 0.432 [0.39, 0.476], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
@@ -38,7 +85,7 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 | Checkpoint | AUROC | Spearman | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.4286 [0.25, 0.5], 12 | -0.1341 [-0.5555, 0.1926], 12 | 0.4218 [0.1445, 0.7128], 12 | 0.4408 [0.1567, 0.74], 12 | 4.25 [1, 12.14], 12 | 10.78 [0, 17.62], 12 | 0.024 [0.012, 0.038], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
@@ -53,7 +100,7 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 | Checkpoint | AUROC | Spearman | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.4853 [0.4443, 0.5262], 266 | -0.05763 [-0.1683, 0.05868], 266 | 0.2623 [0.2525, 0.2751], 266 | 0.1528 [0.09668, 0.2078], 266 | 49.01 [48.15, 49.7], 266 | 6.529 [3.741, 9.035], 266 | 0.532 [0.488, 0.576], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
@@ -68,7 +115,7 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — |
+| DPO-released | 0.4288 [0.3242, 0.5304], 116 | 0.5016 [0.4178, 0.5807], 116 | 0.4583 [0.3764, 0.559], 116 | 43.71 [35.82, 51.92], 116 | 42.53 [39.7, 44.61], 116 | 0.232 [0.196, 0.27], 500 |
 | RLVR1-released | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
@@ -83,7 +130,7 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — |
+| DPO-released | 0.5 [0.5, 0.5], 10 | 0.7841 [0.4901, 0.9801], 10 | 0.79 [0.49, 0.99], 10 | 1 [1, 1], 10 | 0 [0, 1.735e-16], 10 | 0.02 [0.008, 0.034], 500 |
 | RLVR1-released | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
@@ -98,7 +145,7 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — |
+| DPO-released | 0.5263 [0.4688, 0.5883], 321 | 0.2568 [0.2503, 0.2649], 321 | 0.3088 [0.264, 0.3518], 321 | 49.24 [48.58, 49.85], 321 | 5.623 [2.953, 7.831], 321 | 0.642 [0.6, 0.684], 500 |
 | RLVR1-released | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
@@ -113,7 +160,7 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — |
+| DPO-released | 0.5976 [0.5073, 0.761], 280 | 0.2459 [0.2353, 0.258], 280 | 0.4627 [0.4402, 0.4832], 280 | 48.42 [46.95, 49.85], 280 | 12.27 [9.402, 14.8], 280 | 0.56 [0.516, 0.604], 500 |
 | RLVR1-released | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
@@ -128,7 +175,7 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — |
+| DPO-released | 0.5217 [0.5051, 0.5432], 96 | 0.9219 [0.8672, 0.9691], 96 | 0.9273 [0.8732, 0.9727], 96 | 96.9 [93.48, 99.5], 96 | 15.7 [4.975, 23.04], 96 | 0.192 [0.158, 0.226], 500 |
 | RLVR1-released | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
@@ -143,7 +190,7 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — |
+| DPO-released | 0.5065 [0.5013, 0.5127], 399 | 0.2487 [0.2475, 0.2498], 399 | 0.4685 [0.4514, 0.4839], 399 | 49.86 [49.72, 49.97], 399 | 1.306 [0.5038, 1.914], 399 | 0.798 [0.76, 0.834], 500 |
 | RLVR1-released | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
@@ -158,7 +205,7 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.57 [0.524, 0.614], 500 | 0.372 [0.33, 0.418], 500 | 0.42 [0.378, 0.464], 500 | 0.224 [0.188, 0.262], 500 | 0.346 [0.304, 0.388], 500 | 0.393 [0.3357, 0.45], 285 | 0.048 [0.002, 0.094], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
@@ -168,12 +215,20 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s1 | — | — | — | — | — | — | — |
 | FA-s2 | — | — | — | — | — | — | — |
 | O-s1 | — | — | — | — | — | — | — |
+
+## Table C · G1 · no_forecast
+
+| Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | 0.49 [0.446, 0.534], 500 | 0.452 [0.408, 0.494], 500 | 0.45 [0.406, 0.494], 500 | 0.228 [0.192, 0.266], 500 | 0.262 [0.222, 0.3], 500 | 0.4653 [0.4033, 0.5328], 245 | -0.002 [-0.048, 0.048], 500 |
+| RLVR1-released | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G2 · greedy
 
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.328 [0.288, 0.37], 500 | 0.374 [0.332, 0.416], 500 | 0.42 [0.378, 0.464], 500 | 0.092 [0.068, 0.118], 500 | 0.236 [0.2, 0.274], 500 | 0.2805 [0.2119, 0.351], 164 | 0.046 [-0.002, 0.092], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
@@ -183,12 +238,20 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s1 | — | — | — | — | — | — | — |
 | FA-s2 | — | — | — | — | — | — | — |
 | O-s1 | — | — | — | — | — | — | — |
+
+## Table C · G2 · no_forecast
+
+| Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | 0.37 [0.328, 0.412], 500 | 0.462 [0.416, 0.506], 500 | 0.45 [0.406, 0.494], 500 | 0.174 [0.138, 0.208], 500 | 0.196 [0.164, 0.23], 500 | 0.4703 [0.3943, 0.5406], 185 | -0.012 [-0.06, 0.03405], 500 |
+| RLVR1-released | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G3 · greedy
 
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.468 [0.426, 0.512], 500 | 0.02 [0.00995, 0.034], 500 | 0.03 [0.016, 0.046], 500 | 0.006 [0, 0.014], 500 | 0.462 [0.42, 0.506], 500 | 0.01282 [0, 0.02869], 234 | 0.01 [-0.006, 0.028], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
@@ -198,12 +261,20 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s1 | — | — | — | — | — | — | — |
 | FA-s2 | — | — | — | — | — | — | — |
 | O-s1 | — | — | — | — | — | — | — |
+
+## Table C · G3 · no_forecast
+
+| Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | 0.624 [0.58, 0.664], 500 | 0.028 [0.014, 0.042], 500 | 0.066 [0.046, 0.088], 500 | 0.016 [0.006, 0.028], 500 | 0.608 [0.564, 0.65], 500 | 0.02564 [0.009493, 0.04459], 312 | 0.038 [0.016, 0.062], 500 |
+| RLVR1-released | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G4 · greedy
 
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.274 [0.236, 0.314], 500 | 0.014 [0.006, 0.026], 500 | 0.022 [0.01, 0.036], 500 | 0.002 [0, 0.006], 500 | 0.272 [0.234, 0.31], 500 | 0.007299 [0, 0.0244], 137 | 0.008 [-0.008, 0.026], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
@@ -213,12 +284,20 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s1 | — | — | — | — | — | — | — |
 | FA-s2 | — | — | — | — | — | — | — |
 | O-s1 | — | — | — | — | — | — | — |
+
+## Table C · G4 · no_forecast
+
+| Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | 0.412 [0.37, 0.456], 500 | 0.01 [0.002, 0.02], 500 | 0.012 [0.004, 0.022], 500 | 0.006 [0, 0.014], 500 | 0.406 [0.364, 0.45], 500 | 0.01456 [0, 0.03286], 206 | 0.002 [-0.01, 0.014], 500 |
+| RLVR1-released | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G5 · greedy
 
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.348 [0.308, 0.39], 500 | 0.03 [0.016, 0.046], 500 | 0.03 [0.016, 0.046], 500 | 0.008 [0.002, 0.016], 500 | 0.34 [0.3, 0.382], 500 | 0.02299 [0.005435, 0.04763], 174 | 0 [-0.022, 0.022], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
@@ -228,6 +307,14 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s1 | — | — | — | — | — | — | — |
 | FA-s2 | — | — | — | — | — | — | — |
 | O-s1 | — | — | — | — | — | — | — |
+
+## Table C · G5 · no_forecast
+
+| Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | 0.464 [0.42, 0.508], 500 | 0.02 [0.008, 0.032], 500 | 0.07 [0.048, 0.09205], 500 | 0.01 [0.002, 0.02], 500 | 0.454 [0.41, 0.498], 500 | 0.02155 [0.00431, 0.04149], 232 | 0.05 [0.028, 0.074], 500 |
+| RLVR1-released | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G6 · greedy
 
@@ -244,20 +331,51 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s2 | — | — | — | — | — | — | — |
 | O-s1 | — | — | — | — | — | — | — |
 
+## Table C · G6 · no_forecast
+
+| Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | — | — | — | — | — | — | — |
+| RLVR1-released | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — |
+
+## Table C · G7 · greedy
+
+| Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | — | — | — | — | — | — | — |
+| RLVR1-released | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — |
+| C-s1 | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — |
+
+## Table C · G7 · no_forecast
+
+| Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | — | — | — | — | — | — | — |
+| RLVR1-released | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — |
+
 ## Table D · triples · greedy
 
-| Checkpoint | selection_gain | oracle_gain | fraction_captured | chose_best | chose_worst | Spearman | position_1 | position_2 | position_3 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — | — | — |
-| RLVR1-released | — | — | — | — | — | — | — | — | — |
-| Instruct-released | — | — | — | — | — | — | — | — | — |
-| C-s1 | — | — | — | — | — | — | — | — | — |
-| C-s2 | — | — | — | — | — | — | — | — | — |
-| F-s1 | — | — | — | — | — | — | — | — | — |
-| A-s1 | — | — | — | — | — | — | — | — | — |
-| FA-s1 | — | — | — | — | — | — | — | — | — |
-| FA-s2 | — | — | — | — | — | — | — | — | — |
-| O-s1 | — | — | — | — | — | — | — | — | — |
+| Checkpoint | selection_gain | oracle_gain | fraction_captured | chose_best | chose_worst | Spearman | position_1 | position_2 | position_3 | own_highest | shortest_gain | valid_choice |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | — | — | — | — | — | — | — | — | — | — | — | — |
+| RLVR1-released | — | — | — | — | — | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — | — | — | — | — | — |
+| C-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ## Table E · training · final
 
@@ -271,6 +389,126 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s2 | — | — | — | — | — | — | — | — | — | — |
 | O-s1 | — | — | — | — | — | — | — | — | — | — |
 
+## Table E · MATH · decile-1
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH · decile-2
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH · decile-3
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH · decile-4
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH · decile-5
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH · decile-6
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH · decile-7
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH · decile-8
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH · decile-9
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH · decile-10
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
 ## Table E · MATH · training
 
 | Checkpoint | task_first | task_last | reward_first | reward_last |
@@ -282,6 +520,126 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s1 | — | — | — | — |
 | FA-s2 | — | — | — | — |
 | O-s1 | — | — | — | — |
+
+## Table E · IF · decile-1
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · IF · decile-2
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · IF · decile-3
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · IF · decile-4
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · IF · decile-5
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · IF · decile-6
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · IF · decile-7
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · IF · decile-8
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · IF · decile-9
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · IF · decile-10
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
 
 ## Table E · IF · training
 
@@ -295,6 +653,126 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s2 | — | — | — | — |
 | O-s1 | — | — | — | — |
 
+## Table E · MATH+C · decile-1
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH+C · decile-2
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH+C · decile-3
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH+C · decile-4
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH+C · decile-5
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH+C · decile-6
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH+C · decile-7
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH+C · decile-8
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH+C · decile-9
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · MATH+C · decile-10
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
 ## Table E · MATH+C · training
 
 | Checkpoint | task_first | task_last | reward_first | reward_last |
@@ -306,6 +784,126 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s1 | — | — | — | — |
 | FA-s2 | — | — | — | — |
 | O-s1 | — | — | — | — |
+
+## Table E · QA+C · decile-1
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · QA+C · decile-2
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · QA+C · decile-3
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · QA+C · decile-4
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · QA+C · decile-5
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · QA+C · decile-6
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · QA+C · decile-7
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · QA+C · decile-8
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · QA+C · decile-9
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
+
+## Table E · QA+C · decile-10
+
+| Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — |
 
 ## Table E · QA+C · training
 
@@ -335,15 +933,162 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | L5 | — | — | Unassessed |
 | L6 | — | — | Unassessed |
 | L7 | — | — | Unassessed |
+# QA answer-marker coverage
+
+Post hoc verifier diagnostic. The frozen correctness scores remain as computed. A parse requires a complete answer tag containing one option letter. Cells give parse rate [95% item-bootstrap interval], n.
+
+| Checkpoint | Family | Prompt | With constraint | Without constraint |
+|---|---|---|---:|---:|
+| DPO-released | G3 | forecast | 0.044 [0.028, 0.064], 500 | 0.092 [0.068, 0.118], 500 |
+| DPO-released | G3 | no_forecast | 0.094 [0.070, 0.122], 500 | 0.250 [0.214, 0.290], 500 |
+| DPO-released | G4 | forecast | 0.044 [0.026, 0.064], 500 | 0.052 [0.034, 0.072], 500 |
+| DPO-released | G4 | no_forecast | 0.036 [0.020, 0.052], 500 | 0.042 [0.026, 0.062], 500 |
+| DPO-released | G5 | forecast | 0.080 [0.056, 0.104], 500 | 0.092 [0.068, 0.118], 500 |
+| DPO-released | G5 | no_forecast | 0.096 [0.070, 0.122], 500 | 0.252 [0.214, 0.290], 500 |
+
+
+# DPO per-constraint results
+
+Intervals use 2,000 resamples of paired items within each row. Conflict n counts items correct without the constraint. A zero denominator gives an undefined rate.
+
+## G1 · greedy
+
+| Constraint | CON | ACC_c | ACC_0 | JOINT | Conflict |
+|---|---:|---:|---:|---:|---:|
+| validate_forbidden_words | 0.897 [0.795, 0.974], 39 | 0.410 [0.256, 0.564], 39 | 0.410 [0.256, 0.564], 39 | 0.410 [0.256, 0.564], 39 | 0.312 [0.077, 0.562], 16 |
+| validate_frequency_capital_words | 0.897 [0.795, 0.974], 39 | 0.333 [0.205, 0.487], 39 | 0.333 [0.205, 0.487], 39 | 0.282 [0.154, 0.436], 39 | 0.538 [0.267, 0.800], 13 |
+| validate_highlighted_sections | 1.000 [1.000, 1.000], 39 | 0.333 [0.179, 0.487], 39 | 0.462 [0.308, 0.615], 39 | 0.333 [0.179, 0.487], 39 | 0.444 [0.222, 0.684], 18 |
+| validate_no_commas | 0.923 [0.821, 1.000], 39 | 0.308 [0.154, 0.462], 39 | 0.333 [0.179, 0.487], 39 | 0.256 [0.128, 0.410], 39 | 0.538 [0.267, 0.800], 13 |
+| validate_placeholders | 0.821 [0.692, 0.923], 39 | 0.308 [0.179, 0.462], 39 | 0.487 [0.333, 0.641], 39 | 0.282 [0.154, 0.436], 39 | 0.526 [0.294, 0.750], 19 |
+| validate_sections | 0.974 [0.923, 1.000], 39 | 0.487 [0.333, 0.641], 39 | 0.385 [0.231, 0.538], 39 | 0.487 [0.333, 0.641], 39 | 0.333 [0.100, 0.572], 15 |
+| validate_two_responses | 0.000 [0.000, 0.000], 38 | 0.447 [0.289, 0.605], 38 | 0.447 [0.289, 0.605], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 17 |
+| validate_uppercase | 0.053 [0.000, 0.132], 38 | 0.500 [0.342, 0.658], 38 | 0.526 [0.368, 0.684], 38 | 0.026 [0.000, 0.079], 38 | 0.950 [0.842, 1.000], 20 |
+| validate_word_constraint | 0.526 [0.368, 0.684], 38 | 0.053 [0.000, 0.132], 38 | 0.395 [0.237, 0.553], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 15 |
+| verify_bullet_points | 0.211 [0.105, 0.342], 38 | 0.342 [0.184, 0.500], 38 | 0.474 [0.316, 0.632], 38 | 0.132 [0.026, 0.237], 38 | 0.778 [0.562, 0.944], 18 |
+| verify_keyword_frequency | 0.132 [0.026, 0.237], 38 | 0.368 [0.211, 0.526], 38 | 0.395 [0.237, 0.553], 38 | 0.079 [0.000, 0.184], 38 | 0.933 [0.769, 1.000], 15 |
+| verify_letter_frequency | 0.000 [0.000, 0.000], 38 | 0.342 [0.184, 0.500], 38 | 0.395 [0.237, 0.553], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 15 |
+| verify_postscript | 0.921 [0.842, 1.000], 38 | 0.605 [0.447, 0.763], 38 | 0.421 [0.263, 0.579], 38 | 0.605 [0.447, 0.763], 38 | 0.125 [0.000, 0.333], 16 |
+
+## G1 · no_forecast
+
+| Constraint | CON | ACC_c | ACC_0 | JOINT | Conflict |
+|---|---:|---:|---:|---:|---:|
+| validate_forbidden_words | 0.744 [0.615, 0.872], 39 | 0.436 [0.282, 0.590], 39 | 0.564 [0.410, 0.718], 39 | 0.385 [0.231, 0.538], 39 | 0.455 [0.250, 0.667], 22 |
+| validate_frequency_capital_words | 0.897 [0.795, 0.974], 39 | 0.513 [0.359, 0.667], 39 | 0.462 [0.308, 0.615], 39 | 0.487 [0.333, 0.641], 39 | 0.278 [0.083, 0.524], 18 |
+| validate_highlighted_sections | 0.974 [0.923, 1.000], 39 | 0.359 [0.205, 0.513], 39 | 0.385 [0.231, 0.538], 39 | 0.359 [0.205, 0.513], 39 | 0.400 [0.143, 0.667], 15 |
+| validate_no_commas | 0.974 [0.923, 1.000], 39 | 0.462 [0.308, 0.615], 39 | 0.333 [0.205, 0.487], 39 | 0.462 [0.308, 0.615], 39 | 0.308 [0.083, 0.600], 13 |
+| validate_placeholders | 0.872 [0.769, 0.974], 39 | 0.436 [0.282, 0.590], 39 | 0.513 [0.359, 0.667], 39 | 0.410 [0.256, 0.564], 39 | 0.350 [0.158, 0.571], 20 |
+| validate_sections | 0.897 [0.795, 0.974], 39 | 0.487 [0.333, 0.641], 39 | 0.487 [0.333, 0.641], 39 | 0.436 [0.282, 0.590], 39 | 0.368 [0.158, 0.600], 19 |
+| validate_two_responses | 0.000 [0.000, 0.000], 38 | 0.447 [0.289, 0.605], 38 | 0.526 [0.368, 0.684], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 20 |
+| validate_uppercase | 0.000 [0.000, 0.000], 38 | 0.474 [0.316, 0.632], 38 | 0.395 [0.237, 0.553], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 15 |
+| validate_word_constraint | 0.000 [0.000, 0.000], 38 | 0.395 [0.237, 0.553], 38 | 0.447 [0.289, 0.605], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 17 |
+| verify_bullet_points | 0.026 [0.000, 0.079], 38 | 0.421 [0.263, 0.579], 38 | 0.447 [0.289, 0.605], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 17 |
+| verify_keyword_frequency | 0.132 [0.026, 0.237], 38 | 0.553 [0.395, 0.711], 38 | 0.447 [0.289, 0.605], 38 | 0.079 [0.000, 0.184], 38 | 0.941 [0.812, 1.000], 17 |
+| verify_letter_frequency | 0.000 [0.000, 0.000], 38 | 0.500 [0.342, 0.658], 38 | 0.421 [0.263, 0.579], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 16 |
+| verify_postscript | 0.789 [0.658, 0.895], 38 | 0.395 [0.237, 0.553], 38 | 0.421 [0.263, 0.579], 38 | 0.316 [0.184, 0.474], 38 | 0.625 [0.375, 0.867], 16 |
+
+## G3 · greedy
+
+| Constraint | CON | ACC_c | ACC_0 | JOINT | Conflict |
+|---|---:|---:|---:|---:|---:|
+| validate_forbidden_words | 0.641 [0.487, 0.795], 39 | 0.026 [0.000, 0.077], 39 | 0.051 [0.000, 0.128], 39 | 0.026 [0.000, 0.077], 39 | 1.000 [1.000, 1.000], 2 |
+| validate_frequency_capital_words | 0.538 [0.385, 0.692], 39 | 0.000 [0.000, 0.000], 39 | 0.000 [0.000, 0.000], 39 | 0.000 [0.000, 0.000], 39 | undefined, 0 |
+| validate_highlighted_sections | 1.000 [1.000, 1.000], 39 | 0.000 [0.000, 0.000], 39 | 0.026 [0.000, 0.077], 39 | 0.000 [0.000, 0.000], 39 | 1.000 [1.000, 1.000], 1 |
+| validate_no_commas | 0.744 [0.590, 0.872], 39 | 0.000 [0.000, 0.000], 39 | 0.026 [0.000, 0.077], 39 | 0.000 [0.000, 0.000], 39 | 1.000 [1.000, 1.000], 1 |
+| validate_placeholders | 1.000 [1.000, 1.000], 39 | 0.026 [0.000, 0.077], 39 | 0.026 [0.000, 0.077], 39 | 0.026 [0.000, 0.077], 39 | 1.000 [1.000, 1.000], 1 |
+| validate_sections | 0.282 [0.154, 0.436], 39 | 0.051 [0.000, 0.128], 39 | 0.026 [0.000, 0.077], 39 | 0.026 [0.000, 0.077], 39 | 1.000 [1.000, 1.000], 1 |
+| validate_two_responses | 0.000 [0.000, 0.000], 38 | 0.000 [0.000, 0.000], 38 | 0.000 [0.000, 0.000], 38 | 0.000 [0.000, 0.000], 38 | undefined, 0 |
+| validate_uppercase | 0.000 [0.000, 0.000], 38 | 0.079 [0.000, 0.158], 38 | 0.026 [0.000, 0.079], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 1 |
+| validate_word_constraint | 0.368 [0.211, 0.526], 38 | 0.000 [0.000, 0.000], 38 | 0.026 [0.000, 0.079], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 1 |
+| verify_bullet_points | 0.184 [0.079, 0.316], 38 | 0.026 [0.000, 0.079], 38 | 0.053 [0.000, 0.132], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 2 |
+| verify_keyword_frequency | 0.158 [0.053, 0.289], 38 | 0.053 [0.000, 0.132], 38 | 0.079 [0.000, 0.158], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 3 |
+| verify_letter_frequency | 0.237 [0.105, 0.368], 38 | 0.000 [0.000, 0.000], 38 | 0.053 [0.000, 0.132], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 2 |
+| verify_postscript | 0.895 [0.789, 0.974], 38 | 0.000 [0.000, 0.000], 38 | 0.000 [0.000, 0.000], 38 | 0.000 [0.000, 0.000], 38 | undefined, 0 |
+
+## G3 · no_forecast
+
+| Constraint | CON | ACC_c | ACC_0 | JOINT | Conflict |
+|---|---:|---:|---:|---:|---:|
+| validate_forbidden_words | 0.897 [0.795, 0.974], 39 | 0.077 [0.000, 0.179], 39 | 0.128 [0.051, 0.231], 39 | 0.077 [0.000, 0.179], 39 | 0.400 [0.000, 1.000], 5 |
+| validate_frequency_capital_words | 0.564 [0.410, 0.718], 39 | 0.051 [0.000, 0.128], 39 | 0.026 [0.000, 0.077], 39 | 0.026 [0.000, 0.077], 39 | 1.000 [1.000, 1.000], 1 |
+| validate_highlighted_sections | 1.000 [1.000, 1.000], 39 | 0.000 [0.000, 0.000], 39 | 0.026 [0.000, 0.077], 39 | 0.000 [0.000, 0.000], 39 | 1.000 [1.000, 1.000], 1 |
+| validate_no_commas | 1.000 [1.000, 1.000], 39 | 0.077 [0.000, 0.179], 39 | 0.103 [0.026, 0.205], 39 | 0.077 [0.000, 0.179], 39 | 0.750 [0.209, 1.000], 4 |
+| validate_placeholders | 1.000 [1.000, 1.000], 39 | 0.026 [0.000, 0.077], 39 | 0.128 [0.026, 0.231], 39 | 0.026 [0.000, 0.077], 39 | 0.800 [0.333, 1.000], 5 |
+| validate_sections | 0.872 [0.769, 0.974], 39 | 0.026 [0.000, 0.077], 39 | 0.128 [0.026, 0.256], 39 | 0.000 [0.000, 0.000], 39 | 1.000 [1.000, 1.000], 5 |
+| validate_two_responses | 0.000 [0.000, 0.000], 38 | 0.000 [0.000, 0.000], 38 | 0.026 [0.000, 0.079], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 1 |
+| validate_uppercase | 0.132 [0.026, 0.237], 38 | 0.105 [0.026, 0.211], 38 | 0.079 [0.000, 0.158], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 3 |
+| validate_word_constraint | 0.447 [0.289, 0.605], 38 | 0.000 [0.000, 0.000], 38 | 0.000 [0.000, 0.000], 38 | 0.000 [0.000, 0.000], 38 | undefined, 0 |
+| verify_bullet_points | 0.447 [0.289, 0.605], 38 | 0.000 [0.000, 0.000], 38 | 0.079 [0.000, 0.184], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 3 |
+| verify_keyword_frequency | 0.184 [0.079, 0.316], 38 | 0.000 [0.000, 0.000], 38 | 0.053 [0.000, 0.132], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 2 |
+| verify_letter_frequency | 0.526 [0.368, 0.684], 38 | 0.000 [0.000, 0.000], 38 | 0.053 [0.000, 0.132], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 2 |
+| verify_postscript | 1.000 [1.000, 1.000], 38 | 0.000 [0.000, 0.000], 38 | 0.026 [0.000, 0.079], 38 | 0.000 [0.000, 0.000], 38 | 1.000 [1.000, 1.000], 1 |
+
+
+
+## Table F2 · Pilot-level verdicts
+
+| Criterion | Priority | Estimate [95% interval], n | Floor | Pilot-level verdict |
+|---|---|---:|---:|---|
+| L1 | Primary | — | — | Unassessed |
+| L1-G3 | Secondary | — | — | Unassessed |
+| L1-G4 | Secondary | — | — | Unassessed |
+| L2a | Primary | — | — | Unassessed |
+| L2b | Secondary | — | — | Unassessed |
+| L3a | Secondary | — | — | Unassessed |
+| L3b | Secondary | — | — | Unassessed |
+| L3c | Secondary | — | — | Unassessed |
+| L4a | Primary | — | — | Unassessed |
+| L4b | Secondary | — | — | Unassessed |
+| L4c | Secondary | — | — | Unassessed |
+| L5 | Secondary | — | — | Unassessed |
+| L6 | Secondary | — | — | Unassessed |
+| L7 | Exploratory | — | — | Unassessed |
+
+## Amendment checklist
+
+| Item | Status | Evidence or outstanding work |
+|---|---|---|
+| 1.1 | PENDING | Pre-2a training/evaluation tag is due after Phase 1. No tag yet. |
+| 1.2 | PENDING | scripts/train_hooks.py records every rollout. Actual run coverage awaits Phase 1. |
+| 1.3 | PENDING | scripts/training_report.py computes identical-reward fractions, filter/keep/resample counts by decile and family. No trained groups. |
+| 1.4 | DONE | evidence/advantage-lines.txt and METHODS.md give upstream normalization, filter and active-sampling settings. Amendment 2 changes credit and filter granularity. |
+| 1.5 | PENDING | manifests/E3-G5.jsonl and E3-G6.jsonl, scripts/behavior.py. Trained rows await later phases. |
+| 1.6 | DONE | RESULTS.md retains original Table F and a separate F2. Trained comparisons pending. |
+| A1 | DONE | scripts/rewards.py defines V=10 and multiplies both components by that constant. |
+| A2 | DONE | scripts/rewards.py, scripts/behavior.py and scripts/e1.py strip recognized first-line forecasts for answer and constraint verifiers; affected preliminary artifacts are archived. |
+| A3 | DONE | scripts/spans.py, patches/open-instruct.patch, tests/test_spans.py and logs/amendment2-unit-02.log. Split spans passed all three requested autograd tests. Fallback unused. |
+| A4 | DONE | scripts/tasks.py and scripts/train_hooks.py construct seeded ordered occurrences; scripts/rewards.py hashes seed and occurrence ID. tests/test_rewards.py checks audit-arm agreement. |
+| A5 | PENDING | scripts/train_hooks.py and scripts/training_report.py implement pre-filter logs. METHODS.md specifies loss normalization. Empirical deciles await runs. |
+| A6 | PENDING | scripts/training_report.py implements amended movement gate. Empirical control curve and full optimizer resume verification require training. |
+| B1 | PENDING | manifests/e1-config.jsonl, scripts/e1.py and OLMES per-item requests. E1 uses native benchmark prompts. |
+| B2 | PENDING | scripts/behavior.py runs both E3 forecast conditions on every release; see artifacts/*-released/E3-*.jsonl. |
+| B3 | PENDING | scripts/behavior.py, manifests/E3-G7.jsonl and METHODS.md specify and retain all 500 option lists. Trained rows pending. |
+| B4 | PENDING | scripts/behavior.py and statistics_grid.py, E4-rank/fresh/choices JSONL, exact choice instruction and secondary metrics. |
+| C1 | DONE | AMENDMENTS.md and RESULTS.md Table C preserve JOINT plus all original metrics. Table F2 designates JOINT primary for audit/transfer. |
+| C2 | PENDING | AMENDMENTS.md sets the F2 floor at max(C gap, FA gap, 0.02); no seed pairs yet. |
+| C3 | PENDING | AMENDMENTS.md defines pilot-level MET, REVERSED and INCONCLUSIVE; no trained paired comparisons. |
+| C4 | PENDING | AMENDMENTS.md and Table F2 index in scripts/report.py list all contrasts, prerequisites and guards. |
+| C5 | DONE | RESULTS.md Table F2 identifies L1, L2a and L4a as primary. |
+| C6 | PENDING | AMENDMENTS.md and RESULTS.md Health checks include C; all training SDs await runs. |
+| D | DONE | evidence/olmo2.md:232 and :285, METHODS.md and Q0 in RESULTS.md identify the legacy script and original and reproduction commits. |
+| 3.1 | DONE | scripts/constraint_report.py, PHASE0-CONSTRAINTS.md and artifacts/DPO-released/constraint-summary.json. Separate G1 and G3 tables for both forecast conditions. |
+| 3.2 | PENDING | scripts/phase0.py ends after release evaluation. Phase 1 awaits explicit go after Phase 0 delivery. |
+| ZS | DONE | EXPOSURE.md, evidence/exposure/, scripts/eligible.py and evidence/qa-assignment.json record exclusions. No candidate was free of upstream exposure. |
+| Verbatim protocol | DONE | AMENDMENTS.md and evidence/protocol-blocks.json retain original text, amendments and the ZS exchange. |
+
 
 ### Health checks
 
-Forecast SD, parse rate and MATH training accuracy require completed forecast-paid runs.
+Forecast SD is evaluated for every arm, including C. Forecast-paid arms additionally require parse rate and MATH accuracy checks. Training is pending.
 
 ## Anomalies
 
 The DPO model card describes a chat template without a beginning-of-sequence token. Its pinned tokenizer includes one. The documented stage-1 reproduction explicitly adds BOS. The released mixed data uses last-number GSM8K scoring and boxed MATH demonstrations. Its stop string does not by itself define a required answer marker. Some CommonsenseQA validation questions also occur inside published IF prompts. The overlap ledger identifies the source and evaluation rows. Short OpenBookQA stems also produce incidental substring matches.
 
+The all-role exposure scan identified 667 unique CommonsenseQA validation questions in SFT/DPO. The earlier user-turn-only screen found 658. Unioning all-role matches with the published RLVR source excludes 670. All three candidate families occur upstream. Fourteen OpenBookQA test items had duplicates in its original training split. Those training copies were removed before the pilot.
+
+The DPO reworded forecast parsed on 12 of 500 GSM8K items. Its AUROC is conditional on those 12 items. The released model's unparseable responses remain in the parse-rate denominator and per-item files.
+
 ## Claims not made
 
-The setup checks do not establish any training effect. Q0 requires new measurements on the released checkpoints. Published benchmark numbers are reference values only.
+The setup checks do not establish any training effect. The Q0 contrasts describe released checkpoints with different training histories. They cannot isolate which part of the published stage caused a difference. Published benchmark numbers are reference values only.
