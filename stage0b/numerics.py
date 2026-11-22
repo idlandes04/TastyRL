@@ -126,7 +126,7 @@ def main(out, micro, corpus):
             hp=param._hp_mapping.get_hp_fragment()
             saved=initial.get_tensor(name).flatten()
             assert hp.dtype==torch.float32 and hp.numel()==saved.numel()
-            changed=effective=changed_rows=0
+            changed=effective=large_total=large_changed=large_effective=0
             row_mask = None
             if name=="model.embed_tokens.weight":
                 row_mask=torch.zeros(param.shape[0],dtype=torch.bool)
@@ -140,11 +140,16 @@ def main(out, micro, corpus):
                 bf=b.cpu()
                 assert torch.equal(bf,new.to(torch.bfloat16))
                 effective+=int((bf!=c).sum())
+                large=c.float().abs()>0.1
+                large_total+=int(large.sum())
+                large_changed+=int((diff & large).sum())
+                large_effective+=int(((bf!=c) & large).sum())
                 if row_mask is not None:
                     width=param.shape[1]
                     row_mask[cursor//width:(cursor+len(c))//width]=diff.reshape(-1,width).any(1)
                 cursor+=len(c)
-            rows[name]=dict(total=hp.numel(),changed=changed,bf16_changed=effective)
+            rows[name]=dict(total=hp.numel(),changed=changed,bf16_changed=effective,large_total=large_total,
+                            large_changed=large_changed,large_bf16_changed=large_effective)
             if row_mask is not None: rows[name]["rows_changed"]=int(row_mask.sum())
     n=sum(r["total"] for r in rows.values())
     changed=sum(r["changed"] for r in rows.values())
