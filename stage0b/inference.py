@@ -66,7 +66,7 @@ def run(label,job,mode):
             series.append((family,read(ROOT/f"candidates-{family}.jsonl"),8,1.,[],48))
     elif job in ("forward","reverse","canonical-repeat"):
         rows=read(ROOT/"repeat-input.jsonl")
-        if mode=="legacy":
+        if mode in ("legacy","nocache","invariant-cache","invariant-small"):
             rows=[r for r in rows if int(r["uid"].split("/")[1])<48]
         if job=="reverse":rows=list(reversed(rows))
         series.append((job,rows,1,0.,["</answer>"],47 if job=="reverse" else 96))
@@ -76,13 +76,13 @@ def run(label,job,mode):
         matched=[dict(uid=f"G1/{i}",id=r["id"],prompt=r["prompt"],seed=SEED+i)
                  for i,r in enumerate(records)]
         series.append(("g1-constrained",matched,1,0.,["</answer>"],96))
-    invariant=mode=="invariant"
+    invariant=mode.startswith("invariant")
     if invariant:
         assert os.environ["VLLM_BATCH_INVARIANT"]=="1"
     llm=LLM(model=str(Path("models",label).resolve()),dtype="bfloat16",max_model_len=4096,
             seed=1, enforce_eager=True, gpu_memory_utilization=.52,
             generation_config="vllm",max_num_seqs=96,disable_log_stats=True,
-            enable_prefix_caching=not invariant)
+            enable_prefix_caching=mode in ("legacy","invariant-cache"))
     tok=llm.get_tokenizer()
     for suffix,rows,n,t,stops,chunk in series:
         out=ROOT/f"{label}-{mode}-{suffix}.jsonl"

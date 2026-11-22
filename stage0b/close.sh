@@ -2,6 +2,11 @@
 set -euo pipefail
 source scripts/env.sh
 export PYTHONPATH="$PWD/stage0b:$PWD/scripts:$PWD/vendor/open-instruct" OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 HF_HUB_OFFLINE=1
+for mode in nocache invariant-cache invariant-small; do
+    for job in forward reverse; do
+        bash stage0b/infer.sh RLVR1 "$job" "$mode" >> "stage0b/RLVR1-$mode-$job.log" 2>&1
+    done
+done
 for label in RLVR1 DPO; do
     bash stage0b/infer.sh "$label" canonical-repeat invariant >> "stage0b/$label-invariant-canonical-repeat.log" 2>&1
 done

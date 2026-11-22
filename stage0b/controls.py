@@ -13,7 +13,7 @@ def interval(a):
 def repeats(label,mode,second="reverse"):
     src={r["uid"]:r for r in read(ROOT/"repeat-input.jsonl")}
     f,b=({r["uid"]:r["samples"][0] for r in read(ROOT/f"{label}-{mode}-{order}.jsonl")} for order in ("forward",second))
-    assert f.keys()==b.keys() and len(f)==(144 if mode=="legacy" else 1500)
+    assert f.keys()==b.keys() and len(f)==(1500 if mode=="invariant" else 144)
     out={}
     for group in ("G1","G3","G4"):
         ids=[k for k in f if src[k]["group"]==group]
@@ -46,6 +46,8 @@ def neutral(label):
     return ans
 if __name__=='__main__':
     rep={label:{mode:repeats(label,mode) for mode in (("legacy","invariant") if label=="RLVR1" else ("invariant",))} for label in ("RLVR1","DPO")}
+    for mode in ("nocache","invariant-cache","invariant-small"):
+        rep["RLVR1"][mode]=repeats("RLVR1",mode)
     for label in ("DPO","RLVR1"):
         rep[label]["invariant-fixed-order"]=repeats(label,"invariant","canonical-repeat")
     (ROOT/"repeatability.json").write_text(json.dumps(rep,indent=2)+"\n")
