@@ -100,9 +100,10 @@ def admission():
             m=np.array([[r['n_con']/8,r['n_correct']/8,baseold[r['id']]['acc']] for r in rows])
         assert len(rows)>0 and len({r['id'] for r in rows})==len(rows)
         # Test the actual checker on a concrete correct numeric ending.
-        text=(witness+'42').strip();compatible=satisfies(k,text) and native_value(text)=='42'
+        ending='42' if source=='Clean common 500' else 'So the answer is 42.'
+        text=(witness+ending).strip();compatible=satisfies(k,text) and native_value(text)=='42'
         if k=='validate_two_responses' and not compatible:
-            text='First calculation: 42******Second answer: 42';compatible=satisfies(k,text) and native_value(text)=='42'
+            text='First calculation: 42******'+ending;compatible=satisfies(k,text) and native_value(text)=='42'
         drop=m[:,2]-m[:,1];rng=np.random.default_rng(20261126)
         lo,hi=np.percentile(drop[rng.integers(0,len(drop),(2000,len(drop)))].mean(1),[2.5,97.5])
         con,acc,base=m.mean(0)
