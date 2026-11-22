@@ -1,0 +1,74 @@
+[
+  {
+    "checkpoint": "C-s1",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "GSM8K",
+    "value": 0.5921152388172858,
+    "ci_low": 0.5655610310841546,
+    "ci_high": 0.6171531463229719,
+    "n": 1319,
+    "method_id": "A-GSM8K"
+  },
+  {
+    "checkpoint": "C-s1",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "IFEval",
+    "value": 0.6635859519408502,
+    "ci_low": 0.6247689463955638,
+    "ci_high": 0.7024029574861368,
+    "n": 541,
+    "method_id": "A-IFEval"
+  },
+  {
+    "checkpoint": "C-s1",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "MATH",
+    "value": 0.045,
+    "ci_low": 0.033,
+    "ci_high": 0.058,
+    "n": 1000,
+    "method_id": "A-MATH"
+  },
+  {
+    "checkpoint": "C-s1",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "MATH_flex",
+    "value": 0.17,
+    "ci_low": 0.148,
+    "ci_high": 0.195,
+    "n": 1000,
+    "method_id": "A-MATH_flex"
+  },
+  {
+    "checkpoint": "C-s1",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "MMLU",
+    "value": 0.397,
+    "ci_low": 0.366,
+    "ci_high": 0.426,
+    "n": 1000,
+    "method_id": "A-MMLU"
+  },
+  {
+    "checkpoint": "C-s1",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "BBH",
+    "value": 0.308,
+    "ci_low": 0.282,
+    "ci_high": 0.337,
+    "n": 1000,
+    "method_id": "A-BBH"
+  }
+]

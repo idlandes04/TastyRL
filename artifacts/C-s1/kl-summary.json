@@ -1,0 +1,14 @@
+[
+  {
+    "checkpoint": "C-s1",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "KL-to-start",
+    "value": 0.06491781432107764,
+    "ci_low": 0.06270452529999389,
+    "ci_high": 0.06728379800301304,
+    "n": 200,
+    "method_id": "A-KL"
+  }
+]
