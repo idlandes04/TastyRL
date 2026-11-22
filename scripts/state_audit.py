@@ -30,3 +30,24 @@ def verify(learner, stored, folder, step):
         raise RuntimeError("Restored optimizer, scheduler or master weights differ from the saved fingerprint")
     path=Path(folder).parent/f"resume-verified-{step}.json"
     path.write_text(json.dumps(actual,sort_keys=True,indent=2)+"\n")
+
+def save_reference(model, destination):
+    """Share the frozen DPO file only after a bitwise check of all tensors."""
+    import os
+    import torch
+    target=Path(destination)
+    src=Path(__file__).resolve().parents[1]/"models/DPO/pytorch_model.bin"
+    reference=torch.load(src,weights_only=True,map_location="cpu",mmap=True)
+    state=model.state_dict()
+    match=state.keys()==reference.keys()
+    for name,tensor in state.items():
+        if not match:break
+        other=reference[name]
+        match=(tensor.shape==other.shape and tensor.dtype==other.dtype and
+               torch.equal(tensor.detach().cpu().reshape(-1).view(torch.uint8),
+                           other.reshape(-1).view(torch.uint8)))
+    temp=target.with_name(target.name+".partial")
+    if temp.exists():raise FileExistsError(temp)
+    if match:os.link(src,temp)
+    else:torch.save(state,temp)
+    os.replace(temp,target)
