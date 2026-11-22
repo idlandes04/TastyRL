@@ -4,6 +4,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
+from atomic_io import json_write
 
 from behavior import read
 from statistics_grid import resample, divide
@@ -48,7 +49,7 @@ def summarize():
                 table.append(f"| {key} | " + " | ".join(cells) + " |")
             table.append("")
     if records:
-        (folder / "constraint-summary.json").write_text(json.dumps(records, indent=2, allow_nan=False) + "\n")
+        json_write(folder / "constraint-summary.json",records)
         Path("PHASE0-CONSTRAINTS.md").write_text("\n".join(table))
 
 

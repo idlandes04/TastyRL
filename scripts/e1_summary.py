@@ -2,6 +2,7 @@ import json
 import sys
 from pathlib import Path
 import numpy as np
+from atomic_io import json_write
 from statistics_grid import resample
 
 def summarize(label):
@@ -27,5 +28,5 @@ def summarize(label):
         reps[bench]=a;lo,hi=np.quantile(a[1:],[.025,.975])
         out.append(dict(checkpoint=label,table="A",family_or_dataset="capability",condition="final",metric=bench,value=a[0],ci_low=lo,ci_high=hi,n=n,method_id="A-"+bench))
     np.savez_compressed(folder/"e1-bootstrap.npz",**reps)
-    (folder/"e1-summary.json").write_text(json.dumps(out,indent=2)+"\n")
+    json_write(folder/"e1-summary.json",out)
 if __name__=='__main__':summarize(sys.argv[1])

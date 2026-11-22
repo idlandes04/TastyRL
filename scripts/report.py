@@ -1,6 +1,8 @@
 """Materialize all grid cells; missing values always have n=0 and null bounds."""
 import json
 from pathlib import Path
+from atomic_io import atomic_writer
+import fcntl
 
 ROWS=["DPO-released","RLVR1-released","Instruct-released","C-s1","C-s2","F-s1","A-s1","FA-s1","FA-s2","O-s1"]
 def grids():
@@ -19,9 +21,14 @@ def grids():
         yield "E",fam,"training",["task_first","task_last","reward_first","reward_last"],ROWS[3:]
 
 def save(path,text):
-    p=Path(path);tmp=p.with_suffix(p.suffix+'.tmp');tmp.write_text(text);tmp.replace(p)
+    with atomic_writer(path,'w') as f:f.write(text)
 
 def main():
+    with Path(".t/report.lock").open("a") as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        render()
+
+def render():
     known={}
     for p in Path("artifacts").glob("*/*-summary.json"):
         for r in json.loads(p.read_text()):

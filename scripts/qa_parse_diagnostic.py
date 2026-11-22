@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import numpy as np
+from atomic_io import json_write
 from rewards import forecast,qa_answer
 from statistics_grid import resample
 
@@ -26,7 +27,7 @@ def summarize():
                     cells.append(f"{a[0]:.3f} [{lo:.3f}, {hi:.3f}], {len(vals)}")
                 if len(cells)==2:text.append("| "+" | ".join((label,g,cond,*cells))+" |")
         if records:
-            (folder/"marker-summary.json").write_text(json.dumps(records,indent=2)+"\n")
+            json_write(folder/"marker-summary.json",records)
     Path("QA-PARSE.md").write_text("\n".join(text)+"\n")
 
 if __name__=="__main__":summarize()

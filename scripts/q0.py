@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import numpy as np
+from atomic_io import json_write
 
 def summarize():
     labels = ["DPO-released","RLVR1-released","Instruct-released"]
@@ -22,5 +23,5 @@ def summarize():
                         results.append(dict(checkpoint=high+" minus "+low,table="Q0",family_or_dataset=group,condition=condition,
                                             metric=metric,value=d[0],ci_low=lo,ci_high=hi,n=500,method_id="Q0-paired-release"))
     if results:
-        Path("evidence/q0-summary.json").write_text(json.dumps(results,indent=2)+"\n")
+        json_write("evidence/q0-summary.json",results)
 if __name__=="__main__":summarize()

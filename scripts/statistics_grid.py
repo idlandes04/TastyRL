@@ -4,6 +4,7 @@ from pathlib import Path
 import numpy as np
 from scipy.stats import rankdata
 from behavior import read
+from atomic_io import atomic_writer, json_write
 
 BOOT_SEED=11212026
 REPS=2000
