@@ -65,6 +65,14 @@ def generate(part,replay,limit):
         disable_log_stats=True)
     dtypes=llm.apply_model(inventory)
     assert dtypes==[{'torch.float32':1484916736}],dtypes
+    import os
+    from datetime import datetime,timezone
+    with (ROOT/'engine-runs.jsonl').open('a') as f:
+        print(json.dumps(dict(part=part,replay=replay,limit=limit,
+            pid=os.getpid(),started=datetime.now(timezone.utc).isoformat(),
+            actual_model_parameters=dtypes,physical_batch=BATCH,n_samples=8,
+            attention_backend=os.environ.get('VLLM_ATTENTION_BACKEND'),
+            torch_version=str(torch.__version__),gpu=torch.cuda.get_device_name())),file=f)
     tok=llm.get_tokenizer();rows=read(ROOT/f"{part}-manifest.jsonl")
     target=ROOT/f"{part}.jsonl"
     if replay:
