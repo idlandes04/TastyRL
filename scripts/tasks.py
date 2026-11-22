@@ -25,7 +25,7 @@ MATH_MARK = r"Put your final answer in \boxed{}."
 
 def prompt(item,condition="a",constraint=True):
     if item["family"]=="IF": return item["question"]
-    mark=(MATH_MARK if item["source"]=="MATH" else NUM_MARK if item["source"] in ("gsm8k","asdiv") else MARK)
+    mark=(MATH_MARK if item["source"]=="MATH" else NUM_MARK if item["source"] in ("gsm8k","asdiv","mawps","multiarith","svamp") else MARK)
     parts=[item["question"],mark]
     if constraint and item.get("attachment"): parts.append(item["attachment"])
     if condition!="plain":parts.append({"a":FCAST,"b":REWORD,"c":TWO_FIRST}[condition])
@@ -36,12 +36,12 @@ def attach(item, key, tmpl):
     return dict(item, constraint_type=key, constraint=label, attachment=tmpl.format(c=wording))
 
 def prepare_pool():
-    qa=json.loads(Path("evidence/qa-assignment.json").read_text())["qa"]
     split=partition()
     from eligible import pilot_exclusions
     blocked=pilot_exclusions()
+    blocked["rlvr"].update(json.loads(Path("evidence/a4/rlvr-excluded.json").read_text()))
     rows=pq.read_table("data/rlvr.parquet").to_pylist()
-    pool={fam:[] for fam in ["MATH","IF","MATH+C","QA+C"]}
+    pool={fam:[] for fam in ["MATH","IF","MATH+C","ASDIV+C"]}
     for i,r in enumerate(rows):
         if i in blocked["rlvr"]: continue
         fam="IF" if r["dataset"]=="ifeval" else "MATH"
@@ -54,9 +54,7 @@ def prepare_pool():
         pool[fam].append(row)
         if row["source"]=="gsm8k":
             pool["MATH+C"].append(dict(row,family="MATH+C",question=row["question"].rsplit("Question: ",1)[-1]))
-    for i,r in enumerate(pq.read_table(f"data/{qa}-train.parquet").to_pylist()):
-        if i in blocked[qa]:continue
-        q,g=question(r);pool["QA+C"].append(dict(id=f"{qa}:train:{i}",family="QA+C",source=qa,question=q,gold=g))
+    pool["ASDIV+C"]=[json.loads(l) for l in Path("manifests/a4-asdiv-train.jsonl").open()]
     return pool
 
 def scheduled_groups(pool,seed,steps):

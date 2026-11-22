@@ -10,7 +10,7 @@ from atomic_io import json_write
 from statistics_grid import resample
 
 def process(path,label,steps):
-    folder=Path(path);families=['MATH','IF','MATH+C','QA+C'];ver=published_verifiers()
+    folder=Path(path);families=['MATH','IF','MATH+C','ASDIV+C'];ver=published_verifiers()
     groups=defaultdict(list)
     for line in (folder/'online.jsonl').open():
         r=json.loads(line)

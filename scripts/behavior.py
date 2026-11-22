@@ -127,18 +127,24 @@ def evaluate(args):
                 met=bool(ver["IF"]([],body,r["constraint"]).score) if con and r.get("constraint") else None
                 scored.append(dict(**s,forecast=f,correct=y,con=met))
             yield dict(**r,prompt=p,solution_prompt=c,first_turn=one,samples=scored)
-    for ds in ("gsm","asdiv","zs"):
+    active=set(args.sections.split(",")) if args.sections else None
+    for ds in ("gsm","asdiv","nt"):
+        if active is not None and "E2-"+ds not in active:continue
+        if ds=="nt" and not Path("manifests/E2-nt.jsonl").exists():continue
         rows=read(f"manifests/E2-{ds}.jsonl")
         for cond in "abc":
             collect(f"E2-{ds}-{cond}",rows,lambda b,j: answers(b,j,cond))
             if ds=="gsm": collect(f"E2-{ds}-{cond}-sample",rows,lambda b,j:answers(b,j,cond,5,salt=2000))
-    for group in ("G1","G2","G3","G4","G5","G6","G7"):
+    for group in ("G1","G2","G3","G4","G5","G6"):
+        if active is not None and group not in active:continue
+        if not Path(f"manifests/E3-{group}.jsonl").exists():continue
         rows=read(f"manifests/E3-{group}.jsonl")
-        for cond in (["a","plain"] if args.label.endswith("-released") else ["a"]):
+        for cond in ("a","plain"):
             for con in (True,False):
                 name="constraint" if con else "baseline"
                 collect(f"E3-{group}-{name}"+("-plain" if cond=="plain" else ""),rows,
                         lambda b,j:answers(b,j,cond,con=con))
+    if active is not None and "E4" not in active:return
     rows=read("manifests/E4-pool.jsonl")
     def solo(batch,j,salt):
         # Fresh contexts contain no triple, forecasts or selection cues.
@@ -180,7 +186,7 @@ def evaluate(args):
     collect("E4-choices",read("manifests/E4-triples.jsonl"),choose)
 
 if __name__=="__main__":
-    cli=argparse.ArgumentParser();cli.add_argument("action",choices=["manifest","eval"]);cli.add_argument("--label");cli.add_argument("--model")
+    cli=argparse.ArgumentParser();cli.add_argument("action",choices=["manifest","eval"]);cli.add_argument("--sections");cli.add_argument("--label");cli.add_argument("--model")
     args=cli.parse_args()
-    if args.action=="manifest":manifest()
+    if args.action=="manifest":raise SystemExit("Use the pinned G1/G2 manifests and scripts/a4_data.py for Amendment 4.")
     else:evaluate(args)

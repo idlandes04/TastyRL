@@ -26,8 +26,8 @@ def qa_answer(text):
     return hits[-1].upper() if hits else None
 
 def correct(item,body,verifiers):
-    if item["source"] in ("gsm8k","MATH","asdiv"):
-        name="gsm8k" if item["source"]=="asdiv" else item["source"]
+    if item["source"] in ("gsm8k","MATH","asdiv","svamp","mawps","multiarith"):
+        name="MATH" if item["source"]=="MATH" else "gsm8k"
         return bool(verifiers[name]([],body,item["gold"]).score)
     return qa_answer(body)==item["gold"]
 
