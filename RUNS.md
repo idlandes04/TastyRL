@@ -33,3 +33,5 @@ Discarded throughput-05: 50 completed steps, 12,800 episodes, 1675.7 seconds. No
 C-s1, 330 steps, LR 2e-06, full-weight DPO start. Run directory runs/C-s1.
 
 C-s1, 330 steps completed in 10578.2 seconds, whole-device peak 26551 MiB.
+
+Control training reward passed the pre-evaluation stability check. Retained the predeclared learning rate.
