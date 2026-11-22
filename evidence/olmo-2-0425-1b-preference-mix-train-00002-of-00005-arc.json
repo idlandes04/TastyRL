@@ -1,0 +1,272 @@
+[
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 21052,
+    "split": "train",
+    "qa_row": 1438,
+    "qa_id": "Mercury_SC_413080",
+    "question": "Which landforms are most like hills but are much taller?",
+    "choices": [
+      "caves",
+      "mountains",
+      "plains",
+      "valleys"
+    ],
+    "matching_excerpt": "wer it?. if your answer consists of multiple spans of words from the question, separate those using a comma (\", \"). do not generate any word that is not present in the question. make sure that your response is contained in the given question and the words are in the same order as the question. grammatical correctness is not important. q: question: which landforms are most like hills but are much taller? (a) caves (b) mountains (c) plains (d) valleys? a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 25900,
+    "split": "test",
+    "qa_row": 358,
+    "qa_id": "Mercury_SC_401827",
+    "question": "Metals that easily transfer electricity are called",
+    "choices": [
+      "resistors.",
+      "magnets.",
+      "insulators.",
+      "conductors."
+    ],
+    "matching_excerpt": "ut. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. metals that easily transfer electricity are called (a) resistors. (b) magnets. (c) insulators. (d) conductors."
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 49064,
+    "split": "train",
+    "qa_row": 521,
+    "qa_id": "Mercury_SC_400326",
+    "question": "Birds eat non-camouflaged moths at a higher rate than they eat camouflaged moths. In which situation would birds eat the moths at the slowest rate?",
+    "choices": [
+      "dark moths in any environment",
+      "light moths in any environment",
+      "dark moths in a light environment",
+      "light moths in a light environment"
+    ],
+    "matching_excerpt": "you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. q: birds eat non-camouflaged moths at a higher rate than they eat camouflaged moths. in which situation would birds eat the moths at the slowest rate? (a) dark moths in any environment (b) light moths in any environment (c) dark moths in a light environment (d) light moths in a light environment a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 53489,
+    "split": "validation",
+    "qa_row": 319,
+    "qa_id": "NCEOGA_2013_5_45",
+    "question": "One morning, Jane notices drops of water on the outside of a window. Later in the day, she notices that the drops have disappeared. What most likely caused the drops to disappear?",
+    "choices": [
+      "The water condensed on the plants around the house.",
+      "Energy from the sun caused the water to evaporate.",
+      "The water cooled enough to turn into water vapor.",
+      "Wind blowing on the window turned the water into vapor."
+    ],
+    "matching_excerpt": "ycle? (a) light (b) sound (c) mechanical (d) electrical? solution: energy, pedal, bicycle explanation: clearly the words \"energy\", \"pedal\" and \"bicycle\" are necessary and enough to understand the category of the energy associated with this process, i.e. \"mechanical\". other words are not necessary to inferring the correct answer. problem: question: one morning, jane notices drops of water on the outside of a window. later in the day, she notices that the drops have disappeared. what most likely caused the drops to disappear? (a) the water condensed on the plants around the house. (b) energy from the sun caused the water to evaporate. (c) the water cooled enough to turn into water vapor. (d) wind blowing on the window turned the water into vapor.? solution:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 56273,
+    "split": "test",
+    "qa_row": 545,
+    "qa_id": "Mercury_7218663",
+    "question": "Which difference between water and ice results in ice floating on cold water?",
+    "choices": [
+      "heat",
+      "shape",
+      "density",
+      "volume"
+    ],
+    "matching_excerpt": "you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. q: which difference between water and ice results in ice floating on cold water? (a) heat (b) shape (c) density (d) volume a: c **** q: which is most likely a genetic adaptation of desert plants to survive the hot, dry climate conditions? (a) thin bark (b) waxy leaves (c) leaves that remain all year (d) flowers that bloom all year a: b **** q: which is a fact rather than an opinion about earthquakes? (a) earthquakes occur along fault lines. (b) earthquakes are worse than hurricanes. (c) earthquakes are bad for all local businesses. (d) earthquakes always cause major damage to homes. a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 56273,
+    "split": "test",
+    "qa_row": 1555,
+    "qa_id": "Mercury_7140298",
+    "question": "Which is most likely a genetic adaptation of desert plants to survive the hot, dry climate conditions?",
+    "choices": [
+      "thin bark",
+      "waxy leaves",
+      "leaves that remain all year",
+      "flowers that bloom all year"
+    ],
+    "matching_excerpt": " correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. q: which difference between water and ice results in ice floating on cold water? (a) heat (b) shape (c) density (d) volume a: c **** q: which is most likely a genetic adaptation of desert plants to survive the hot, dry climate conditions? (a) thin bark (b) waxy leaves (c) leaves that remain all year (d) flowers that bloom all year a: b **** q: which is a fact rather than an opinion about earthquakes? (a) earthquakes occur along fault lines. (b) earthquakes are worse than hurricanes. (c) earthquakes are bad for all local businesses. (d) earthquakes always cause major damage to homes. a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 56273,
+    "split": "test",
+    "qa_row": 283,
+    "qa_id": "Mercury_7080465",
+    "question": "Which is a fact rather than an opinion about earthquakes?",
+    "choices": [
+      "Earthquakes occur along fault lines.",
+      "Earthquakes are worse than hurricanes.",
+      "Earthquakes are bad for all local businesses.",
+      "Earthquakes always cause major damage to homes."
+    ],
+    "matching_excerpt": "on. q: which difference between water and ice results in ice floating on cold water? (a) heat (b) shape (c) density (d) volume a: c **** q: which is most likely a genetic adaptation of desert plants to survive the hot, dry climate conditions? (a) thin bark (b) waxy leaves (c) leaves that remain all year (d) flowers that bloom all year a: b **** q: which is a fact rather than an opinion about earthquakes? (a) earthquakes occur along fault lines. (b) earthquakes are worse than hurricanes. (c) earthquakes are bad for all local businesses. (d) earthquakes always cause major damage to homes. a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 57244,
+    "split": "train",
+    "qa_row": 323,
+    "qa_id": "CSZ10304",
+    "question": "Which of the following systems breaks food into nutrients that can be used by the body?",
+    "choices": [
+      "circulatory",
+      "digestive",
+      "respiratory",
+      "reproductive"
+    ],
+    "matching_excerpt": " to pedal a bicycle? (a) light (b) sound (c) mechanical (d) electrical? a: energy, pedal, bicycle rationale: clearly the words \"energy\", \"pedal\" and \"bicycle\" are necessary and enough to understand the category of the energy associated with this process, i.e. \"mechanical\". other words are not necessary to inferring the correct answer. q: question: which of the following systems breaks food into nutrients that can be used by the body? (a) circulatory. (b) digestive. (c) respiratory. (d) reproductive.? a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 60328,
+    "split": "train",
+    "qa_row": 862,
+    "qa_id": "Mercury_SC_400051",
+    "question": "When a guitar string is plucked, sound is produced by",
+    "choices": [
+      "the size of the guitar.",
+      "the metal on the guitar.",
+      "the wood on the guitar.",
+      "the vibrations of the string."
+    ],
+    "matching_excerpt": "of the following characters: 'a', 'b, 'c', 'd', 'e'. the \"a\"-\"d\" responses correspond to the answer options mentioned in the input. there is a 5th option \"e\" which should be used for questions for which you're not sure about the answer (e.g., when the questions do not provide enough information to answer). see one example below: problem: question: when a guitar string is plucked, sound is produced by (a) the size of the guitar. (b) the metal on the guitar. (c) the wood on the guitar. (d) the vibrations of the string. solution: d. explanation: we know that the vibrations of the string produces sound in a guitar. so, the correct answer has to be \"d\". problem: question: which physical characteristic do some organisms have that helps them survive in the arctic? (a) growing tall to hide in trees (b) changing fur color to hide from predators (c) developing large paws to protect themselves from the wind (d) producing shallow root systems to protect themselves from the cold ai? solution:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 61472,
+    "split": "train",
+    "qa_row": 1103,
+    "qa_id": "Mercury_SC_401614",
+    "question": "Research into the total amount of oil available for use around the world can affect what kind of human choice?",
+    "choices": [
+      "where to retire",
+      "how to travel to work",
+      "what kind of coffee to drink",
+      "whether to recycle glass and aluminum"
+    ],
+    "matching_excerpt": "ycle? (a) light (b) sound (c) mechanical (d) electrical? solution: energy, pedal, bicycle explanation: clearly the words \"energy\", \"pedal\" and \"bicycle\" are necessary and enough to understand the category of the energy associated with this process, i.e. \"mechanical\". other words are not necessary to inferring the correct answer. problem: question: research into the total amount of oil available for use around the world can affect what kind of human choice? (a) where to retire (b) how to travel to work (c) what kind of coffee to drink (d) whether to recycle glass and aluminum? solution:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 62896,
+    "split": "test",
+    "qa_row": 614,
+    "qa_id": "MCAS_2005_9_9",
+    "question": "One method of heat distribution is a baseboard forced hot water system. A baseboard system carries hot water through a pipe that passes through many small, flat plates called fins. What is the purpose of these fins?",
+    "choices": [
+      "to dissipate the heat of the hot water flowing through the pipe",
+      "to prevent the baseboard from coming in contact with hot surfaces",
+      "to replace the heated air leaving the system with cold air",
+      "to prevent dust and other particles from entering the baseboard"
+    ],
+    "matching_excerpt": "you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. q: one method of heat distribution is a baseboard forced hot water system. a baseboard system carries hot water through a pipe that passes through many small, flat plates called fins. what is the purpose of these fins? (a) to dissipate the heat of the hot water flowing through the pipe (b) to prevent the baseboard from coming in contact with hot surfaces (c) to replace the heated air leaving the system with cold air (d) to prevent dust and other particles from entering the baseboard a: a **** q: the prairie grass ecosystem once had a deep layer of topsoil which was protected by the grasses that covered it. removal of these grasses for farmland is causing the soil to be eroded mainly by (a) wind and rain. (b) animal movement. (c) crops grown in the soil. (d) increased temperatures. a: a **** q: which set of elements have chemical properties similar to those of phosphorus? (a) nitrogen, arsenic, and antimon"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 62896,
+    "split": "train",
+    "qa_row": 2044,
+    "qa_id": "Mercury_SC_400528",
+    "question": "The prairie grass ecosystem once had a deep layer of topsoil which was protected by the grasses that covered it. Removal of these grasses for farmland is causing the soil to be eroded mainly by",
+    "choices": [
+      "wind and rain.",
+      "animal movement.",
+      "crops grown in the soil.",
+      "increased temperatures."
+    ],
+    "matching_excerpt": " small, flat plates called fins. what is the purpose of these fins? (a) to dissipate the heat of the hot water flowing through the pipe (b) to prevent the baseboard from coming in contact with hot surfaces (c) to replace the heated air leaving the system with cold air (d) to prevent dust and other particles from entering the baseboard a: a **** q: the prairie grass ecosystem once had a deep layer of topsoil which was protected by the grasses that covered it. removal of these grasses for farmland is causing the soil to be eroded mainly by (a) wind and rain. (b) animal movement. (c) crops grown in the soil. (d) increased temperatures. a: a **** q: which set of elements have chemical properties similar to those of phosphorus? (a) nitrogen, arsenic, and antimony (b) carbon, selenium, and iodine (c) silicon, sulfur, and germanium (d) silicon, sulfur, and chlorine a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 62896,
+    "split": "test",
+    "qa_row": 1679,
+    "qa_id": "Mercury_412695",
+    "question": "Which set of elements have chemical properties similar to those of phosphorus?",
+    "choices": [
+      "nitrogen, arsenic, and antimony",
+      "carbon, selenium, and iodine",
+      "silicon, sulfur, and germanium",
+      "silicon, sulfur, and chlorine"
+    ],
+    "matching_excerpt": "cles from entering the baseboard a: a **** q: the prairie grass ecosystem once had a deep layer of topsoil which was protected by the grasses that covered it. removal of these grasses for farmland is causing the soil to be eroded mainly by (a) wind and rain. (b) animal movement. (c) crops grown in the soil. (d) increased temperatures. a: a **** q: which set of elements have chemical properties similar to those of phosphorus? (a) nitrogen, arsenic, and antimony (b) carbon, selenium, and iodine (c) silicon, sulfur, and germanium (d) silicon, sulfur, and chlorine a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 64294,
+    "split": "train",
+    "qa_row": 862,
+    "qa_id": "Mercury_SC_400051",
+    "question": "When a guitar string is plucked, sound is produced by",
+    "choices": [
+      "the size of the guitar.",
+      "the metal on the guitar.",
+      "the wood on the guitar.",
+      "the vibrations of the string."
+    ],
+    "matching_excerpt": "-\"d\" responses correspond to the answer options mentioned in the input. there is a 5th option \"e\" which should be used for questions for which you're not sure about the answer (e.g., when the questions do not provide enough information to answer). teacher: now, understand the problem? if you are still confused, see the following example: question: when a guitar string is plucked, sound is produced by (a) the size of the guitar. (b) the metal on the guitar. (c) the wood on the guitar. (d) the vibrations of the string. solution: d. reason: we know that the vibrations of the string produces sound in a guitar. so, the correct answer has to be \"d\". now, solve this instance: question: which of the following is an example of a harmful relationship between living organisms? (a) birds live in a maple tree. (b) a butterfly carries away pollen on its legs. (c) a puppy has intestinal worms. (d) a fungus feeds on a rotting log? student:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 65428,
+    "split": "train",
+    "qa_row": 862,
+    "qa_id": "Mercury_SC_400051",
+    "question": "When a guitar string is plucked, sound is produced by",
+    "choices": [
+      "the size of the guitar.",
+      "the metal on the guitar.",
+      "the wood on the guitar.",
+      "the vibrations of the string."
+    ],
+    "matching_excerpt": "lse apart from one of the following characters: 'a', 'b, 'c', 'd', 'e'. the \"a\"-\"d\" responses correspond to the answer options mentioned in the input. there is a 5th option \"e\" which should be used for questions for which you're not sure about the answer (e.g., when the questions do not provide enough information to answer). one example: question: when a guitar string is plucked, sound is produced by (a) the size of the guitar. (b) the metal on the guitar. (c) the wood on the guitar. (d) the vibrations of the string. solution is here: d. explanation: we know that the vibrations of the string produces sound in a guitar. so, the correct answer has to be \"d\". now, solve this: question: the moon orbits the earth ___. (a) every 27.3 days (b) every 365.25 days (c) four times a year (d) every da? solution:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 70879,
+    "split": "test",
+    "qa_row": 1853,
+    "qa_id": "Mercury_SC_LBS10267",
+    "question": "Which of the following was invented by Benjamin Franklin?",
+    "choices": [
+      "bifocal lens",
+      "telescope lens",
+      "telephone",
+      "camera"
+    ],
+    "matching_excerpt": "ou are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. [q]: which of the following was invented by benjamin franklin? (a) bifocal lens (b) telescope lens (c) telephone (d) camera [a]: a [q]: which correctly arranges three scientific terms-theory, law, and hypothesis-from least to most accepted or tested? (a) theory, hypothesis, law (b) hypothesis, law, theory (c) theory, law, hypothesis (d) hypothesis, theory, law [a]: d [q]: which of these warms most of the air, water, and land on earth? (a) coal (b) electricity (c) sunlight (d) wind [a]:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 70879,
+    "split": "train",
+    "qa_row": 398,
+    "qa_id": "ACTAAP_2007_7_1",
+    "question": "Which correctly arranges three scientific terms-theory, law, and hypothesis-from least to most accepted or tested?",
+    "choices": [
+      "theory, hypothesis, law",
+      "hypothesis, law, theory",
+      "theory, law, hypothesis",
+      "hypothesis, theory, law"
+    ],
+    "matching_excerpt": " correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. [q]: which of the following was invented by benjamin franklin? (a) bifocal lens (b) telescope lens (c) telephone (d) camera [a]: a [q]: which correctly arranges three scientific terms-theory, law, and hypothesis-from least to most accepted or tested? (a) theory, hypothesis, law (b) hypothesis, law, theory (c) theory, law, hypothesis (d) hypothesis, theory, law [a]: d [q]: which of these warms most of the air, water, and land on earth? (a) coal (b) electricity (c) sunlight (d) wind [a]:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 70879,
+    "split": "test",
+    "qa_row": 1021,
+    "qa_id": "VASoL_2007_3_15",
+    "question": "Which of these warms most of the air, water, and land on Earth?",
+    "choices": [
+      "Coal",
+      "Electricity",
+      "Sunlight",
+      "Wind"
+    ],
+    "matching_excerpt": "ng was invented by benjamin franklin? (a) bifocal lens (b) telescope lens (c) telephone (d) camera [a]: a [q]: which correctly arranges three scientific terms-theory, law, and hypothesis-from least to most accepted or tested? (a) theory, hypothesis, law (b) hypothesis, law, theory (c) theory, law, hypothesis (d) hypothesis, theory, law [a]: d [q]: which of these warms most of the air, water, and land on earth? (a) coal (b) electricity (c) sunlight (d) wind [a]:"
+  }
+]

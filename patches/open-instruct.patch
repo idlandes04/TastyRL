@@ -1,0 +1,106 @@
+diff --git a/open_instruct/data_loader.py b/open_instruct/data_loader.py
+index 6391fd0..98baa0c 100644
+--- a/open_instruct/data_loader.py
++++ b/open_instruct/data_loader.py
+@@ -627,7 +627,8 @@ def accumulate_inference_batches(
+                 f"[Data Preparation Thread] Prompt solved at {percent_solved}, will be excluded from resampling, total no resampled: {total_no_resampled}"
+             )
+ 
+-        if filter_zero_std_samples and np.std(result.reward_scores) == 0:
++        from spans import both_constant
++        if filter_zero_std_samples and both_constant(result.reward_metrics):
+             if not active_sampling:
+                 num_prompts_sampled += 1
+                 progress_bar.update(1)
+@@ -930,20 +931,12 @@ class DataPreparationActor:
+ 
+     def _data_preparation_loop(self):
+         logger.info("[DataPreparationActor] Starting _data_preparation_loop")
+-        num_initial_prompts = self.config.async_steps * self.global_batch_size
+-        logger.info(f"[DataPreparationActor] Pushing {num_initial_prompts} initial prompts to param_prompt_Q")
+-        for _ in range(num_initial_prompts):
+-            add_prompt_to_generator(
+-                next(self.iter_dataloader),
+-                self.iter_dataloader._epoch,
+-                self.param_prompt_Q,
+-                self.generation_config,
+-                is_eval=False,
+-            )
++        from train_hooks import enqueue_step
+ 
+         for step in range(self.training_step, self.num_training_steps):
+             if self.shutdown_requested:
+                 return
++            enqueue_step(self, step, add_prompt_to_generator)
+ 
+             logger.info(
+                 f"[DataPreparationActor] Step {step}: calling accumulate_inference_batches for {self.global_batch_size} prompts"
+@@ -958,7 +951,7 @@ class DataPreparationActor:
+                 actor_manager=self.actor_manager,
+                 active_sampling=self.config.active_sampling,
+                 filter_zero_std_samples=self.config.filter_zero_std_samples,
+-                replenish_prompts=True,
++                replenish_prompts=False,
+                 no_resampling_pass_rate=self.config.no_resampling_pass_rate,
+                 iter_dataloader=self.iter_dataloader,
+                 param_prompt_Q=self.param_prompt_Q,
+@@ -1043,7 +1036,8 @@ class DataPreparationActor:
+                 torch.tensor(lookup_advantages[packed_mask], dtype=torch.float32)
+                 for packed_mask in packed_sequences.response_masks
+             ]
+-            packed_sequences.advantages = packed_advantages
++            from spans import apply_packed
++            apply_packed(packed_sequences, reward_metrics, self.tokenizer, self.config.num_samples_per_prompt_rollout)
+ 
+             collated_data = prepare_collated_data_for_workers(
+                 packed_sequences, self.dp_world_size, self.per_device_train_batch_size, self.tokenizer.pad_token_id
+diff --git a/open_instruct/grpo_fast.py b/open_instruct/grpo_fast.py
+index 0b71f5d..2eefca6 100644
+--- a/open_instruct/grpo_fast.py
++++ b/open_instruct/grpo_fast.py
+@@ -1396,6 +1396,9 @@ def setup_datasets(
+     tool_definitions: list[dict[str, Any]],
+ ):
+     """Set up training and evaluation datasets."""
++    from train_hooks import dataset
++    return dataset(args, tokenizer, streaming_config)
++
+     system_prompt_override = None
+     if streaming_config.system_prompt_override_file is not None:
+         logger.info(f"Loading system prompt override from {streaming_config.system_prompt_override_file}")
+@@ -2285,7 +2288,7 @@ def main(
+     beaker_config, wandb_url = setup_experiment_tracking(args, tc, model_config)
+ 
+     # We have to initialize ray earlier for constructing Tools (they are implemented as ray actors).
+-    ray.init(dashboard_host="0.0.0.0", runtime_env={"excludes": [".git/"], "env_vars": dict(os.environ)})
++    ray.init(dashboard_host="127.0.0.1", runtime_env={"excludes": [".git/"], "env_vars": dict(os.environ)})
+ 
+     tool_actors, tool_definitions, tool_stop_sequences = initialize_tools(tools_config, tokenizer)
+     logger.info(
+diff --git a/open_instruct/utils.py b/open_instruct/utils.py
+index 1779595..91cfa73 100644
+--- a/open_instruct/utils.py
++++ b/open_instruct/utils.py
+@@ -1740,6 +1740,7 @@ def check_oe_eval_internal():
+ # For FLOPS, we assume bf16 and ignore sparsity.
+ # Memory bandwidth values are peak theoretical bandwidth.
+ GPU_SPECS = {
++    "rtx 5090": {"flops": float("nan"), "memory_size": 32 * 2**30, "memory_bandwidth": float("nan")},
+     "a100": {"flops": 312e12, "memory_size": 80e9, "memory_bandwidth": 2.0e12},  # 2.0 TB/s HBM2e (80GB variant)
+     "b200": {"flops": 2250e12, "memory_size": 192e9, "memory_bandwidth": 8e12},  # 8 TB/s HBM3e
+     "h100": {"flops": 990e12, "memory_size": 80e9, "memory_bandwidth": 3.35e12},  # 3.35 TB/s HBM3
+diff --git a/open_instruct/vllm_utils.py b/open_instruct/vllm_utils.py
+index 5543127..1b3d93b 100644
+--- a/open_instruct/vllm_utils.py
++++ b/open_instruct/vllm_utils.py
+@@ -529,6 +529,10 @@ async def compute_rewards(
+     example = dataset[index_map[result.index]]
+     decoded_responses = actor.llm_engine.tokenizer.batch_decode(result.responses, skip_special_tokens=True)
+ 
++    if not is_eval and example[VERIFIER_SOURCE_KEY] == "taste":
++        from train_hooks import score_group
++        return score_group(result, example, decoded_responses)
++
+     k = len(result.responses)
+     k_ground_truths = [example[GROUND_TRUTHS_KEY]] * k
+     k_datasets = [example[VERIFIER_SOURCE_KEY]] * k

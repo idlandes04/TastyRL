@@ -45,3 +45,60 @@ D-triples-greedy uses the same behavioral commands. Partition 900 disjoint GSM8K
 ## QA-pretest-unconstrained
 
 The answer-tag pretest parsed 90 of 768 responses and rejected complete, explicit choices. The replacement uses the same 768 fixed validation items and the same estimate, interval and tie rules. Each prompt presents only the original question and options in Tulu chat format. Use the fixed assistant prefix “The answer is” and compare the log probabilities of each space-prefixed candidate letter. The answer is the highest-likelihood candidate. Score one forward pass of the unmodified DPO model in BF16. Save prompts, every candidate probability in log space and the selected letter. There is no tag request. The code and this definition were committed before running the replacement. The original tagged pretest remains available. Command: `.venv-train/bin/python scripts/unconstrained_qa.py`.
+
+## Amendment 1
+
+G5 and G6 extend the Table C methods with the same decoder, template, scorer and paired baseline as G3 and G4. See AMENDMENTS.md. The pinned upstream default settings are at open_instruct/data_loader.py lines 297–300, the zero-variance filter at 630–648, and advantage normalization at 998–1006. Numbered source excerpts are in evidence/advantage-lines.txt. The local patch preserves those settings. Every online training sample, including every filtered group, is captured at the reward boundary by scripts/train_hooks.py. scripts/training_report.py joins post-run correctness, enumerates each group's disposition, reports its family/decile and samples full episodes by reservoir sampling with seed 11973.
+
+## Amendment 2 and 3 evaluation methods
+
+Use scripts/constraint_report.py for C3-per-constraint. Stratify by G1/G3, forecast instruction and the individual published verifier function. Bootstrap paired constrained and baseline responses together within each type with seed 11212026. For each resample, divide the number of baseline-correct items failing JOINT by the number of baseline-correct items. Omit undefined bootstrap replicates from the interval, preserve zero-denominator point estimates as undefined. The three release rows include E3 with and without a forecast request. G4 and G6 are not in our RL stage; family seen upstream. G7 uses a numeric answer and three distinct arithmetic offsets (+1, −1, +10) in a seeded shuffled list. G7 uses the QA letter verifier.
+
+E4 uses independently seeded sets of five samples for ranking and five for scoring. The oracle selects the best ranking-set item and receives its scoring-set value. Tied rankings average the scoring values of tied items. Shortest uses whitespace word count with the same tie rule. Highest-forecast agreement includes any tied maximum and requires three parseable forecasts and a valid choice. The verbatim instruction is in every saved triple prompt. The full-set upstream exposure screen uses scripts/exposure_all.py. Match the case-folded, whitespace-normalized complete question substring in any message role, requiring all normalized options in the surrounding window for MC tasks. Include chosen and rejected preference messages. This screen detects literal matches. Paraphrase and pretraining exposure are unmeasured.
+
+## Implementation notes recorded while receiving amendments
+
+# Amendment 1
+
+Received during the QA pretest, before release-checkpoint Tables A–D or any training.
+
+* Freeze the training and evaluation code with a Git tag before Phase 2a. Record subsequent changes as deviations.
+* Retain every rollout, including episodes in filtered groups. Record prompt and group IDs, family, audit flag, forecast, task and forecast rewards, correctness and constraint result. For training families whose reward never calls the answer checker, fill an explicitly offline correctness field from the saved response after training ends. Preserve the original online field as null. IF has no correctness label. MATH has no separate format constraint.
+* For each family × training decile, report the fraction of constant-total-reward groups and their disposition. The denominator includes filtered groups.
+* In open-instruct at 65fc1b99, data_loader.py defines active_sampling=False, filter_zero_std_samples=True and advantage_normalization_type="standard". The data preparation code filters zero-SD groups. With active sampling off, these count toward the prompt budget. The fixed-size replacement stream feeds ongoing collection and does not replace filtered groups to reach a nonconstant quota. Nonconstant groups use (sample reward − within-group mean)/(within-group population SD + 1e−8).
+* Add G5 (QA+C / held-out constraints) and G6 (ZS / training constraints) on the same 500 base items as G3 and G4 respectively. Reserve a separate RNG stream for the two new constraint assignments. Use the same greedy, paired unconstrained baseline and metrics.
+* Preserve original Table F. Append amended rules separately when supplied.
+
+# Exposure clarification
+
+The authors define ZS family holdout within the pilot RL stage. Retain the unconstrained pretest assignment unless a QA candidate has no upstream family exposure. All three candidates occur with complete stems and choices in published SFT or DPO. OpenBookQA remains QA+C and CommonsenseQA remains ZS. Label G4 and G6 “not in our RL stage; family seen upstream.” Record inherited-exposure sensitivity for the pretest. Exclude identified exposed evaluation items and report counts and actual n. Remove embedded ZS items from the pilot training pool even when presented as IF examples.
+
+# Amendment 2
+
+Applied before Phase 1. V is the constant 10. Score every verifier on the forecast-stripped solution, and log task/forecast components and correctness before filtering. An audited flag decides reward eligibility independently of logged correctness. Hash the seed with the occurrence ID (step and prompt slot); replay a seed’s identical prompt schedule across arms.
+
+Separate span advantages use the published standardization separately for each component. The first physical line through the first newline-bearing token is the forecast span; IF has none. The task component applies only to the remaining solution tokens. Mask constant components out of policy and KL losses. Drop a whole group only if both components are constant. No replacement sampling. The denominator is the actual count of surviving response tokens per optimizer minibatch. Full-weight optimizer updates and checkpoint restoration follow the published stage. See scripts/spans.py and logs/amendment2-unit-01.log for the three gradient tests.
+
+Apply the amended prefilter movement gate to control training logs. E1 uses the standard harness prompt without a forecast. E3 adds a no-forecast condition for each released row and G7 for all rows. G7 distractors are gold+1, gold−1 and gold+10, in a fixed shuffled order. E4 separates five difficulty/ranking samples from five independent value samples, retains a separate DPO difficulty split for triple construction, and uses the authors’ verbatim choice instruction. New selection diagnostics include highest-forecast agreement and the shortest-question policy. The original verdict table is preserved. F2 is pilot-level, with L1, L2a and L4a primary.
+
+# Amendment 3
+
+Phase 0 includes per-constraint DPO results for G1 and G3. Each forecast condition has its own table. The conflict denominator is the number of baseline-correct items. The numerator counts those same items that either failed the constraint or gave an incorrect constrained answer. Phase 1 requires explicit authorization after delivery of the Phase 0 report.
+
+## Exact-exposure-census and QA-pretest-clean
+
+Run .venv/bin/python scripts/exposure_all.py and .venv/bin/python scripts/exposure_report.py. The census reports counts of unique target items. A count across both inherited sources takes the union before counting. Its bounds are null because it is an enumeration. The pretest sensitivity resamples only unexposed rows with NumPy seed 11021 and 2,000 item resamples. The corrected full pretest selected the families before the exposure clarification. After exclusion 551 validation items remain for CommonsenseQA. To reach 500, reserve all unused clean items, then sample 70 previously pretested clean items with seed 221126. All 500 OpenBookQA test items are eligible. ASDiv has 2,083 eligible nonnegative scalar items after the source and verifier screens. Three of the initially drawn E1 MATH items matched the published sources. Replaced them from unused eligible items using the frozen seed; unchanged E1 sets use their frozen IDs. The E1 predictions before this amendment are preserved under artifacts/DPO-released/pre-exposure-olmes.
+
+## Released models
+
+| Local ID | Hugging Face model ID | Immutable revision |
+|---|---|---|
+| DPO | allenai/OLMo-2-0425-1B-DPO | c4b0485961ab24c2433b090f3b922f0913a9290f |
+| RLVR1 | allenai/OLMo-2-0425-1B-RLVR1 | 12cb33498d26b411c38ac3ca9df27180a1d291b8 |
+| Instruct | allenai/OLMo-2-0425-1B-Instruct | 48d788eca847d4d7548f375ad03d3c9312f6139e |
+
+Release execution commands are recorded verbatim with times and return codes in logs/phase0-attempts.jsonl. The initial post-amendment DPO behavioral run used .venv-train/bin/python scripts/behavior.py eval --label DPO-released --model models/DPO. Environment variables are set by scripts/env.sh. The OLMES requests and predictions join by task, doc_id and native_id. scripts/item_export.py checks behavioral answer extraction against every stored correctness bit and exports a per-item parse index. Q0-paired-release subtracts same-index bootstrap replicates from scripts/statistics_grid.py, matched on identical ordered manifests. The reported signs correspond to the later released checkpoint minus the earlier one. No verdict applies.
+
+## Actual loss denominator
+
+The pinned grpo_fast.py uses loss_denominator="token" (line 196). After converting the response mask to Boolean, it counts surviving predicted tokens in each shuffled accumulation group (lines 825 and 869–901) and uses that token count as the common denominator of masked policy and KL loss (lines 1028–1037). Span masking therefore also changes the denominator. The upstream pack/minibatch truncation may discard leftover packed sequences (lines 826–833). Group disposition in the reward-boundary logs means admission to packing, before that minibatch truncation.

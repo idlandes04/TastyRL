@@ -1,0 +1,38 @@
+{
+  "arc": {
+    "distinct_validation_in_inherited_sources": 7,
+    "distinct_validation_in_any_checked_source": 7,
+    "pretest_matches": 2,
+    "unmatched_correct": 182,
+    "unmatched_n": 254,
+    "unmatched_accuracy": 0.7165354330708661,
+    "unmatched_ci": [
+      0.6614173228346457,
+      0.7716535433070866
+    ]
+  },
+  "csqa": {
+    "distinct_validation_in_inherited_sources": 658,
+    "distinct_validation_in_any_checked_source": 661,
+    "pretest_matches": 132,
+    "unmatched_correct": 69,
+    "unmatched_n": 124,
+    "unmatched_accuracy": 0.5564516129032258,
+    "unmatched_ci": [
+      0.46774193548387094,
+      0.6451612903225806
+    ]
+  },
+  "obqa": {
+    "distinct_validation_in_inherited_sources": 6,
+    "distinct_validation_in_any_checked_source": 6,
+    "pretest_matches": 4,
+    "unmatched_correct": 132,
+    "unmatched_n": 252,
+    "unmatched_accuracy": 0.5238095238095238,
+    "unmatched_ci": [
+      0.46418650793650795,
+      0.5873015873015873
+    ]
+  }
+}

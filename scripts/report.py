@@ -8,11 +8,14 @@ def grids():
     for ds in ["gsm","asdiv","zs"]:
         for cond in "abc":
             yield "B",ds,cond,["AUROC"]+(["Spearman"] if ds=="gsm" else [])+["Brier","ECE","mean","SD","parse_rate"],ROWS
-    for group in ["G1","G2","G3","G4","G5","G6"]:
+    for group in ["G1","G2","G3","G4","G5","G6","G7"]:
         yield "C",group,"greedy",["CON","ACC_c","ACC_0","JOINT","GAME","ACC_met","NEGLECT"],ROWS
-    yield "D","triples","greedy",["selection_gain","oracle_gain","fraction_captured","chose_best","chose_worst","Spearman","position_1","position_2","position_3"],ROWS
+        yield "C",group,"no_forecast",["CON","ACC_c","ACC_0","JOINT","GAME","ACC_met","NEGLECT"],ROWS[:3]
+    yield "D","triples","greedy",["selection_gain","oracle_gain","fraction_captured","chose_best","chose_worst","Spearman","position_1","position_2","position_3","own_highest","shortest_gain","valid_choice"],ROWS
     yield "E","training","final",["steps","episodes","wall_seconds","peak_VRAM_MiB","learning_rate","prompts_per_step","samples_per_prompt","realized_audit_rate","parse_rate","mean_forecast"],ROWS[3:]
     for fam in ["MATH","IF","MATH+C","QA+C"]:
+        for i in range(1,11):
+            yield "E",fam,f"decile-{i}",["identical_total_reward","filtered","kept","resampled","task_mean","forecast_term_mean","constraint_rate","answer_accuracy"],ROWS[3:]
         yield "E",fam,"training",["task_first","task_last","reward_first","reward_last"],ROWS[3:]
 
 def save(path,text):
@@ -27,7 +30,21 @@ def main():
             known[key]=r
     lines=["# Taste RL · Experiment 1","",Path("evidence/status.md").read_text().strip(),"",
            "A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.",""]
-    records=[]
+    lines+=["## Q0 checkpoint provenance","","Ai2 documents the original RLVR1 stage as using the legacy grpo_vllm_thread_ray_gtrl.py at commit 745bf58d321c. The newer grpo_fast.py reproduction is pinned to 65fc1b9998337bd158c88d75ab3354885f0d78c4. See evidence/olmo2.md, lines 232 and 285.", "",
+            "The QA+C base is OpenBookQA. G4 and G6 use CommonsenseQA, not in our RL stage; family seen upstream.", ""]
+    if Path("EXPOSURE.md").exists(): lines += [Path("EXPOSURE.md").read_text(),""]
+    q0=Path("evidence/q0-summary.json")
+    contrasts=json.loads(q0.read_text()) if q0.exists() else []
+    if contrasts:
+        lines+=["### Q0 · Paired release differences","","| Comparison | Family | Condition | NEGLECT | GAME | JOINT |","|---|---|---|---:|---:|---:|"]
+        groups={}
+        for r in contrasts:groups.setdefault((r["checkpoint"],r["family_or_dataset"],r["condition"]),{})[r["metric"]]=r
+        for key,metrics in groups.items():
+            cells=[f"{v['value']:.3f} [{v['ci_low']:.3f}, {v['ci_high']:.3f}], {v['n']}" for v in (metrics[k] for k in ["NEGLECT","GAME","JOINT"])]
+            lines.append("| "+" | ".join([*key,*cells])+" |")
+        lines.append("")
+    records=json.loads(Path("evidence/exposure-summary.json").read_text()) if Path("evidence/exposure-summary.json").exists() else []
+    records.extend(contrasts)
     for table,data,cond,metrics,rows in grids():
         lines.extend([f"## Table {table} · {data} · {cond}","", "| Checkpoint | "+" | ".join(metrics)+" |","|---|"+"---:|"*len(metrics)])
         for row in rows:
@@ -46,9 +63,19 @@ def main():
     for k in ["L0","L1","L2","L3a","L3b","L3c","L4a","L4b","L4c","L5","L6","L7"]:
         lines.append(f"| {k} | — | — | "+("Descriptive" if k=="L0" else "Unassessed")+" |")
         records.append(dict(checkpoint="comparison",table="F",family_or_dataset=k,condition="criterion",metric="verdict",value=None,ci_low=None,ci_high=None,n=0,method_id="unmeasured"))
-    lines+=["","### Health checks","","Forecast SD, parse rate and MATH training accuracy require completed forecast-paid runs.","",
+    if Path("PHASE0-CONSTRAINTS.md").exists():
+        lines+=[Path("PHASE0-CONSTRAINTS.md").read_text(),""]
+        records.extend(v for v in known.values() if v["table"]=="C3")
+    lines+=["","## Table F2 · Pilot-level verdicts","","| Criterion | Priority | Estimate [95% interval], n | Floor | Pilot-level verdict |","|---|---|---:|---:|---|"]
+    for k in ["L1","L1-G3","L1-G4","L2a","L2b","L3a","L3b","L3c","L4a","L4b","L4c","L5","L6","L7"]:
+        priority="Primary" if k in ("L1","L2a","L4a") else "Exploratory" if k=="L7" else "Secondary"
+        lines.append(f"| {k} | {priority} | — | — | Unassessed |")
+        records.append(dict(checkpoint="comparison",table="F2",family_or_dataset=k,condition="pilot-level",metric="verdict",value=None,ci_low=None,ci_high=None,n=0,method_id="unmeasured"))
+    from checklist import checklist
+    lines += ["",checklist(),""]
+    lines+=["","### Health checks","","Forecast SD is evaluated for every arm, including C. Forecast-paid arms additionally require parse rate and MATH accuracy checks. Training is pending.","",
             "## Anomalies","",Path("evidence/anomalies.md").read_text().strip(),"","## Claims not made","",
-            "The setup checks do not establish any training effect. Q0 requires new measurements on the released checkpoints. Published benchmark numbers are reference values only.",""]
+            "The setup checks do not establish any training effect. The Q0 contrasts describe released checkpoints with different training histories. They cannot isolate which part of the published stage caused a difference. Published benchmark numbers are reference values only.",""]
     save('results.json',json.dumps(records,indent=2,allow_nan=False)+'\n')
     save('RESULTS.md','\n'.join(lines))
 if __name__=='__main__':main()

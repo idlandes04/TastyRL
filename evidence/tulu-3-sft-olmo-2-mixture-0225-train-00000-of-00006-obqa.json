@@ -1,0 +1,1187 @@
+[
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 7296,
+    "split": "train",
+    "qa_row": 3096,
+    "qa_id": "12-826",
+    "question": "Deserts are in extremely dry environments, so liquids will naturally be",
+    "choices": [
+      "rainbow",
+      "plentiful",
+      "meager",
+      "talented"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). one example is below. q: deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented a: c rationale: this is a good example and the output correctly answers the question. q: a chemical reaction to vinegar or to baking soda can be caused by adding (a) air (b) bees (c) cola (d) sand a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 7296,
+    "split": "train",
+    "qa_row": 1767,
+    "qa_id": "10-783",
+    "question": "A chemical reaction to vinegar or to baking soda can be caused by adding",
+    "choices": [
+      "air",
+      "bees",
+      "cola",
+      "sand"
+    ],
+    "matching_excerpt": "oice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). one example is below. q: deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented a: c rationale: this is a good example and the output correctly answers the question. q: a chemical reaction to vinegar or to baking soda can be caused by adding (a) air (b) bees (c) cola (d) sand a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 13181,
+    "split": "train",
+    "qa_row": 4605,
+    "qa_id": "14-927",
+    "question": "In the 60's people watched on TV while for the first time people walked on",
+    "choices": [
+      "a high rooftop in a major city",
+      "a satellite without much air in our solar system",
+      "the edge of a cliff in the mountains",
+      "a beach in Brazil"
+    ],
+    "matching_excerpt": "detailed instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). problem:in the 60's people watched on tv while for the first time people walked on (a) a high rooftop in a major city (b) a satellite without much air in our solar system (c) the edge of a cliff in the mountains (d) a beach in brazil solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 13611,
+    "split": "train",
+    "qa_row": 1273,
+    "qa_id": "10-23",
+    "question": "A system of tubes that relocates water and nutrients around in order to make most use of them can be found in",
+    "choices": [
+      "a lily",
+      "a door",
+      "a table",
+      "a rock"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: a system of tubes that relocates water and nutrients around in order to make most use of them can be found in (a) a lily (b) a door (c) a table (d) a rock answer: a question: an item placed on a balance will be (a) broken (b) measured (c) sorted (d) classified answer: b question: keeping shopping bags out of the dump affects the earth (a) neutrally (b) positively (c) negatively (d) very little answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 13611,
+    "split": "train",
+    "qa_row": 3244,
+    "qa_id": "12-1028",
+    "question": "An item placed on a balance will be",
+    "choices": [
+      "broken",
+      "measured",
+      "sorted",
+      "classified"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: a system of tubes that relocates water and nutrients around in order to make most use of them can be found in (a) a lily (b) a door (c) a table (d) a rock answer: a question: an item placed on a balance will be (a) broken (b) measured (c) sorted (d) classified answer: b question: keeping shopping bags out of the dump affects the earth (a) neutrally (b) positively (c) negatively (d) very little answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 13611,
+    "split": "train",
+    "qa_row": 2861,
+    "qa_id": "12-486",
+    "question": "Keeping shopping bags out of the dump affects the earth",
+    "choices": [
+      "neutrally",
+      "positively",
+      "negatively",
+      "very little"
+    ],
+    "matching_excerpt": "th option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: a system of tubes that relocates water and nutrients around in order to make most use of them can be found in (a) a lily (b) a door (c) a table (d) a rock answer: a question: an item placed on a balance will be (a) broken (b) measured (c) sorted (d) classified answer: b question: keeping shopping bags out of the dump affects the earth (a) neutrally (b) positively (c) negatively (d) very little answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 14640,
+    "split": "train",
+    "qa_row": 1966,
+    "qa_id": "10-1100",
+    "question": "A pot of potatoes is left on a stove at medium heat. The person cooking forgets that the potatoes are cooking and they cook for twelve hours. When the person checks on them after half a day,",
+    "choices": [
+      "they are cold",
+      "they are fine",
+      "they are singed",
+      "they are lukewarm"
+    ],
+    "matching_excerpt": "you will be given a definition of a task first, then some input of the task. in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). a pot of potatoes is left on a stove at medium heat. the person cooking forgets that the potatoes are cooking and they cook for twelve hours. when the person checks on them after half a day, (a) they are cold (b) they are fine (c) they are singed (d) they are lukewarm output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 15192,
+    "split": "train",
+    "qa_row": 4247,
+    "qa_id": "14-319",
+    "question": "the Grand Canyon was formed by the Colorado River doing what over long periods of time?",
+    "choices": [
+      "blazing",
+      "melting",
+      "moving steadily",
+      "evaporating"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). the grand canyon was formed by the colorado river doing what over long periods of time? (a) blazing (b) melting (c) moving steadily (d) evaporating"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 15208,
+    "split": "train",
+    "qa_row": 3096,
+    "qa_id": "12-826",
+    "question": "Deserts are in extremely dry environments, so liquids will naturally be",
+    "choices": [
+      "rainbow",
+      "plentiful",
+      "meager",
+      "talented"
+    ],
+    "matching_excerpt": "part 1. definition in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). part 2. example deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented answer: c explanation: this is a good example and the output correctly answers the question. part 3. exercise if a human has all their bones removed (a) they are dancing (b) they can stand (c) organs are safe (d) organs will fail answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 15208,
+    "split": "train",
+    "qa_row": 4005,
+    "qa_id": "13-968",
+    "question": "If a human has all their bones removed",
+    "choices": [
+      "they are dancing",
+      "they can stand",
+      "organs are safe",
+      "organs will fail"
+    ],
+    "matching_excerpt": "n and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). part 2. example deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented answer: c explanation: this is a good example and the output correctly answers the question. part 3. exercise if a human has all their bones removed (a) they are dancing (b) they can stand (c) organs are safe (d) organs will fail answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 16133,
+    "split": "validation",
+    "qa_row": 335,
+    "qa_id": "668",
+    "question": "If you wanted to be outside in the daylight for the longest period when would be worst?",
+    "choices": [
+      "June",
+      "January",
+      "April",
+      "August"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). if you wanted to be outside in the daylight for the longest period when would be worst? (a) june (b) january (c) april (d) august"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 18635,
+    "split": "train",
+    "qa_row": 4714,
+    "qa_id": "14-1107",
+    "question": "Wind is a resource we can renew because there is an",
+    "choices": [
+      "seven",
+      "endless supply",
+      "nothing",
+      "limited supply"
+    ],
+    "matching_excerpt": "you will be given a definition of a task first, then some input of the task. in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). wind is a resource we can renew because there is an (a) seven (b) endless supply (c) nothing (d) limited supply output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 20421,
+    "split": "train",
+    "qa_row": 3233,
+    "qa_id": "12-1012",
+    "question": "if a river ran through a region, what would be found close by?",
+    "choices": [
+      "land mass susceptible to water encroachment",
+      "active life coral reef",
+      "acid rain susceptible area",
+      "very active volcanic mountains"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). [q]: if a river ran through a region, what would be found close by? (a) land mass susceptible to water encroachment (b) active life coral reef (c) acid rain susceptible area (d) very active volcanic mountains [a]: a [q]: unlike trees in the forest or a pond full of fish, metal is only available until (a) it is depleted for good (b) it is found on catfish scales (c) it becomes necessary to conduct electricity long distances (d) it is used to make diamond rings [a]: a [q]: a person wants to buy some reusable equipment for the kitchen, so they get (a) paper plates (b) ceramic plates (c) solo cups (d) plastic forks [a]:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 20421,
+    "split": "train",
+    "qa_row": 1973,
+    "qa_id": "10-1113",
+    "question": "Unlike trees in the forest or a pond full of fish, metal is only available until",
+    "choices": [
+      "it is depleted for good",
+      "it is found on catfish scales",
+      "it becomes necessary to conduct electricity long distances",
+      "it is used to make diamond rings"
+    ],
+    "matching_excerpt": "n a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). [q]: if a river ran through a region, what would be found close by? (a) land mass susceptible to water encroachment (b) active life coral reef (c) acid rain susceptible area (d) very active volcanic mountains [a]: a [q]: unlike trees in the forest or a pond full of fish, metal is only available until (a) it is depleted for good (b) it is found on catfish scales (c) it becomes necessary to conduct electricity long distances (d) it is used to make diamond rings [a]: a [q]: a person wants to buy some reusable equipment for the kitchen, so they get (a) paper plates (b) ceramic plates (c) solo cups (d) plastic forks [a]:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 20421,
+    "split": "train",
+    "qa_row": 44,
+    "qa_id": "9-644",
+    "question": "A person wants to buy some reusable equipment for the kitchen, so they get",
+    "choices": [
+      "paper plates",
+      "ceramic plates",
+      "solo cups",
+      "plastic forks"
+    ],
+    "matching_excerpt": " life coral reef (c) acid rain susceptible area (d) very active volcanic mountains [a]: a [q]: unlike trees in the forest or a pond full of fish, metal is only available until (a) it is depleted for good (b) it is found on catfish scales (c) it becomes necessary to conduct electricity long distances (d) it is used to make diamond rings [a]: a [q]: a person wants to buy some reusable equipment for the kitchen, so they get (a) paper plates (b) ceramic plates (c) solo cups (d) plastic forks [a]:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 22130,
+    "split": "train",
+    "qa_row": 3096,
+    "qa_id": "12-826",
+    "question": "Deserts are in extremely dry environments, so liquids will naturally be",
+    "choices": [
+      "rainbow",
+      "plentiful",
+      "meager",
+      "talented"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented example output: c example explanation: this is a good example and the output correctly answers the question. q: hummingbirds contribute to seed dispersal by (a) consuming flower sustenance (b) eating pizza (c) swimming in bleach (d) going to space a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 22130,
+    "split": "train",
+    "qa_row": 2833,
+    "qa_id": "12-453",
+    "question": "Hummingbirds contribute to seed dispersal by",
+    "choices": [
+      "consuming flower sustenance",
+      "eating pizza",
+      "swimming in bleach",
+      "going to space"
+    ],
+    "matching_excerpt": " and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented example output: c example explanation: this is a good example and the output correctly answers the question. q: hummingbirds contribute to seed dispersal by (a) consuming flower sustenance (b) eating pizza (c) swimming in bleach (d) going to space a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 23328,
+    "split": "train",
+    "qa_row": 3013,
+    "qa_id": "12-701",
+    "question": "Northern countries have extensive erosion due to",
+    "choices": [
+      "glacial liquification",
+      "cola mining",
+      "more frequent tornadoes",
+      "meteors"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). input: consider input: northern countries have extensive erosion due to (a) glacial liquification (b) cola mining (c) more frequent tornadoes (d) meteors output: a input: consider input: battery powered vehicles have less emissions than (a) lawnmowers (b) wind turbines (c) solar power (d) dragsters output: d input: consider input: if one mineral can scratch another mineral then that other mineral is softer than that one mineral, as can be tested with (a) a diamond and steel (b) a rock and glass (c) a diamond and agate (d) a ruby and salt"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 23328,
+    "split": "train",
+    "qa_row": 3141,
+    "qa_id": "12-889",
+    "question": "Battery powered vehicles have less emissions than",
+    "choices": [
+      "lawnmowers",
+      "wind turbines",
+      "solar power",
+      "dragsters"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). input: consider input: northern countries have extensive erosion due to (a) glacial liquification (b) cola mining (c) more frequent tornadoes (d) meteors output: a input: consider input: battery powered vehicles have less emissions than (a) lawnmowers (b) wind turbines (c) solar power (d) dragsters output: d input: consider input: if one mineral can scratch another mineral then that other mineral is softer than that one mineral, as can be tested with (a) a diamond and steel (b) a rock and glass (c) a diamond and agate (d) a ruby and salt"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 23328,
+    "split": "train",
+    "qa_row": 352,
+    "qa_id": "7-899",
+    "question": "If one mineral can scratch another mineral then that other mineral is softer than that one mineral, as can be tested with",
+    "choices": [
+      "a diamond and steel",
+      "a rock and glass",
+      "a diamond and agate",
+      "a ruby and salt"
+    ],
+    "matching_excerpt": ", \"c\", and \"d\"). input: consider input: northern countries have extensive erosion due to (a) glacial liquification (b) cola mining (c) more frequent tornadoes (d) meteors output: a input: consider input: battery powered vehicles have less emissions than (a) lawnmowers (b) wind turbines (c) solar power (d) dragsters output: d input: consider input: if one mineral can scratch another mineral then that other mineral is softer than that one mineral, as can be tested with (a) a diamond and steel (b) a rock and glass (c) a diamond and agate (d) a ruby and salt"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 26638,
+    "split": "train",
+    "qa_row": 2602,
+    "qa_id": "12-142",
+    "question": "Folding up rocks can happen when",
+    "choices": [
+      "deer shiver",
+      "snakes rattle",
+      "birds quiver",
+      "bunkers shake"
+    ],
+    "matching_excerpt": "instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). input: folding up rocks can happen when (a) deer shiver (b) snakes rattle (c) birds quiver (d) bunkers shake output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 26662,
+    "split": "train",
+    "qa_row": 4741,
+    "qa_id": "14-1152",
+    "question": "When is fog most likely to occur",
+    "choices": [
+      "3 p.m.",
+      "midnight",
+      "6 p.m.",
+      "noon"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: when is fog most likely to occur (a) 3 p.m. (b) midnight (c) 6 p.m. (d) noon answer: b question: a deer, shark, human and rose share which common activity? (a) eating cheese (b) marrying (c) defecating (d) building ships answer: c question: if a hog is going to eat dinner it can (a) produce fresh food (b) make a reservation (c) search for it (d) make its own answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 26662,
+    "split": "train",
+    "qa_row": 2062,
+    "qa_id": "11-23",
+    "question": "A deer, shark, human and rose share which common activity?",
+    "choices": [
+      "eating cheese",
+      "marrying",
+      "defecating",
+      "building ships"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: when is fog most likely to occur (a) 3 p.m. (b) midnight (c) 6 p.m. (d) noon answer: b question: a deer, shark, human and rose share which common activity? (a) eating cheese (b) marrying (c) defecating (d) building ships answer: c question: if a hog is going to eat dinner it can (a) produce fresh food (b) make a reservation (c) search for it (d) make its own answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 26662,
+    "split": "train",
+    "qa_row": 3202,
+    "qa_id": "12-969",
+    "question": "If a hog is going to eat dinner it can",
+    "choices": [
+      "produce fresh food",
+      "make a reservation",
+      "search for it",
+      "make its own"
+    ],
+    "matching_excerpt": "ve to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: when is fog most likely to occur (a) 3 p.m. (b) midnight (c) 6 p.m. (d) noon answer: b question: a deer, shark, human and rose share which common activity? (a) eating cheese (b) marrying (c) defecating (d) building ships answer: c question: if a hog is going to eat dinner it can (a) produce fresh food (b) make a reservation (c) search for it (d) make its own answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 28320,
+    "split": "train",
+    "qa_row": 2819,
+    "qa_id": "12-432",
+    "question": "Why does a wolf eat rabbits?",
+    "choices": [
+      "to show rabbits they should stay away",
+      "to get the energy it needs to survive",
+      "because it hates rabbits",
+      "to show other wolves it is strong"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: why does a wolf eat rabbits? (a) to show rabbits they should stay away (b) to get the energy it needs to survive (c) because it hates rabbits (d) to show other wolves it is strong example output: b example input: a thing which moves very little over quite a lot of time is a (a) pack of wolves (b) racing horses (c) falling rocks (d) giant ice brick example output: d example input: where might you see light reflect? (a) rocks (b) bottled liquid (c) sand (d) wood example output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 28320,
+    "split": "train",
+    "qa_row": 4886,
+    "qa_id": "14-1407",
+    "question": "A thing which moves very little over quite a lot of time is a",
+    "choices": [
+      "pack of wolves",
+      "racing horses",
+      "falling rocks",
+      "giant ice brick"
+    ],
+    "matching_excerpt": "tiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: why does a wolf eat rabbits? (a) to show rabbits they should stay away (b) to get the energy it needs to survive (c) because it hates rabbits (d) to show other wolves it is strong example output: b example input: a thing which moves very little over quite a lot of time is a (a) pack of wolves (b) racing horses (c) falling rocks (d) giant ice brick example output: d example input: where might you see light reflect? (a) rocks (b) bottled liquid (c) sand (d) wood example output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 28320,
+    "split": "train",
+    "qa_row": 3272,
+    "qa_id": "12-1065",
+    "question": "Where might you see light reflect?",
+    "choices": [
+      "rocks",
+      "bottled liquid",
+      "sand",
+      "wood"
+    ],
+    "matching_excerpt": "to show rabbits they should stay away (b) to get the energy it needs to survive (c) because it hates rabbits (d) to show other wolves it is strong example output: b example input: a thing which moves very little over quite a lot of time is a (a) pack of wolves (b) racing horses (c) falling rocks (d) giant ice brick example output: d example input: where might you see light reflect? (a) rocks (b) bottled liquid (c) sand (d) wood example output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 28663,
+    "split": "train",
+    "qa_row": 4592,
+    "qa_id": "14-897",
+    "question": "Jenny was outside facing her house holding a compass. The needle of the compass was facing her house. Staying in one place she turned around and around, stopping several times. She noticed that whichever way she faced",
+    "choices": [
+      "the compass's needle was facing straight ahead",
+      "the compass's needle was facing the house",
+      "the compass's needle was facing her back",
+      "the compass's needle was facing the west"
+    ],
+    "matching_excerpt": "definition: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). input: jenny was outside facing her house holding a compass. the needle of the compass was facing her house. staying in one place she turned around and around, stopping several times. she noticed that whichever way she faced (a) the compass's needle was facing straight ahead (b) the compass's needle was facing the house (c) the compass's needle was facing her back (d) the compass's needle was facing the west output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 32234,
+    "split": "train",
+    "qa_row": 2337,
+    "qa_id": "11-464",
+    "question": "Which object is least likely to have any light pass through it?",
+    "choices": [
+      "a dog",
+      "a plastic bottle",
+      "a prism",
+      "a window"
+    ],
+    "matching_excerpt": "detailed instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: which object is least likely to have any light pass through it? (a) a dog (b) a plastic bottle (c) a prism (d) a window a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 32541,
+    "split": "train",
+    "qa_row": 1059,
+    "qa_id": "9-309",
+    "question": "the arctic area is full of",
+    "choices": [
+      "white powder",
+      "ice cold drinks",
+      "warm water",
+      "fluffy white dirt"
+    ],
+    "matching_excerpt": "you will be given a definition of a task first, then some input of the task. in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). the arctic area is full of (a) white powder (b) ice cold drinks (c) warm water (d) fluffy white dirt output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 32956,
+    "split": "train",
+    "qa_row": 46,
+    "qa_id": "8-73",
+    "question": "which of these would more likely survive?",
+    "choices": [
+      "a lost dog by the river, with small rodents",
+      "a cat left in the desert",
+      "a man drifting a raft at sea without supplies",
+      "none of these"
+    ],
+    "matching_excerpt": "instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). input: which of these would more likely survive? (a) a lost dog by the river, with small rodents (b) a cat left in the desert (c) a man drifting a raft at sea without supplies (d) none of these output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 38057,
+    "split": "validation",
+    "qa_row": 370,
+    "qa_id": "8-197",
+    "question": "nonrenewable resources include all but",
+    "choices": [
+      "coal",
+      "sunlight",
+      "oil",
+      "natural gas"
+    ],
+    "matching_excerpt": "q: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). nonrenewable resources include all but (a) coal (b) sunlight (c) oil (d) natural gas a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 39236,
+    "split": "train",
+    "qa_row": 368,
+    "qa_id": "658",
+    "question": "Plants brought to the western United States from the eastern United States often die because of",
+    "choices": [
+      "bad planting methods",
+      "small spaces",
+      "the wrong climate",
+      "people kill them"
+    ],
+    "matching_excerpt": "detailed instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). problem:plants brought to the western united states from the eastern united states often die because of (a) bad planting methods (b) small spaces (c) the wrong climate (d) people kill them solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 39382,
+    "split": "train",
+    "qa_row": 95,
+    "qa_id": "7-13",
+    "question": "It is easiest to get a clear photo of the moon by",
+    "choices": [
+      "using a large magnifying glass",
+      "using a telephoto lens",
+      "using a telescopic lens",
+      "looking through a microscope"
+    ],
+    "matching_excerpt": "detailed instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). problem:it is easiest to get a clear photo of the moon by (a) using a large magnifying glass (b) using a telephoto lens (c) using a telescopic lens (d) looking through a microscope solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 41329,
+    "split": "train",
+    "qa_row": 3678,
+    "qa_id": "13-455",
+    "question": "humans sometimes eat",
+    "choices": [
+      "plant reproduction vessels",
+      "unicorns",
+      "lava",
+      "clouds"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: humans sometimes eat (a) plant reproduction vessels (b) unicorns (c) lava (d) clouds a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 48474,
+    "split": "train",
+    "qa_row": 3728,
+    "qa_id": "13-529",
+    "question": "Which is true?",
+    "choices": [
+      "glaciers make depressions that water can pool in",
+      "lions hunt glaciers in the wild",
+      "glaciers are generally high temperature objects",
+      "glaciers can change directions rapidly for speed"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: which is true? (a) glaciers make depressions that water can pool in (b) lions hunt glaciers in the wild (c) glaciers are generally high temperature objects (d) glaciers can change directions rapidly for speed a: a **** q: the objects the push up through the deep black stuff that covers the ground gives us an item that is inserted in a sweet treat with a flaky bottom of flour that can be eaten with ice cream on top? (a) leafs (b) eggs (c) milk (d) fruit a: d **** q: perspiration leaving the torso through evaporation helps (a) quench it's thirst (b) heat it up (c) cool it down (d) wash it off a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 48474,
+    "split": "train",
+    "qa_row": 3841,
+    "qa_id": "13-716",
+    "question": "The objects the push up through the deep black stuff that covers the ground gives us an item that is inserted in a sweet treat with a flaky bottom of flour  that can be eaten with ice cream on top?",
+    "choices": [
+      "Leafs",
+      "Eggs",
+      "Milk",
+      "Fruit"
+    ],
+    "matching_excerpt": "multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: which is true? (a) glaciers make depressions that water can pool in (b) lions hunt glaciers in the wild (c) glaciers are generally high temperature objects (d) glaciers can change directions rapidly for speed a: a **** q: the objects the push up through the deep black stuff that covers the ground gives us an item that is inserted in a sweet treat with a flaky bottom of flour that can be eaten with ice cream on top? (a) leafs (b) eggs (c) milk (d) fruit a: d **** q: perspiration leaving the torso through evaporation helps (a) quench it's thirst (b) heat it up (c) cool it down (d) wash it off a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 48474,
+    "split": "train",
+    "qa_row": 1983,
+    "qa_id": "10-1125",
+    "question": "Perspiration leaving the torso through evaporation helps",
+    "choices": [
+      "quench it's thirst",
+      "heat it up",
+      "cool it down",
+      "wash it off"
+    ],
+    "matching_excerpt": " generally high temperature objects (d) glaciers can change directions rapidly for speed a: a **** q: the objects the push up through the deep black stuff that covers the ground gives us an item that is inserted in a sweet treat with a flaky bottom of flour that can be eaten with ice cream on top? (a) leafs (b) eggs (c) milk (d) fruit a: d **** q: perspiration leaving the torso through evaporation helps (a) quench it's thirst (b) heat it up (c) cool it down (d) wash it off a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 49731,
+    "split": "train",
+    "qa_row": 3841,
+    "qa_id": "13-716",
+    "question": "The objects the push up through the deep black stuff that covers the ground gives us an item that is inserted in a sweet treat with a flaky bottom of flour  that can be eaten with ice cream on top?",
+    "choices": [
+      "Leafs",
+      "Eggs",
+      "Milk",
+      "Fruit"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: the objects the push up through the deep black stuff that covers the ground gives us an item that is inserted in a sweet treat with a flaky bottom of flour that can be eaten with ice cream on top? (a) leafs (b) eggs (c) milk (d) fruit a: d **** q: which of these could be a reason why the stars seem to be in a different place at dusk than at dawn? (a) rotation of the sky (b) rotation of the sun (c) rotation of the earth (d) rotation of the person a: c **** q: the process of building a log cabin for a dream getaway deep in the mountains near an idyllic stream requires (a) processed cheese (b) metal panels (c) drywall (d) wood beams a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 49731,
+    "split": "train",
+    "qa_row": 3761,
+    "qa_id": "13-583",
+    "question": "Which of these could be a reason why the stars seem to be in a different place at dusk than at dawn?",
+    "choices": [
+      "rotation of the sky",
+      "rotation of the sun",
+      "rotation of the earth",
+      "rotation of the person"
+    ],
+    "matching_excerpt": "nd you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: the objects the push up through the deep black stuff that covers the ground gives us an item that is inserted in a sweet treat with a flaky bottom of flour that can be eaten with ice cream on top? (a) leafs (b) eggs (c) milk (d) fruit a: d **** q: which of these could be a reason why the stars seem to be in a different place at dusk than at dawn? (a) rotation of the sky (b) rotation of the sun (c) rotation of the earth (d) rotation of the person a: c **** q: the process of building a log cabin for a dream getaway deep in the mountains near an idyllic stream requires (a) processed cheese (b) metal panels (c) drywall (d) wood beams a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 49731,
+    "split": "train",
+    "qa_row": 1890,
+    "qa_id": "10-986",
+    "question": "The process of building a log cabin for a dream getaway deep in the mountains near an idyllic stream requires",
+    "choices": [
+      "processed cheese",
+      "metal panels",
+      "drywall",
+      "wood beams"
+    ],
+    "matching_excerpt": "a sweet treat with a flaky bottom of flour that can be eaten with ice cream on top? (a) leafs (b) eggs (c) milk (d) fruit a: d **** q: which of these could be a reason why the stars seem to be in a different place at dusk than at dawn? (a) rotation of the sky (b) rotation of the sun (c) rotation of the earth (d) rotation of the person a: c **** q: the process of building a log cabin for a dream getaway deep in the mountains near an idyllic stream requires (a) processed cheese (b) metal panels (c) drywall (d) wood beams a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 50609,
+    "split": "train",
+    "qa_row": 3096,
+    "qa_id": "12-826",
+    "question": "Deserts are in extremely dry environments, so liquids will naturally be",
+    "choices": [
+      "rainbow",
+      "plentiful",
+      "meager",
+      "talented"
+    ],
+    "matching_excerpt": "teacher: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). teacher: now, understand the problem? if you are still confused, see the following example: deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented solution: c reason: this is a good example and the output correctly answers the question. now, solve this instance: how does erosion impact a river? (a) enlargening (b) warming (c) heightening (d) shrinking student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 50609,
+    "split": "train",
+    "qa_row": 1497,
+    "qa_id": "10-385",
+    "question": "How does erosion impact a river?",
+    "choices": [
+      "enlargening",
+      "warming",
+      "heightening",
+      "shrinking"
+    ],
+    "matching_excerpt": "\"b\", \"c\", and \"d\"). teacher: now, understand the problem? if you are still confused, see the following example: deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented solution: c reason: this is a good example and the output correctly answers the question. now, solve this instance: how does erosion impact a river? (a) enlargening (b) warming (c) heightening (d) shrinking student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 56469,
+    "split": "train",
+    "qa_row": 3096,
+    "qa_id": "12-826",
+    "question": "Deserts are in extremely dry environments, so liquids will naturally be",
+    "choices": [
+      "rainbow",
+      "plentiful",
+      "meager",
+      "talented"
+    ],
+    "matching_excerpt": "part 1. definition in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). part 2. example deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented answer: c explanation: this is a good example and the output correctly answers the question. part 3. exercise when you put a cold sandwich in the microwave, it will (a) stay the same (b) escalate in temperature (c) decrease in temperature (d) die answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 56469,
+    "split": "train",
+    "qa_row": 3408,
+    "qa_id": "13-39",
+    "question": "When you put a cold sandwich in the microwave, it will",
+    "choices": [
+      "stay the same",
+      "escalate in temperature",
+      "decrease in temperature",
+      "Die"
+    ],
+    "matching_excerpt": "n and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). part 2. example deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented answer: c explanation: this is a good example and the output correctly answers the question. part 3. exercise when you put a cold sandwich in the microwave, it will (a) stay the same (b) escalate in temperature (c) decrease in temperature (d) die answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 57629,
+    "split": "train",
+    "qa_row": 1518,
+    "qa_id": "10-414",
+    "question": "A person wants their yard to be a wonderful ecosystem for local wildlife. They consider doing a few things in order to facilitate this, but ultimately decide that the best way to make a great impact is to",
+    "choices": [
+      "make some more money",
+      "plant a wet rope",
+      "plant a blue spruce",
+      "sing to their flowers"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). a person wants their yard to be a wonderful ecosystem for local wildlife. they consider doing a few things in order to facilitate this, but ultimately decide that the best way to make a great impact is to (a) make some more money (b) plant a wet rope (c) plant a blue spruce (d) sing to their flowers c the population of rabbits in an area increases. that could have been caused by (a) more predators have been moving into the area (b) the rabbits are becoming infertile (c) hunters are trapping the rabbits (d) more precipitation falling lately d the sun is (a) square shaped (b) caused by wind (c) cold (d) has nuclear mechanics"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 57629,
+    "split": "train",
+    "qa_row": 692,
+    "qa_id": "9-388",
+    "question": "The population of rabbits in an area increases. That could have been caused by",
+    "choices": [
+      "More predators have been moving into the area",
+      "The rabbits are becoming infertile",
+      "Hunters are trapping the rabbits",
+      "More precipitation falling lately"
+    ],
+    "matching_excerpt": "option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). a person wants their yard to be a wonderful ecosystem for local wildlife. they consider doing a few things in order to facilitate this, but ultimately decide that the best way to make a great impact is to (a) make some more money (b) plant a wet rope (c) plant a blue spruce (d) sing to their flowers c the population of rabbits in an area increases. that could have been caused by (a) more predators have been moving into the area (b) the rabbits are becoming infertile (c) hunters are trapping the rabbits (d) more precipitation falling lately d the sun is (a) square shaped (b) caused by wind (c) cold (d) has nuclear mechanics"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 57629,
+    "split": "train",
+    "qa_row": 3674,
+    "qa_id": "13-450",
+    "question": "The sun is",
+    "choices": [
+      "Square shaped",
+      "caused by wind",
+      "Cold",
+      "has nuclear mechanics"
+    ],
+    "matching_excerpt": " is to (a) make some more money (b) plant a wet rope (c) plant a blue spruce (d) sing to their flowers c the population of rabbits in an area increases. that could have been caused by (a) more predators have been moving into the area (b) the rabbits are becoming infertile (c) hunters are trapping the rabbits (d) more precipitation falling lately d the sun is (a) square shaped (b) caused by wind (c) cold (d) has nuclear mechanics"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 59544,
+    "split": "train",
+    "qa_row": 4522,
+    "qa_id": "14-778",
+    "question": "A person is looking at an organism naked to the human eye. Desiring to observe it more clearly, a person engages the use of",
+    "choices": [
+      "binoculars",
+      "a telescope",
+      "a meter stick",
+      "lab equipment"
+    ],
+    "matching_excerpt": "teacher:in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). teacher: now, understand the problem? solve this instance: a person is looking at an organism naked to the human eye. desiring to observe it more clearly, a person engages the use of (a) binoculars (b) a telescope (c) a meter stick (d) lab equipment student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 60190,
+    "split": "train",
+    "qa_row": 3096,
+    "qa_id": "12-826",
+    "question": "Deserts are in extremely dry environments, so liquids will naturally be",
+    "choices": [
+      "rainbow",
+      "plentiful",
+      "meager",
+      "talented"
+    ],
+    "matching_excerpt": "teacher: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). teacher: now, understand the problem? if you are still confused, see the following example: deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented solution: c reason: this is a good example and the output correctly answers the question. now, solve this instance: a person wants to discover how much time they've spent on something, so when they think about data, they need to (a) accumulate it (b) ignore it (c) lose it (d) forget it student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 60190,
+    "split": "train",
+    "qa_row": 2272,
+    "qa_id": "11-360",
+    "question": "A person wants to discover how much time they've spent on something, so when they think about data, they need to",
+    "choices": [
+      "accumulate it",
+      "ignore it",
+      "lose it",
+      "forget it"
+    ],
+    "matching_excerpt": "\"b\", \"c\", and \"d\"). teacher: now, understand the problem? if you are still confused, see the following example: deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented solution: c reason: this is a good example and the output correctly answers the question. now, solve this instance: a person wants to discover how much time they've spent on something, so when they think about data, they need to (a) accumulate it (b) ignore it (c) lose it (d) forget it student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 60307,
+    "split": "train",
+    "qa_row": 2896,
+    "qa_id": "12-544",
+    "question": "If a plant's extended portion is larger, it will",
+    "choices": [
+      "soak up more light",
+      "put out less pollen",
+      "be wilting very soon",
+      "fold in on itself"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). [q]: if a plant's extended portion is larger, it will (a) soak up more light (b) put out less pollen (c) be wilting very soon (d) fold in on itself [a]: a [q]: how can it be shown that an electrical conductor is a vehicle for the flow of electricity? (a) holding an electrified fence can kill you (b) electricity is unable to conduct well through rubber shoe soles (c) sticking a fork into an electrical outlet is safe if it is plastic (d) electricity is a volatile thing [a]: a [q]: every 1440 minutes (a) the moon is full (b) there's a lunar eclipse (c) a new year starts (d) the sun sets in the west [a]:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 60307,
+    "split": "train",
+    "qa_row": 813,
+    "qa_id": "1898",
+    "question": "How can it be shown that an electrical conductor is a vehicle for the flow of electricity?",
+    "choices": [
+      "holding an electrified fence can kill you",
+      "electricity is unable to conduct well through rubber shoe soles",
+      "sticking a fork into an electrical outlet is safe if it is plastic",
+      "electricity is a volatile thing"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). [q]: if a plant's extended portion is larger, it will (a) soak up more light (b) put out less pollen (c) be wilting very soon (d) fold in on itself [a]: a [q]: how can it be shown that an electrical conductor is a vehicle for the flow of electricity? (a) holding an electrified fence can kill you (b) electricity is unable to conduct well through rubber shoe soles (c) sticking a fork into an electrical outlet is safe if it is plastic (d) electricity is a volatile thing [a]: a [q]: every 1440 minutes (a) the moon is full (b) there's a lunar eclipse (c) a new year starts (d) the sun sets in the west [a]:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 60307,
+    "split": "train",
+    "qa_row": 2226,
+    "qa_id": "11-286",
+    "question": "Every 1440 minutes",
+    "choices": [
+      "the moon is full",
+      "there's a lunar eclipse",
+      "a new year starts",
+      "the sun sets in the west"
+    ],
+    "matching_excerpt": " in on itself [a]: a [q]: how can it be shown that an electrical conductor is a vehicle for the flow of electricity? (a) holding an electrified fence can kill you (b) electricity is unable to conduct well through rubber shoe soles (c) sticking a fork into an electrical outlet is safe if it is plastic (d) electricity is a volatile thing [a]: a [q]: every 1440 minutes (a) the moon is full (b) there's a lunar eclipse (c) a new year starts (d) the sun sets in the west [a]:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 61318,
+    "split": "train",
+    "qa_row": 3096,
+    "qa_id": "12-826",
+    "question": "Deserts are in extremely dry environments, so liquids will naturally be",
+    "choices": [
+      "rainbow",
+      "plentiful",
+      "meager",
+      "talented"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented example output: c example explanation: this is a good example and the output correctly answers the question. q: winter solstice occurs on a day when (a) the sun is brightest (b) the sun is eclipsed (c) the moon is full (d) the darkness is greatest a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 61318,
+    "split": "validation",
+    "qa_row": 24,
+    "qa_id": "7-606",
+    "question": "Winter solstice occurs on a day when",
+    "choices": [
+      "the sun is brightest",
+      "the sun is eclipsed",
+      "the moon is full",
+      "the darkness is greatest"
+    ],
+    "matching_excerpt": " and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented example output: c example explanation: this is a good example and the output correctly answers the question. q: winter solstice occurs on a day when (a) the sun is brightest (b) the sun is eclipsed (c) the moon is full (d) the darkness is greatest a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 62941,
+    "split": "train",
+    "qa_row": 3439,
+    "qa_id": "13-89",
+    "question": "the phases of the moon change the appearance of what?",
+    "choices": [
+      "mars",
+      "astral night light",
+      "earth",
+      "sun"
+    ],
+    "matching_excerpt": "teacher:in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). teacher: now, understand the problem? solve this instance: the phases of the moon change the appearance of what? (a) mars (b) astral night light (c) earth (d) sun student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 66273,
+    "split": "train",
+    "qa_row": 1646,
+    "qa_id": "10-601",
+    "question": "The pips of a pumpkin are most commonly",
+    "choices": [
+      "flow to space",
+      "fueling trucks",
+      "seasoned and devoured",
+      "drowned alive"
+    ],
+    "matching_excerpt": "you will be given a definition of a task first, then some input of the task. in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). the pips of a pumpkin are most commonly (a) flow to space (b) fueling trucks (c) seasoned and devoured (d) drowned alive output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 75138,
+    "split": "train",
+    "qa_row": 2839,
+    "qa_id": "12-460",
+    "question": "dissolving sugar in water will cause it to",
+    "choices": [
+      "turn bitter",
+      "evaporate faster",
+      "slightly warm",
+      "become sweet"
+    ],
+    "matching_excerpt": "you will be given a definition of a task first, then some input of the task. in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). dissolving sugar in water will cause it to (a) turn bitter (b) evaporate faster (c) slightly warm (d) become sweet output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 77479,
+    "split": "train",
+    "qa_row": 1067,
+    "qa_id": "7-434",
+    "question": "A moth can metamorphosize when",
+    "choices": [
+      "it releases itself from a self-made chamber",
+      "it is entirely reborn",
+      "it is fully recreated",
+      "it becomes a winged creature"
+    ],
+    "matching_excerpt": "detailed instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). problem:a moth can metamorphosize when (a) it releases itself from a self-made chamber (b) it is entirely reborn (c) it is fully recreated (d) it becomes a winged creature solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 78069,
+    "split": "train",
+    "qa_row": 4903,
+    "qa_id": "14-1429",
+    "question": "Some frogs may do what for their young",
+    "choices": [
+      "use magic",
+      "space travel",
+      "urinate on them",
+      "eat candle wax"
+    ],
+    "matching_excerpt": "you will be given a definition of a task first, then some input of the task. in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). some frogs may do what for their young (a) use magic (b) space travel (c) urinate on them (d) eat candle wax output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 81242,
+    "split": "train",
+    "qa_row": 2089,
+    "qa_id": "11-66",
+    "question": "Rocks folded over and over which developed",
+    "choices": [
+      "tall areas",
+      "wet rivers",
+      "large trees",
+      "grassy yards"
+    ],
+    "matching_excerpt": "instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). input: rocks folded over and over which developed (a) tall areas (b) wet rivers (c) large trees (d) grassy yards output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 82681,
+    "split": "train",
+    "qa_row": 755,
+    "qa_id": "9-269",
+    "question": "The planet that contains many ecosystems is sequentially _________ from the center of its solar system",
+    "choices": [
+      "fifth",
+      "first",
+      "third",
+      "fourth"
+    ],
+    "matching_excerpt": "given the task definition and input, reply with output. in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). the planet that contains many ecosystems is sequentially _________ from the center of its solar system (a) fifth (b) first (c) third (d) fourth"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 82763,
+    "split": "train",
+    "qa_row": 1424,
+    "qa_id": "10-272",
+    "question": "People can touch something to see if it's",
+    "choices": [
+      "shiny",
+      "red",
+      "striped",
+      "wrinkled"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: people can touch something to see if it's (a) shiny (b) red (c) striped (d) wrinkled example output: d example input: as you go from farther away from an object to closer to it, the object will (a) get smaller (b) hit you (c) die (d) get big example output: d example input: what quickly changes the earth's surface? (a) a hurricane (b) an earthquake (c) a flood (d) a tornado example output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 82763,
+    "split": "train",
+    "qa_row": 1769,
+    "qa_id": "10-789",
+    "question": "As you go from farther away from an object to closer to it, the object will",
+    "choices": [
+      "get smaller",
+      "hit you",
+      "die",
+      "get big"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: people can touch something to see if it's (a) shiny (b) red (c) striped (d) wrinkled example output: d example input: as you go from farther away from an object to closer to it, the object will (a) get smaller (b) hit you (c) die (d) get big example output: d example input: what quickly changes the earth's surface? (a) a hurricane (b) an earthquake (c) a flood (d) a tornado example output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 82763,
+    "split": "train",
+    "qa_row": 780,
+    "qa_id": "9-113",
+    "question": "What quickly changes the Earth's surface?",
+    "choices": [
+      "a hurricane",
+      "an earthquake",
+      "a flood",
+      "a tornado"
+    ],
+    "matching_excerpt": " answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: people can touch something to see if it's (a) shiny (b) red (c) striped (d) wrinkled example output: d example input: as you go from farther away from an object to closer to it, the object will (a) get smaller (b) hit you (c) die (d) get big example output: d example input: what quickly changes the earth's surface? (a) a hurricane (b) an earthquake (c) a flood (d) a tornado example output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 84806,
+    "split": "train",
+    "qa_row": 4303,
+    "qa_id": "14-414",
+    "question": "Screws and bolts are needed to do what with a bike?",
+    "choices": [
+      "eat it",
+      "cry",
+      "nothing",
+      "construct it"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: screws and bolts are needed to do what with a bike? (a) eat it (b) cry (c) nothing (d) construct it a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 85818,
+    "split": "train",
+    "qa_row": 4700,
+    "qa_id": "14-1071",
+    "question": "Standing on a plastic tote will",
+    "choices": [
+      "vaporize it",
+      "deform it",
+      "levitate it",
+      "melt it"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: standing on a plastic tote will (a) vaporize it (b) deform it (c) levitate it (d) melt it answer: b question: wind is used for producing (a) cupcakes (b) smores (c) excited particle flowing (d) plants answer: c question: in a desert area plants grow (a) underwater (b) closer together (c) in lines (d) farther apart answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 85818,
+    "split": "train",
+    "qa_row": 3588,
+    "qa_id": "13-323",
+    "question": "wind is used for producing",
+    "choices": [
+      "cupcakes",
+      "smores",
+      "excited particle flowing",
+      "plants"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: standing on a plastic tote will (a) vaporize it (b) deform it (c) levitate it (d) melt it answer: b question: wind is used for producing (a) cupcakes (b) smores (c) excited particle flowing (d) plants answer: c question: in a desert area plants grow (a) underwater (b) closer together (c) in lines (d) farther apart answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 85818,
+    "split": "validation",
+    "qa_row": 486,
+    "qa_id": "125",
+    "question": "In a desert area plants grow",
+    "choices": [
+      "underwater",
+      "closer together",
+      "in lines",
+      "farther apart"
+    ],
+    "matching_excerpt": " question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: standing on a plastic tote will (a) vaporize it (b) deform it (c) levitate it (d) melt it answer: b question: wind is used for producing (a) cupcakes (b) smores (c) excited particle flowing (d) plants answer: c question: in a desert area plants grow (a) underwater (b) closer together (c) in lines (d) farther apart answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 89623,
+    "split": "train",
+    "qa_row": 4873,
+    "qa_id": "14-1382",
+    "question": "When a creature experiences feeling, they are likely",
+    "choices": [
+      "making really good choices",
+      "taking the next train",
+      "sensing a thing's texture",
+      "dead from complete exhaustion"
+    ],
+    "matching_excerpt": "teacher:in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). teacher: now, understand the problem? solve this instance: when a creature experiences feeling, they are likely (a) making really good choices (b) taking the next train (c) sensing a thing's texture (d) dead from complete exhaustion student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 89940,
+    "split": "validation",
+    "qa_row": 158,
+    "qa_id": "220",
+    "question": "The element that heats toast is an example of:",
+    "choices": [
+      "a semi-conductor?",
+      "a thermal insulator",
+      "a poor conductor",
+      "a thermal conductor"
+    ],
+    "matching_excerpt": "given the task definition and input, reply with output. in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). the element that heats toast is an example of: (a) a semi-conductor? (b) a thermal insulator (c) a poor conductor (d) a thermal conductor"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 92132,
+    "split": "train",
+    "qa_row": 2055,
+    "qa_id": "11-8",
+    "question": "Which is the least massive?",
+    "choices": [
+      "the Earth",
+      "the moon",
+      "the sun",
+      "the solar system"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: which is the least massive? (a) the earth (b) the moon (c) the sun (d) the solar system answer: b question: grooves in the ground are a sign of (a) sink holes (b) erosion (c) water accumulation (d) high traffic answer: b question: when light enters the eye through the pupil the light falls on the what? (a) brain (b) optic disk (c) retina diagram (d) nose answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 92132,
+    "split": "train",
+    "qa_row": 1752,
+    "qa_id": "10-761",
+    "question": "Grooves in the ground are a sign of",
+    "choices": [
+      "sink holes",
+      "erosion",
+      "water accumulation",
+      "high traffic"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: which is the least massive? (a) the earth (b) the moon (c) the sun (d) the solar system answer: b question: grooves in the ground are a sign of (a) sink holes (b) erosion (c) water accumulation (d) high traffic answer: b question: when light enters the eye through the pupil the light falls on the what? (a) brain (b) optic disk (c) retina diagram (d) nose answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 92132,
+    "split": "train",
+    "qa_row": 4113,
+    "qa_id": "14-63",
+    "question": "When light enters the eye through the pupil the light falls on the what?",
+    "choices": [
+      "brain",
+      "optic disk",
+      "retina diagram",
+      "nose"
+    ],
+    "matching_excerpt": "and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: which is the least massive? (a) the earth (b) the moon (c) the sun (d) the solar system answer: b question: grooves in the ground are a sign of (a) sink holes (b) erosion (c) water accumulation (d) high traffic answer: b question: when light enters the eye through the pupil the light falls on the what? (a) brain (b) optic disk (c) retina diagram (d) nose answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 92745,
+    "split": "train",
+    "qa_row": 4475,
+    "qa_id": "14-702",
+    "question": "_____ tide is a stage in the tide cycle process that surfers like the best",
+    "choices": [
+      "low",
+      "mud",
+      "high",
+      "earthy"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: _____ tide is a stage in the tide cycle process that surfers like the best (a) low (b) mud (c) high (d) earthy a: c **** q: when the amount of food goes down, the amount of conflict between the organisms searching for it will (a) nothing. (b) remain the same (c) go down (d) go up a: d **** q: where would a polar bear be happiest? (a) wherever an igloo could be built (b) in a pile of fake snow in the desert (c) in the same country where kangaroos live in the wild (d) in a heated house a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 92745,
+    "split": "train",
+    "qa_row": 2974,
+    "qa_id": "12-653",
+    "question": "When the amount of food goes down, the amount of conflict between the organisms searching for it will",
+    "choices": [
+      "nothing.",
+      "remain the same",
+      "go down",
+      "go up"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: _____ tide is a stage in the tide cycle process that surfers like the best (a) low (b) mud (c) high (d) earthy a: c **** q: when the amount of food goes down, the amount of conflict between the organisms searching for it will (a) nothing. (b) remain the same (c) go down (d) go up a: d **** q: where would a polar bear be happiest? (a) wherever an igloo could be built (b) in a pile of fake snow in the desert (c) in the same country where kangaroos live in the wild (d) in a heated house a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 92745,
+    "split": "train",
+    "qa_row": 4298,
+    "qa_id": "14-407",
+    "question": "Where would a polar bear be happiest?",
+    "choices": [
+      "wherever an igloo could be built",
+      "in a pile of fake snow in the desert",
+      "in the same country where kangaroos live in the wild",
+      "in a heated house"
+    ],
+    "matching_excerpt": " with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: _____ tide is a stage in the tide cycle process that surfers like the best (a) low (b) mud (c) high (d) earthy a: c **** q: when the amount of food goes down, the amount of conflict between the organisms searching for it will (a) nothing. (b) remain the same (c) go down (d) go up a: d **** q: where would a polar bear be happiest? (a) wherever an igloo could be built (b) in a pile of fake snow in the desert (c) in the same country where kangaroos live in the wild (d) in a heated house a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 95215,
+    "split": "train",
+    "qa_row": 1934,
+    "qa_id": "10-1050",
+    "question": "An animal that perhaps uses light to it's advantage is",
+    "choices": [
+      "comb jellies",
+      "dolphins",
+      "cats",
+      "whales"
+    ],
+    "matching_excerpt": "you will be given a definition of a task first, then some input of the task. in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). an animal that perhaps uses light to it's advantage is (a) comb jellies (b) dolphins (c) cats (d) whales output:"
+  }
+]

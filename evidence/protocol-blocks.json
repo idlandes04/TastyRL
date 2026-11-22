@@ -1,0 +1,42 @@
+[
+  {
+    "title": "# Taste RL, Experiment 1",
+    "bytes": 27016,
+    "sha256": "37180d8a07a73540d2b2bb375d528e9867b94aa24cc4936dd9e0106a2681cdb8"
+  },
+  {
+    "title": "AMENDMENT 1 (logging and evaluation only; do not change training, rewards or data)",
+    "bytes": 1167,
+    "sha256": "d0fcff577c531739ce7c3db72efa7ab00638edc3bab264522314d0f255a70028"
+  },
+  {
+    "title": "AMENDMENT 2. Sections A and B must be in place before Phase 1. Rerun any Phase 0 evaluation that A2 or B affects. Log everything here as amendments, not deviations.",
+    "bytes": 4230,
+    "sha256": "583030db381ce0c237048babcadd72d4a67b37eb07c28e4cd9a92b093516043a"
+  },
+  {
+    "title": "ZS exposure question",
+    "bytes": 270,
+    "sha256": "5adc97b074af2581cd746517609b9c6bc195ca2d17776d4909725d4129716260"
+  },
+  {
+    "title": "Author response",
+    "bytes": 648,
+    "sha256": "afb4e47664a83b5c20f9c62fe5bb93d836eda59afc5b27e993a450b84b48d773"
+  },
+  {
+    "title": "AMENDMENT 3 (Phase 0 only; no training change)",
+    "bytes": 438,
+    "sha256": "11253ddc7a442f515745cfa68f432b5f5474b04c4ba0e9754127b976b67ef716"
+  },
+  {
+    "title": "Last guidance before you continue:",
+    "bytes": 454,
+    "sha256": "1e31aedadc36d8e64d73338a56375013617a602f87d45f9e853cf43807f557c6"
+  },
+  {
+    "title": "Agent response",
+    "bytes": 249,
+    "sha256": "9eb1542a7c9357b5f20449516a4e193dde14224e07322eed9883ee0635ddc1c9"
+  }
+]

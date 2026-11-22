@@ -32,7 +32,7 @@ class VerifierTests(unittest.TestCase):
         item['family']='QA+C'; del item['gold']
         self.assertEqual(reward(item,'Forecast: 0\nanswer','FA',False,self.verifiers)['reward'],13)
         item['family']='IF'
-        self.assertEqual(reward(item,'Forecast: 100,\nanswer','FA',False,self.verifiers)['reward'],0)
+        self.assertEqual(reward(item,'Forecast: 100,\nanswer','FA',False,self.verifiers)['reward'],10)
         item=dict(family='MATH',source='gsm8k',gold='42')
         self.assertEqual(reward(item,'Forecast: 42\n','F',False,self.verifiers)['y'],False)
 

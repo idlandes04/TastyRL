@@ -1,0 +1,16 @@
+# Run register
+
+No training or throughput run has started. The following Phase 0 attempts are retained. Numbered logs identify individual attempts.
+
+| Attempt | Outcome |
+|---|---|
+| QA pretest 01 | vLLM failed before generation because the project’s physical path exceeded the Unix-domain socket limit. Switched IPC to a shorter path inside the same project. |
+| QA pretest 02 | Completed 768 greedy responses. Only 90 parsed under the answer-tag metric. |
+| Unconstrained QA pretest | Completed the same 768 frozen items with candidate-letter likelihood; committed replacement code before running. |
+| DPO E1 01 | OLMES rejected a model configuration key while hashing. No responses. |
+| DPO E1 02 | vLLM rejected a null trust_remote_code; set it explicitly to false. No responses. |
+| DPO E1 03 | The pinned OLMES dependency used the removed prompt_token_ids keyword. Requests saved, no predictions. Added an input representation adapter. |
+| DPO E1 04 | Startup failed because the engine from the failed third attempt still held VRAM. Stopped that project-owned process. No responses. |
+| DPO E1 05 | See logs/DPO-e1-05.log for current state. |
+
+DPO E1 attempt 05 completed all 93 tasks. Amendment 2 and the exposure clarification required rerunning E1. Its predictions and requests remain in artifacts/DPO-released/pre-exposure-olmes. DPO behavioral evaluation attempt 01 began at 06:07 UTC with the amended prompts and the final clean item manifests. The remaining Phase 0 evaluation attempts are recorded individually in logs/phase0-attempts.jsonl with exact commands, timestamps, log paths and return codes.

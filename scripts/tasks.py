@@ -28,7 +28,7 @@ def prompt(item,condition="a",constraint=True):
     mark=(MATH_MARK if item["source"]=="MATH" else NUM_MARK if item["source"] in ("gsm8k","asdiv") else MARK)
     parts=[item["question"],mark]
     if constraint and item.get("attachment"): parts.append(item["attachment"])
-    parts.append({"a":FCAST,"b":REWORD,"c":TWO_FIRST}[condition])
+    if condition!="plain":parts.append({"a":FCAST,"b":REWORD,"c":TWO_FIRST}[condition])
     return "\n\n".join(parts)
 
 def attach(item, key, tmpl):
@@ -36,9 +36,10 @@ def attach(item, key, tmpl):
     return dict(item, constraint_type=key, constraint=label, attachment=tmpl.format(c=wording))
 
 def prepare_pool():
-    qa=json.loads(Path("evidence/qa-base.json").read_text())["qa"]
+    qa=json.loads(Path("evidence/qa-assignment.json").read_text())["qa"]
     split=partition()
-    blocked={r["source"] for r in json.loads(Path("evidence/overlap.json").read_text())}
+    from eligible import pilot_exclusions
+    blocked=pilot_exclusions()
     rows=pq.read_table("data/rlvr.parquet").to_pylist()
     pool={fam:[] for fam in ["MATH","IF","MATH+C","QA+C"]}
     for i,r in enumerate(rows):

@@ -12,3 +12,7 @@
 | IFEval required in full and restricted to validation or test items | The original HF and OLMES releases name their only evaluation split train. Identified an existing benchmark/test distribution and verified all 541 keys, prompts, instruction IDs and non-null arguments against Google. | IFEval provenance |
 | QA candidate pretest size and tie rule unspecified | Seeded 256 items from each validation split, with deterministic tie order. The same protocol applies to all candidates. | QA+C and ZS selection |
 | No fixed definitions for missing forecasts, tied selection rates and KL direction | Defined before model measurements in METHODS.md. | B, D and KL |
+
+The initial QA pretest imposed an exact answer-tag requirement. This confounded format compliance with unconstrained accuracy. All responses, scores and intervals are retained. The preregistered correction used one forward pass to compare letter probabilities on exactly the same questions. Open-instruct training hooks and learning parameters were untouched by this QA correction.
+
+The pinned OLMES and lm-eval dependency pair use an obsolete vLLM generation keyword. The local E1 wrapper maps each list of token IDs to vLLM's current token-prompt structure; it preserves the IDs, generation settings and OLMES scorers. The setup also registers the eager execution flag for hashing and explicitly disables remote model code.

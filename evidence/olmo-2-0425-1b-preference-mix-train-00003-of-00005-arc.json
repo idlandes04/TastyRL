@@ -1,0 +1,152 @@
+[
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 7082,
+    "split": "test",
+    "qa_row": 957,
+    "qa_id": "Mercury_7162803",
+    "question": "At an archaeological dig site, scientists, volunteers, and students collect items used by people living hundreds of years ago. To determine the history of the different people who may have lived at the site, which is the best method to classify the recovered items?",
+    "choices": [
+      "by the type of item",
+      "by the size of the item",
+      "by the person who located the item",
+      "by the soil layer where the item was found"
+    ],
+    "matching_excerpt": "q: you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. at an archaeological dig site, scientists, volunteers, and students collect items used by people living hundreds of years ago. to determine the history of the different people who may have lived at the site, which is the best method to classify the recovered items? (a) by the type of item (b) by the size of the item (c) by the person who located the item (d) by the soil layer where the item was found a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 12731,
+    "split": "train",
+    "qa_row": 1082,
+    "qa_id": "Mercury_7245770",
+    "question": "Which is an example of primary ecological succession?",
+    "choices": [
+      "plants and animals invading an abandoned crop field",
+      "mangroves stabilizing the soils on tropical coasts",
+      "minerals spurring rapid plant growth",
+      "lichen growth on rocks"
+    ],
+    "matching_excerpt": "ut. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. which is an example of primary ecological succession? (a) plants and animals invading an abandoned crop field (b) mangroves stabilizing the soils on tropical coasts (c) minerals spurring rapid plant growth (d) lichen growth on rocks"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 13084,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "tion (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. see one example below: problem: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand solution: c explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. problem: in which organism can cell walls be found? (a) moth (b) grass (c) snake (d) hawk solution:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 13084,
+    "split": "test",
+    "qa_row": 2001,
+    "qa_id": "Mercury_405953",
+    "question": "In which organism can cell walls be found?",
+    "choices": [
+      "moth",
+      "grass",
+      "snake",
+      "hawk"
+    ],
+    "matching_excerpt": "'d'. there is only one correct answer for each question. see one example below: problem: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand solution: c explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. problem: in which organism can cell walls be found? (a) moth (b) grass (c) snake (d) hawk solution:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 17024,
+    "split": "train",
+    "qa_row": 546,
+    "qa_id": "NYSEDREGENTS_2007_4_30",
+    "question": "A decomposer is an organism that",
+    "choices": [
+      "preys on other animals",
+      "eats only plants",
+      "recycles nutrients",
+      "uses sunlight to make food"
+    ],
+    "matching_excerpt": "xample input: question: a student poured water into a plastic tray. the student then put the tray into the freezer. what property of the water changed as the water froze? (a) the water became a gas. (b) the mass of water increased. (c) the water took a definite shape. (d) the flavor of the water changed? example output: c. example input: question: a decomposer is an organism that (a) preys on other animals (b) eats only plants (c) recycles nutrients (d) uses sunlight to make food? example output: c. example input: question: an organism's lifespan ends with (a) death (b) reproduction (c) growth (d) egg? example output:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 19944,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "ce question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. one example is below. q: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand a: c rationale: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. q: which is an example of water condensing? (a) a puddle disappearing on a hot summer afternoon (b) sweat forming on your forehead after you do a lot of exercise (c) ice cubes melting when you put them out in the sun (d) dew forming on plants during a cold night a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 19944,
+    "split": "train",
+    "qa_row": 1387,
+    "qa_id": "NAEP_2005_4_S13+9",
+    "question": "Which is an example of water condensing?",
+    "choices": [
+      "A puddle disappearing on a hot summer afternoon",
+      "Sweat forming on your forehead after you do a lot of exercise",
+      "Ice cubes melting when you put them out in the sun",
+      "Dew forming on plants during a cold night"
+    ],
+    "matching_excerpt": "acters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. one example is below. q: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand a: c rationale: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. q: which is an example of water condensing? (a) a puddle disappearing on a hot summer afternoon (b) sweat forming on your forehead after you do a lot of exercise (c) ice cubes melting when you put them out in the sun (d) dew forming on plants during a cold night a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 26982,
+    "split": "validation",
+    "qa_row": 95,
+    "qa_id": "Mercury_7082688",
+    "question": "As water cools to a temperature of zero degrees Celsius and forms ice, water molecules tend to",
+    "choices": [
+      "move farther apart.",
+      "vibrate rapidly.",
+      "flow more randomly.",
+      "gradually expand."
+    ],
+    "matching_excerpt": "ence question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. input: consider input: as water cools to a temperature of zero degrees celsius and forms ice, water molecules tend to (a) move farther apart. (b) vibrate rapidly. (c) flow more randomly. (d) gradually expand. output: a input: consider input: water vapor sometimes condenses into stratus clouds that are in contact with the ground. what forms as a result of this process? (a) ozone (b) methane (c) fog (d) smoke output: c input: consider input: in 1609, galileo galilei used lenses to construct the first telescope. his telescope allowed him to observe many objects in space. his invention of the telescope and the data he gathered directly contributed to the understanding that (a) earth is the center of the universe. (b) the planets revolve around the sun. (c) all stars eventually explode. (d) the universe has man"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 26982,
+    "split": "test",
+    "qa_row": 2168,
+    "qa_id": "Mercury_7217875",
+    "question": "Water vapor sometimes condenses into stratus clouds that are in contact with the ground. What forms as a result of this process?",
+    "choices": [
+      "ozone",
+      "methane",
+      "fog",
+      "smoke"
+    ],
+    "matching_excerpt": "rom one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. input: consider input: as water cools to a temperature of zero degrees celsius and forms ice, water molecules tend to (a) move farther apart. (b) vibrate rapidly. (c) flow more randomly. (d) gradually expand. output: a input: consider input: water vapor sometimes condenses into stratus clouds that are in contact with the ground. what forms as a result of this process? (a) ozone (b) methane (c) fog (d) smoke output: c input: consider input: in 1609, galileo galilei used lenses to construct the first telescope. his telescope allowed him to observe many objects in space. his invention of the telescope and the data he gathered directly contributed to the understanding that (a) earth is the center of the universe. (b) the planets revolve around the sun. (c) all stars eventually explode. (d) the universe has many galaxies."
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 26982,
+    "split": "train",
+    "qa_row": 2242,
+    "qa_id": "Mercury_7110040",
+    "question": "In 1609, Galileo Galilei used lenses to construct the first telescope. His telescope allowed him to observe many objects in space. His invention of the telescope and the data he gathered directly contributed to the understanding that",
+    "choices": [
+      "Earth is the center of the universe.",
+      "the planets revolve around the Sun.",
+      "all stars eventually explode.",
+      "the universe has many galaxies."
+    ],
+    "matching_excerpt": "water molecules tend to (a) move farther apart. (b) vibrate rapidly. (c) flow more randomly. (d) gradually expand. output: a input: consider input: water vapor sometimes condenses into stratus clouds that are in contact with the ground. what forms as a result of this process? (a) ozone (b) methane (c) fog (d) smoke output: c input: consider input: in 1609, galileo galilei used lenses to construct the first telescope. his telescope allowed him to observe many objects in space. his invention of the telescope and the data he gathered directly contributed to the understanding that (a) earth is the center of the universe. (b) the planets revolve around the sun. (c) all stars eventually explode. (d) the universe has many galaxies."
+  }
+]

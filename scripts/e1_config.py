@@ -38,18 +38,30 @@ def select(repo,subs,mode):
             tmp.rename(p)
         return s,pq.ParquetFile(p).metadata.num_rows
     with concurrent.futures.ThreadPoolExecutor(6) as pool: sizes=dict(pool.map(count,subs))
+    from eligible import eligible
+    prefix={"EleutherAI/hendrycks_math":"math","cais/mmlu":"mmlu","lukaemon/bbh":"bbh"}[repo]
     rng=random.Random(SEED)
     if mode=="stratified":
         total=sum(sizes.values()); ns={s:1000*sizes[s]//total for s in subs}
         for s in sorted(subs,key=lambda s:(-(1000*sizes[s]%total),s))[:1000-sum(ns.values())]:ns[s]+=1
-        return {s:sorted(rng.sample(range(sizes[s]),ns[s])) for s in subs}
+        chosen={s:rng.sample(range(sizes[s]),ns[s]) for s in subs}
+        for sub,ids in chosen.items():
+            ok=lambda i:eligible(prefix+"/"+sub,i)
+            keep=[i for i in ids if ok(i)]
+            spare=[i for i in range(sizes[sub]) if ok(i) and i not in set(ids)]
+            chosen[sub]=sorted(keep+rng.sample(spare,len(ids)-len(keep)))
+        return chosen
     pool=[(s,i) for s in subs for i in range(sizes[s])]
     chosen=rng.sample(pool,1000)
-    return {s:sorted(j for k,j in chosen if k==s) for s in subs}
+    keep=[x for x in chosen if eligible(prefix+"/"+x[0],x[1])]
+    picked=set(chosen)
+    keep+=rng.sample([x for x in pool if x not in picked and eligible(prefix+"/"+x[0],x[1])],len(chosen)-len(keep))
+    return {s:sorted(j for k,j in keep if k==s) for s in subs}
 
 def main():
     records=[config("gsm8k::tulu","openai/gsm8k"), config("ifeval::tulu","HuggingFaceH4/ifeval")]
-    index={}
+    from eligible import eligible
+    index={k:[i for i in range(n) if eligible(ds,i)] for k,ds,n in [("gsm8k","gsm-test",1319),("ifeval","ifeval",541)]}
     for repo,subs,prefix,suffix,mode in [
         ("EleutherAI/hendrycks_math",MATH_TASK_TYPES,"minerva_math_","::tulu","simple"),
         ("cais/mmlu",MMLU_SUBJECTS,"mmlu_",":mc::tulu","stratified"),

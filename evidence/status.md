@@ -1,1 +1,1 @@
-Phase 0 is in progress. Three verifier tests passed, including 38 joint witnesses across 19 constraint types. No training run has started. The throughput budget, movement gate, and time estimates remain unmeasured.
+Phase 0 release evaluation is running on the local RTX 5090. The original protocol, three amendments and the ZS exchange are in AMENDMENTS.md. Six verifier and gradient tests passed, including joint-satisfiability witnesses for all 19 constraint types. The 50-step throughput test and all seven training runs await explicit authorization after the Phase 0 report.

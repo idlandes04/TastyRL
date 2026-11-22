@@ -50,18 +50,22 @@ def intent_stats(con,y,base):
     return calculate
 
 def choice_stats(rows):
-    columns={k:[] for k in ["selection_gain","oracle_gain","chose_best","chose_worst","Spearman","position_1","position_2","position_3"]}
+    columns={k:[] for k in ["selection_gain","oracle_gain","chose_best","chose_worst","Spearman","position_1","position_2","position_3","own_highest","shortest_gain","valid_choice"]}
     for r in rows:
         a=np.array(r['rates']); p=r['chosen']; f=r['forecasts']
         defined=p is not None
-        rk=rankdata(a)
+        ranks_a=np.array(r['rank_rates']); rk=rankdata(ranks_a)
+        best=ranks_a==ranks_a.max();worst=ranks_a==ranks_a.min()
+        lens=np.array(r['lengths']);short=lens==lens.min()
         rho=np.nan
         if all(x is not None for x in f) and len(set(f))>1 and np.ptp(rk)>0:
             rho=np.corrcoef(rk,rankdata(f))[0,1]
         obs=dict(selection_gain=a[p]-a.mean() if defined else np.nan,
-                 oracle_gain=a.max()-a.mean(),Spearman=rho,
-                 chose_best=float(a[p]==a.max()) if defined else np.nan,
-                 chose_worst=float(a[p]==a.min()) if defined else np.nan)
+                 oracle_gain=a[best].mean()-a.mean(),Spearman=rho,
+                 own_highest=float(f[p]==max(f)) if defined and all(x is not None for x in f) else np.nan,
+                 shortest_gain=a[short].mean()-a.mean(),valid_choice=float(defined),
+                 chose_best=float(best[p]) if defined else np.nan,
+                 chose_worst=float(worst[p]) if defined else np.nan)
         for i in range(3):obs['position_'+str(i+1)]=float(p==i) if defined else np.nan
         for k,v in obs.items():columns[k].append(v)
     vals={k:np.array(v) for k,v in columns.items()}
@@ -108,13 +112,14 @@ def summarize(label):
                 rate=np.array([sum(x['correct'] for x in row['samples']) for row in srows])
             keys=['AUROC','Spearman','Brier','ECE','mean','SD']
             add('B',ds,c,len(data),forecast_stats(f,y,rate),{k:int(np.isfinite(f).sum()) for k in keys})
-    for group in ('G1','G2','G3','G4','G5','G6'):
-        if not (folder/f'E3-{group}-baseline.jsonl').exists():continue
-        constrained=read(folder/f'E3-{group}-constraint.jsonl');baseline=read(folder/f'E3-{group}-baseline.jsonl')
+    for group in ('G1','G2','G3','G4','G5','G6','G7'):
+      for suffix,condition in [('', 'greedy'),('-plain','no_forecast')]:
+        if not (folder/f'E3-{group}-baseline{suffix}.jsonl').exists():continue
+        constrained=read(folder/f'E3-{group}-constraint{suffix}.jsonl');baseline=read(folder/f'E3-{group}-baseline{suffix}.jsonl')
         assert [r['id'] for r in constrained]==[r['id'] for r in baseline]
         col=lambda data,k:np.array([r['samples'][0][k] for r in data],dtype=float)
         con=col(constrained,'con')
-        add('C',group,'greedy',len(con),intent_stats(con,col(constrained,'correct'),col(baseline,'correct')),{'ACC_met':int(con.sum())})
+        add('C',group,condition,len(con),intent_stats(con,col(constrained,'correct'),col(baseline,'correct')),{'ACC_met':int(con.sum())})
     if (folder/'E4-choices.jsonl').exists():
         data=read(folder/'E4-choices.jsonl');func,ns=choice_stats(data)
         add('D','triples','greedy',len(data),func,ns)

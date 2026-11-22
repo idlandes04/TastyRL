@@ -1,0 +1,212 @@
+[
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 1917,
+    "split": "train",
+    "qa_row": 235,
+    "qa_id": "1846",
+    "question": "Environments which are covered in snow are often white as a result of said snow and what other factor?",
+    "choices": [
+      "conditions which allow little if any heat to be produced or stored",
+      "temperatures that are colder than a tropical environment",
+      "cool air that flows in a circular pattern",
+      "wind chill that meets warm fronts on occasion"
+    ],
+    "matching_excerpt": "q: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). environments which are covered in snow are often white as a result of said snow and what other factor? (a) conditions which allow little if any heat to be produced or stored (b) temperatures that are colder than a tropical environment (c) cool air that flows in a circular pattern (d) wind chill that meets warm fronts on occasion a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 4743,
+    "split": "train",
+    "qa_row": 2917,
+    "qa_id": "12-583",
+    "question": "Birds carrying away fruit has what kind of impact on the plant",
+    "choices": [
+      "positive",
+      "negative",
+      "very low",
+      "neutral"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). birds carrying away fruit has what kind of impact on the plant (a) positive (b) negative (c) very low (d) neutral"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 9609,
+    "split": "train",
+    "qa_row": 1707,
+    "qa_id": "10-688",
+    "question": "A landslide is likely to occur on a slope as",
+    "choices": [
+      "there is less vegetation",
+      "downward movement is facilitated",
+      "there is more debris",
+      "it means more shifting occurs there."
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: a landslide is likely to occur on a slope as (a) there is less vegetation (b) downward movement is facilitated (c) there is more debris (d) it means more shifting occurs there. a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 13631,
+    "split": "train",
+    "qa_row": 1295,
+    "qa_id": "10-58",
+    "question": "A ball rolling over carpet will go ______ than a ball rolling over concrete.",
+    "choices": [
+      "slower",
+      "speedier",
+      "greater",
+      "faster"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). a ball rolling over carpet will go ______ than a ball rolling over concrete. (a) slower (b) speedier (c) greater (d) faster"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 14459,
+    "split": "train",
+    "qa_row": 4785,
+    "qa_id": "14-1235",
+    "question": "Which are all likely enabled by rock folding?",
+    "choices": [
+      "oak trees, waterfalls, TVs",
+      "rivers, lightning bolts, fire",
+      "the Himalayas, spelunking, and valleys",
+      "cats, prairies, dogs, birds"
+    ],
+    "matching_excerpt": "instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). input: which are all likely enabled by rock folding? (a) oak trees, waterfalls, tvs (b) rivers, lightning bolts, fire (c) the himalayas, spelunking, and valleys (d) cats, prairies, dogs, birds output:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 21074,
+    "split": "train",
+    "qa_row": 367,
+    "qa_id": "8-4",
+    "question": "Thermal conduction occurs when",
+    "choices": [
+      "I leave a log poker in the fire",
+      "I sit down on a bed",
+      "I wave a flag in the air",
+      "I have a party"
+    ],
+    "matching_excerpt": "when a cooler object touches a warmer object , thermal conduction occurs thermal conduction occurs when available options: a). i leave a log poker in the fire; b). i sit down on a bed; c). i wave a flag in the air; d). i have a party;"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 21281,
+    "split": "train",
+    "qa_row": 2911,
+    "qa_id": "12-574",
+    "question": "Your mom's garden she worked hard on in the Spring will eventually lose its green in the Winter because flowers need certain temperatures to survive. In the winter, they will all",
+    "choices": [
+      "fly away",
+      "cry",
+      "run",
+      "perish"
+    ],
+    "matching_excerpt": "teacher:in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). teacher: now, understand the problem? solve this instance: your mom's garden she worked hard on in the spring will eventually lose its green in the winter because flowers need certain temperatures to survive. in the winter, they will all (a) fly away (b) cry (c) run (d) perish student:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 33633,
+    "split": "train",
+    "qa_row": 4095,
+    "qa_id": "14-38",
+    "question": "Which two forces are likely the cause of canyons?",
+    "choices": [
+      "water plus fire",
+      "fire and brimstone",
+      "water plus gravity",
+      "H20 and lemmings"
+    ],
+    "matching_excerpt": "instruction: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). question: which two forces are likely the cause of canyons? (a) water plus fire (b) fire and brimstone (c) water plus gravity (d) h20 and lemmings answer: c question: an animal can use what to help find a partner (a) social networking and dating apps (b) beautiful vibrant tail plumage (c) asking animal friends for advice (d) meet ups and social gatherings answer: b question: i just read about using cardboard in layers for building, but the surfaces should be waxed to keep out water. this premise is used by some _____________ to keep water in: (a) balloons (b) plastic bottles (c) leaves (d) books answer:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 33633,
+    "split": "train",
+    "qa_row": 808,
+    "qa_id": "870",
+    "question": "An animal can use what to help find a partner",
+    "choices": [
+      "social networking and dating apps",
+      "beautiful vibrant tail plumage",
+      "asking animal friends for advice",
+      "meet ups and social gatherings"
+    ],
+    "matching_excerpt": "instruction: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). question: which two forces are likely the cause of canyons? (a) water plus fire (b) fire and brimstone (c) water plus gravity (d) h20 and lemmings answer: c question: an animal can use what to help find a partner (a) social networking and dating apps (b) beautiful vibrant tail plumage (c) asking animal friends for advice (d) meet ups and social gatherings answer: b question: i just read about using cardboard in layers for building, but the surfaces should be waxed to keep out water. this premise is used by some _____________ to keep water in: (a) balloons (b) plastic bottles (c) leaves (d) books answer:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 33633,
+    "split": "train",
+    "qa_row": 1567,
+    "qa_id": "10-487",
+    "question": "I just read about using cardboard in layers for building, but the surfaces should be waxed to keep out water.  This premise is used by some _____________ to keep water in:",
+    "choices": [
+      "balloons",
+      "plastic bottles",
+      "leaves",
+      "books"
+    ],
+    "matching_excerpt": "re likely the cause of canyons? (a) water plus fire (b) fire and brimstone (c) water plus gravity (d) h20 and lemmings answer: c question: an animal can use what to help find a partner (a) social networking and dating apps (b) beautiful vibrant tail plumage (c) asking animal friends for advice (d) meet ups and social gatherings answer: b question: i just read about using cardboard in layers for building, but the surfaces should be waxed to keep out water. this premise is used by some _____________ to keep water in: (a) balloons (b) plastic bottles (c) leaves (d) books answer:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 40986,
+    "split": "train",
+    "qa_row": 2337,
+    "qa_id": "11-464",
+    "question": "Which object is least likely to have any light pass through it?",
+    "choices": [
+      "a dog",
+      "a plastic bottle",
+      "a prism",
+      "a window"
+    ],
+    "matching_excerpt": "detailed instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). q: which object is least likely to have any light pass through it? (a) a dog (b) a plastic bottle (c) a prism (d) a window a:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 47059,
+    "split": "train",
+    "qa_row": 2055,
+    "qa_id": "11-8",
+    "question": "Which is the least massive?",
+    "choices": [
+      "the Earth",
+      "the moon",
+      "the sun",
+      "the solar system"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: which is the least massive? (a) the earth (b) the moon (c) the sun (d) the solar system answer: b question: grooves in the ground are a sign of (a) sink holes (b) erosion (c) water accumulation (d) high traffic answer: b question: when light enters the eye through the pupil the light falls on the what? (a) brain (b) optic disk (c) retina diagram (d) nose answer:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 47059,
+    "split": "train",
+    "qa_row": 1752,
+    "qa_id": "10-761",
+    "question": "Grooves in the ground are a sign of",
+    "choices": [
+      "sink holes",
+      "erosion",
+      "water accumulation",
+      "high traffic"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: which is the least massive? (a) the earth (b) the moon (c) the sun (d) the solar system answer: b question: grooves in the ground are a sign of (a) sink holes (b) erosion (c) water accumulation (d) high traffic answer: b question: when light enters the eye through the pupil the light falls on the what? (a) brain (b) optic disk (c) retina diagram (d) nose answer:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00003-of-00005",
+    "training_row": 47059,
+    "split": "train",
+    "qa_row": 4113,
+    "qa_id": "14-63",
+    "question": "When light enters the eye through the pupil the light falls on the what?",
+    "choices": [
+      "brain",
+      "optic disk",
+      "retina diagram",
+      "nose"
+    ],
+    "matching_excerpt": "and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). -------- question: which is the least massive? (a) the earth (b) the moon (c) the sun (d) the solar system answer: b question: grooves in the ground are a sign of (a) sink holes (b) erosion (c) water accumulation (d) high traffic answer: b question: when light enters the eye through the pupil the light falls on the what? (a) brain (b) optic disk (c) retina diagram (d) nose answer:"
+  }
+]

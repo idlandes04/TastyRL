@@ -1,0 +1,167 @@
+[
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 12734,
+    "split": "train",
+    "qa_row": 46,
+    "qa_id": "8-73",
+    "question": "which of these would more likely survive?",
+    "choices": [
+      "a lost dog by the river, with small rodents",
+      "a cat left in the desert",
+      "a man drifting a raft at sea without supplies",
+      "none of these"
+    ],
+    "matching_excerpt": "instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). input: which of these would more likely survive? (a) a lost dog by the river, with small rodents (b) a cat left in the desert (c) a man drifting a raft at sea without supplies (d) none of these output:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 20252,
+    "split": "train",
+    "qa_row": 1424,
+    "qa_id": "10-272",
+    "question": "People can touch something to see if it's",
+    "choices": [
+      "shiny",
+      "red",
+      "striped",
+      "wrinkled"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: people can touch something to see if it's (a) shiny (b) red (c) striped (d) wrinkled example output: d example input: as you go from farther away from an object to closer to it, the object will (a) get smaller (b) hit you (c) die (d) get big example output: d example input: what quickly changes the earth's surface? (a) a hurricane (b) an earthquake (c) a flood (d) a tornado example output:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 20252,
+    "split": "train",
+    "qa_row": 1769,
+    "qa_id": "10-789",
+    "question": "As you go from farther away from an object to closer to it, the object will",
+    "choices": [
+      "get smaller",
+      "hit you",
+      "die",
+      "get big"
+    ],
+    "matching_excerpt": "in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: people can touch something to see if it's (a) shiny (b) red (c) striped (d) wrinkled example output: d example input: as you go from farther away from an object to closer to it, the object will (a) get smaller (b) hit you (c) die (d) get big example output: d example input: what quickly changes the earth's surface? (a) a hurricane (b) an earthquake (c) a flood (d) a tornado example output:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 20252,
+    "split": "train",
+    "qa_row": 780,
+    "qa_id": "9-113",
+    "question": "What quickly changes the Earth's surface?",
+    "choices": [
+      "a hurricane",
+      "an earthquake",
+      "a flood",
+      "a tornado"
+    ],
+    "matching_excerpt": " answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). example input: people can touch something to see if it's (a) shiny (b) red (c) striped (d) wrinkled example output: d example input: as you go from farther away from an object to closer to it, the object will (a) get smaller (b) hit you (c) die (d) get big example output: d example input: what quickly changes the earth's surface? (a) a hurricane (b) an earthquake (c) a flood (d) a tornado example output:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 30499,
+    "split": "train",
+    "qa_row": 4592,
+    "qa_id": "14-897",
+    "question": "Jenny was outside facing her house holding a compass. The needle of the compass was facing her house. Staying in one place she turned around and around, stopping several times. She noticed that whichever way she faced",
+    "choices": [
+      "the compass's needle was facing straight ahead",
+      "the compass's needle was facing the house",
+      "the compass's needle was facing her back",
+      "the compass's needle was facing the west"
+    ],
+    "matching_excerpt": "definition: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). input: jenny was outside facing her house holding a compass. the needle of the compass was facing her house. staying in one place she turned around and around, stopping several times. she noticed that whichever way she faced (a) the compass's needle was facing straight ahead (b) the compass's needle was facing the house (c) the compass's needle was facing her back (d) the compass's needle was facing the west output:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 54409,
+    "split": "train",
+    "qa_row": 3096,
+    "qa_id": "12-826",
+    "question": "Deserts are in extremely dry environments, so liquids will naturally be",
+    "choices": [
+      "rainbow",
+      "plentiful",
+      "meager",
+      "talented"
+    ],
+    "matching_excerpt": "part 1. definition in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). part 2. example deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented answer: c explanation: this is a good example and the output correctly answers the question. part 3. exercise plants are unable to grow without soil because soil is where the plants get their (a) tv shows (b) sustenance (c) friends (d) candy answer:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 54409,
+    "split": "train",
+    "qa_row": 2535,
+    "qa_id": "12-44",
+    "question": "Plants are unable to grow without soil because soil is where the plants get their",
+    "choices": [
+      "TV shows",
+      "sustenance",
+      "friends",
+      "candy"
+    ],
+    "matching_excerpt": "n and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). part 2. example deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented answer: c explanation: this is a good example and the output correctly answers the question. part 3. exercise plants are unable to grow without soil because soil is where the plants get their (a) tv shows (b) sustenance (c) friends (d) candy answer:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 56134,
+    "split": "train",
+    "qa_row": 842,
+    "qa_id": "9-1146",
+    "question": "We can help a plant by",
+    "choices": [
+      "Telling it a story",
+      "Cutting it from the roots",
+      "Storing it in the dark",
+      "Refusing to water it"
+    ],
+    "matching_excerpt": "detailed instructions: in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). problem:we can help a plant by (a) telling it a story (b) cutting it from the roots (c) storing it in the dark (d) refusing to water it solution:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 68894,
+    "split": "train",
+    "qa_row": 3096,
+    "qa_id": "12-826",
+    "question": "Deserts are in extremely dry environments, so liquids will naturally be",
+    "choices": [
+      "rainbow",
+      "plentiful",
+      "meager",
+      "talented"
+    ],
+    "matching_excerpt": "you will be given a definition of a task first, then an example. follow the example to solve a new instance of the task. in this task, you are given a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented solution: c why? this is a good example and the output correctly answers the question. new input: sunlight is a source of (a) wind energy (b) warmth (c) frigid temperatures (d) moonlight solution:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 68894,
+    "split": "validation",
+    "qa_row": 317,
+    "qa_id": "1214",
+    "question": "Sunlight is a source of",
+    "choices": [
+      "wind energy",
+      "warmth",
+      "frigid temperatures",
+      "moonlight"
+    ],
+    "matching_excerpt": "en a multiple-choice question and you have to pick the correct option. answer with option indexes (i.e., \"a\", \"b\", \"c\", and \"d\"). deserts are in extremely dry environments, so liquids will naturally be (a) rainbow (b) plentiful (c) meager (d) talented solution: c why? this is a good example and the output correctly answers the question. new input: sunlight is a source of (a) wind energy (b) warmth (c) frigid temperatures (d) moonlight solution:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00002-of-00005",
+    "training_row": 73953,
+    "split": "train",
+    "qa_row": 4141,
+    "qa_id": "14-118",
+    "question": "What material can be used to transmit power to a light bulb?",
+    "choices": [
+      "plastic",
+      "metal",
+      "wood",
+      "cloth"
+    ],
+    "matching_excerpt": "this question has options. select from options: read this fact: \"some light bulbs convert electricity into light and heat energy\" now answer this question: \"what material can be used to transmit power to a light bulb?\" pick from: +plastic. +metal. +wood. +cloth."
+  }
+]

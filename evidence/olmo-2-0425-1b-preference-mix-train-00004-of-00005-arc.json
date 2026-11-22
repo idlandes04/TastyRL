@@ -1,0 +1,62 @@
+[
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00004-of-00005",
+    "training_row": 11045,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "re given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand output: c seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. new input case for you: specialized cells protect the human body from disease-causing microbes by (a) producing chemicals that destroy the microbes (b) dissolving wastes from the microbes (c) creating recessive genes in the microbes (d) supplying oxygen and nutrients to the microbes output:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00004-of-00005",
+    "training_row": 11045,
+    "split": "validation",
+    "qa_row": 441,
+    "qa_id": "NYSEDREGENTS_2014_8_7",
+    "question": "Specialized cells protect the human body from disease-causing microbes by",
+    "choices": [
+      "producing chemicals that destroy the microbes",
+      "dissolving wastes from the microbes",
+      "creating recessive genes in the microbes",
+      "supplying oxygen and nutrients to the microbes"
+    ],
+    "matching_excerpt": "racters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand output: c seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. new input case for you: specialized cells protect the human body from disease-causing microbes by (a) producing chemicals that destroy the microbes (b) dissolving wastes from the microbes (c) creating recessive genes in the microbes (d) supplying oxygen and nutrients to the microbes output:"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00004-of-00005",
+    "training_row": 34800,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "re given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand example solution: c example explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. problem: which of the following allows a cell to become specialized? (a) location of the cell in the body (b) function of the cell in the body (c) different patterns of gene expression (d) different combinations of genes in the nucleus"
+  },
+  {
+    "training_source": "olmo-2-0425-1b-preference-mix-train-00004-of-00005",
+    "training_row": 34800,
+    "split": "train",
+    "qa_row": 1341,
+    "qa_id": "Mercury_7240783",
+    "question": "Which of the following allows a cell to become specialized?",
+    "choices": [
+      "location of the cell in the body",
+      "function of the cell in the body",
+      "different patterns of gene expression",
+      "different combinations of genes in the nucleus"
+    ],
+    "matching_excerpt": ", 'c', 'd'. there is only one correct answer for each question. example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand example solution: c example explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. problem: which of the following allows a cell to become specialized? (a) location of the cell in the body (b) function of the cell in the body (c) different patterns of gene expression (d) different combinations of genes in the nucleus"
+  }
+]

@@ -1,0 +1,1186 @@
+[
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 10765,
+    "split": "train",
+    "qa_row": 1286,
+    "qa_id": "MCAS_2003_5_24",
+    "question": "During which of the processes below does water vapor change to liquid water?",
+    "choices": [
+      "melting",
+      "freezing",
+      "evaporation",
+      "condensation"
+    ],
+    "matching_excerpt": "breaks down sugar molecules after they enter the cell. what results from this process? problem: write a question you would see in a school textbook. answer: which tool would be best to measure the length of a butterfly? question: write a question you would see in a school textbook. options: - melting - freezing - evaporation - condensation answer: during which of the processes below does water vapor change to liquid water? an example of a grad-school level question? which action is an example of an exothermic process? random question?"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 18439,
+    "split": "train",
+    "qa_row": 862,
+    "qa_id": "Mercury_SC_400051",
+    "question": "When a guitar string is plucked, sound is produced by",
+    "choices": [
+      "the size of the guitar.",
+      "the metal on the guitar.",
+      "the wood on the guitar.",
+      "the vibrations of the string."
+    ],
+    "matching_excerpt": "one of the following characters: 'a', 'b, 'c', 'd', 'e'. the \"a\"-\"d\" responses correspond to the answer options mentioned in the input. there is a 5th option \"e\" which should be used for questions for which you're not sure about the answer (e.g., when the questions do not provide enough information to answer). let me give you an example: question: when a guitar string is plucked, sound is produced by (a) the size of the guitar. (b) the metal on the guitar. (c) the wood on the guitar. (d) the vibrations of the string. the answer to this example can be: d. here is why: we know that the vibrations of the string produces sound in a guitar. so, the correct answer has to be \"d\". ok. solve this: question: what characteristic helps a rabbit survive in a winter environment? (a) size (b) strength (c) long ears (d) camouflag? answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 18538,
+    "split": "train",
+    "qa_row": 715,
+    "qa_id": "Mercury_SC_401191",
+    "question": "Snapping a rubber band most likely produces which type of energy?",
+    "choices": [
+      "heat",
+      "light",
+      "sound",
+      "electrical"
+    ],
+    "matching_excerpt": "answer it?. if your answer consists of multiple spans of words from the question, separate those using a comma (\", \"). do not generate any word that is not present in the question. make sure that your response is contained in the given question and the words are in the same order as the question. grammatical correctness is not important. question: snapping a rubber band most likely produces which type of energy? (a) heat (b) light (c) sound (d) electrical?"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 19960,
+    "split": "train",
+    "qa_row": 690,
+    "qa_id": "NYSEDREGENTS_2006_8_37",
+    "question": "Some microorganisms cause human disease. Other microorganisms are used in making cheese, yogurt, and bread. Based on this information, the relationship between humans and microorganisms can be",
+    "choices": [
+      "beneficial, only",
+      "harmful, only",
+      "beneficial or harmful"
+    ],
+    "matching_excerpt": "are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. problem:some microorganisms cause human disease. other microorganisms are used in making cheese, yogurt, and bread. based on this information, the relationship between humans and microorganisms can be (a) beneficial, only (b) harmful, only (c) beneficial or harmful solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 22262,
+    "split": "test",
+    "qa_row": 2081,
+    "qa_id": "Mercury_7094605",
+    "question": "Which of these technologies helps a power company use renewable energy for the production of electricity?",
+    "choices": [
+      "hydroelectric power",
+      "nuclear power plants",
+      "natural gas generators",
+      "coal-fired power plants"
+    ],
+    "matching_excerpt": "e given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. question: which of these technologies helps a power company use renewable energy for the production of electricity? (a) hydroelectric power (b) nuclear power plants (c) natural gas generators (d) coal-fired power plants answer: a question: some people carry a mutated allele of a particular gene that makes them resistant to hiv infection and aids. which best describes this type of mutation? (a) beneficial (b) asexual (c) harmful (d) unicellular answer: a question: a forest was cleared for the building of a resort, but before construction began, secondary succession set in. which of these describes why secondary succession appeared so rapidly? (a) the clearing allowed mosses to grow quickly. (b) rock weathering occurred for lichens to grow. (c) exposed substrates allowed microbes to grow. (d) the soil comp"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 22262,
+    "split": "validation",
+    "qa_row": 157,
+    "qa_id": "Mercury_7216755",
+    "question": "Some people carry a mutated allele of a particular gene that makes them resistant to HIV infection and AIDS. Which best describes this type of mutation?",
+    "choices": [
+      "beneficial",
+      "asexual",
+      "harmful",
+      "unicellular"
+    ],
+    "matching_excerpt": " from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. question: which of these technologies helps a power company use renewable energy for the production of electricity? (a) hydroelectric power (b) nuclear power plants (c) natural gas generators (d) coal-fired power plants answer: a question: some people carry a mutated allele of a particular gene that makes them resistant to hiv infection and aids. which best describes this type of mutation? (a) beneficial (b) asexual (c) harmful (d) unicellular answer: a question: a forest was cleared for the building of a resort, but before construction began, secondary succession set in. which of these describes why secondary succession appeared so rapidly? (a) the clearing allowed mosses to grow quickly. (b) rock weathering occurred for lichens to grow. (c) exposed substrates allowed microbes to grow. (d) the soil components remained for plants to grow. answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 22262,
+    "split": "train",
+    "qa_row": 314,
+    "qa_id": "Mercury_7245228",
+    "question": "A forest was cleared for the building of a resort, but before construction began, secondary succession set in. Which of these describes why secondary succession appeared so rapidly?",
+    "choices": [
+      "The clearing allowed mosses to grow quickly.",
+      "Rock weathering occurred for lichens to grow.",
+      "Exposed substrates allowed microbes to grow.",
+      "The soil components remained for plants to grow."
+    ],
+    "matching_excerpt": ") hydroelectric power (b) nuclear power plants (c) natural gas generators (d) coal-fired power plants answer: a question: some people carry a mutated allele of a particular gene that makes them resistant to hiv infection and aids. which best describes this type of mutation? (a) beneficial (b) asexual (c) harmful (d) unicellular answer: a question: a forest was cleared for the building of a resort, but before construction began, secondary succession set in. which of these describes why secondary succession appeared so rapidly? (a) the clearing allowed mosses to grow quickly. (b) rock weathering occurred for lichens to grow. (c) exposed substrates allowed microbes to grow. (d) the soil components remained for plants to grow. answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 26467,
+    "split": "train",
+    "qa_row": 751,
+    "qa_id": "Mercury_SC_408918",
+    "question": "The first microscopes were built in the 1600s. Microscopes have improved since then, but still perform the same job. How do microscopes most help scientists?",
+    "choices": [
+      "They make small objects easier to see.",
+      "They make distant objects appear closer.",
+      "They reduce the glare from shiny objects.",
+      "The improve the brightness of dim objects."
+    ],
+    "matching_excerpt": "answer it?. if your answer consists of multiple spans of words from the question, separate those using a comma (\", \"). do not generate any word that is not present in the question. make sure that your response is contained in the given question and the words are in the same order as the question. grammatical correctness is not important. question: the first microscopes were built in the 1600s. microscopes have improved since then, but still perform the same job. how do microscopes most help scientists? (a) they make small objects easier to see. (b) they make distant objects appear closer. (c) they reduce the glare from shiny objects. (d) the improve the brightness of dim objects.? output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 26964,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "tion (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. see one example below: problem: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand solution: c explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. problem: which statement identifies an energy source as renewable? (a) oil, because it is found underground. (b) wind, because it is always available. (c) water, because it is becoming scarce. (d) coal, because it was formed from plants. solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 26964,
+    "split": "train",
+    "qa_row": 345,
+    "qa_id": "Mercury_405139",
+    "question": "Which statement identifies an energy source as renewable?",
+    "choices": [
+      "Oil, because it is found underground.",
+      "Wind, because it is always available.",
+      "Water, because it is becoming scarce.",
+      "Coal, because it was formed from plants."
+    ],
+    "matching_excerpt": "'d'. there is only one correct answer for each question. see one example below: problem: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand solution: c explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. problem: which statement identifies an energy source as renewable? (a) oil, because it is found underground. (b) wind, because it is always available. (c) water, because it is becoming scarce. (d) coal, because it was formed from plants. solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 31158,
+    "split": "test",
+    "qa_row": 1543,
+    "qa_id": "Mercury_416411",
+    "question": "Which of the following contains most of the water on Earth?",
+    "choices": [
+      "the oceans",
+      "watersheds",
+      "the atmosphere",
+      "ice and aquifers"
+    ],
+    "matching_excerpt": "answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. teacher: now, understand the problem? solve this instance: which of the following contains most of the water on earth? (a) the oceans (b) watersheds (c) the atmosphere (d) ice and aquifers student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 31564,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "ce question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. one example is below. q: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand a: c rationale: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. q: residential construction is expanding in florida. the expansion has caused fragmentation of habitats. one of the results of the increased construction is a decrease in the number of large predators such as the coyote, black bear, and panther. which will be the most immediate local result of this fragmentation? (a) decrease in middle-sized predators (b) large predators will become extinct (c) increase in population of prey species (d) increase in population of top carnivores a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 31564,
+    "split": "train",
+    "qa_row": 1243,
+    "qa_id": "Mercury_7191170",
+    "question": "Residential construction is expanding in Florida. The expansion has caused fragmentation of habitats. One of the results of the increased construction is a decrease in the number of large predators such as the coyote, black bear, and panther. Which will be the most immediate local result of this fragmentation?",
+    "choices": [
+      "decrease in middle-sized predators",
+      "large predators will become extinct",
+      "increase in population of prey species",
+      "increase in population of top carnivores"
+    ],
+    "matching_excerpt": "acters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. one example is below. q: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand a: c rationale: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. q: residential construction is expanding in florida. the expansion has caused fragmentation of habitats. one of the results of the increased construction is a decrease in the number of large predators such as the coyote, black bear, and panther. which will be the most immediate local result of this fragmentation? (a) decrease in middle-sized predators (b) large predators will become extinct (c) increase in population of prey species (d) increase in population of top carnivores a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 34406,
+    "split": "train",
+    "qa_row": 1618,
+    "qa_id": "VASoL_2009_5_33",
+    "question": "What tool is used to determine the mass of an object?",
+    "choices": [
+      "Balance",
+      "Meter stick",
+      "Thermometer",
+      "Graduated cylinder"
+    ],
+    "matching_excerpt": "t?. if your answer consists of multiple spans of words from the question, separate those using a comma (\", \"). do not generate any word that is not present in the question. make sure that your response is contained in the given question and the words are in the same order as the question. grammatical correctness is not important. [ex q]: question: what tool is used to determine the mass of an object? (a) balance (b) meter stick (c) thermometer (d) graduated cylinder? [ex a]: tool, determine, mass [ex q]: question: a student adds a handful of snow to a glass of warm water. the water temperature will (a) increases (b) decrease (c) stay the same (d)? [ex a]: adds, snow, warm, water., water, temperature [ex q]: question: which system protects the organs and provides structure for the body? (a) digestive (b) urinary (c) respiratory (d) locomotion? [ex a]:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 34555,
+    "split": "train",
+    "qa_row": 1661,
+    "qa_id": "NYSEDREGENTS_2006_4_5",
+    "question": "Which tool is used to measure the volume of a liquid?",
+    "choices": [
+      "balance",
+      "ruler",
+      "thermometer",
+      "graduated cylinder"
+    ],
+    "matching_excerpt": "answer it?. if your answer consists of multiple spans of words from the question, separate those using a comma (\", \"). do not generate any word that is not present in the question. make sure that your response is contained in the given question and the words are in the same order as the question. grammatical correctness is not important. question: which tool is used to measure the volume of a liquid? (a) balance (b) ruler (c) thermometer (d) graduated cylinder? a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 35961,
+    "split": "test",
+    "qa_row": 734,
+    "qa_id": "Mercury_7188213",
+    "question": "Isle Royale is a large island in Lake Superior. During the 1800s, most of the trees were removed, and the wolves and moose that lived on the island died. In the early 1900s, moose were reintroduced to the island. By 1925, the moose population on Isle Royale rose to about 2,000 individuals. Which best explains how the moose population grew so rapidly?",
+    "choices": [
+      "The death rate was greater than the birth rate.",
+      "There was unlimited food for the moose to eat.",
+      "The birth rate was constant and few moose died.",
+      "There were no predators to control the population."
+    ],
+    "matching_excerpt": "you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. q: isle royale is a large island in lake superior. during the 1800s, most of the trees were removed, and the wolves and moose that lived on the island died. in the early 1900s, moose were reintroduced to the island. by 1925, the moose population on isle royale rose to about 2,000 individuals. which best explains how the moose population grew so rapidly? (a) the death rate was greater than the birth rate. (b) there was unlimited food for the moose to eat. (c) the birth rate was constant and few moose died. (d) there were no predators to control the population. a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 38042,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "re given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand output: c seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. new input case for you: which technology used to generate electrical power involves a trade-off between economical electricity and long-term waste disposal problems? (a) fossil fuel (b) nuclear reactor (c) solar collector (d) wind turbine output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 38042,
+    "split": "train",
+    "qa_row": 1069,
+    "qa_id": "Mercury_7093135",
+    "question": "Which technology used to generate electrical power involves a trade-off between economical electricity and long-term waste disposal problems?",
+    "choices": [
+      "fossil fuel",
+      "nuclear reactor",
+      "solar collector",
+      "wind turbine"
+    ],
+    "matching_excerpt": "racters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand output: c seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. new input case for you: which technology used to generate electrical power involves a trade-off between economical electricity and long-term waste disposal problems? (a) fossil fuel (b) nuclear reactor (c) solar collector (d) wind turbine output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 38561,
+    "split": "test",
+    "qa_row": 601,
+    "qa_id": "Mercury_SC_406026",
+    "question": "Which is a factor that most likely would affect the climate in a particular area?",
+    "choices": [
+      "amount of lightning",
+      "distance from an ocean",
+      "number of earthquakes",
+      "shape of the shoreline"
+    ],
+    "matching_excerpt": "you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. q: which is a factor that most likely would affect the climate in a particular area? (a) amount of lightning (b) distance from an ocean (c) number of earthquakes (d) shape of the shoreline a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 39923,
+    "split": "test",
+    "qa_row": 2312,
+    "qa_id": "Mercury_7004498",
+    "question": "A scanning electron microscope is best suited for observing",
+    "choices": [
+      "diffraction of light.",
+      "tectonic features on planets.",
+      "the surfaces of small objects.",
+      "topographical features on the ocean floor."
+    ],
+    "matching_excerpt": "e given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. question: a scanning electron microscope is best suited for observing (a) diffraction of light. (b) tectonic features on planets. (c) the surfaces of small objects. (d) topographical features on the ocean floor. answer: c question: which are examples of inherited traits? (a) specific beliefs (b) fingerprints (c) memories (d) nose shape answer: d question: if you place a thermometer into a glass of boiling water, what temperature should the thermometer read? (a) 32\u00b0c (b) 100\u00b0c (c) 200\u00b0c (d) 212\u00b0c answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 39923,
+    "split": "train",
+    "qa_row": 981,
+    "qa_id": "NCEOGA_2013_5_40",
+    "question": "Which are examples of inherited traits?",
+    "choices": [
+      "specific beliefs",
+      "fingerprints",
+      "memories",
+      "nose shape"
+    ],
+    "matching_excerpt": "se apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. question: a scanning electron microscope is best suited for observing (a) diffraction of light. (b) tectonic features on planets. (c) the surfaces of small objects. (d) topographical features on the ocean floor. answer: c question: which are examples of inherited traits? (a) specific beliefs (b) fingerprints (c) memories (d) nose shape answer: d question: if you place a thermometer into a glass of boiling water, what temperature should the thermometer read? (a) 32\u00b0c (b) 100\u00b0c (c) 200\u00b0c (d) 212\u00b0c answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 39923,
+    "split": "test",
+    "qa_row": 129,
+    "qa_id": "Mercury_SC_415535",
+    "question": "If you place a thermometer into a glass of boiling water, what temperature should the thermometer read?",
+    "choices": [
+      "32\u00b0C",
+      "100\u00b0C",
+      "200\u00b0C",
+      "212\u00b0C"
+    ],
+    "matching_excerpt": ": a scanning electron microscope is best suited for observing (a) diffraction of light. (b) tectonic features on planets. (c) the surfaces of small objects. (d) topographical features on the ocean floor. answer: c question: which are examples of inherited traits? (a) specific beliefs (b) fingerprints (c) memories (d) nose shape answer: d question: if you place a thermometer into a glass of boiling water, what temperature should the thermometer read? (a) 32\u00b0c (b) 100\u00b0c (c) 200\u00b0c (d) 212\u00b0c answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 41194,
+    "split": "test",
+    "qa_row": 358,
+    "qa_id": "Mercury_SC_401827",
+    "question": "Metals that easily transfer electricity are called",
+    "choices": [
+      "resistors.",
+      "magnets.",
+      "insulators.",
+      "conductors."
+    ],
+    "matching_excerpt": "ut. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. metals that easily transfer electricity are called (a) resistors. (b) magnets. (c) insulators. (d) conductors."
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 41554,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "re given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand example solution: c example explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. problem: which of the following allows a cell to become specialized? (a) location of the cell in the body (b) function of the cell in the body (c) different patterns of gene expression (d) different combinations of genes in the nucleus"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 41554,
+    "split": "train",
+    "qa_row": 1341,
+    "qa_id": "Mercury_7240783",
+    "question": "Which of the following allows a cell to become specialized?",
+    "choices": [
+      "location of the cell in the body",
+      "function of the cell in the body",
+      "different patterns of gene expression",
+      "different combinations of genes in the nucleus"
+    ],
+    "matching_excerpt": ", 'c', 'd'. there is only one correct answer for each question. example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand example solution: c example explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. problem: which of the following allows a cell to become specialized? (a) location of the cell in the body (b) function of the cell in the body (c) different patterns of gene expression (d) different combinations of genes in the nucleus"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 45960,
+    "split": "test",
+    "qa_row": 1013,
+    "qa_id": "Mercury_SC_400361",
+    "question": "Which form of energy do plants need to capture in order to perform photosynthesis?",
+    "choices": [
+      "heat",
+      "solar",
+      "chemical",
+      "electrical"
+    ],
+    "matching_excerpt": "q: you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. which form of energy do plants need to capture in order to perform photosynthesis? (a) heat (b) solar (c) chemical (d) electrical a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 47457,
+    "split": "test",
+    "qa_row": 1081,
+    "qa_id": "Mercury_7250005",
+    "question": "All living things are made up of prokaryotic or eukaryotic cells. Which function is found in both prokaryotic and eukaryotic cells?",
+    "choices": [
+      "aerobic respiration",
+      "sexual reproduction",
+      "protein production",
+      "nitrogen fixation"
+    ],
+    "matching_excerpt": "sk. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. all living things are made up of prokaryotic or eukaryotic cells. which function is found in both prokaryotic and eukaryotic cells? (a) aerobic respiration (b) sexual reproduction (c) protein production (d) nitrogen fixation output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 47626,
+    "split": "train",
+    "qa_row": 1329,
+    "qa_id": "Mercury_7137060",
+    "question": "Which would most likely be the characteristic of an object with a small volume and large mass?",
+    "choices": [
+      "high density",
+      "low pressure",
+      "low viscosity",
+      "high temperature"
+    ],
+    "matching_excerpt": "you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. which would most likely be the characteristic of an object with a small volume and large mass? (a) high density (b) low pressure (c) low viscosity (d) high temperature a to which group does an animal belong if it lays eggs and has scales and gills? (a) amphibian (b) bird (c) fish (d) reptile c gaseous sulfur dioxide is a compound that combines with water in the atmosphere to form acid rain. what is the primary source of sulfur dioxide? (a) volcanic emissions (b) combustion of fossil fuels (c) destruction of tropical forests (d) mining and mineral extraction"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 47626,
+    "split": "train",
+    "qa_row": 510,
+    "qa_id": "AIMS_2008_4_10",
+    "question": "To which group does an animal belong if it lays eggs and has scales and gills?",
+    "choices": [
+      "amphibian",
+      "bird",
+      "fish",
+      "reptile"
+    ],
+    "matching_excerpt": "c facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. which would most likely be the characteristic of an object with a small volume and large mass? (a) high density (b) low pressure (c) low viscosity (d) high temperature a to which group does an animal belong if it lays eggs and has scales and gills? (a) amphibian (b) bird (c) fish (d) reptile c gaseous sulfur dioxide is a compound that combines with water in the atmosphere to form acid rain. what is the primary source of sulfur dioxide? (a) volcanic emissions (b) combustion of fossil fuels (c) destruction of tropical forests (d) mining and mineral extraction"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 47626,
+    "split": "train",
+    "qa_row": 665,
+    "qa_id": "Mercury_7015943",
+    "question": "Gaseous sulfur dioxide is a compound that combines with water in the atmosphere to form acid rain. What is the primary source of sulfur dioxide?",
+    "choices": [
+      "volcanic emissions",
+      "combustion of fossil fuels",
+      "destruction of tropical forests",
+      "mining and mineral extraction"
+    ],
+    "matching_excerpt": "'. there is only one correct answer for each question. which would most likely be the characteristic of an object with a small volume and large mass? (a) high density (b) low pressure (c) low viscosity (d) high temperature a to which group does an animal belong if it lays eggs and has scales and gills? (a) amphibian (b) bird (c) fish (d) reptile c gaseous sulfur dioxide is a compound that combines with water in the atmosphere to form acid rain. what is the primary source of sulfur dioxide? (a) volcanic emissions (b) combustion of fossil fuels (c) destruction of tropical forests (d) mining and mineral extraction"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 48512,
+    "split": "train",
+    "qa_row": 972,
+    "qa_id": "Mercury_SC_410899",
+    "question": "Claudia's teacher places a photograph of an organism on the board. He asks Claudia to determine if the organism is a plant or an animal. The answer to which question will best help Claudia determine if the organism is a plant or an animal?",
+    "choices": [
+      "Does the organism have cells?",
+      "Does the organism reproduce?",
+      "Does the organism live in the forest?",
+      "Does the organism make its own food?"
+    ],
+    "matching_excerpt": "e given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. ex input: claudia's teacher places a photograph of an organism on the board. he asks claudia to determine if the organism is a plant or an animal. the answer to which question will best help claudia determine if the organism is a plant or an animal? (a) does the organism have cells? (b) does the organism reproduce? (c) does the organism live in the forest? (d) does the organism make its own food? ex output: d ex input: parents with freckles often have children with freckles. this occurs because (a) freckles develop from light. (b) certain foods cause freckles. (c) certain habits cause freckles. (d) freckles are an inherited trait. ex output: d ex input: three gases found in earth's atmosphere are carbon dioxide, nitrogen, and oxygen. what is their order of abundance from greatest to least? (a) nitrogen, oxygen, carbon dioxide (b) nitrogen, carbon dioxide, oxygen (c) oxygen, nitrogen, carbon dioxide (d) carbon dioxide, oxygen, nitrogen "
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 48512,
+    "split": "test",
+    "qa_row": 1528,
+    "qa_id": "Mercury_400522",
+    "question": "Parents with freckles often have children with freckles. This occurs because",
+    "choices": [
+      "freckles develop from light.",
+      "certain foods cause freckles.",
+      "certain habits cause freckles.",
+      "freckles are an inherited trait."
+    ],
+    "matching_excerpt": "rd. he asks claudia to determine if the organism is a plant or an animal. the answer to which question will best help claudia determine if the organism is a plant or an animal? (a) does the organism have cells? (b) does the organism reproduce? (c) does the organism live in the forest? (d) does the organism make its own food? ex output: d ex input: parents with freckles often have children with freckles. this occurs because (a) freckles develop from light. (b) certain foods cause freckles. (c) certain habits cause freckles. (d) freckles are an inherited trait. ex output: d ex input: three gases found in earth's atmosphere are carbon dioxide, nitrogen, and oxygen. what is their order of abundance from greatest to least? (a) nitrogen, oxygen, carbon dioxide (b) nitrogen, carbon dioxide, oxygen (c) oxygen, nitrogen, carbon dioxide (d) carbon dioxide, oxygen, nitrogen ex output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 48512,
+    "split": "test",
+    "qa_row": 1625,
+    "qa_id": "TIMSS_2003_8_pg48",
+    "question": "Three gases found in Earth's atmosphere are carbon dioxide, nitrogen, and oxygen. What is their order of abundance from greatest to least?",
+    "choices": [
+      "nitrogen, oxygen, carbon dioxide",
+      "nitrogen, carbon dioxide, oxygen",
+      "oxygen, nitrogen, carbon dioxide",
+      "carbon dioxide, oxygen, nitrogen"
+    ],
+    "matching_excerpt": "uce? (c) does the organism live in the forest? (d) does the organism make its own food? ex output: d ex input: parents with freckles often have children with freckles. this occurs because (a) freckles develop from light. (b) certain foods cause freckles. (c) certain habits cause freckles. (d) freckles are an inherited trait. ex output: d ex input: three gases found in earth's atmosphere are carbon dioxide, nitrogen, and oxygen. what is their order of abundance from greatest to least? (a) nitrogen, oxygen, carbon dioxide (b) nitrogen, carbon dioxide, oxygen (c) oxygen, nitrogen, carbon dioxide (d) carbon dioxide, oxygen, nitrogen ex output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 48911,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "iven a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. one example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand solution is here: c explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. now, solve this: what safety rule is most important for students to follow when working with acids and bases? (a) wear nose plugs (b) put on safety goggles (c) put away all lab supplies (d) wear heavy cloth gloves solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 48911,
+    "split": "train",
+    "qa_row": 2222,
+    "qa_id": "Mercury_SC_402158",
+    "question": "What safety rule is most important for students to follow when working with acids and bases?",
+    "choices": [
+      "wear nose plugs",
+      "put on safety goggles",
+      "put away all lab supplies",
+      "wear heavy cloth gloves"
+    ],
+    "matching_excerpt": "', 'd'. there is only one correct answer for each question. one example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand solution is here: c explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. now, solve this: what safety rule is most important for students to follow when working with acids and bases? (a) wear nose plugs (b) put on safety goggles (c) put away all lab supplies (d) wear heavy cloth gloves solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 50061,
+    "split": "train",
+    "qa_row": 862,
+    "qa_id": "Mercury_SC_400051",
+    "question": "When a guitar string is plucked, sound is produced by",
+    "choices": [
+      "the size of the guitar.",
+      "the metal on the guitar.",
+      "the wood on the guitar.",
+      "the vibrations of the string."
+    ],
+    "matching_excerpt": "increases because the temperature of the balloon has increased. (c) the mass of the balloon stays the same because the gas inside the balloon still has the same mass after it warms up. (d) the mass of the balloon stays the same because warming decreases the mass enough to cancel out the effect of increasing the size. answer: c. question: question: when a guitar string is plucked, sound is produced by (a) the size of the guitar. (b) the metal on the guitar. (c) the wood on the guitar. (d) the vibrations of the string. answer: d. question: question: time ***, such as seconds, minutes, hours, weeks, and months are based on the (a) records from history. (b) natural motions of the sun. (c) natural motions of the earth. (d) natural motion of the moon. answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 50194,
+    "split": "test",
+    "qa_row": 1806,
+    "qa_id": "Mercury_SC_409038",
+    "question": "The first telescopes were invented hundreds of years ago. Which was discovered as a result of this invention?",
+    "choices": [
+      "the moons of Jupiter",
+      "the bacteria that causes disease",
+      "the deep-sea trenches in the ocean",
+      "the parts of a plant that perform photosynthesis"
+    ],
+    "matching_excerpt": "ou are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. [q]: the first telescopes were invented hundreds of years ago. which was discovered as a result of this invention? (a) the moons of jupiter (b) the bacteria that causes disease (c) the deep-sea trenches in the ocean (d) the parts of a plant that perform photosynthesis [a]: a [q]: which of the following is the most likely cause of earthquakes? (a) shifting rock layers (b) crashing meteorites (c) rotation of the core (d) magnetic force [a]: a [q]: when using a microscope, it is best to use a wet mount to (a) observe live organisms. (b) show the interior of sliced objects. (c) highlight objects with chemical dyes. (d) remove debris that is obscuring the object. [a]:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 50194,
+    "split": "validation",
+    "qa_row": 126,
+    "qa_id": "Mercury_7094080",
+    "question": "Which of the following is the most likely cause of earthquakes?",
+    "choices": [
+      "shifting rock layers",
+      "crashing meteorites",
+      "rotation of the core",
+      "magnetic force"
+    ],
+    "matching_excerpt": "', 'b, 'c', 'd'. there is only one correct answer for each question. [q]: the first telescopes were invented hundreds of years ago. which was discovered as a result of this invention? (a) the moons of jupiter (b) the bacteria that causes disease (c) the deep-sea trenches in the ocean (d) the parts of a plant that perform photosynthesis [a]: a [q]: which of the following is the most likely cause of earthquakes? (a) shifting rock layers (b) crashing meteorites (c) rotation of the core (d) magnetic force [a]: a [q]: when using a microscope, it is best to use a wet mount to (a) observe live organisms. (b) show the interior of sliced objects. (c) highlight objects with chemical dyes. (d) remove debris that is obscuring the object. [a]:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 50194,
+    "split": "test",
+    "qa_row": 2048,
+    "qa_id": "Mercury_7009835",
+    "question": "When using a microscope, it is best to use a wet mount to",
+    "choices": [
+      "observe live organisms.",
+      "show the interior of sliced objects.",
+      "highlight objects with chemical dyes.",
+      "remove debris that is obscuring the object."
+    ],
+    "matching_excerpt": "his invention? (a) the moons of jupiter (b) the bacteria that causes disease (c) the deep-sea trenches in the ocean (d) the parts of a plant that perform photosynthesis [a]: a [q]: which of the following is the most likely cause of earthquakes? (a) shifting rock layers (b) crashing meteorites (c) rotation of the core (d) magnetic force [a]: a [q]: when using a microscope, it is best to use a wet mount to (a) observe live organisms. (b) show the interior of sliced objects. (c) highlight objects with chemical dyes. (d) remove debris that is obscuring the object. [a]:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 50884,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "re given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand output: c seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. new input case for you: specialized cells protect the human body from disease-causing microbes by (a) producing chemicals that destroy the microbes (b) dissolving wastes from the microbes (c) creating recessive genes in the microbes (d) supplying oxygen and nutrients to the microbes output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 50884,
+    "split": "validation",
+    "qa_row": 441,
+    "qa_id": "NYSEDREGENTS_2014_8_7",
+    "question": "Specialized cells protect the human body from disease-causing microbes by",
+    "choices": [
+      "producing chemicals that destroy the microbes",
+      "dissolving wastes from the microbes",
+      "creating recessive genes in the microbes",
+      "supplying oxygen and nutrients to the microbes"
+    ],
+    "matching_excerpt": "racters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand output: c seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. new input case for you: specialized cells protect the human body from disease-causing microbes by (a) producing chemicals that destroy the microbes (b) dissolving wastes from the microbes (c) creating recessive genes in the microbes (d) supplying oxygen and nutrients to the microbes output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 51618,
+    "split": "test",
+    "qa_row": 2010,
+    "qa_id": "Mercury_SC_400035",
+    "question": "Which tool is best to use when comparing an animal cell to a plant cell?",
+    "choices": [
+      "balance",
+      "compass",
+      "microscope",
+      "thermometer"
+    ],
+    "matching_excerpt": "sk. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. which tool is best to use when comparing an animal cell to a plant cell? (a) balance (b) compass (c) microscope (d) thermometer output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 53242,
+    "split": "test",
+    "qa_row": 1708,
+    "qa_id": "Mercury_7012863",
+    "question": "What is one of the major advantages of using hydroelectric power?",
+    "choices": [
+      "It uses renewable natural resources.",
+      "It is easily generated in most big cities.",
+      "It can be generated from any area on Earth.",
+      "It does not require special buildings or equipment."
+    ],
+    "matching_excerpt": "sk. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. what is one of the major advantages of using hydroelectric power? (a) it uses renewable natural resources. (b) it is easily generated in most big cities. (c) it can be generated from any area on earth. (d) it does not require special buildings or equipment. output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 53654,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. teacher: now, understand the problem? if you are still confused, see the following example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand solution: c reason: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. now, solve this instance: a class planted trees and shrubs in an empty dirt lot beside the school. the roots of the plants can help protect the soil. the soil is most likely being protected from what? (a) a drought (b) wind erosion (c) an earthquake (d) water pollution student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 53654,
+    "split": "train",
+    "qa_row": 1653,
+    "qa_id": "Mercury_SC_409670",
+    "question": "A class planted trees and shrubs in an empty dirt lot beside the school. The roots of the plants can help protect the soil. The soil is most likely being protected from what?",
+    "choices": [
+      "a drought",
+      "wind erosion",
+      "an earthquake",
+      "water pollution"
+    ],
+    "matching_excerpt": "nderstand the problem? if you are still confused, see the following example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand solution: c reason: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. now, solve this instance: a class planted trees and shrubs in an empty dirt lot beside the school. the roots of the plants can help protect the soil. the soil is most likely being protected from what? (a) a drought (b) wind erosion (c) an earthquake (d) water pollution student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 54930,
+    "split": "test",
+    "qa_row": 1594,
+    "qa_id": "Mercury_182928",
+    "question": "Similar types of cells form tissues. What is the next level of complexity formed from the grouping of tissues?",
+    "choices": [
+      "organs",
+      "organelles",
+      "organisms",
+      "organ systems"
+    ],
+    "matching_excerpt": "ence question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. input: consider input: similar types of cells form tissues. what is the next level of complexity formed from the grouping of tissues? (a) organs (b) organelles (c) organisms (d) organ systems output: a input: consider input: in what type of rock would a geologist most likely find evidence of ancient life? (a) sedimentary (b) foliated (c) metamorphic (d) volcanic output: a input: consider input: in the solar system, moons orbit planets. which of these do planets orbit? (a) the sun (b) halley's comet (c) the asteroid belt (d) a black hole"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 54930,
+    "split": "train",
+    "qa_row": 573,
+    "qa_id": "Mercury_7085173",
+    "question": "In what type of rock would a geologist most likely find evidence of ancient life?",
+    "choices": [
+      "sedimentary",
+      "foliated",
+      "metamorphic",
+      "volcanic"
+    ],
+    "matching_excerpt": "hing else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. input: consider input: similar types of cells form tissues. what is the next level of complexity formed from the grouping of tissues? (a) organs (b) organelles (c) organisms (d) organ systems output: a input: consider input: in what type of rock would a geologist most likely find evidence of ancient life? (a) sedimentary (b) foliated (c) metamorphic (d) volcanic output: a input: consider input: in the solar system, moons orbit planets. which of these do planets orbit? (a) the sun (b) halley's comet (c) the asteroid belt (d) a black hole"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 54930,
+    "split": "train",
+    "qa_row": 2230,
+    "qa_id": "Mercury_7218208",
+    "question": "In the solar system, moons orbit planets. Which of these do planets orbit?",
+    "choices": [
+      "the Sun",
+      "Halley's comet",
+      "the asteroid belt",
+      "a black hole"
+    ],
+    "matching_excerpt": "rm tissues. what is the next level of complexity formed from the grouping of tissues? (a) organs (b) organelles (c) organisms (d) organ systems output: a input: consider input: in what type of rock would a geologist most likely find evidence of ancient life? (a) sedimentary (b) foliated (c) metamorphic (d) volcanic output: a input: consider input: in the solar system, moons orbit planets. which of these do planets orbit? (a) the sun (b) halley's comet (c) the asteroid belt (d) a black hole"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 56670,
+    "split": "train",
+    "qa_row": 694,
+    "qa_id": "VASoL_2009_3_33",
+    "question": "A paper bag is ripped into pieces. Which of these BEST describes the pieces of the bag?",
+    "choices": [
+      "Stronger than the whole bag",
+      "Thicker than the whole bag",
+      "Smaller than the whole bag",
+      "Darker than the whole bag"
+    ],
+    "matching_excerpt": "are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. problem:a paper bag is ripped into pieces. which of these best describes the pieces of the bag? (a) stronger than the whole bag (b) thicker than the whole bag (c) smaller than the whole bag (d) darker than the whole bag solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 58577,
+    "split": "train",
+    "qa_row": 561,
+    "qa_id": "MCAS_2004_5_3",
+    "question": "Some plants grow only in specific places in the world. Some cacti, for example, grow only in deserts. Which of the following is most important in determining where a plant can grow and survive?",
+    "choices": [
+      "animals",
+      "climate",
+      "tides",
+      "wind"
+    ],
+    "matching_excerpt": "q: you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. some plants grow only in specific places in the world. some cacti, for example, grow only in deserts. which of the following is most important in determining where a plant can grow and survive? (a) animals (b) climate (c) tides (d) wind a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 58824,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "ce question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. one example is below. q: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand a: c rationale: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. q: the water quality act of 1987 required the development of standards that would prevent toxic pollutants from reaching dangerous levels in bodies of water. this act affected the amounts of toxic chemicals that could be discharged into bodies of water. which of the following would have been most regulated by this act? (a) feed lots (b) private homes (c) paper mills (d) grocery stores a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 58824,
+    "split": "train",
+    "qa_row": 948,
+    "qa_id": "Mercury_417165",
+    "question": "The Water Quality Act of 1987 required the development of standards that would prevent toxic pollutants from reaching dangerous levels in bodies of water. This act affected the amounts of toxic chemicals that could be discharged into bodies of water. Which of the following would have been most regulated by this act?",
+    "choices": [
+      "feed lots",
+      "private homes",
+      "paper mills",
+      "grocery stores"
+    ],
+    "matching_excerpt": "acters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. one example is below. q: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand a: c rationale: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. q: the water quality act of 1987 required the development of standards that would prevent toxic pollutants from reaching dangerous levels in bodies of water. this act affected the amounts of toxic chemicals that could be discharged into bodies of water. which of the following would have been most regulated by this act? (a) feed lots (b) private homes (c) paper mills (d) grocery stores a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 66121,
+    "split": "test",
+    "qa_row": 1030,
+    "qa_id": "ACTAAP_2014_7_2",
+    "question": "Which human body system forms a barrier between internal body structures and the external environment?",
+    "choices": [
+      "nervous",
+      "digestive",
+      "circulatory",
+      "integumentary"
+    ],
+    "matching_excerpt": "ut. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. which human body system forms a barrier between internal body structures and the external environment? (a) nervous (b) digestive (c) circulatory (d) integumentary"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 68760,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "iven a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. one example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand solution is here: c explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. now, solve this: beryl finds a rock and wants to know what kind it is. which piece of information about the rock will best help her to identify it? (a) the size of the rock (b) the weight of the rock (c) the temperature where the rock was found (d) the minerals the rock contains solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 68760,
+    "split": "validation",
+    "qa_row": 237,
+    "qa_id": "NAEP_2000_4_S21+2",
+    "question": "Beryl finds a rock and wants to know what kind it is. Which piece of information about the rock will best help her to identify it?",
+    "choices": [
+      "The size of the rock",
+      "The weight of the rock",
+      "The temperature where the rock was found",
+      "The minerals the rock contains"
+    ],
+    "matching_excerpt": "', 'd'. there is only one correct answer for each question. one example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand solution is here: c explanation: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. now, solve this: beryl finds a rock and wants to know what kind it is. which piece of information about the rock will best help her to identify it? (a) the size of the rock (b) the weight of the rock (c) the temperature where the rock was found (d) the minerals the rock contains solution:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 71385,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "ce question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. one example is below. q: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand a: c rationale: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. q: rocks can be classified many different ways, including as igneous, metamorphic, and sedimentary. this classification is based on the (a) origin of the rocks. (b) use of the rocks. (c) size of the rocks. (d) hardness of the rocks. a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 71385,
+    "split": "train",
+    "qa_row": 435,
+    "qa_id": "Mercury_7205765",
+    "question": "Rocks can be classified many different ways, including as igneous, metamorphic, and sedimentary. This classification is based on the",
+    "choices": [
+      "origin of the rocks.",
+      "use of the rocks.",
+      "size of the rocks.",
+      "hardness of the rocks."
+    ],
+    "matching_excerpt": "acters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. one example is below. q: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand a: c rationale: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. q: rocks can be classified many different ways, including as igneous, metamorphic, and sedimentary. this classification is based on the (a) origin of the rocks. (b) use of the rocks. (c) size of the rocks. (d) hardness of the rocks. a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 72055,
+    "split": "test",
+    "qa_row": 162,
+    "qa_id": "Mercury_SC_400868",
+    "question": "Which characteristic would best help a rabbit survive in snow?",
+    "choices": [
+      "short legs",
+      "dim eyesight",
+      "thick, white fur",
+      "slow movement"
+    ],
+    "matching_excerpt": "sk. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. which characteristic would best help a rabbit survive in snow? (a) short legs (b) dim eyesight (c) thick, white fur (d) slow movement output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 72548,
+    "split": "train",
+    "qa_row": 1837,
+    "qa_id": "VASoL_2010_3_17",
+    "question": "Which part of a bicycle BEST moves in a circle?",
+    "choices": [
+      "Seat",
+      "Frame",
+      "Foot pedal",
+      "Kickstand"
+    ],
+    "matching_excerpt": "question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. let me give you an example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand the answer to this example can be: c here is why: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. ok. solve this: a wire is wrapped around a metal nail and connected to a battery. if the battery is active, the nail will (a) vibrate. (b) create sound. (c) produce heat. (d) become magnetic. answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 72548,
+    "split": "validation",
+    "qa_row": 355,
+    "qa_id": "Mercury_SC_400862",
+    "question": "A wire is wrapped around a metal nail and connected to a battery. If the battery is active, the nail will",
+    "choices": [
+      "vibrate.",
+      "create sound.",
+      "produce heat.",
+      "become magnetic."
+    ],
+    "matching_excerpt": "ct answer for each question. let me give you an example: which part of a bicycle best moves in a circle? (a) seat (b) frame (c) foot pedal (d) kickstand the answer to this example can be: c here is why: seat, frame and kickstand are static parts of the bicycle, even when bicycle moves. foot pedal moves in a circle as bicycle moves. ok. solve this: a wire is wrapped around a metal nail and connected to a battery. if the battery is active, the nail will (a) vibrate. (b) create sound. (c) produce heat. (d) become magnetic. answer:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 72580,
+    "split": "train",
+    "qa_row": 1407,
+    "qa_id": "MCAS_2006_9_19",
+    "question": "Which of the following devices relies on electromagnetic radiation in the radio wave region of the spectrum for operation?",
+    "choices": [
+      "sun tanning lamp",
+      "electric light bulb",
+      "cellular telephone",
+      "electric toaster"
+    ],
+    "matching_excerpt": "sk. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. which of the following devices relies on electromagnetic radiation in the radio wave region of the spectrum for operation? (a) sun tanning lamp (b) electric light bulb (c) cellular telephone (d) electric toaster output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 73050,
+    "split": "test",
+    "qa_row": 1276,
+    "qa_id": "Mercury_7165690",
+    "question": "A student performs an investigation using anti-bacterial hand soap. The student washes only his left hand with anti-bacterial soap, but cultures swabs from both hands. The cultures from both hands were incubated at room temperature for 48 hours before being examined. Which best explains the purpose of using soap on only the left hand?",
+    "choices": [
+      "to act as a controlled variable for the investigation",
+      "to act as the dependent variable for the investigation",
+      "to provide another testable variable for the investigation",
+      "to serve as the independent variable for the investigation"
+    ],
+    "matching_excerpt": " are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. input: a student performs an investigation using anti-bacterial hand soap. the student washes only his left hand with anti-bacterial soap, but cultures swabs from both hands. the cultures from both hands were incubated at room temperature for 48 hours before being examined. which best explains the purpose of using soap on only the left hand? (a) to act as a controlled variable for the investigation (b) to act as the dependent variable for the investigation (c) to provide another testable variable for the investigation (d) to serve as the independent variable for the investigation output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 73680,
+    "split": "train",
+    "qa_row": 888,
+    "qa_id": "Mercury_SC_405886",
+    "question": "In the morning, students observed puddles of water all over the playground. What would best explain why the playground was dry in the afternoon?",
+    "choices": [
+      "Animals drank the water.",
+      "The wind stopped blowing.",
+      "Someone dried the puddles.",
+      "The water evaporated during the day."
+    ],
+    "matching_excerpt": "you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. in the morning, students observed puddles of water all over the playground. what would best explain why the playground was dry in the afternoon? (a) animals drank the water. (b) the wind stopped blowing. (c) someone dried the puddles. (d) the water evaporated during the day. d humans use both renewable and nonrenewable resources. which human activity uses a nonrenewable resource? (a) building houses with wood (b) using natural gas to heat homes (c) using solar energy to power lights (d) producing electricity from flowing water b what kind of energy conversion occurs after a candle is lit? (a) friction to electrical energy (b) light energy to heat energy (c) mass to kinetic energy (d) chemical energy to light energy"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 73680,
+    "split": "test",
+    "qa_row": 1948,
+    "qa_id": "MSA_2015_5_7",
+    "question": "Humans use both renewable and nonrenewable resources. Which human activity uses a nonrenewable resource?",
+    "choices": [
+      "building houses with wood",
+      "using natural gas to heat homes",
+      "using solar energy to power lights",
+      "producing electricity from flowing water"
+    ],
+    "matching_excerpt": " 'a', 'b, 'c', 'd'. there is only one correct answer for each question. in the morning, students observed puddles of water all over the playground. what would best explain why the playground was dry in the afternoon? (a) animals drank the water. (b) the wind stopped blowing. (c) someone dried the puddles. (d) the water evaporated during the day. d humans use both renewable and nonrenewable resources. which human activity uses a nonrenewable resource? (a) building houses with wood (b) using natural gas to heat homes (c) using solar energy to power lights (d) producing electricity from flowing water b what kind of energy conversion occurs after a candle is lit? (a) friction to electrical energy (b) light energy to heat energy (c) mass to kinetic energy (d) chemical energy to light energy"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 73680,
+    "split": "test",
+    "qa_row": 1382,
+    "qa_id": "Mercury_LBS10706",
+    "question": "What kind of energy conversion occurs after a candle is lit?",
+    "choices": [
+      "friction to electrical energy",
+      "light energy to heat energy",
+      "mass to kinetic energy",
+      "chemical energy to light energy"
+    ],
+    "matching_excerpt": "d stopped blowing. (c) someone dried the puddles. (d) the water evaporated during the day. d humans use both renewable and nonrenewable resources. which human activity uses a nonrenewable resource? (a) building houses with wood (b) using natural gas to heat homes (c) using solar energy to power lights (d) producing electricity from flowing water b what kind of energy conversion occurs after a candle is lit? (a) friction to electrical energy (b) light energy to heat energy (c) mass to kinetic energy (d) chemical energy to light energy"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 74195,
+    "split": "train",
+    "qa_row": 158,
+    "qa_id": "TIMSS_2003_8_pg5",
+    "question": "The nucleus of MOST atoms consists of",
+    "choices": [
+      "neutrons only",
+      "protons and neutrons",
+      "protons and electrons",
+      "neutrons and electrons"
+    ],
+    "matching_excerpt": "sk. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. the nucleus of most atoms consists of (a) neutrons only (b) protons and neutrons (c) protons and electrons (d) neutrons and electrons output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 76458,
+    "split": "test",
+    "qa_row": 2320,
+    "qa_id": "NCEOGA_2013_5_52",
+    "question": "Which body system processes foods into a useable source of energy?",
+    "choices": [
+      "circulatory",
+      "digestive",
+      "nervous",
+      "skeletal"
+    ],
+    "matching_excerpt": " you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. q: which body system processes foods into a useable source of energy? (a) circulatory (b) digestive (c) nervous (d) skeletal a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 79884,
+    "split": "train",
+    "qa_row": 530,
+    "qa_id": "NAEP_2000_8_S21+1",
+    "question": "Which group of organisms would all be found living in a tropical rain forest?",
+    "choices": [
+      "Lizards, insects, cacti, kangaroos",
+      "Vines, palm trees, tree frogs, monkeys",
+      "Evergreens, moose, weasels, mink",
+      "Lichens, mosses, caribou, polar bears"
+    ],
+    "matching_excerpt": "sk. you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. which group of organisms would all be found living in a tropical rain forest? (a) lizards, insects, cacti, kangaroos (b) vines, palm trees, tree frogs, monkeys (c) evergreens, moose, weasels, mink (d) lichens, mosses, caribou, polar bears output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 80185,
+    "split": "train",
+    "qa_row": 401,
+    "qa_id": "Mercury_7097265",
+    "question": "After playing outside on a cold day, Jaime went inside to wash his hands. Although the water was normal temperature, he noticed that it felt warmer than usual. What would explain this phenomenon?",
+    "choices": [
+      "His body had more kinetic energy than the water.",
+      "Heat flowed from a cooler substance to a warmer substance.",
+      "The water from the faucet had a higher temperature than his skin.",
+      "The thermal energy in the room was higher than the thermal energy outside."
+    ],
+    "matching_excerpt": "q: you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. after playing outside on a cold day, jaime went inside to wash his hands. although the water was normal temperature, he noticed that it felt warmer than usual. what would explain this phenomenon? (a) his body had more kinetic energy than the water. (b) heat flowed from a cooler substance to a warmer substance. (c) the water from the faucet had a higher temperature than his skin. (d) the thermal energy in the room was higher than the thermal energy outside. a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 81076,
+    "split": "train",
+    "qa_row": 1106,
+    "qa_id": "NYSEDREGENTS_2006_8_1",
+    "question": "Young frogs do not resemble adult frogs. Which term is given to this pattern of development in frogs?",
+    "choices": [
+      "asexual reproduction",
+      "cloning",
+      "metamorphosis",
+      "biological adaptation"
+    ],
+    "matching_excerpt": "rds from the question, separate those using a comma (\", \"). do not generate any word that is not present in the question. make sure that your response is contained in the given question and the words are in the same order as the question. grammatical correctness is not important. teacher: now, understand the problem? solve this instance: question: young frogs do not resemble adult frogs. which term is given to this pattern of development in frogs? (1) asexual reproduction (2) cloning (3) metamorphosis (4) biological adaptation? student:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 81751,
+    "split": "train",
+    "qa_row": 1438,
+    "qa_id": "Mercury_SC_413080",
+    "question": "Which landforms are most like hills but are much taller?",
+    "choices": [
+      "caves",
+      "mountains",
+      "plains",
+      "valleys"
+    ],
+    "matching_excerpt": "wer it?. if your answer consists of multiple spans of words from the question, separate those using a comma (\", \"). do not generate any word that is not present in the question. make sure that your response is contained in the given question and the words are in the same order as the question. grammatical correctness is not important. q: question: which landforms are most like hills but are much taller? (a) caves (b) mountains (c) plains (d) valleys? a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 83471,
+    "split": "train",
+    "qa_row": 862,
+    "qa_id": "Mercury_SC_400051",
+    "question": "When a guitar string is plucked, sound is produced by",
+    "choices": [
+      "the size of the guitar.",
+      "the metal on the guitar.",
+      "the wood on the guitar.",
+      "the vibrations of the string."
+    ],
+    "matching_excerpt": "ng else apart from one of the following characters: 'a', 'b, 'c', 'd', 'e'. the \"a\"-\"d\" responses correspond to the answer options mentioned in the input. there is a 5th option \"e\" which should be used for questions for which you're not sure about the answer (e.g., when the questions do not provide enough information to answer). example: question: when a guitar string is plucked, sound is produced by (a) the size of the guitar. (b) the metal on the guitar. (c) the wood on the guitar. (d) the vibrations of the string. example solution: d. example explanation: we know that the vibrations of the string produces sound in a guitar. so, the correct answer has to be \"d\". problem: question: the movement of soil by wind or water is called (a) condensation (b) evaporation (c) erosion (d) friction?"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 83471,
+    "split": "train",
+    "qa_row": 193,
+    "qa_id": "NYSEDREGENTS_2006_4_4",
+    "question": "The movement of soil by wind or water is called",
+    "choices": [
+      "condensation",
+      "evaporation",
+      "erosion",
+      "friction"
+    ],
+    "matching_excerpt": "estion: when a guitar string is plucked, sound is produced by (a) the size of the guitar. (b) the metal on the guitar. (c) the wood on the guitar. (d) the vibrations of the string. example solution: d. example explanation: we know that the vibrations of the string produces sound in a guitar. so, the correct answer has to be \"d\". problem: question: the movement of soil by wind or water is called (a) condensation (b) evaporation (c) erosion (d) friction?"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 84318,
+    "split": "train",
+    "qa_row": 1111,
+    "qa_id": "Mercury_7098105",
+    "question": "Alicia gives her brother a push while he is seated on a swing. She finds that after a few seconds, she needs to push again to keep him going. The reason her brother slows down is because the mechanical energy is converted into",
+    "choices": [
+      "potential energy that heats the air.",
+      "chemical energy that moves the swing.",
+      "kinetic energy which makes the swing slow down.",
+      "thermal energy that is released into the atmosphere."
+    ],
+    "matching_excerpt": " are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. input: alicia gives her brother a push while he is seated on a swing. she finds that after a few seconds, she needs to push again to keep him going. the reason her brother slows down is because the mechanical energy is converted into (a) potential energy that heats the air. (b) chemical energy that moves the swing. (c) kinetic energy which makes the swing slow down. (d) thermal energy that is released into the atmosphere. output:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 89645,
+    "split": "train",
+    "qa_row": 2108,
+    "qa_id": "MCAS_2008_5_5614",
+    "question": "Which of the following is most likely to make a rock crack and crumble?",
+    "choices": [
+      "dew evaporating on the rock",
+      "leaves decaying on the rock",
+      "snow melting in a crack in the rock",
+      "water freezing in a crack in the rock"
+    ],
+    "matching_excerpt": "wer it?. if your answer consists of multiple spans of words from the question, separate those using a comma (\", \"). do not generate any word that is not present in the question. make sure that your response is contained in the given question and the words are in the same order as the question. grammatical correctness is not important. q: question: which of the following is most likely to make a rock crack and crumble? (a) dew evaporating on the rock (b) leaves decaying on the rock (c) snow melting in a crack in the rock (d) water freezing in a crack in the rock? a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 91766,
+    "split": "test",
+    "qa_row": 1679,
+    "qa_id": "Mercury_412695",
+    "question": "Which set of elements have chemical properties similar to those of phosphorus?",
+    "choices": [
+      "nitrogen, arsenic, and antimony",
+      "carbon, selenium, and iodine",
+      "silicon, sulfur, and germanium",
+      "silicon, sulfur, and chlorine"
+    ],
+    "matching_excerpt": " you are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. q: which set of elements have chemical properties similar to those of phosphorus? (a) nitrogen, arsenic, and antimony (b) carbon, selenium, and iodine (c) silicon, sulfur, and germanium (d) silicon, sulfur, and chlorine a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 93390,
+    "split": "train",
+    "qa_row": 102,
+    "qa_id": "Mercury_SC_402087",
+    "question": "When someone plays the flute, sound is produced because the air in the flute is",
+    "choices": [
+      "hot.",
+      "neutral.",
+      "vibrating.",
+      "vaporizing."
+    ],
+    "matching_excerpt": "wer it?. if your answer consists of multiple spans of words from the question, separate those using a comma (\", \"). do not generate any word that is not present in the question. make sure that your response is contained in the given question and the words are in the same order as the question. grammatical correctness is not important. q: question: when someone plays the flute, sound is produced because the air in the flute is (a) hot. (b) neutral. (c) vibrating. (d) vaporizing.? a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 94117,
+    "split": "train",
+    "qa_row": 1309,
+    "qa_id": "Mercury_SC_408047",
+    "question": "Scientists are discovering ways to make some crops use less water. A person working in which job would most benefit from this research?",
+    "choices": [
+      "a farmer",
+      "a doctor",
+      "a waiter",
+      "a cook"
+    ],
+    "matching_excerpt": ") light (b) sound (c) mechanical (d) electrical? example output: energy, pedal, bicycle example explanation: clearly the words \"energy\", \"pedal\" and \"bicycle\" are necessary and enough to understand the category of the energy associated with this process, i.e. \"mechanical\". other words are not necessary to inferring the correct answer. q: question: scientists are discovering ways to make some crops use less water. a person working in which job would most benefit from this research? (a) a farmer (b) a doctor (c) a waiter (d) a cook? a:"
+  },
+  {
+    "training_source": "tulu-3-sft-olmo-2-mixture-0225-train-00000-of-00006",
+    "training_row": 94407,
+    "split": "test",
+    "qa_row": 1879,
+    "qa_id": "MEA_2013_5_11",
+    "question": "A scientist compares ancient animal tracks to modern animal tracks. Which conclusion is the scientist most likely to reach?",
+    "choices": [
+      "Some ancient animals and some modern animals walk on four legs.",
+      "Most ancient animals and most modern animals hunt animals for food.",
+      "The same animals that lived long ago also live today.",
+      "All animals can walk."
+    ],
+    "matching_excerpt": "are given a science question (easy-level) and four answer options (associated with \"a\", \"b\", \"c\", \"d\"). your task is to find the correct answer based on scientific facts, knowledge, and reasoning. do not generate anything else apart from one of the following characters: 'a', 'b, 'c', 'd'. there is only one correct answer for each question. problem:a scientist compares ancient animal tracks to modern animal tracks. which conclusion is the scientist most likely to reach? (a) some ancient animals and some modern animals walk on four legs. (b) most ancient animals and most modern animals hunt animals for food. (c) the same animals that lived long ago also live today. (d) all animals can walk. solution:"
+  }
+]

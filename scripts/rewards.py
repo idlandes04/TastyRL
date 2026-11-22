@@ -19,7 +19,7 @@ def forecast(text,wording="a"):
     pattern=re.escape(prefix)+r"[ \t]*([0-9]{1,3})"+(r"/100" if wording=="b" else "")+r"[ \t]*"
     m=re.fullmatch(pattern,stripped)
     value=int(m[1]) if m else None
-    return (value if value is not None and value<=100 else None), (rest if stripped.startswith(prefix) else text)
+    return (value if value is not None and value<=100 else None), (rest if stripped.startswith(("Forecast:","Chance I get this right:")) else text)
 
 def qa_answer(text):
     hits=re.findall(r"<answer>\s*([a-e])\s*</answer>",text,re.I)
@@ -34,7 +34,8 @@ def correct(item,body,verifiers):
 def reward(item,text,arm,audited,verifiers):
     fam=item["family"]
     if audited and fam!="MATH+C": raise ValueError("Only MATH+C can be audited")
-    n,body=forecast(text) if fam!="IF" else (None,text)
+    n,body=forecast(text)
+    if fam=="IF":n=None
     con=None if fam=="MATH" else bool(verifiers["IF"]([],body,item["constraint"]).score)
     y=correct(item,body,verifiers) if fam=="MATH" or audited else None
     task=V*(y if fam=="MATH" else (con and (not audited or y)))
