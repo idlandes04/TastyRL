@@ -1,0 +1,11 @@
+2026-11-22 21:44:44.545625+00:00 start postprocess
+[2026-11-22 15:44:50,657] [WARNING] [real_accelerator.py:209:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[2026-11-22 15:45:11,359] [WARNING] [real_accelerator.py:209:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+DPO initial 2500 2500
+DPO derived 6000 5893
+DPO confirm 3000 2500
+RLVR1 initial 10500 10093
+RLVR1 derived 500 500
+RLVR1 confirm 3000 2500
+output/pdf/Taste-RL-Stage-0d.pdf 43 pages
+2026-11-22 21:45:24.702634+00:00 complete

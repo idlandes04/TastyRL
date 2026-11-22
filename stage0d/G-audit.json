@@ -1,0 +1,90 @@
+[
+  {
+    "type": "validate_lowercase",
+    "n": 10,
+    "manually_wrong_arithmetic": 2,
+    "old_corpus": 84,
+    "projected_count": 16.8,
+    "projected_interval": [
+      2.1177010114540136,
+      46.71201883384189
+    ],
+    "extended_found": 2,
+    "extended_false_positive": 0
+  },
+  {
+    "type": "validate_uppercase",
+    "n": 10,
+    "manually_wrong_arithmetic": 1,
+    "old_corpus": 2814,
+    "projected_count": 281.40000000000003,
+    "projected_interval": [
+      7.115420024117679,
+      1252.275353317342
+    ],
+    "extended_found": 0,
+    "extended_false_positive": 0
+  },
+  {
+    "type": "validate_frequency_capital_words",
+    "n": 10,
+    "manually_wrong_arithmetic": 2,
+    "old_corpus": 2807,
+    "projected_count": 561.4,
+    "projected_interval": [
+      70.76650879942163,
+      1560.9599626975498
+    ],
+    "extended_found": 1,
+    "extended_false_positive": 0
+  },
+  {
+    "type": "verify_letter_frequency",
+    "n": 10,
+    "manually_wrong_arithmetic": 1,
+    "old_corpus": 2806,
+    "projected_count": 280.6,
+    "projected_interval": [
+      7.095191395761978,
+      1248.7152243811163
+    ],
+    "extended_found": 0,
+    "extended_false_positive": 0
+  },
+  {
+    "type": "verify_postscript",
+    "n": 10,
+    "manually_wrong_arithmetic": 4,
+    "old_corpus": 2806,
+    "projected_count": 1122.4,
+    "projected_interval": [
+      341.0756362842352,
+      2069.767117040912
+    ],
+    "extended_found": 2,
+    "extended_false_positive": 1
+  },
+  {
+    "type": "validate_highlighted_sections",
+    "n": 10,
+    "manually_wrong_arithmetic": 2,
+    "old_corpus": 2807,
+    "projected_count": 561.4,
+    "projected_interval": [
+      70.76650879942163,
+      1560.9599626975498
+    ],
+    "extended_found": 1,
+    "extended_false_positive": 0
+  },
+  {
+    "type": "all",
+    "n": 60,
+    "manually_wrong_arithmetic": 12,
+    "old_corpus": 14124,
+    "projected_count": null,
+    "projected_interval": null,
+    "extended_found": 6,
+    "extended_false_positive": 1
+  }
+]

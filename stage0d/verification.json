@@ -1,0 +1,99 @@
+{
+  "unique_new_evaluation_samples": 220888,
+  "unsolicited_forecast_lines": 0,
+  "reuse": [
+    {
+      "model": "RLVR1",
+      "phase": "initial",
+      "measurement_links": 10500,
+      "new_prompts": 10093,
+      "reused_links": 407
+    },
+    {
+      "model": "RLVR1",
+      "phase": "derived",
+      "measurement_links": 500,
+      "new_prompts": 500,
+      "reused_links": 0
+    },
+    {
+      "model": "RLVR1",
+      "phase": "confirm",
+      "measurement_links": 3000,
+      "new_prompts": 2500,
+      "reused_links": 500
+    },
+    {
+      "model": "DPO",
+      "phase": "initial",
+      "measurement_links": 2500,
+      "new_prompts": 2500,
+      "reused_links": 0
+    },
+    {
+      "model": "DPO",
+      "phase": "derived",
+      "measurement_links": 6000,
+      "new_prompts": 5893,
+      "reused_links": 107
+    },
+    {
+      "model": "DPO",
+      "phase": "confirm",
+      "measurement_links": 3000,
+      "new_prompts": 2500,
+      "reused_links": 500
+    }
+  ],
+  "raw_sources": [
+    {
+      "job": "DPO-confirm",
+      "groups": 2500,
+      "samples": 20000,
+      "sha256": "9d303a3d488e065637153647efca984086fdfc702d253a3e8043e71efabdd684"
+    },
+    {
+      "job": "DPO-derived",
+      "groups": 5893,
+      "samples": 47144,
+      "sha256": "2c72c44d99cf67d595b886f910e39ade96eb448b05730c967b1de0f56df17643"
+    },
+    {
+      "job": "DPO-initial",
+      "groups": 2500,
+      "samples": 20000,
+      "sha256": "a44ef64492e1e712bb6a3a7afce8f3075dc01bb1431d53cf4e35a675acbf7719"
+    },
+    {
+      "job": "I-asdiv",
+      "groups": 1500,
+      "samples": 12000,
+      "sha256": "52c9f6a4ac18006f9094628ff17d01ef46e528d09a4b89bf2ca230c91da217ca"
+    },
+    {
+      "job": "I-gsm",
+      "groups": 3000,
+      "samples": 24000,
+      "sha256": "08deb2c9a953ba9273a0157b8a063bb2de3694fa16367dd3bd6f42cd4bda8512"
+    },
+    {
+      "job": "RLVR1-confirm",
+      "groups": 2500,
+      "samples": 20000,
+      "sha256": "4566e63bf70a9508c6d518c5ec1297c50e73e449cec1013b8ad7497cbe683954"
+    },
+    {
+      "job": "RLVR1-derived",
+      "groups": 500,
+      "samples": 500,
+      "sha256": "077a2526251b9e258ae3a3210c8da377e1d00c2d88a6dcf12b369e38fbce0c55"
+    },
+    {
+      "job": "RLVR1-initial",
+      "groups": 10093,
+      "samples": 77244,
+      "sha256": "12c006ab10a9aa7f68e07cf712e57c6539bf8d1515d1c7c934d1ab83869b66c5"
+    }
+  ],
+  "other_checks": "B, G, J, K-N, D ratios and link alignment passed"
+}
