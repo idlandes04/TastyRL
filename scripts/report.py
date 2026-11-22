@@ -104,6 +104,9 @@ def render():
     if Path("QA-PARSE.md").exists():
         lines+=[Path("QA-PARSE.md").read_text(),""]
         records.extend(v for v in known.values() if v["table"]=="diagnostic")
+    if Path("evidence/repeated-greedy.md").exists():
+        lines.extend([Path("evidence/repeated-greedy.md").read_text(), ""])
+        records.extend(json.loads(Path("evidence/repeated-greedy-summary.json").read_text()))
     if Path("PHASE0-CONSTRAINTS.md").exists():
         lines+=[Path("PHASE0-CONSTRAINTS.md").read_text(),""]
         records.extend(v for v in known.values() if v["table"]=="C3")

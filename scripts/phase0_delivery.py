@@ -12,6 +12,7 @@ from math_native_diagnostic import summarize as math_secondary
 from phase0_diagnostics import main as diagnose
 from report import main as grid
 from checklist import checklist
+from repeated_greedy import compare as check_repeated_baselines
 
 LABELS = ["DPO-released","RLVR1-released","Instruct-released"]
 
@@ -60,6 +61,7 @@ def main():
     qa_coverage()
     math_secondary()
     diagnose()
+    check_repeated_baselines()
     assert len(read("evidence/q0-summary.json"))==126
     method_commit=subprocess.check_output(["git","log","-1","--format=%H","--","scripts","tests","patches"],text=True).strip()
     Path("evidence/phase0-complete.json").write_text(json.dumps(dict(method_commit=method_commit,phase=0,release_checkpoints=LABELS,training_steps=0),indent=2)+"\n")
@@ -84,7 +86,7 @@ def main():
             lines+=["| "+" | ".join([label,g,*cells])+" |"]
     qa_section="## DPO QA family selection"+markdown.split("## DPO QA family selection",1)[1].split("## Table A",1)[0]
     lines+=["",Path("PHASE0-CONSTRAINTS.md").read_text(),Path("EXPOSURE.md").read_text(),qa_section, Path("QA-PARSE.md").read_text(),Path("MATH-SCORING.md").read_text(),Path("PHASE0-DIAGNOSTICS.md").read_text(),checklist(),
-            "","## Anomalies","",Path("evidence/anomalies.md").read_text(),"","## Claims not made","",
+            "","## Anomalies","",Path("evidence/anomalies.md").read_text(),"",Path("evidence/repeated-greedy.md").read_text(),"","## Claims not made","",
             "These released-checkpoint contrasts do not establish a pilot treatment effect. The literal-match exposure audit does not establish absence of paraphrases or pretraining exposure. The control movement gate, episode budget, training health, and treatment verdicts are unmeasured.",""]
     Path("PHASE0.md").write_text("\n".join(lines))
     print("Phase 0 complete; zero training steps. All release cells, per-type cells and paired contrasts verified.")
