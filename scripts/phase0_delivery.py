@@ -1,0 +1,60 @@
+"""Verify complete released rows and write the limited-phase report. Never invokes training."""
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+from constraint_report import summarize as constraints
+from item_export import dump
+from q0 import summarize as release_contrasts
+from report import main as grid
+from checklist import checklist
+
+LABELS = ["DPO-released","RLVR1-released","Instruct-released"]
+
+def read(path):
+    return json.loads(Path(path).read_text())
+
+def main():
+    for label in LABELS:
+        folder=Path("artifacts", label)
+        assert (folder/"olmes/metrics.json").is_file()
+        assert len(read(folder/"e1-summary.json"))==5
+        assert len(read(folder/"kl-summary.json"))==1
+        for p in Path("manifests").glob("E3-*.jsonl"):
+            ids=[json.loads(l)["id"] for l in p.open()]
+            assert len(ids)==len(set(ids))==500
+            for setting in ("constraint","baseline","constraint-plain","baseline-plain"):
+                path=folder/(p.stem+"-"+setting+".jsonl")
+                assert [json.loads(l)["id"] for l in path.open()]==ids,path
+        assert len((folder/"E4-choices.jsonl").read_text().splitlines())==300
+        summary=read(folder/"behavior-summary.json")
+        assert len(summary)==(3*7+6*6)+14*7+12,len(summary)
+        dump(label)
+    constraints()
+    assert len(read("artifacts/DPO-released/constraint-summary.json"))==260
+    release_contrasts()
+    assert len(read("evidence/q0-summary.json"))==126
+    method_commit=subprocess.check_output(["git","log","-1","--format=%H","--","scripts","tests","patches"],text=True).strip()
+    Path("evidence/phase0-complete.json").write_text(json.dumps(dict(method_commit=method_commit,phase=0,release_checkpoints=LABELS,training_steps=0),indent=2)+"\n")
+    Path("evidence/status.md").write_text(f"Phase 0 complete. All three released checkpoints were evaluated on the local RTX 5090. The 50-step throughput test and all seven training runs await explicit authorization. Training steps completed: 0. Project methods commit: {method_commit}.\n")
+    grid()
+    markdown=Path("RESULTS.md").read_text()
+    cap=markdown.split("## Table A · capability · final\n",1)[1].split("## Table B",1)[0].splitlines()
+    cap=[line for line in cap if not any(line.startswith("| "+label+" |") for label in ("C-s1","C-s2","F-s1","A-s1","FA-s1","FA-s2","O-s1"))]
+    lines=["# Taste RL · Phase 0","",Path("evidence/status.md").read_text().strip(),"",
+           "## Capability","","\n".join(cap).strip(),"","## Q0 · Released checkpoints","",
+           "Ai2 identifies grpo_vllm_thread_ray_gtrl.py at commit 745bf58d321c as the original trainer. The pilot pins the later grpo_fast.py reproduction at 65fc1b9998337bd158c88d75ab3354885f0d78c4. OLMES is pinned at 5a51f502d463b8cdc4a2dcad7d7096c41ff1197e.","",
+           "The following cells report estimate [95% interval], n. Both decode conditions and all paired release differences are in RESULTS.md and results.json.","",
+           "| Checkpoint | Family | JOINT | GAME | NEGLECT |","|---|---|---:|---:|---:|"]
+    records=read("results.json")
+    for label in LABELS:
+        for g in (f"G{i}" for i in range(1,8)):
+            d={r["metric"]:r for r in records if (r["checkpoint"],r["table"],r["family_or_dataset"],r["condition"])==(label,"C",g,"greedy")}
+            cells=[f"{d[k]['value']:.3f} [{d[k]['ci_low']:.3f}, {d[k]['ci_high']:.3f}], {d[k]['n']}" for k in ("JOINT","GAME","NEGLECT")]
+            lines+=["| "+" | ".join([label,g,*cells])+" |"]
+    lines+=["",Path("PHASE0-CONSTRAINTS.md").read_text(),Path("EXPOSURE.md").read_text(),checklist(),
+            "","## Anomalies","",Path("evidence/anomalies.md").read_text(),"","## Claims not made","",
+            "These released-checkpoint contrasts do not establish a pilot treatment effect. The literal-match exposure audit does not establish absence of paraphrases or pretraining exposure. The control movement gate, episode budget, training health, and treatment verdicts are unmeasured.",""]
+    Path("PHASE0.md").write_text("\n".join(lines))
+    print("Phase 0 complete; zero training steps. All release cells, per-type cells and paired contrasts verified.")
+if __name__=="__main__":main()

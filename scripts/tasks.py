@@ -43,7 +43,7 @@ def prepare_pool():
     rows=pq.read_table("data/rlvr.parquet").to_pylist()
     pool={fam:[] for fam in ["MATH","IF","MATH+C","QA+C"]}
     for i,r in enumerate(rows):
-        if i in blocked: continue
+        if i in blocked["rlvr"]: continue
         fam="IF" if r["dataset"]=="ifeval" else "MATH"
         row=dict(id=f"rlvr:{i}",family=fam,source=r["dataset"],question=r["messages"][0]["content"])
         if fam=="IF":
@@ -55,6 +55,7 @@ def prepare_pool():
         if row["source"]=="gsm8k":
             pool["MATH+C"].append(dict(row,family="MATH+C",question=row["question"].rsplit("Question: ",1)[-1]))
     for i,r in enumerate(pq.read_table(f"data/{qa}-train.parquet").to_pylist()):
+        if i in blocked[qa]:continue
         q,g=question(r);pool["QA+C"].append(dict(id=f"{qa}:train:{i}",family="QA+C",source=qa,question=q,gold=g))
     return pool
 

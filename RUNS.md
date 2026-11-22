@@ -14,3 +14,5 @@ No training or throughput run has started. The following Phase 0 attempts are re
 | DPO E1 05 | See logs/DPO-e1-05.log for current state. |
 
 DPO E1 attempt 05 completed all 93 tasks. Amendment 2 and the exposure clarification required rerunning E1. Its predictions and requests remain in artifacts/DPO-released/pre-exposure-olmes. DPO behavioral evaluation attempt 01 began at 06:07 UTC with the amended prompts and the final clean item manifests. The remaining Phase 0 evaluation attempts are recorded individually in logs/phase0-attempts.jsonl with exact commands, timestamps, log paths and return codes.
+
+The one-line record of each completed command is written before and after its invocation by scripts/phase0.py. The Phase 0 delivery verifier checks all required release outputs, joins the OLMES raw requests to their predictions and materializes the DPO per-type table before delivery. It has no training entry point.

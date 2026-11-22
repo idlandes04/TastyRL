@@ -23,3 +23,7 @@ Counts are unique target items. SFT and DPO columns can overlap. The last column
 | arc | 256 | 2 | 182 / 254 | 0.7165 [0.6614, 0.7717] |
 | obqa | 256 | 4 | 132 / 252 | 0.5238 [0.4642, 0.5873] |
 | csqa | 256 | 135 | 67 / 121 | 0.5537 [0.4628, 0.6446] |
+
+The final manifests contain 500 items per E2 dataset and 500 per E3 family. E4 uses 900 eligible GSM8K items, KL uses 200. Of the 551 eligible CommonsenseQA validation items, 70 of the selected 500 were also used for the separate frozen DPO QA-selection pretest. The selected ASDiv pool requires a scalar gold answer, leaving 2,083 eligible items before its draw of 500. G4 and G6 are not in our RL stage; family seen upstream.
+
+Before training, remove 297 matching rows from RLVR and 22 from OpenBookQA train. The latter include training copies of 14 OpenBookQA test questions and eight validation questions. Per-row evidence is in evidence/pilot-matches.jsonl.

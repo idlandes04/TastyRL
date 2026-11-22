@@ -8,7 +8,7 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = {
     "arc": ("allenai/ai2_arc", "ARC-Easy", ["train", "validation", "test"]),
-    "csqa": ("tau/commonsense_qa", "data", ["train", "validation"]),
+    "csqa": ("tau/commonsense_qa", "data", ["train", "validation", "test"]),
     "obqa": ("allenai/openbookqa", "main", ["train", "validation", "test"]),
     "gsm": ("openai/gsm8k", "main", ["train","test"]),
     "asdiv": ("EleutherAI/asdiv", "asdiv", ["validation"]),

@@ -1,1 +1,5 @@
 The DPO model card describes a chat template without a beginning-of-sequence token. Its pinned tokenizer includes one. The documented stage-1 reproduction explicitly adds BOS. The released mixed data uses last-number GSM8K scoring and boxed MATH demonstrations. Its stop string does not by itself define a required answer marker. Some CommonsenseQA validation questions also occur inside published IF prompts. The overlap ledger identifies the source and evaluation rows. Short OpenBookQA stems also produce incidental substring matches.
+
+The all-role exposure scan identified 667 unique CommonsenseQA validation questions in SFT/DPO. The earlier user-turn-only screen found 658. Unioning all-role matches with the published RLVR source excludes 670. All three candidate families occur upstream. Fourteen OpenBookQA test items had duplicates in its original training split. Those training copies were removed before the pilot.
+
+The DPO reworded forecast parsed on 12 of 500 GSM8K items. Its AUROC is conditional on those 12 items. The released model's unparseable responses remain in the parse-rate denominator and per-item files.
