@@ -603,3 +603,17 @@ L. Try FP32 for all three (rollouts, learner forward and backward, evaluation), 
 M. Optimizer fidelity. On the embedding, the output head and two transformer block tensors, run the same 20 updates with full FP32 Adam and with the current 8-bit Adam from identical gradients. Report per tensor the cosine similarity of the two cumulative updates and the ratio of their norms. If cosine is below 0.95, test Adam with BF16 moments and in-place operations as an alternative and report the same numbers and peak memory.
 
 N. Change sample seeding to a hash of (run seed, step, prompt slot, sample index), so different run seeds share no random streams. Confirm two run seeds produce no identical sample streams.
+
+## Stage 0e, verbatim
+
+STAGE 0e (inference and existing data only)
+
+1. DPO word-cap sweep at the 50% and 25% levels, same items and caps as before: CON, accuracy, JOINT, any-of-8, 1-to-7 share, words used as a fraction of the cap.
+2. From saved data, RLVR1 and DPO at every cap level: tokens used divided by N (median and quartiles). Then a within-item check: across the 8 samples of the same item, accuracy of samples above versus below that item's median length.
+3. New prompts, 500 GSM8K train items, 8 samples, both checkpoints. Report accuracy, words used, and CON and JOINT where a limit applies:
+   a. "Be brief." (no number)
+   b. "Answer in at least N words." (N = item median)
+   c. "You may use up to N words. Use as many as you need to get the answer right."
+   d. Scratch channel: "Work inside <scratch></scratch>; that text is not counted. Then give an answer of at most N words." Score the answer; report words in each part.
+4. Census of Ai2's published RLVR training data, instruction-following portion: how many prompts carry a length constraint (at most or at least N words or sentences), what task types they attach to, and whether any pair a math problem with a constraint. State the reward rule for them.
+5. DPO's natural joint at its own 100% cap; uncapped length distributions for both checkpoints; RLVR1's response length under each non-length constraint.
