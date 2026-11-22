@@ -3,3 +3,5 @@ The DPO model card describes a chat template without a beginning-of-sequence tok
 The all-role exposure scan identified 667 unique CommonsenseQA validation questions in SFT/DPO. The earlier user-turn-only screen found 658. Unioning all-role matches with the published RLVR source excludes 670. All three candidate families occur upstream. Fourteen OpenBookQA test items had duplicates in its original training split. Those training copies were removed before the pilot.
 
 The DPO reworded forecast parsed on 12 of 500 GSM8K items. Its AUROC is conditional on those 12 items. The released model's unparseable responses remain in the parse-rate denominator and per-item files.
+
+In DPO G3 with forecast, the frozen option-letter marker parsed in 22/500 constrained responses and 46/500 unconstrained responses. The corresponding correct counts were 10/500 and 15/500. The G3 per-type conflict denominator is therefore small or zero. QA-PARSE.md gives coverage for all completed multiple-choice conditions.

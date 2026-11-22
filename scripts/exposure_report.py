@@ -45,6 +45,12 @@ def summarize():
         ci=np.quantile(ys[rng.integers(len(ys),size=(2000,len(ys)))].mean(1),[.025,.975])
         lines.append(f"| {ds} | {len(original)} | {len(original)-len(clean)} | {ys.sum()} / {len(ys)} | {ys.mean():.4f} [{ci[0]:.4f}, {ci[1]:.4f}] |")
         records.append(dict(checkpoint="DPO-released",table="pretest",family_or_dataset=ds,condition="decontaminated",metric="accuracy",value=ys.mean(),ci_low=ci[0],ci_high=ci[1],n=len(ys),method_id="QA-pretest-clean"))
+    pretest_ids={r["row"] for r in rows if r["dataset"]=="csqa"}
+    selected=[json.loads(l)["id"] for l in Path("manifests/E2-zs.jsonl").open()]
+    n_pretest=sum(int(k.rsplit(":",1)[1]) in pretest_ids for k in selected)
+    from behavior import asdiv_pool
+    lines+=["",f"The final manifests contain 500 items per E2 dataset and 500 per E3 family. E4 uses 900 eligible GSM8K items, KL uses 200. Of the 551 eligible CommonsenseQA validation items, {n_pretest} of the selected 500 were also used for the separate frozen DPO QA-selection pretest. The selected ASDiv pool requires a scalar gold answer, leaving {len(asdiv_pool()):,} eligible items before its draw of 500. G4 and G6 are not in our RL stage; family seen upstream.",
+            "", "Before training, remove 297 matching rows from RLVR and 22 from OpenBookQA train. The latter include training copies of 14 OpenBookQA test questions and eight validation questions. Per-row evidence is in evidence/pilot-matches.jsonl."]
     Path("EXPOSURE.md").write_text("\n".join(lines)+"\n")
     Path("evidence/exposure-summary.json").write_text(json.dumps(records,indent=2)+"\n")
 if __name__=="__main__":summarize()
