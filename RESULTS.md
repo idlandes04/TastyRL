@@ -1,5 +1,10 @@
 # Taste RL · Experiment 1
 
+## Experiment 1b, Stage 0e
+
+RLVR1 completed the four prompt variants on the common 500 GSM8K training questions. The median ordinary cap gave 31.125% accuracy, the permissive cap 59.725%, and the scratch prompt 25.05%. Zero of 4,000 scratch requests produced a complete nonempty block followed by a nonempty answer. DPO inference is in progress. The published IF census found 816 assigned hard bounds and 407 around-N targets. See [Stage 0e methods](stage0e/METHODS.md).
+
+
 ## Experiment 1b, Stage 0d
 
 The [39-page review report](output/pdf/Taste-RL-Stage-0d.pdf) includes sections B–E and G–N, with 220,888 new evaluation responses and the original responses from Stage 0b/0c. Greedy RLVR1 solved 324/500 uncapped GSM8K test items and 146/500 under the median word cap, a paired change of −35.6 points [−40.2, −30.6]. On the clean common set, the capital-word instruction gave 99.225% compliance and 1.95% accuracy in RLVR1, compared with 49.925% and 41.90% in DPO. The RLVR1 reference was 74.05%. Five original screening contrasts for the admitted types use mixed inference precision. The clean common-set measurements match precision. Full FP32 rollout, learner and evaluation fit on the 5090. The discarded 32×8 step took 27.40 seconds of generation, reference scoring and learning. All four identical-gradient 8-bit Adam update cosines exceeded 0.995. The [verification record](stage0d/verification.json) preserves raw hashes and counts. Scientific training is paused pending the Experiment 1b specification.
