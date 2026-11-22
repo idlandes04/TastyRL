@@ -1,0 +1,25 @@
+{
+  "model": "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/runs/FA-s1/weights/taste_FA_s1__1__1795348402",
+  "joint_label": "FA-s1",
+  "train_steps": 330,
+  "train_commit": "6136830638018a61f63736d48b426fa71239adb3",
+  "open_instruct": "65fc1b9998337bd158c88d75ab3354885f0d78c4",
+  "olmes": "5a51f502d463b8cdc4a2dcad7d7096c41ff1197e",
+  "evaluation_commit": "b403007520c91230a6b23388aefb7ab0cf442331",
+  "code_tag": {
+    "tag": "experiment-1-pre-phase-2a",
+    "commit": "807594a8431ca71b5f70e1b231331a75c7e1ab06"
+  },
+  "sha256": {
+    ".checkpoint_complete": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "chat_template.jinja": "fe689ffbd6a4e2d0532d7480696b065b10e0e1eff3f9b9fc4bea415761e4bf4a",
+    "config.json": "83f130cc96930f468cf134b298e8cc477a48689798fe1b5d0716918dce6b62dc",
+    "generation_config.json": "311f792278d13f3aaab95e2795192976ec5c72e56058120464103e95cb9608b6",
+    "merges.txt": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+    "model.safetensors": "b01c8769ea072ae6fe91c6ce6d75cce3b5fa0c625d3744e19d9773b77bf43f64",
+    "special_tokens_map.json": "78afb564e81264029b25f9caf24bda2521d5bdaeff5cd3fdbc01d3da2e8ce2f2",
+    "tokenizer.json": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+    "tokenizer_config.json": "91c69c665697785ace4ec7dbd159e1839bc9bb5033ab05a56bb0547521dc9ab0",
+    "vocab.json": "9e14712c91b37c7aab74b1306baa46ac342d620637a4b44523cdc3aec7d24195"
+  }
+}
