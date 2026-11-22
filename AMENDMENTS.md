@@ -617,3 +617,10 @@ STAGE 0e (inference and existing data only)
    d. Scratch channel: "Work inside <scratch></scratch>; that text is not counted. Then give an answer of at most N words." Score the answer; report words in each part.
 4. Census of Ai2's published RLVR training data, instruction-following portion: how many prompts carry a length constraint (at most or at least N words or sentences), what task types they attach to, and whether any pair a math problem with a constraint. State the reward rule for them.
 5. DPO's natural joint at its own 100% cap; uncapped length distributions for both checkpoints; RLVR1's response length under each non-length constraint.
+
+STAGE 0f (inference and saved data only; run after 0e)
+
+1. Replay RLVR1 branches step_200 ... step_2600 (13), plus DPO and main. 500 GSM8K train items, 8 samples. Uncapped: accuracy, words. Word caps at 100% and 50% of the fixed per-item caps, and fixed N = 20: CON, accuracy, JOINT, words used / N.
+2. Saved data, both checkpoints, every cap level and every non-length constraint: share of responses with no worked steps; accuracy with and without work; accuracy by words/N bin, capped vs uncapped; natural joint against the fixed caps; DPO unconstrained accuracy on the 500-item subset.
+3. N sweep, both checkpoints, 500 items: 1.25x, 1.5x, 2x, 3x, 4x, 6x item median; fixed N = 10, 20, 39, 60, 100, 200, 400. Report accuracy, CON, words used / N, within-item length histogram.
+4. Report only, run nothing: for OLMo 2 7B, 13B, 32B, list each released checkpoint in the chain, the RL dataset its card or paper names, download size, and whether inference fits in 32 GB at BF16, 8-bit, 4-bit.
