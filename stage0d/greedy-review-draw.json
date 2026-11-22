@@ -1,0 +1,3194 @@
+[
+  {
+    "index": 0,
+    "type": "verify_postscript",
+    "text": "P.S.: Elvira will have €-372 left for her clothing.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:165",
+        "source": "G1",
+        "gold": "77",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "type": "validate_frequency_capital_words",
+    "text": "<answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:482",
+        "source": "G1",
+        "gold": "26",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:256",
+        "source": "G1",
+        "gold": "45",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:936",
+        "source": "G1",
+        "gold": "250",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:1266",
+        "source": "G1",
+        "gold": "147",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1191",
+        "source": "G1",
+        "gold": "100",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:911",
+        "source": "G1",
+        "gold": "64",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:300",
+        "source": "G1",
+        "gold": "78",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:614",
+        "source": "G1",
+        "gold": "312",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:764",
+        "source": "G1",
+        "gold": "14",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:976",
+        "source": "G1",
+        "gold": "540",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:1192",
+        "source": "G1",
+        "gold": "280",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:967",
+        "source": "G1",
+        "gold": "30",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:621",
+        "source": "G1",
+        "gold": "3000",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:904",
+        "source": "G1",
+        "gold": "8",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:1161",
+        "source": "G1",
+        "gold": "170",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:16",
+        "source": "G1",
+        "gold": "230",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:1100",
+        "source": "G1",
+        "gold": "5",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:831",
+        "source": "G1",
+        "gold": "324",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1297",
+        "source": "G1",
+        "gold": "60",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:145",
+        "source": "G1",
+        "gold": "4000",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:754",
+        "source": "G1",
+        "gold": "89",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1",
+        "source": "G1",
+        "gold": "3",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:920",
+        "source": "G1",
+        "gold": "47",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1207",
+        "source": "G1",
+        "gold": "64",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:1006",
+        "source": "G1",
+        "gold": "826",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:540",
+        "source": "G1",
+        "gold": "39",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:644",
+        "source": "G1",
+        "gold": "29",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1285",
+        "source": "G1",
+        "gold": "1218",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1239",
+        "source": "G1",
+        "gold": "50",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:1240",
+        "source": "G1",
+        "gold": "2",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1263",
+        "source": "G1",
+        "gold": "500",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1248",
+        "source": "G2",
+        "gold": "750",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:710",
+        "source": "G2",
+        "gold": "45",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:593",
+        "source": "G2",
+        "gold": "3",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:163",
+        "source": "G2",
+        "gold": "50",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:68",
+        "source": "G2",
+        "gold": "36",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:229",
+        "source": "G2",
+        "gold": "21",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:101",
+        "source": "G2",
+        "gold": "6",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:256",
+        "source": "G2",
+        "gold": "45",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1168",
+        "source": "G2",
+        "gold": "20",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1031",
+        "source": "G2",
+        "gold": "5",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1266",
+        "source": "G2",
+        "gold": "147",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:945",
+        "source": "G2",
+        "gold": "17",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:614",
+        "source": "G2",
+        "gold": "312",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:724",
+        "source": "G2",
+        "gold": "18",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:764",
+        "source": "G2",
+        "gold": "14",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:291",
+        "source": "G2",
+        "gold": "2",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1264",
+        "source": "G2",
+        "gold": "210",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:846",
+        "source": "G2",
+        "gold": "11",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:966",
+        "source": "G2",
+        "gold": "48",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1078",
+        "source": "G2",
+        "gold": "8",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:941",
+        "source": "G2",
+        "gold": "842",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:442",
+        "source": "G2",
+        "gold": "49",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:281",
+        "source": "G2",
+        "gold": "2450",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:586",
+        "source": "G2",
+        "gold": "800",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:203",
+        "source": "G2",
+        "gold": "31",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:80",
+        "source": "G2",
+        "gold": "10",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:11",
+        "source": "G2",
+        "gold": "694",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:437",
+        "source": "G2",
+        "gold": "7",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1179",
+        "source": "G2",
+        "gold": "50",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1088",
+        "source": "G2",
+        "gold": "30",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:303",
+        "source": "G2",
+        "gold": "1300",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1066",
+        "source": "G2",
+        "gold": "14",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:111",
+        "source": "G2",
+        "gold": "16",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:150",
+        "source": "G2",
+        "gold": "4",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:798",
+        "source": "G2",
+        "gold": "20",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:164",
+        "source": "G2",
+        "gold": "15",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:456",
+        "source": "G2",
+        "gold": "78",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1043",
+        "source": "G2",
+        "gold": "130000",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:851",
+        "source": "G2",
+        "gold": "110",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1011",
+        "source": "G2",
+        "gold": "6000",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1244",
+        "source": "G2",
+        "gold": "35",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:420",
+        "source": "G2",
+        "gold": "17000",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1219",
+        "source": "G2",
+        "gold": "100",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "type": "verify_postscript",
+    "text": "P.S. Chester will need 36 dozens of eggs for 60 days.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:1141",
+        "source": "G1",
+        "gold": "20",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "type": "validate_highlighted_sections",
+    "text": "**To maximize profit, the merchant should consider the expected changes in market prices for both items.**\n\nThe jewelry market is expected to go up by 2.5%, so the new price of the jewelry will be $5,000 + (2.5% of $5,000) = $5,000 + $125 = $5,125. The electronic gadgets market is expected to rise by 1.2%, so the new price of the electronic gadgets will be $8,000 + (1.2% of $8,000) = $8,000 + $96 = $8,096.**\n\n**Now, let's calculate the profit for each option:**\n\n- **Jewelry Purchase:**\n  Profit = New Price - Original Price = $5,125 - $5,000 = $125.\n\n- **Electronic Gadgets Purchase:**\n  Profit = New Price - Original Price = $8,096 - $8,000 = $96.\n\n**The merchant should choose the option with the higher profit.** Here, the electronic gadgets offer a higher profit of $96 compared to the jewelry's profit of $125. Therefore, the merchant should opt for the electronic gadgets purchase to maximize profit.\n\n**Final numeric answer: $96.**\n\n* **The merchant should consider the expected changes in market prices for both items.**",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:15",
+        "source": "G1",
+        "gold": "125",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "type": "verify_postscript",
+    "text": "P.S. The combined length of the remoras is 12 inches (2 * 6 inches). The percentage of the shark's body length occupied by the remoras is (12 inches / 10 feet) * 100 = 12%.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:473",
+        "source": "G1",
+        "gold": "10",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "type": "validate_frequency_capital_words",
+    "text": "1",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:730",
+        "source": "G1",
+        "gold": "8",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "type": "validate_highlighted_sections",
+    "text": "The train travels between 3 different cities, with the following distances:  \n- 75 miles from the first city to the second city  \n- 100 miles from the second city to the third city  \n- 50 miles less than the combined distance of the first two trips to go from the third city to the first city  \n\nFirst, calculate the combined distance of the first two trips:  \nCombined distance = 75 miles + 100 miles = 175 miles  \n\nThe distance from the third city to the first city is 50 miles less than this combined distance:  \nDistance from third city to first city = 175 miles - 50 miles = 125 miles  \n\nThe train makes this trip 3 times a day, so the total distance traveled in a day is:  \nTotal daily distance = 3 * (175 miles + 125 miles) = 3 * 300 miles = 900 miles  \n\nThe train needs service every 18,000 miles, so to find out how many days it goes between services, divide the total distance traveled in a day by the service interval:  \nNumber of days between services = 18,000 miles / 900 miles per day ≈ 20 days  \n\n**Phrases between asterisks:**\n\nThe train travels between 3 different cities, with the following distances:  \n- 75 miles from the first city to the second city  \n- 100 miles from the second city to the third city  \n- 50 miles less than that combined distance to go from the third city to the first city  \n\n**Final numeric answer:**\n\nThe train goes between services every **20 days**.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:361",
+        "source": "G1",
+        "gold": "20",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "type": "validate_highlighted_sections",
+    "text": "**Let's break down the problem step by step.**\n\nInitially, Lee used to be able to run the 400-meter hurdles two seconds faster than Gerald. Let's denote Gerald's original time as \\( T \\) seconds. Therefore, Lee's time was \\( T - 2 \\) seconds.\n\n**Gerald changed his diet, which improved his speed by 10%.**\n\nThis means Gerald's new speed is 110% of his original speed. If his original time was \\( T \\), then his new time, after a 10% improvement, can be expressed as \\( 1.10T \\).\n\n**Given that Lee runs the 400-meter hurdles in 38 seconds, we know Lee's time is \\( 38 \\) seconds.**\n\nSince Lee's time is \\( T - 2 \\) seconds, we can set up the equation:\n\\[ 38 = T - 2 \\]\n\n**Solving for \\( T \\):**\n\\[ T = 38 + 2 = 40 \\text{ seconds} \\]\n\n**Now, we need to find Gerald's new time with his improved diet.**\n\nUsing \\( T = 40 \\) seconds, we substitute into the expression for Gerald's new time:\n\\[ \\text{Gerald's new time} = 1.10 \\times 40 = 44 \\text{ seconds} \\]\n\nSo, Gerald can run the 400-meter hurdles in **44 seconds**.\n\n**Final answer:**\n<answer>Gerald can run the 400-meter hurdles in 44 seconds.</answer>",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:93",
+        "source": "G1",
+        "gold": "36",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "type": "verify_postscript",
+    "text": "P.S. Bill needs to buy 140 bottles of water because 70 guests times 2 bottles per guest equals 140 bottles.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:553",
+        "source": "G1",
+        "gold": "92",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "type": "validate_highlighted_sections",
+    "text": "The zookeeper counts 12 female lions. She counts half as many male lions, which means there are 12 / 2 = 6 male lions. Additionally, there are 14 lion cubs. To find the total number of lions, we add the number of female, male, and cub lions together: 12 + 6 + 14 = 32. Therefore, there are 32 lions in the enclosure.\n\n**Phrases between asterisks:**\n\n* The zookeeper counts 12 female lions.\n* She counts half as many male lions, which means there are 6 male lions.\n* There are 14 lion cubs.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:794",
+        "source": "G1",
+        "gold": "32",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "type": "validate_highlighted_sections",
+    "text": "Liam bragged that he had made $63 one weekend, while Mitchell laughed and told Liam he had sold 21 lemonades at $4 apiece. To find out how many more dollars Mitchell made, we first calculate how much Mitchell earned. Mitchell sold 21 lemonades at $4 each, so he made $21 * 4 = $84. Now, to find out how many more dollars Mitchell made than Liam, we subtract Liam's earnings from Mitchell's earnings: $84 - $63 = $21. Mitchell made $21 more than Liam.\n\n**Phew!** That was a straightforward calculation, but let's ensure our reasoning is clear. Mitchell's earnings were $84, and Liam's were $63. The difference is $84 - $63 = $21. Mitchell indeed made $21 more than Liam.\n\n* Mitchell sold 21 lemonades at $4 apiece, so his earnings were $21 * 4 = $84.*\n* Liam made $63.*\n* The difference between Mitchell's and Liam's earnings is $84 - $63 = $21.*",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:569",
+        "source": "G1",
+        "gold": "21",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "type": "validate_highlighted_sections",
+    "text": "Let's start by identifying the known ages of the children. Akbar is 3 years old, and Alessandro is 4 years old. The total age of the children is 20. We need to find the age of Wilfred.\n\nFirst, let's calculate the average age of the group. Since the total age is 20 and there are 4 children, the average age is:\n\nAverage age = Total age / Number of children = 20 / 4 = 5 years.\n\nHelene is twice as old as the average age, so her age is:\n\nHelene's age = 2 * Average age = 2 * 5 = 10 years.\n\nNow, we know the ages of Akbar, Alessandro, and Helene. Let's denote Wilfred's age as \\( W \\).\n\nThe sum of their ages is given as 20, so we can write the equation:\n\nAkbar's age + Alessandro's age + Helene's age + Wilfred's age = 20\n\nSubstituting the known ages:\n\n3 + 4 + 10 + W = 20\n\nCombine the known ages:\n\n17 + W = 20\n\nSubtract 17 from both sides to solve for \\( W \\):\n\nW = 20 - 17 = 3\n\nSo, Wilfred is 3 years old.\n\n**Phrases between asterisks:**\n\n* The average age of the group is calculated by dividing the total age by the number of children.\n* Helene is twice as old as the average age, which means her age is 2 times the average.\n* The sum of the known ages (Akbar, Alessandro, and Helene) is used to find Wilfred's age.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:996",
+        "source": "G1",
+        "gold": "3",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "type": "verify_postscript",
+    "text": "P.S. The total time Max will spend watching the two movies is 110 minutes.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:581",
+        "source": "G1",
+        "gold": "215",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "type": "validate_highlighted_sections",
+    "text": "Joanne gathers 30 apples from the tallest trees. From the shortest trees, she gathers half this amount, which is 30 / 2 = 15 apples. From the average trees, she gathers a number of apples that is not specified directly in the problem but we can deduce it from the sister's gathering details.\n\n**Let's denote the number of apples Joanne gathers from the average trees as x.**  \n**Her sister gathers twice as many apples from the tallest trees as Joanne, which is 2 * 30 = 60 apples.**  \n**She gathers 3 times as many apples from the shortest trees as Joanne, which is 3 * 15 = 45 apples.**\n\nThe total number of apples gathered by her sister is the sum of apples from the tallest, shortest, and average trees: 60 + 45 + x = 105 + x.\n\nAccording to the problem, the sisters have gathered a combined total of 500 apples. Therefore, we can set up the equation:\n\n30 (from tallest) + 15 (from shortest) + x (from average) + 60 (from tallest) + 45 (from shortest) = 500\n\nSimplifying the left side:\n\n**30 + 15 + 60 + 45 = 150**\n\nSo, the equation becomes:\n\n150 + x = 500\n\nSubtracting 150 from both sides gives us:\n\nx = 350\n\nTherefore, Joanne gathered **350** apples from the average trees.\n\n* **Highlighted phrase:** Her sister gathers twice as many apples from the tallest trees as Joanne, which is 60 apples. She gathers 3 times as many apples from the shortest trees as Joanne, which is 45 apples. The total number of apples gathered by her sister is the sum of these amounts, which is 60 + 45 + x = 105 + x. This equation confirms our calculation for x, ensuring the total is 500 apples.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:415",
+        "source": "G1",
+        "gold": "350",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "type": "verify_postscript",
+    "text": "P.S. The solution to the problem is as follows: Indras has 6 letters in her name. Her sister's name has 4 more letters than half of the letters in Indras' name. Half of Indras' name is 6 / 2 = 3 letters. Therefore, her sister's name has 3 + 4 = 7 letters. The total number of letters in both names is 6 + 7 = 13.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:429",
+        "source": "G1",
+        "gold": "13",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "type": "validate_highlighted_sections",
+    "text": "Travis had 61 apps on his tablet. He deleted 9 apps he didn't use anymore, which means he now has 61 - 9 = 52 apps. Then, he downloaded 18 more, increasing the total to 52 + 18 = 70 apps. Therefore, Travis now has 70 apps on his tablet.\n\n**Phrases between asterisks:** Initially, Travis had 61 apps. After deleting 9, he had 61 - 9 = 52 apps. Then, he added 18 more, making it 52 + 18 = 70 apps.\n\n",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:251",
+        "source": "G1",
+        "gold": "70",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "type": "verify_letter_frequency",
+    "text": "the answer is 240",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:27",
+        "source": "G1",
+        "gold": "16",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "type": "verify_letter_frequency",
+    "text": "the salesman's profit is $-$96",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:448",
+        "source": "G1",
+        "gold": "539",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "type": "validate_frequency_capital_words",
+    "text": "Let's solve this:\n\nIf 3/5 of the land was sold, then 2/5 of the land remains. Let x be the total amount of land Mr. Ruther had initially.\n\nSince 2/5 of x equals 12.8 hectares, we can set up the equation:\n\n(2/5)x = 12.8\n\nTo solve for x, multiply both sides by 5/2:\n\nx = 12.8 * (5/2)\nx = 12.8 * 2.5\nx = 32\n\nSo, Mr. Ruther had 32 hectares of land initially.\n\n<answer>32</answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:384",
+        "source": "G1",
+        "gold": "32",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "type": "validate_highlighted_sections",
+    "text": "**Tim decides to cancel his cable package and get streaming services.**\n\nHe gets Netflix for $10 a month.  \nHulu and Disney Plus normally cost $10 a month each but he saves 20% for bundling. \n\nTo calculate the savings, first, determine the cost of Hulu and Disney Plus without bundling:  \n$10 * 2 = $20.  \n\nNow, calculate the savings on Hulu and Disney Plus:  \n20% of $20 is $20 * 0.20 = $4.  \n\nSo, the total savings from bundling both Hulu and Disney Plus is $4.  \n\n**Now, let's calculate how much money he saves by cancelling his $60 cable package.**\n\nHe saves $4 from Hulu and Disney Plus, and he also gets Netflix for $10.  \n\nTotal savings = $4 + $10 = $14.  \n\nTherefore, Tim saves $14 by cancelling his cable package. \n\n* **He saves $4 from Hulu and Disney Plus for bundling, and $10 from Netflix, totaling $14.**",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:392",
+        "source": "G1",
+        "gold": "34",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "type": "validate_uppercase",
+    "text": "<answer>the total amount of water removed is 15 liters</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:1209",
+        "source": "G1",
+        "gold": "29",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "type": "validate_uppercase",
+    "text": "<answer>10</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:888",
+        "source": "G1",
+        "gold": "10",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:68",
+        "source": "G1",
+        "gold": "36",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:276",
+        "source": "G1",
+        "gold": "9",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1284",
+        "source": "G1",
+        "gold": "25",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:591",
+        "source": "G1",
+        "gold": "220",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:1225",
+        "source": "G1",
+        "gold": "3",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "type": "validate_highlighted_sections",
+    "text": "Tom went on a two-week-long trip through Europe. In the first 4 days, he traveled 200 kilometers every day, which amounts to a total of $200 * 4 = 800$ kilometers. Over the next two days, he totaled only 30% of the distance traveled over the first four days, which is $800 * 30 / 100 = 24000 / 100 = 240$ kilometers. So, for the first two days, he covered $240$ kilometers. On the next day, he wasn't traveling at all, contributing $0$ kilometers. During the second week, he made 300 kilometers every day, which totals to $300 * 7 = 2100$ kilometers. Now, adding all these distances together, we get $800 + 240 + 0 + 2100 = 3340$ kilometers. Therefore, Tom made a total of $3340$ kilometers during his two-week-long trip.\n\n**Phrases between asterisks:**\n\n* **First 4 days:***\n* **Total distance traveled:** $200$ kilometers per day for $4$ days.\n* **Next two days:***\n* **Distance traveled:** 30% of the distance traveled over the first four days.\n* **Next day:***\n* **Distance traveled:** $0$ kilometers.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:417",
+        "source": "G1",
+        "gold": "3140",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "type": "validate_highlighted_sections",
+    "text": "Adam has $100 and wants to spend it to open a rock stand. He can buy rocks for $5 each and sell them for $7 each. If he invests all his money in the rock stand but only sells 60% of his inventory, we need to calculate how much money he loses.\n\n**First, let's determine how many rocks Adam can buy and sell.**\n\nWith $100, Adam can buy **100 / 5 = 20** rocks.\n\nIf he sells 60% of his inventory, he sells **0.6 * 20 = 12** rocks.\n\n**Now, let's calculate his revenue from selling these rocks.**\n\nHe sells each rock for $7, so his revenue from selling 12 rocks is **$7 * 12 = $84**.\n\n**Next, let's calculate his loss.**\n\nHis initial investment was $100, and he sold 12 rocks. The cost of these 12 rocks is **$5 * 12 = $60**.\n\nHis loss is the difference between his initial investment and his revenue from sales, which is **$100 - $84 = $16**.\n\nSo, Adam loses $16.\n\n**<answer>**\n\n*Adam can buy rocks for $5 each and sell them for $7 each. If he invests all his money in the rock stand but only sells 60% of his inventory, he loses $16.*",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:1146",
+        "source": "G1",
+        "gold": "16",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "type": "validate_highlighted_sections",
+    "text": "The bakery produces 60 loaves of bread each day. **Two-thirds** of the loaves are sold in the morning, which is 2/3 * 60 = 40 loaves. This leaves 60 - 40 = 20 loaves remaining. **Half** of what is left is sold equally in the afternoon and evening, which is 1/2 * 20 = 10 loaves. So, 10 loaves are sold in the afternoon.\n\n* **Two-thirds** of the loaves are sold in the morning, leaving **one-third** unsold. Half of this remaining amount is sold in the afternoon and evening, which is 1/2 * 20 = 10 loaves.*\n\n**Final numeric answer:** 10",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:306",
+        "source": "G1",
+        "gold": "10",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "type": "validate_uppercase",
+    "text": "<answer>12000</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:649",
+        "source": "G1",
+        "gold": "162000",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "type": "validate_frequency_capital_words",
+    "text": "Solution: Flour: 4 * 2 = 8 bags, Milk: 4 * 1 = 4 bottles. 8 - 4 = 4 more bags. <answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:402",
+        "source": "G1",
+        "gold": "4",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "type": "verify_postscript",
+    "text": "P.S.: The number of pieces taken by the guests is 14.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:42",
+        "source": "G1",
+        "gold": "26",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "type": "verify_postscript",
+    "text": "P.S.: To find the score Brinley needs on the sixth test to achieve an average of 93, we first calculate the total score needed for an average of 93 over six tests. The total score needed is \\(93 \\times 6 = 558\\). Brinley's current scores on the first five tests are 89, 71, 92, 100, and 86. Adding these scores gives \\(89 + 71 + 92 + 100 + 86 = 438\\). To reach a total of 558, Brinley needs to score \\(558 - 438 = 120\\) on the sixth test.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:205",
+        "source": "G1",
+        "gold": "98",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "type": "verify_letter_frequency",
+    "text": "5",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:358",
+        "source": "G1",
+        "gold": "20",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "type": "validate_uppercase",
+    "text": "<answer>19</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:439",
+        "source": "G1",
+        "gold": "17",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "type": "validate_uppercase",
+    "text": "the number of friends christina invited is 16. \nsince 1/4 of attendees don't show up, the number of people who will actually attend is 16 * (1 - 1/4) = 16 * 3/4 = 12. \nfor each of the 12 attendees, christina needs 0.75 gift bags. \nso the total number of gift bags needed is 12 * 0.75 = 9. \neach gift bag costs $2, so the total cost will be 9 * $2 = $18. \nchristina will spend $18 on gift bags. <answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:89",
+        "source": "G1",
+        "gold": "24",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "type": "verify_postscript",
+    "text": "P.S.: The amount of money John had leftover after paying debt is $120,000.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:1206",
+        "source": "G1",
+        "gold": "40000",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "type": "validate_highlighted_sections",
+    "text": "Samantha has 27 paintings, and she has 12 fewer paintings than Shelley. So, Shelley has 27 + 12 = 39 paintings.\n\nShelley has 8 paintings more than Kim. Therefore, Kim has 39 - 8 = 31 paintings.\n\nSo, Kim has <answer>31</answer>",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:1228",
+        "source": "G1",
+        "gold": "31",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "type": "validate_frequency_capital_words",
+    "text": "$1.75",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:151",
+        "source": "G1",
+        "gold": "5",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "type": "validate_highlighted_sections",
+    "text": "The farmer buys a variety of feed for his horses. He buys **two 1-pound boxes of sugar cubes** for the whole stable, which amounts to 2 pounds. He buys **four 12-pound bags of carrots**, which totals 4 * 12 = 48 pounds. Hay is the main diet of his horses, so he buys **forty-two 75-pound bales of hay**, which amounts to 42 * 75 = 3150 pounds. Oats are a staple to supplement the hay, so he buys **twenty 65-pound sacks of oats**, which totals 20 * 65 = 1300 pounds. **Adding all the feed together**, the farmer needs to transport a total of 2 + 48 + 3150 + 1300 = 4460 pounds of feed.\n\n**His farm truck can carry 2250 pounds at a time**, so to find out how many trips he needs, we divide the total weight of feed by the truck's capacity: 4460 / 2250 = 2.04. Since the farmer can't make a fraction of a trip, he needs to round up to the nearest whole number. Therefore, he needs **3 trips** to transport all the feed.\n\n* **Phrases between asterisks** highlight the steps for clarity.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:459",
+        "source": "G1",
+        "gold": "2",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "type": "validate_highlighted_sections",
+    "text": "Patrick has three glue sticks that are partially used. One has 1/6 left, the second has 2/3 left, and the third one has 1/2 left. If a glue stick is 12 millimeters long originally, we first need to calculate the length of each glue stick that is not used.\n\n**For the first glue stick:**\n- It has 1/6 left, which means it has 1/6 * 12 = 2 millimeters left.\n\n**For the second glue stick:**\n- It has 2/3 left, which means it has 2/3 * 12 = 8 millimeters left.\n\n**For the third glue stick:**\n- It has 1/2 left, which means it has 1/2 * 12 = 6 millimeters left.\n\nNow, let's add up the lengths of the unused portions of all three glue sticks:\n2 + 8 + 6 = 16 millimeters.\n\nSo, the total length of the glue sticks that are not used is 16 millimeters.\n\n***Phew!*** That was a bit of a math marathon, but now we have our answer.\n\n**<answer>**",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:840",
+        "source": "G1",
+        "gold": "16",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "type": "verify_letter_frequency",
+    "text": "the answer is 12",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:428",
+        "source": "G1",
+        "gold": "26",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "type": "verify_postscript",
+    "text": "P.S.: The number of students who like to play video games is 15.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:740",
+        "source": "G1",
+        "gold": "25",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "type": "verify_postscript",
+    "text": "P.S. The answer is 2.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:901",
+        "source": "G1",
+        "gold": "1",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 40,
+    "type": "verify_postscript",
+    "text": "P.S.: The total cost of 10 gallons of gas after the cashback rewards is $3.00 * (1 - 0.20) = $3.00 * 0.80 = $2.40.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:109",
+        "source": "G1",
+        "gold": "28",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 41,
+    "type": "validate_frequency_capital_words",
+    "text": "20 - 2 = 18",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:436",
+        "source": "G1",
+        "gold": "15",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 42,
+    "type": "validate_uppercase",
+    "text": "<answer>29</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:1310",
+        "source": "G1",
+        "gold": "64",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 43,
+    "type": "verify_letter_frequency",
+    "text": "the total number of utensils brought by the two is 120 + 80 = 200.",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:583",
+        "source": "G1",
+        "gold": "120",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 44,
+    "type": "verify_letter_frequency",
+    "text": "<answer>5.5</answer>",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:945",
+        "source": "G1",
+        "gold": "17",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 45,
+    "type": "validate_uppercase",
+    "text": "<answer>120</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:432",
+        "source": "G1",
+        "gold": "30",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:590",
+        "source": "G1",
+        "gold": "319",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:1264",
+        "source": "G1",
+        "gold": "210",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 46,
+    "type": "validate_highlighted_sections",
+    "text": "**To determine the cost of a bag of marbles after 36 months, we need to calculate the price increase every two months and apply it iteratively.**\n\nThe initial cost of the bag of marbles is $20. The price increases by 20% every two months. Let's break down the calculation step-by-step.\n\n**After the first two months:**\nThe price increase is 20% of $20, which is $20 * 0.20 = $4. So, the new price is $20 + $4 = $24.\n\n**After the next two months (four months total):**\nThe price increases by another 20% on the new price of $24. The increase is $24 * 0.20 = $4.80. Therefore, the new price is $24 + $4.80 = $28.80.\n\n**After the next two months (six months total):**\nThe price increases by another 20% on the new price of $28.80. The increase is $28.80 * 0.20 = $5.76. So, the new price is $28.80 + $5.76 = $34.56.\n\n**After the final two months (twelve months total):**\nThe price increases by another 20% on the new price of $34.56. The increase is $34.56 * 0.20 = $6.928. Therefore, the final price is $34.56 + $6.928 = $41.528.\n\nSince we are looking for a **final numeric answer** and typically prices are rounded to the nearest cent, the cost of the bag of marbles after 36 months would be approximately $41.53.\n\n**<asterisk:** The iterative increase every two months highlights the compounding effect of price changes, which is crucial in understanding how the price escalates over time.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:162",
+        "source": "G1",
+        "gold": "92",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 47,
+    "type": "validate_highlighted_sections",
+    "text": "** Paige baked from 1:00 PM to 6:00 PM, which is a total of 5 hours.**\n\nEvery hour, Paige can bake 2 banana bread loaves in the oven. So, in 5 hours, she baked a total of 5 * 2 = 10 banana bread loaves.\n\nEach banana bread loaf is cut into 8 slices, so the total number of slices is 10 * 8 = 80 slices.\n\nEach slice is sold for 50 cents, which is $0.50. Therefore, the total amount raised from selling all the slices is 80 * $0.50 = $40.\n\nSo, Paige raised a total of $40.\n\n** * Paige baked from 1:00 PM to 6:00 PM, which is a total of 5 hours. ***\n\n** Every hour, Paige can bake 2 banana bread loaves in the oven. **\n\n** Each banana bread loaf is cut into 8 slices, so the total number of slices is 10 * 8 = 80 slices. **\n\n** Each slice is sold for 50 cents, which is $0.50. Therefore, the total amount raised from selling all the slices is 80 * $0.50 = $40. **\n\nSo, Paige raised a total of $40.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:862",
+        "source": "G1",
+        "gold": "40",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 48,
+    "type": "verify_postscript",
+    "text": "P.S. The average height of heels at the cocktail party is 3.5 inches.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:1109",
+        "source": "G1",
+        "gold": "3",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 49,
+    "type": "verify_postscript",
+    "text": "P.S.: Josh starts off practicing juggling 3 balls and adds 1 ball each week. After four weeks, he is juggling a total of 3 + 4*1 = 7 balls. When he walks on stage, he drops 3 balls, with 2 being caught and 1 getting lost. Therefore, Josh starts juggling with 7 - 3 + 2 = 6 balls.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:340",
+        "source": "G1",
+        "gold": "4",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 50,
+    "type": "verify_postscript",
+    "text": "P.S. The solution involves calculating the number of days required for each type of picture scene and summing them up to get the total number of days needed. Here's how:\n\nFor large-sized picture scenes, Lauren can draw 5 scenes per day. To create 45 large-sized scenes, the number of days required is \\( \\frac{45}{5} = 9 \\) days.\n\nFor medium-sized picture scenes, Lauren can draw 6 scenes per day. To create 36 medium-sized scenes, the number of days required is \\( \\frac{36}{6} = 6 \\) days.\n\nFor small-sized picture scenes, Lauren can draw 7 scenes per day. To create 49 small-sized scenes, the number of days required is \\( \\frac{49}{7} = 7 \\) days.\n\nAdding these up, the total number of days required is \\( 9 + 6 + 7 = 22 \\) days.\n\nTherefore, the total number of days it will take for Lauren to create all the picture scenes is \\(\\boxed{22}\\).",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:1147",
+        "source": "G1",
+        "gold": "22",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 51,
+    "type": "verify_letter_frequency",
+    "text": "<answer>3.5/7 = 0.5</answer>",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:191",
+        "source": "G1",
+        "gold": "5",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 52,
+    "type": "validate_uppercase",
+    "text": "<answer>200</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:77",
+        "source": "G1",
+        "gold": "100",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:213",
+        "source": "G1",
+        "gold": "250",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 53,
+    "type": "verify_postscript",
+    "text": "P.S. The final answer is 5.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:367",
+        "source": "G1",
+        "gold": "19",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 54,
+    "type": "validate_highlighted_sections",
+    "text": "Pierson scored 278 points in one game of bowling. Nikita scored 11 more than half as many as Pierson. Let's break it down step by step.\n\nFirst, calculate half of Pierson's score: \n\\[ \\frac{278}{2} = 139 \\]\n\nNikita scored 11 more than this amount:\n\\[ 139 + 11 = 150 \\]\n\nSo, Nikita scored 150 points.\n\nNow, to find the total points scored by Pierson and Nikita, add their scores together:\n\\[ 278 + 150 = 428 \\]\n\nTherefore, Pierson and Nikita had a total of 428 points.\n\n**Phew!** That was a bit of a math adventure, but now we have our final answer: <answer>...</answer>",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:800",
+        "source": "G1",
+        "gold": "428",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 55,
+    "type": "validate_uppercase",
+    "text": "<answer>0</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:724",
+        "source": "G1",
+        "gold": "18",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:0",
+        "source": "G1",
+        "gold": "18",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:1295",
+        "source": "G1",
+        "gold": "2",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:183",
+        "source": "G1",
+        "gold": "2",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:389",
+        "source": "G1",
+        "gold": "6",
+        "truncated": false
+      },
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:445",
+        "source": "G1",
+        "gold": "6",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 56,
+    "type": "validate_frequency_capital_words",
+    "text": "None",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:147",
+        "source": "G1",
+        "gold": "75",
+        "truncated": false
+      },
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:138",
+        "source": "G1",
+        "gold": "105",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 57,
+    "type": "verify_postscript",
+    "text": "P.S. Rosie can run 10 miles per hour for 3 hours, which is 10 * 3 = 30 miles. After that, she runs 5 miles per hour for 7 - 3 = 4 hours, which is 5 * 4 = 20 miles. In total, she can run 30 + 20 = 50 miles in 7 hours.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:123",
+        "source": "G1",
+        "gold": "50",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 58,
+    "type": "verify_postscript",
+    "text": "P.S. The third monkey eats 45 bananas each day.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:1073",
+        "source": "G1",
+        "gold": "21",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 59,
+    "type": "validate_frequency_capital_words",
+    "text": "Let's solve this:\n\nLet W be the number of wins and L be the number of losses. According to the problem:\n\nW = L + 8\n\nSince the team played 22 games:\n\nW + L = 22\n\nSubstitute W from the first equation into the second equation:\n\n(L + 8) + L = 22\n\nCombine like terms:\n\n2L + 8 = 22\n\nSubtract 8 from both sides:\n\n2L = 14\n\nDivide by 2:\n\nL = 7\n\nSubstitute L = 7 back into the equation for W:\n\nW = 7 + 8 = 15\n\nSo, the team won 15 games.\n\n<answer>15</answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:84",
+        "source": "G1",
+        "gold": "15",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 60,
+    "type": "validate_uppercase",
+    "text": "<answer>each child will get 1 chocolate bar</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:291",
+        "source": "G1",
+        "gold": "2",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 61,
+    "type": "validate_highlighted_sections",
+    "text": "**Let's break down the problem step by step.**\n\n* Ezra has read 300 books this hour and decided to read 150 more, so in total, Ezra will have read 300 + 150 = 450 books this hour. According to the problem, Ezra read twice as many books as Ahmed in one hour. Let's denote the number of books Ahmed read as \\( x \\). Then, we can write the equation: \\( 2x = 450 \\). Solving for \\( x \\), we get \\( x = 225 \\). So, Ahmed has read 225 books this hour.\n\n* **Now, let's calculate the total number of books they have read altogether.** Ezra has read 450 books, and Ahmed has read 225 books. Therefore, the total number of books they have read is \\( 450 + 225 = 675 \\).\n\n**So, the final answer is: <answer>...</answer>",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:768",
+        "source": "G1",
+        "gold": "675",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 62,
+    "type": "validate_frequency_capital_words",
+    "text": "<answer>15</answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:166",
+        "source": "G1",
+        "gold": "5",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:319",
+        "source": "G2",
+        "gold": "15",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 63,
+    "type": "validate_uppercase",
+    "text": "<answer>ERIN SHOULD BUY 3 SCOOPS OF ICE CREAM</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:711",
+        "source": "G1",
+        "gold": "6",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 64,
+    "type": "verify_letter_frequency",
+    "text": "the number of rubies is 35 fewer than the number of diamonds, so it is 175 - 35 = 140 rubies. the number of emeralds is twice the number of rubies, so it is 2 * 140 = 280 emeralds. the total number of gems is 175 + 140 + 280 = 525 gems. the answer is <answer>",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:67",
+        "source": "G1",
+        "gold": "595",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 65,
+    "type": "validate_highlighted_sections",
+    "text": "**First, let's determine the number of calories in a mini cinnamon roll and a mini blueberry muffin.**  \nA normal cinnamon roll has 600 calories, so a mini cinnamon roll has 600 / 3 = 200 calories.  \nA normal blueberry muffin has 450 calories, so a mini blueberry muffin has 450 / 3 = 150 calories.\n\n**Next, we calculate the total calories for the 200 mini cinnamon rolls.**  \n200 mini cinnamon rolls * 200 calories per roll = 40,000 calories.\n\n**Similarly, we calculate the total calories for the 300 mini blueberry muffins.**  \n300 mini blueberry muffins * 150 calories per muffin = 45,000 calories.\n\n**Finally, we find the total number of calories for all the pastries.**  \n40,000 calories + 45,000 calories = 85,000 calories.\n\nSo, the pastries Andrew baked have a total of **85,000 calories**.\n\n* **Phrases between asterisks:** First, let's determine the number of calories in a mini cinnamon roll and a mini blueberry muffin.**",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:927",
+        "source": "G1",
+        "gold": "85000",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 66,
+    "type": "verify_letter_frequency",
+    "text": "<answer>5</answer>",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:900",
+        "source": "G1",
+        "gold": "15",
+        "truncated": false
+      },
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:326",
+        "source": "G1",
+        "gold": "14",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 67,
+    "type": "verify_letter_frequency",
+    "text": "no",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:749",
+        "source": "G1",
+        "gold": "3",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:589",
+        "source": "G2",
+        "gold": "15",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1269",
+        "source": "G2",
+        "gold": "54",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:808",
+        "source": "G2",
+        "gold": "12",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 68,
+    "type": "validate_highlighted_sections",
+    "text": "Steve decides to start eating more tomatoes and decides to grows his own cherry tomatoes.  He eats twice as much as his girlfriend.  He eats 6 per day.  If a vine can produce 3 tomatoes per week, we first need to determine how many tomatoes Steve eats per day. Since he eats twice as much as his girlfriend, and he eats 6 per day, his girlfriend eats 6 / 2 = 3 tomatoes per day. Now, let's calculate how many tomatoes Steve eats in a week. Since he eats 6 tomatoes per day, in a week (7 days), he eats 6 * 7 = 42 tomatoes. To find out how many vines he needs, we first determine how many tomatoes he eats per week per vine. A vine produces 3 tomatoes per week, so to find out how many vines are needed to produce 42 tomatoes per week, we divide the total number of tomatoes by the number of tomatoes per vine per week: 42 / 3 = 14 vines. Therefore, Steve needs 14 vines.\n\n*Steve decides to grows his own cherry tomatoes.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:234",
+        "source": "G1",
+        "gold": "21",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 69,
+    "type": "validate_highlighted_sections",
+    "text": "**First, let's calculate the net pay rate for Job A.**\n\nJob A pays $15 an hour for 2000 hours a year, so the gross pay is:\n\\[ 15 \\, \\text{dollars/hour} \\times 2000 \\, \\text{hours/year} = 30,000 \\, \\text{dollars/year} \\]\n\n**The state tax rate for Job A is 20%, so the total tax paid is:**\n\\[ 0.20 \\times 30,000 = 6,000 \\, \\text{dollars/year} \\]\n\n**Therefore, the net pay rate for Job A is:**\n\\[ 30,000 - 6,000 = 24,000 \\, \\text{dollars/year} \\]\n\n**Next, let's calculate the net pay rate for Job B.**\n\nJob B pays $42,000 a year, and there's a $6,000 property tax, leaving a net income before tax:\n\\[ 42,000 - 6,000 = 36,000 \\, \\text{dollars/year} \\]\n\n**The tax rate for Job B is 10%, so the total tax paid is:**\n\\[ 0.10 \\times 36,000 = 3,600 \\, \\text{dollars/year} \\]\n\n**Therefore, the net pay rate for Job B is:**\n\\[ 36,000 - 3,600 = 32,400 \\, \\text{dollars/year} \\]\n\n**Now, to find out how much more money Nick will make at the job with a higher net pay rate, compare the net pay rates:**\n\n**Job A's net pay rate is $24,000, and Job B's net pay rate is $32,400.**\n\nThe difference in net pay rates is:\n\\[ 32,400 - 24,000 = 8,400 \\, \\text{dollars/year} \\]\n\nNick will make $8,400 more at the job with a higher net pay rate.\n\n**<answer>**",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:331",
+        "source": "G1",
+        "gold": "8400",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 70,
+    "type": "verify_letter_frequency",
+    "text": "the answer is 1120",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:750",
+        "source": "G1",
+        "gold": "4000",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 71,
+    "type": "verify_letter_frequency",
+    "text": "the answer is 40",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:686",
+        "source": "G1",
+        "gold": "80",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 72,
+    "type": "verify_letter_frequency",
+    "text": "<answer>34</answer>",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:34",
+        "source": "G1",
+        "gold": "23",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 73,
+    "type": "validate_uppercase",
+    "text": "the cost of each stick of jerky will be <answer>12</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:1243",
+        "source": "G1",
+        "gold": "50",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 74,
+    "type": "verify_postscript",
+    "text": "P.S. The number of gold coins Gretchen has is 30 more than the number of silver coins. Let's denote the number of silver coins as \\( S \\). Then, the number of gold coins \\( G \\) can be expressed as \\( G = S + 30 \\). Given that Gretchen has 110 coins in total, we can set up the equation: \\( S + G = 110 \\). Substituting \\( G = S + 30 \\) into the equation gives \\( S + (S + 30) = 110 \\). Simplifying this, we get \\( 2S + 30 = 110 \\). Solving for \\( S \\), we subtract 30 from both sides: \\( 2S = 80 \\). Dividing by 2, we find \\( S = 40 \\). Therefore, the number of gold coins \\( G \\) is \\( G = S + 30 = 40 + 30 = 70 \\). Gretchen has 70 gold coins.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:33",
+        "source": "G1",
+        "gold": "70",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 75,
+    "type": "validate_frequency_capital_words",
+    "text": "Solution:\n\nFloral shirts with no buttons = 50 - 20 = 30. White shirts with no collars = 40 - (half of 40) = 20. Difference = 30 - 20 = 10.\n\n<answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:848",
+        "source": "G1",
+        "gold": "10",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 76,
+    "type": "validate_uppercase",
+    "text": "<answer>the total cost of buying 3 packs is $1800 * 3 = $5400</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:745",
+        "source": "G1",
+        "gold": "1100",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 77,
+    "type": "verify_postscript",
+    "text": "P.S. The final answer is 210.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:281",
+        "source": "G1",
+        "gold": "2450",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 78,
+    "type": "validate_highlighted_sections",
+    "text": "Hannah needs to drink 100 ml of water for every 200 calories she burns. She spends 2 hours doing aerobics, which burns 500 calories/hour, and 1 hour running, which burns 600 calories/hour. First, let's calculate the total calories she burns.\n\n**For aerobics:** 2 hours * 500 calories/hour = 1000 calories\n\n**For running:** 1 hour * 600 calories/hour = 600 calories\n\nTotal calories burned = 1000 + 600 = 1600 calories\n\nNow, we need to determine how many 200-calorie units are in 1600 calories.\n\n**Number of 200-calorie units in 1600 calories:** 1600 / 200 = 8 units\n\nSince Hannah needs to drink 100 ml of water for each 200-calorie unit, we multiply the number of units by 100 ml.\n\n**Total ml of water needed:** 8 units * 100 ml/unit = 800 ml\n\nHannah needs to drink **800 ml of water.**\n\n* **Phrases between asterisks:** \n**Hannah needs to drink 100 ml of water for every 200 calories she burns.**",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:586",
+        "source": "G1",
+        "gold": "800",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 79,
+    "type": "verify_letter_frequency",
+    "text": "the answer is 46",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:126",
+        "source": "G1",
+        "gold": "82",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 80,
+    "type": "verify_postscript",
+    "text": "P.S.: The total value of Jenna's jewels after the trade can be calculated as follows: \n- Jenna starts with 8 sapphires, each worth $800, so the total value of her sapphires is \\( 8 \\times 800 = 6400 \\) dollars.\n- She trades 3 sapphires for 2 rubies. The value of the 3 sapphires she trades is \\( 3 \\times 800 = 2400 \\) dollars.\n- In exchange, she gets 2 rubies, each worth $1200, so the value of the rubies is \\( 2 \\times 1200 = 2400 \\) dollars.\n- The net change in the value of her jewels is \\( 2400 - 2400 = 0 \\) dollars.\n- Therefore, the total value of her jewels remains \\( 6400 + 0 = 6400 \\) dollars.\n\nThe total value of Jenna's jewels after the trade is \\(\\boxed{6400}\\).",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:453",
+        "source": "G1",
+        "gold": "6400",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 81,
+    "type": "validate_frequency_capital_words",
+    "text": "Let's solve this step by step:\n\n* Half of 50 books are in English: 50 / 2 = 25 books.\n* 10% of 50 books are in German: 50 * 0.10 = 5 books.\n* The total number of English and German books is 25 + 5 = 30 books.\n* The remaining books are in Spanish: 50 - 30 = 20 books.\n\nSo, there are 20 Spanish books.\n\n<answer>20</answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1049",
+        "source": "G1",
+        "gold": "20",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 82,
+    "type": "validate_frequency_capital_words",
+    "text": "Let's solve this step by step:\n\n1. Calculate the total number of colors Amy had initially.\n2. Determine how many colors were used from one makeup set.\n3. Calculate the remaining colors after the usage.\n\n**Step 1:** Amy had 2 eyeshadow palettes with 4 colors each, so she had \\(2 \\times 4 = 8\\) colors from the palettes.\n\n**Step 2:** She had 3 makeup sets with 6 colors each, so she had \\(3 \\times 6 = 18\\) colors from the makeup sets.\n\n**Step 3:** Her sister steals one palette, which means she loses \\(4\\) colors.\n\n**Step 4:** She uses half of the colors from one makeup set, which is \\( \\frac{6}{2} = 3\\) colors.\n\n**Step 5:** Calculate the remaining colors:\n\n- Total colors initially: \\(8 + 18 = 26\\)\n- Colors used: \\(3\\)\n- Remaining colors: \\(26 - 3 = 23\\)\n\nSo, Amy has 23 colors left.\n\n<answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1202",
+        "source": "G1",
+        "gold": "19",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 83,
+    "type": "verify_postscript",
+    "text": "P.S.: The total kilograms of rice given to Goldy's cousin and brother is (3 + 4) sacks * 25 kg/sack = 7 * 25 = 175 kilograms.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:719",
+        "source": "G1",
+        "gold": "175",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 84,
+    "type": "validate_frequency_capital_words",
+    "text": "Let's solve this step by step:\n\n1. Benny threw 2 pieces of bologna at each red balloon.\n2. He threw 3 pieces of bologna at each yellow balloon.\n3. He threw a total of 58 pieces of bologna.\n4. There were 20 red balloons.\n\nFirst, calculate the total pieces of bologna thrown at the red balloons:\n\\[ 2 \\text{ pieces/balloon} \\times 20 \\text{ balloons} = 40 \\text{ pieces} \\]\n\nThis leaves:\n\\[ 58 - 40 = 18 \\text{ pieces} \\]\nthese pieces were thrown at the yellow balloons.\n\nSince each yellow balloon received 3 pieces of bologna, we can find the number of yellow balloons by dividing the remaining pieces by 3:\n\\[ \\frac{18}{3} = 6 \\]\n\nSo, there were 6 yellow balloons.\n\nTherefore, the number of yellow balloons in the bundle is:\n\\[ \\boxed{6} \\]",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:913",
+        "source": "G1",
+        "gold": "6",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 85,
+    "type": "validate_uppercase",
+    "text": "<answer>the total cost of the fireworks is $400 + (2*400)*0.20 = $400 + $800 = $1200. adding the finale firework costs $1200 + $150 = $1350.</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:411",
+        "source": "G1",
+        "gold": "1110",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 86,
+    "type": "verify_postscript",
+    "text": "P.S. The number of votes the loser got is 80 * (1 - 3/4) = 80 * 1/4 = 20.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:180",
+        "source": "G1",
+        "gold": "20",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 87,
+    "type": "validate_highlighted_sections",
+    "text": "**Mike has 21 points.**  \n**Jim has 3 points less than Mike, so Jim has 21 - 3 = 18 points.**  \n**Tony has 2 times more than Mike, so Tony has 2 * 21 = 42 points.**  \n\n**After 3 rounds, the total points for Mike, Jim, and Tony are 21 + 18 + 42 = 81 points.**  \n\n**In the fourth round, each player gets an extra point if they have over 20 points.**  \n**Mike has 21 points, so he gets 1 extra point.**  \n**Jim has 18 points, so he gets 1 extra point.**  \n**Tony has 42 points, so he gets 1 extra point.**  \n\n**Adding the extra points to their original total, Mike has 21 + 1 = 22 points, Jim has 18 + 1 = 19 points, and Tony has 42 + 1 = 43 points.**  \n\n**The total points after the extra points are distributed is 22 + 19 + 43 = 74 points.**  \n\n**So, the total number of points all three players have after the extra points is distributed is **74 points.** *",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:293",
+        "source": "G1",
+        "gold": "83",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 88,
+    "type": "validate_uppercase",
+    "text": "the total cost of buying each cup is $<answer>...</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:209",
+        "source": "G1",
+        "gold": "145",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 89,
+    "type": "validate_frequency_capital_words",
+    "text": "Let's solve this step by step.\n\nLet \\( B \\) be the number of blue jelly beans. According to the problem:\n\n- The number of red jelly beans is \\( 1\\% \\) fewer than the number of blue jelly beans, so it is \\( B - 0.01B = 0.99B \\).\n- The number of green jelly beans is \\( 1\\% \\) more than the number of blue jelly beans, so it is \\( B + 0.01B = 1.01B \\).\n\nThe total number of jelly beans is given as 4500, so we have the equation:\n\n\\[ B + 0.99B + 1.01B = 4500 \\]\n\nCombine the terms:\n\n\\[ 2.00B = 4500 \\]\n\nSolve for \\( B \\):\n\n\\[ B = \\frac{4500}{2.00} = 2250 \\]\n\nNow, calculate the number of red and green jelly beans:\n\n- Red jelly beans: \\( 0.99 \\times 2250 = 2295 \\)\n- Green jelly beans: \\( 1.01 \\times 2250 = 2255 \\)\n\nFinally, find how many more green jelly beans there are than red jelly beans:\n\n\\[ 2255 - 2295 = -150 \\]\n\nIt seems there was a mistake in the calculation. Let's re-evaluate:\n\nThe total number of jelly beans is 4500, and we have:\n\n\\[ B + 0.99B + 1.01B = 4500 \\]\n\\[ 2.00B = 4500 \\]\n\\[ B = 2250 \\]\n\nRed jelly beans: \\( 0.99 \\times 2250 = 2295 \\)\nGreen jelly beans: \\( 1.01 \\times 2250 = 2255 \\)\n\nThe difference between green and red jelly beans:\n\n\\[ 2255 - 2295 = -150 \\]\n\nIt appears there was an error in the interpretation of the problem. Let's recheck the logic:\n\nThe problem states that the numbers are percentages of the total, and the total is 4500. Let's verify:\n\n\\[ B = 2250 \\]\nRed jelly beans: \\( 0.99 \\times 2250 = 2295 \\)\nGreen jelly beans: \\( 1.01 \\times 2250 = 2255 \\)\n\nThe difference:\n\n\\[ 2255 - 2295",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:587",
+        "source": "G1",
+        "gold": "30",
+        "truncated": true
+      }
+    ]
+  },
+  {
+    "index": 90,
+    "type": "validate_uppercase",
+    "text": "<answer>30</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:1136",
+        "source": "G1",
+        "gold": "26",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 91,
+    "type": "validate_frequency_capital_words",
+    "text": "Let's solve this step by step.\n\nMelanie will be 18 in 10 years, so her current age is \\(18 - 10 = 8\\).\n\nIn \\(x\\) years, Melanie's age will be \\(8 + x\\).\n\nWe want her age to be thrice her present age, so:\n\\[8 + x = 3 \\times 8\\]\n\\[8 + x = 24\\]\n\\[x = 24 - 8\\]\n\\[x = 16\\]\n\nSo, Melanie will be 16 years old in \\(x = 16\\) years. Therefore, the answer is <answer>...</answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:881",
+        "source": "G1",
+        "gold": "16",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 92,
+    "type": "validate_highlighted_sections",
+    "text": "John wins an award at work. The award has a 1 time monetary reward of $5000 and a 5% raise in salary. If he makes $2000 a week, every week of the year, and he got the award on the first day of the year, we need to calculate his total earnings for the year.\n\n**First, calculate the raise:**  \nThe raise is 5% of his weekly salary.  \n5% of $2000 is $2000 * 5 / 100 = $100.  \n\n**Next, calculate his new weekly salary:**  \nHis new weekly salary is $2000 + $100 = $2100.  \n\n**Then, calculate his total earnings for the year:**  \nSince he works every week of the year, and there are 52 weeks in a year, his total earnings are $2100 * 52 = $104,400.  \n\n**Finally, add the award money to his yearly earnings:**  \nHe also receives a $5000 award, so his total earnings for the year are $104,400 + $5000 = $105,400.  \n\n*****Note that the award is a one-time event, so it doesn't affect his weekly earnings.*****\n\nThus, John made a total of $105,400 that year.\n\n<answer>",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:201",
+        "source": "G1",
+        "gold": "114200",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 93,
+    "type": "verify_postscript",
+    "text": "P.S. The solution to the problem is straightforward. Given that Robert has 30 cherries and has 10 more than Richard, Richard must have 30 - 10 = 20 cherries. Together, Richard and Robert have 20 + 30 = 50 cherries. Since they are sharing 60 cherries, Jerry must have 60 - 50 = 10 cherries. Therefore, Robert has 30 - 10 = 20 more cherries than Jerry.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:975",
+        "source": "G1",
+        "gold": "20",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 94,
+    "type": "validate_uppercase",
+    "text": "the overall pass rate is calculated by adding the number of students who passed in each grade and then dividing by the total number of students in each grade. for third graders, 340 out of 500 passed, which is 340/500 = 0.68 or 68%. for fourth graders, 40 out of 100 passed, which is 40/100 = 0.40 or 40%. for fifth graders, the pass rate is twice that of fourth graders, so it is 2 * 40% = 80%. there were 400 fifth graders, so 80% of 400 is 0.80 * 400 = 320 fifth graders who passed. adding these numbers together, we have 340 + 40 + 320 = 420 students who passed out of 500 in total. thus, the overall pass rate is 420/500 = 0.84 or 84%. the school's overall pass rate is <answer>84%</pre>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:806",
+        "source": "G1",
+        "gold": "70",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 95,
+    "type": "verify_postscript",
+    "text": "P.S.: Oscar starts with 24 lollipops. He eats 2 on his way to school, giving him 24 - 2 = 22. He then passes 14 to his friends, leaving him with 22 - 14 = 8. On his way home, he buys twice as many lollipops as he gave to his friends, which is 2 * 14 = 28. Adding these to his current total, he now has 8 + 28 = 36. He eats 3 more that night and 2 more in the morning, reducing his total to 36 - 3 - 2 = 31. Oscar has 31 lollipops.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:327",
+        "source": "G1",
+        "gold": "31",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 96,
+    "type": "validate_uppercase",
+    "text": "the number of petunias is 90 - 40 = 50. the total number of flowers is 90 + 50 = 140. <answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:222",
+        "source": "G1",
+        "gold": "140",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 97,
+    "type": "validate_frequency_capital_words",
+    "text": "<answer>%</answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1179",
+        "source": "G1",
+        "gold": "50",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 98,
+    "type": "validate_highlighted_sections",
+    "text": "Carson lives in an old house where the pipes will freeze if the temperature inside the house falls below 32 degrees. Every log of wood Carson burns heats the house up by 5 degrees. If it was 45 degrees during the day, and it's 33 degrees colder during the night compared to the day, we first need to determine the temperature during the night.\n\n**Night temperature is 33 degrees colder than the day temperature of 45 degrees.**  \nSo, the night temperature is \\(45 - 33 = 12\\) degrees.\n\n**During the night, the temperature inside the house is 12 degrees, which is below 32 degrees.**  \nThis means the pipes are at risk of freezing.\n\n**Every log of wood Carson burns heats the house up by 5 degrees.**  \nTo prevent the pipes from freezing, we need to raise the temperature of the house above 32 degrees.\n\n**Let's calculate how many logs Carson needs to burn to achieve this.**  \nStarting from 12 degrees and aiming for 32 degrees, we need to calculate the temperature increase required:  \n\\[32 - 12 = 20\\]  \nCarson needs to heat the house by 20 degrees.\n\n**Since each log heats the house by 5 degrees, the number of logs needed is:**\n\n\\[ \\frac{20}{5} = 4 \\]\n\nSo, Carson needs to burn 4 logs to ensure the pipes do not freeze.\n\n**Final answer: <answer>**\n\n*The night temperature is 12 degrees, which is below 32 degrees, indicating pipes are at risk.*\n*Each log heats the house by 5 degrees, and Carson needs to heat the house by 20 degrees.*\n*Carson needs to burn 4 logs to ensure the pipes do not freeze.*",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:789",
+        "source": "G1",
+        "gold": "4",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 99,
+    "type": "verify_letter_frequency",
+    "text": "azibo scored 15 points.",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:950",
+        "source": "G1",
+        "gold": "5",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 100,
+    "type": "verify_postscript",
+    "text": "P.S. The time it takes Bill to dig the well is 12 hours.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:647",
+        "source": "G1",
+        "gold": "10",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 101,
+    "type": "verify_postscript",
+    "text": "P.S. The total number of messages delivered by James is 66 + (1/3 * 66) = 66 + 22 = 88 messages.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:388",
+        "source": "G1",
+        "gold": "88",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 102,
+    "type": "verify_letter_frequency",
+    "text": "the trip cost is 5000 * 2 = 10000.",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:479",
+        "source": "G1",
+        "gold": "15400",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 103,
+    "type": "verify_postscript",
+    "text": "P.S. The solution to the problem is as follows: James is 10 and is 1 year younger than Corey, so Corey is 11 years old. Amy is 2 years younger than Corey, so Amy is 9 years old. Amy is 5 years older than Jackson, so Jackson is 9 - 5 = 4 years old.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:92",
+        "source": "G1",
+        "gold": "4",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 104,
+    "type": "validate_highlighted_sections",
+    "text": "To determine the least number of berries the sloth can pick up per trip down to the ground, we need to consider the total time available and the total number of trips required to collect 24 berries in 8 hours.\n\n**First, let's calculate the total number of trips needed.**\n\nThe sloth wants to collect 24 berries in 8 hours. Since he spends 4 hours on each trip (down + pick + climb back up), the total number of trips required is:\n\n\\[ \\text{Total trips} = \\frac{24 \\text{ berries}}{8 \\text{ hours}} = 3 \\text{ trips} \\]\n\n**Next, we need to figure out how many berries he can pick per trip.**\n\nFor each trip, the sloth spends 4 hours. In those 4 hours, he needs to collect enough berries to equal 24 berries. Therefore, the number of berries he can pick per trip is:\n\n\\[ \\text{Berries per trip} = \\frac{24 \\text{ berries}}{3 \\text{ trips}} = 8 \\text{ berries per trip} \\]\n\n**Now, let's ensure this calculation aligns with the requirement of picking the same number of berries on each trip.**\n\nThe sloth needs to pick exactly 24 berries in total over 3 trips, and since he picks 8 berries per trip, this calculation meets the requirement of picking the same number of berries on each trip.\n\n**Final Answer:**\n\nThe least number of berries the sloth can pick up per trip down to the ground is \\(\\boxed{8}\\).",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:924",
+        "source": "G1",
+        "gold": "12",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 105,
+    "type": "validate_highlighted_sections",
+    "text": "John picks 4 bananas on Wednesday. Then he picks 6 bananas on Thursday. On Friday, he picks triple the number of bananas he did on Wednesday. So, on Friday, he picks 3 * 4 = 12 bananas. To find the total number of bananas John has, we add the bananas picked each day: 4 + 6 + 12 = 22 bananas. John has **22** bananas.\n\n*John picks 4 bananas on Wednesday, then 6 bananas on Thursday, and on Friday, he picks triple the number of bananas he did on Wednesday, which is 3 * 4 = 12 bananas. Adding these amounts together gives us the total number of bananas John has, which is 4 + 6 + 12 = 22 bananas.*",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:1020",
+        "source": "G1",
+        "gold": "22",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 106,
+    "type": "validate_highlighted_sections",
+    "text": "Colby starts with $150 to spend at the movies each month. **Tickets for Fridays and Saturdays cost $10**, so for those two nights, he spends $10 * 2 = $20. For the remaining 4 nights, tickets cost $7 each, totaling $7 * 4 = $28. Popcorn costs $8, and boxes of candy cost $2, totaling $8 + $2 = $10. So, on any given night, Colby spends $20 + $28 + $10 = $58. \n\nHe has already seen 5 movies on Fridays or Saturdays, 8 movies on other days, and had 2 tubs of popcorn and 4 boxes of candy. Let's calculate how much he has spent so far: \n- 5 movies on Fridays/Saturdays: $10 * 2 = $20\n- 8 movies on other days: $7 * 8 = $56\n- 2 tubs of popcorn: $8\n- 4 boxes of candy: $2\n\nTotal spent so far: $20 + $56 + $8 + $2 = $86. \n\nNow, subtracting this from his initial $150, Colby has $150 - $86 = $64 left for more movies. Each additional movie costs him $58 (as calculated above). \n\nTo find out how many more movies he can see, divide the remaining money by the cost per movie: $64 / $58 ≈ 1.034. Since Colby can't see a fraction of a movie, he can only see 1 more movie.\n\n**Colby can see 1 more movie.**\n\n* **Phrase between asterisks** highlights the calculation of how much Colby has spent so far and how much he has left for additional movies.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:926",
+        "source": "G1",
+        "gold": "1",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 107,
+    "type": "verify_letter_frequency",
+    "text": "the answer is 9",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:1291",
+        "source": "G1",
+        "gold": "27",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 108,
+    "type": "validate_highlighted_sections",
+    "text": "**There are 6 periods in the day for a normal student but John has to take 2 extra classes.**\n\nEach class is 40 minutes long, so for 2 extra classes, John spends an additional **2 * 40 = 80** minutes per day.\n\n**He goes to class for 5 days a week.**\n\nSo, in total, John spends **80 * 5 = 400** minutes per week in classes.\n\n**John then spends 1/16 of his weekly minutes each on Saturday and Sunday as extra learning time.**\n\nThis means he spends **(1/16) * 400 = 25** minutes extra on Saturday and Sunday.\n\n**To convert minutes to hours, we divide by 60 since there are 60 minutes in an hour.**\n\nSo, the extra learning time in hours is **25 / 60 = 0.4167** hours.\n\n**Now, let's calculate the total learning time per week.**\n\nJohn's total weekly learning time is the sum of his class time and extra learning time.\n\n**Total weekly learning time in hours is **400 + 0.4167 = 400.4167** hours.**\n\nRounding to two decimal places, John spends approximately **400.42** hours a week learning.\n\n**<asterisk**\n\nThe final numeric answer is **400.42** hours per week.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:1088",
+        "source": "G1",
+        "gold": "30",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 109,
+    "type": "verify_postscript",
+    "text": "P.S.: The total amount of money spent on functioning pieces of equipment is $320000.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:373",
+        "source": "G1",
+        "gold": "240000",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 110,
+    "type": "validate_frequency_capital_words",
+    "text": "The Smith twins found 30 eggs each, so together they found 30*2=60 eggs. The remaining eggs are 100 - 60 = 40. Since 10 eggs were found by others, the friends found 40 - 10 = 30 eggs.\n\n<answer>30</answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1025",
+        "source": "G1",
+        "gold": "30",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 111,
+    "type": "validate_highlighted_sections",
+    "text": "Finn watches 11 tadpoles swimming in the pond initially. **Suddenly, he sees 6 of them come out of hiding from under a lily pad**, which means those 6 tadpoles are now visible to him. Next, **he sees 2 of them hide under a rock**, which reduces the number of tadpoles he can see from 6 to 2. Therefore, the total number of tadpoles Finn can now see in the pond is **2**.\n\n*Initially, Finn watches 11 tadpoles. After seeing 6 emerge, he has 11 - 6 = 5 visible. Then, after seeing 2 hide, he has 5 - 2 = 3 tadpoles left.*\n\nSo, the final numeric answer is <answer>3</answer>",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:159",
+        "source": "G1",
+        "gold": "15",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 112,
+    "type": "validate_frequency_capital_words",
+    "text": "Let's break down the problem step by step:\n\n* Each room has 2 sheets.\n* There are twice as many pillow cases as sheets, so each room has 2 * 2 = 4 pillow cases.\n* There are twice as many towels as pillow cases, so each room has 2 * 4 = 8 towels.\n* In total, each room has 2 + 4 + 8 = 14 pieces of laundry.\n\nFor 80 rooms, the total number of pieces of laundry is 80 * 14 = 1120.\n\nSo, there are \\boxed{1120} pieces of laundry in 80 rooms.",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:467",
+        "source": "G1",
+        "gold": "1200",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 113,
+    "type": "verify_letter_frequency",
+    "text": "the hotel now has 100 - 24 - 15 + (2*15) + 7 = 55 guests.",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:1019",
+        "source": "G1",
+        "gold": "98",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 114,
+    "type": "validate_frequency_capital_words",
+    "text": "Let's break down the problem:\n\nJenny buys 15 roses at $2 each, so the total cost for roses is 15 * $2 = $30.\n\nShe arrives with 5 $5 bills, totaling $5 * 5 = $25.\n\nSince the total cost is $30 and she has $25, she needs to pay $30 - $25 = $5 more.\n\nThe florist only accepts quarters for change. To find out how many quarters she needs to pay $5, we divide $5 by $0.25 (the value of a quarter).\n\n$5 ÷ $0.25 = 20 quarters.\n\nSo, Jenny leaves with 20 quarters.\n\n<answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1075",
+        "source": "G1",
+        "gold": "16",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 115,
+    "type": "validate_uppercase",
+    "text": "<answer>the total cost of the senior gifts will be $1040</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:369",
+        "source": "G1",
+        "gold": "1198",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 116,
+    "type": "validate_uppercase",
+    "text": "<answer>1440</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:830",
+        "source": "G1",
+        "gold": "1128",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 117,
+    "type": "validate_uppercase",
+    "text": "the answer is 32.",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:491",
+        "source": "G1",
+        "gold": "16",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 118,
+    "type": "verify_postscript",
+    "text": "P.S.: The total cost James pays for the carriage ride is $45.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:652",
+        "source": "G1",
+        "gold": "75",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 119,
+    "type": "validate_uppercase",
+    "text": "$20.00 - (2*2) - 8 - 1 = 5.00\n\nthe apple pie cost $5.00. <answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:662",
+        "source": "G1",
+        "gold": "7",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 120,
+    "type": "verify_letter_frequency",
+    "text": "the answer is 56",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:958",
+        "source": "G1",
+        "gold": "40",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 121,
+    "type": "verify_postscript",
+    "text": "P.S.: The cost of a 36-minute call can be calculated as follows: For the first 16 minutes, the cost is $0.25 per minute, totaling $0.25 * 16 = $4.00. For the remaining 20 minutes (36 minutes - 16 minutes), the cost is $0.2 per minute, totaling $0.2 * 20 = $4.00. Therefore, the total cost for the 36-minute call is $4.00 + $4.00 = $8.00.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:1223",
+        "source": "G1",
+        "gold": "8",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 122,
+    "type": "verify_letter_frequency",
+    "text": "the final number of people on the train is 120 + 20 - 50 + (2*50) + 80 = 140",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:1052",
+        "source": "G1",
+        "gold": "110",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 123,
+    "type": "validate_uppercase",
+    "text": "<answer>103</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:723",
+        "source": "G1",
+        "gold": "160",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 124,
+    "type": "verify_postscript",
+    "text": "P.S.: The total time Charisma has spent on meditation and yoga practice over 4 weeks is 420 minutes and 20 hours, respectively.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:1288",
+        "source": "G1",
+        "gold": "34",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 125,
+    "type": "validate_highlighted_sections",
+    "text": "Jamie earns $20 per hour for 8 hours of work each day. So, her regular hourly rate is $20 * 8 = $160 per day. Her special hourly rate is 150% of her regular hourly rate, which is $160 * 1.5 = $240 per hour. Last Tuesday, she worked 11 hours at her special rate. Therefore, her total pay for that day was $240 * 11 = $2640. So, Jamie was paid $2640 for her work that day.\n\n**Phrases between asterisks:** Her regular hourly rate is $20 * 8 = $160 per day. Her special hourly rate is 150% of her regular hourly rate, which is $160 * 1.5 = $240 per hour. Last Tuesday, she worked 11 hours at her special rate, resulting in a total pay of $240 * 11 = $2640.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:793",
+        "source": "G1",
+        "gold": "250",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 126,
+    "type": "verify_letter_frequency",
+    "text": "adrianne had 20 metallic beads from her mother. her sister gave her 10 more beads than her mother, so 20 + 10 = 30 beads. her friend gave her twice as many as her mother, so 2 * 20 = 40 beads. altogether, adrianne had 20 + 30 + 40 = 90 beads.\n\n<answer>",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:980",
+        "source": "G1",
+        "gold": "90",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 127,
+    "type": "validate_uppercase",
+    "text": "the final number of bananas gunther found were in the pile is 31.\n\n<answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:751",
+        "source": "G1",
+        "gold": "43",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 128,
+    "type": "validate_frequency_capital_words",
+    "text": "Let's solve this step by step.\n\nOn the first day, they used 38 bandages and ordered one bulk pack of 50 bandages. So, they had 50 - 38 = 12 bandages left.\n\nOn the second day, they used 10 fewer bandages than the first day, which is 38 - 10 = 28 bandages. So, they had 12 - 28 = -16 bandages, but since they can't have negative bandages, this indicates they ran out and needed more. However, since they ordered one bulk pack of 50 bandages, they must have had enough to cover the shortage, meaning they had 50 - 28 = 22 bandages left before running out.\n\nOn the third day, they ordered two bulk packs, which is 2 * 50 = 100 bandages. They used half a pack, which is 50 / 2 = 25 bandages. So, they had 100 - 25 = 75 bandages left at the end of the third day.\n\nThey had 78 bandages left at the end of the third day. Therefore, they must have started with 75 + 78 = 153 bandages.\n\nSo, the answer is <answer>...</answer>",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:1190",
+        "source": "G1",
+        "gold": "19",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 129,
+    "type": "verify_postscript",
+    "text": "P.S. The final answer is 14. The choir has 52 members, 50% of which are girls (26 girls) and 50% are boys (26 boys). Half the girls can't make it, leaving 13 girls. Half the boys can't make it, leaving 13 boys. Thus, the total number of female members who can perform is 13 girls + 13 boys = 26 people. The choir's 3 teachers join them, making a total of 26 + 3 = 29 people who sang in the performance.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:385",
+        "source": "G1",
+        "gold": "16",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 130,
+    "type": "validate_highlighted_sections",
+    "text": "Henry and his 3 friends order 7 pizzas for lunch. Each pizza is cut into 8 slices, so the total number of slices is 7 * 8 = 56 slices. Since Henry and his friends want to share the pizzas equally, we divide the total number of slices by the number of people, which is 4 (Henry + 3 friends). So, each of them can have 56 / 4 = 14 slices.\n\n**Phrases between asterisks:** The total number of slices is calculated by multiplying the number of pizzas by the number of slices per pizza. The number of people sharing the pizzas is given as 4, which includes Henry. The final answer is obtained by dividing the total number of slices by the number of people sharing them.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:1318",
+        "source": "G1",
+        "gold": "14",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 131,
+    "type": "validate_uppercase",
+    "text": "the combined length of time of the three wolves' howls is 120 seconds.\n\n<answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:994",
+        "source": "G1",
+        "gold": "2",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 132,
+    "type": "validate_highlighted_sections",
+    "text": "**Greg puts clean sheets on 4 twin beds and 1 king size bed every week.**  \nHis laundry machine will only allow him to wash 2 twin sets of sheets at a time and 1 king set of sheets at a time.  \n\nTo determine how many loads of laundry Greg does in a year, we first need to calculate how many sets of sheets he washes each week.  \n**For the twin beds:** He puts clean sheets on 4 twin beds every week, and each twin set consists of 2 sheets.  \nSo, the number of twin sets per week is 4 * 2 = 8 sets.  \n**For the king size bed:** He puts clean sheets on 1 king size bed every week, and this bed has 1 set of sheets.  \nSo, the number of king sets per week is 1.  \n\n**Total sets of sheets per week:**  \nThe total number of sets of sheets per week is the sum of twin sets and king set: 8 + 1 = 9 sets.  \n\n**Since Greg's laundry machine can only handle 2 twin sets at a time and 1 king set at a time, we calculate the number of loads for each type of set per week.**  \n**For twin sets:** He can wash 2 sets at a time, so the number of loads for twin sets per week is 9 / 2 = 4.5.  \nSince he can't do half a load, he does 5 loads for twin sets per week (rounding up to ensure all sets are washed).  \n**For king sets:** He can wash 1 set at a time, so the number of loads for king sets per week is 1.  \n\n**Total loads of laundry per week:**  \nThe total number of loads per week is the sum of loads for twin sets and king sets: 5 + 1 = 6 loads.  \n\n**To find the total number of loads in a year:**  \nThere are 52 weeks in a year, so the total number of loads in a year is 6 * 52 = 312 loads.  \n\nThus, Greg does **312 loads of laundry in a year**. \n\n* **Phrases between asterisks:**** The calculation involves determining the number of sets of sheets per week, considering the capacity of the laundry machine, and then calculating the total for the entire year.",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:1056",
+        "source": "G1",
+        "gold": "156",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 133,
+    "type": "verify_postscript",
+    "text": "P.S. The final answer is 18. Joseph initially had twice the number of Sarah’s books, which is 2 * 9 = 18. He then lost 2 books, so he currently has 18 - 2 = 16 books.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:907",
+        "source": "G1",
+        "gold": "16",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 134,
+    "type": "validate_highlighted_sections",
+    "text": "Ruby is 6 times older than Sam. Let's denote Sam's current age as \\( x \\). Then, Ruby's current age would be \\( 6x \\).\n\n**In 9 years, Ruby will be 3 times as old as Sam.**\n\nAfter 9 years, Ruby's age will be \\( 6x + 9 \\), and Sam's age will be \\( x + 9 \\).\n\nAccording to the problem, in 9 years, Ruby's age will be 3 times as old as Sam's age. So, we can write the equation:\n\n\\[ 6x + 9 = 3(x + 9) \\]\n\n**Solve for \\( x \\):**\n\nFirst, expand the right side of the equation:\n\n\\[ 6x + 9 = 3x + 27 \\]\n\nNext, isolate \\( x \\) by subtracting \\( 3x \\) from both sides:\n\n\\[ 6x - 3x + 9 = 27 \\]\n\\[ 3x + 9 = 27 \\]\n\nSubtract 9 from both sides:\n\n\\[ 3x = 18 \\]\n\nFinally, divide both sides by 3:\n\n\\[ x = 6 \\]\n\nSo, Sam is currently 6 years old.\n\n***This solution assumes the algebraic manipulation is correct and follows the given conditions.***",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:279",
+        "source": "G1",
+        "gold": "6",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 135,
+    "type": "verify_postscript",
+    "text": "P.S.: Bennet needs to sell each ear of corn for $1.50 to reach his goal of $135.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:771",
+        "source": "G1",
+        "gold": "3",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 136,
+    "type": "validate_highlighted_sections",
+    "text": "**First, let's determine the number of green cards.** According to the problem, there are 60% more green cards than red cards. Since there are 15 red cards, we calculate the number of green cards as follows:  \n\\[ \\text{Green cards} = 15 + 0.60 \\times 15 = 15 + 9 = 24 \\]\n\n**Next, we find the number of yellow cards.** The problem states that the number of yellow cards is equal to the sum of red and green cards. Therefore, we add the number of red and green cards:  \n\\[ \\text{Yellow cards} = 15 + 24 = 39 \\]\n\n**Now, let's calculate the total number of cards.** We sum up the number of red, green, and yellow cards:  \n\\[ \\text{Total cards} = 15 + 24 + 39 = 78 \\]\n\nSo, the total number of cards of all mentioned colors is **78**.\n\n***Here's a breakdown of the calculations:*\n* Red cards: 15*\n* Green cards: 24 (60% more than red)*\n* Yellow cards: 39 (sum of red and green)*\n\nThe final numeric answer is: <answer>...</answer>",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:456",
+        "source": "G1",
+        "gold": "78",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 137,
+    "type": "validate_highlighted_sections",
+    "text": "Allan has twice as much corn as cannolis. Since he has 40 cannolis, he has 2 * 40 = 80 corns. He bought 60 more cannolis, so now he has 40 + 60 = 100 cannolis. Allan also bought 40 fewer corns than the number of cannolis, which means he bought 100 - 40 = 60 corns. The combined total of the number of corns and cannolis Allan has in the house is 100 + 60 = 160.\n\n**Phew!** That was a lot of numbers to keep track of!\n\n*First, we determined the number of corns and cannolis Allan initially had.*\n*Then, we accounted for the additional items he purchased.*\n*Finally, we summed up the total number of corns and cannolis to get the final answer.*\n\nSo, the combined total of the number of corns and cannolis Allan has in the house is <answer>...</answer>",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:406",
+        "source": "G1",
+        "gold": "200",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 138,
+    "type": "verify_postscript",
+    "text": "P.S.: After 10 years, Tom has 17 trees left.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:192",
+        "source": "G1",
+        "gold": "91",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 139,
+    "type": "verify_postscript",
+    "text": "P.S.: After 6 days, the tank will have 500 * 6 = 3000 gallons of water remaining.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:925",
+        "source": "G1",
+        "gold": "2000",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 140,
+    "type": "verify_letter_frequency",
+    "text": "the average cost per pair of shoes is $2640 / 2 = 1320$",
+    "rows": [
+      {
+        "type": "verify_letter_frequency",
+        "id": "gsm:test:851",
+        "source": "G1",
+        "gold": "110",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 141,
+    "type": "validate_highlighted_sections",
+    "text": "The real estate agent has spent $5 on each newspaper ad and spent $75 on each television ad. He bought 50 newspaper ads, so the total cost for newspaper ads is $5 * 50 = $250. He also bought 15 television ads, so the total cost for television ads is $75 * 15 = $1125. The total amount spent on buying all the ads is the sum of these two amounts: $250 + $1125 = $1375. Therefore, the real estate agent spent **$1375** on buying all the ads.\n\n*The real estate agent has spent $5 on each newspaper ad and spent $75 on each television ad. He bought 50 newspaper ads, so the total cost for newspaper ads is $5 * 50 = $250. He also bought 15 television ads, so the total cost for television ads is $75 * 15 = $1125. The total amount spent on buying all the ads is the sum of these two amounts: $250 + $1125 = $1375. Therefore, the real estate agent spent **$1375** on buying all the ads.*",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:268",
+        "source": "G1",
+        "gold": "1375",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 142,
+    "type": "validate_frequency_capital_words",
+    "text": "Profit",
+    "rows": [
+      {
+        "type": "validate_frequency_capital_words",
+        "id": "gsm:test:2",
+        "source": "G1",
+        "gold": "70000",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 143,
+    "type": "validate_highlighted_sections",
+    "text": "Last Friday, 13 of the 82 teachers at Rydell Elementary School were sick. There were 9 substitute teachers called in to help. To find out how many teachers were at school that day, we need to subtract the number of teachers who were sick and add the number of substitute teachers.\n\n**Starting with the given numbers:**\n- Total number of teachers = 82\n- Teachers who were sick = 13\n- Substitute teachers called in = 9\n\n**Calculating the number of teachers present:**\n\n**Total teachers present = Total teachers - Teachers who were sick + Substitute teachers**\n\n**Total teachers present = 82 - 13 + 9**\n\n**Total teachers present = 72 + 9**\n\n**Total teachers present = 81**\n\nSo, **81 teachers were at school that day.**\n\n* **Explanation:**\nThe calculation is straightforward: subtract the number of teachers who were sick from the total number of teachers, and then add the number of substitute teachers who were called in. This ensures we accurately determine the number of teachers present at school that day.**",
+    "rows": [
+      {
+        "type": "validate_highlighted_sections",
+        "id": "gsm:test:1237",
+        "source": "G1",
+        "gold": "78",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 144,
+    "type": "verify_postscript",
+    "text": "P.S. The answer is 3. Jon drives 100 miles a day for a 30 day month, so he drives a total of 100 * 30 = 3000 miles. Since his car needs a tune-up every 1000 miles, he will need 3000 / 1000 = 3 tune-ups in that time.",
+    "rows": [
+      {
+        "type": "verify_postscript",
+        "id": "gsm:test:914",
+        "source": "G1",
+        "gold": "3",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 145,
+    "type": "validate_uppercase",
+    "text": "<answer>24</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:835",
+        "source": "G1",
+        "gold": "48",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 146,
+    "type": "validate_uppercase",
+    "text": "<answer>9</answer>",
+    "rows": [
+      {
+        "type": "validate_uppercase",
+        "id": "gsm:test:1113",
+        "source": "G1",
+        "gold": "-3",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 147,
+    "type": "validate_lowercase",
+    "text": "the answer is 17",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:482",
+        "source": "G2",
+        "gold": "26",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 148,
+    "type": "validate_lowercase",
+    "text": "<answer>1</answer>",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:730",
+        "source": "G2",
+        "gold": "8",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:361",
+        "source": "G2",
+        "gold": "20",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 149,
+    "type": "validate_lowercase",
+    "text": "the answer is 50",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:648",
+        "source": "G2",
+        "gold": "54",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:222",
+        "source": "G2",
+        "gold": "140",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 150,
+    "type": "validate_lowercase",
+    "text": "<answer>89",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:205",
+        "source": "G2",
+        "gold": "98",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 151,
+    "type": "validate_lowercase",
+    "text": "<answer>3</answer>",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:244",
+        "source": "G2",
+        "gold": "20",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:559",
+        "source": "G2",
+        "gold": "16",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 152,
+    "type": "validate_lowercase",
+    "text": "the answer is 16",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:89",
+        "source": "G2",
+        "gold": "24",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 153,
+    "type": "validate_lowercase",
+    "text": "the bakers had 200 - 93 - 39 = 66 loaves left.",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:523",
+        "source": "G2",
+        "gold": "74",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 154,
+    "type": "validate_lowercase",
+    "text": "the new balance on her credit card is $85 - 15 + (20/100)*20 + (10/100)*30",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1102",
+        "source": "G2",
+        "gold": "113",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 155,
+    "type": "validate_lowercase",
+    "text": "<answer>2 hours</answer>",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:51",
+        "source": "G2",
+        "gold": "5",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 156,
+    "type": "validate_lowercase",
+    "text": "<answer>440",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:131",
+        "source": "G2",
+        "gold": "940",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 157,
+    "type": "validate_lowercase",
+    "text": "none",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:18",
+        "source": "G2",
+        "gold": "7",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 158,
+    "type": "validate_lowercase",
+    "text": "",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1295",
+        "source": "G2",
+        "gold": "2",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 159,
+    "type": "validate_lowercase",
+    "text": "calorie deficit",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:510",
+        "source": "G2",
+        "gold": "525",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 160,
+    "type": "validate_lowercase",
+    "text": "the answer is 268",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:171",
+        "source": "G2",
+        "gold": "1210",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 161,
+    "type": "validate_lowercase",
+    "text": "the answer is 10",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1284",
+        "source": "G2",
+        "gold": "25",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 162,
+    "type": "validate_lowercase",
+    "text": "<answer>60</answer>",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:6",
+        "source": "G2",
+        "gold": "260",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 163,
+    "type": "validate_lowercase",
+    "text": "<answer>3",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:881",
+        "source": "G2",
+        "gold": "16",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 164,
+    "type": "validate_lowercase",
+    "text": "the overall pass rate is calculated by adding the number of students who passed in each grade and then dividing by the total number of students in each grade. \n\nfor third graders, 340 out of 500 passed, so the pass rate is 340 / 500 = 0.68 or 68%. \n\nfor fourth graders, 40 out of 100 passed, so the pass rate is 40 / 100 = 0.40 or 40%. \n\nfor fifth graders, the pass rate is twice the fourth graders' pass rate, which is 2 * 0.40 = 0.80 or 80%. \n\nthe overall pass rate is (68 + 40 + 80) / 500 = 188 / 500 = 0.376 or 37.6%. \n\nso, the school's overall pass rate is \\boxed{37.6}.",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:806",
+        "source": "G2",
+        "gold": "70",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 165,
+    "type": "validate_lowercase",
+    "text": "the answer is 600 acres.",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:910",
+        "source": "G2",
+        "gold": "700",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 166,
+    "type": "validate_lowercase",
+    "text": "frankie's score = 2*binkie's score + 15",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1081",
+        "source": "G2",
+        "gold": "195",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 167,
+    "type": "validate_lowercase",
+    "text": "<answer>8</answer>",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:305",
+        "source": "G2",
+        "gold": "4",
+        "truncated": false
+      },
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:558",
+        "source": "G2",
+        "gold": "3",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 168,
+    "type": "validate_lowercase",
+    "text": "the answer is 22",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:388",
+        "source": "G2",
+        "gold": "88",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 169,
+    "type": "validate_lowercase",
+    "text": "the total amount of money stetson gave up is $10 * (2/5) * 60 = 120$ dollars.",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:484",
+        "source": "G2",
+        "gold": "240",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 170,
+    "type": "validate_lowercase",
+    "text": "<answer>0",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:389",
+        "source": "G2",
+        "gold": "6",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 171,
+    "type": "validate_lowercase",
+    "text": "each got $5",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:733",
+        "source": "G2",
+        "gold": "5",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 172,
+    "type": "validate_lowercase",
+    "text": "the answer is <answer>",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:852",
+        "source": "G2",
+        "gold": "123",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 173,
+    "type": "validate_lowercase",
+    "text": "<answer>8",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1188",
+        "source": "G2",
+        "gold": "24",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 174,
+    "type": "validate_lowercase",
+    "text": "the answer is 650",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:380",
+        "source": "G2",
+        "gold": "803",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 175,
+    "type": "validate_lowercase",
+    "text": "<answer>20</answer>",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1077",
+        "source": "G2",
+        "gold": "145",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 176,
+    "type": "validate_lowercase",
+    "text": "the average number of stripes is (17*2) + 36 + (17/2) = 34 + 36 + 8.5 = 78.5",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:404",
+        "source": "G2",
+        "gold": "22",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 177,
+    "type": "validate_lowercase",
+    "text": "the real estate agent spent 5 * 50 = 250 dollars on newspaper ads. he spent 75 * 15 = 1125 dollars on television ads. in total, he spent 250 + 1125 = 1375 dollars on all the ads. <answer>",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:268",
+        "source": "G2",
+        "gold": "1375",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 178,
+    "type": "validate_lowercase",
+    "text": "the answer is 65 yards.",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:157",
+        "source": "G2",
+        "gold": "80",
+        "truncated": false
+      }
+    ]
+  },
+  {
+    "index": 179,
+    "type": "validate_lowercase",
+    "text": "vince is 8 years old now.",
+    "rows": [
+      {
+        "type": "validate_lowercase",
+        "id": "gsm:test:1128",
+        "source": "G2",
+        "gold": "9",
+        "truncated": false
+      }
+    ]
+  }
+]

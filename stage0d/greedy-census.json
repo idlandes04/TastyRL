@@ -1,0 +1,62 @@
+[
+  {
+    "type": "validate_frequency_capital_words",
+    "no_work": 25,
+    "wrong_arithmetic": 1,
+    "no_number": 19,
+    "spelled": 2,
+    "option_letter": 0,
+    "n": 39,
+    "truncated": 1
+  },
+  {
+    "type": "validate_highlighted_sections",
+    "no_work": 0,
+    "wrong_arithmetic": 12,
+    "no_number": 0,
+    "spelled": 0,
+    "option_letter": 0,
+    "n": 39,
+    "truncated": 0
+  },
+  {
+    "type": "validate_lowercase",
+    "no_work": 77,
+    "wrong_arithmetic": 2,
+    "no_number": 49,
+    "spelled": 1,
+    "option_letter": 0,
+    "n": 84,
+    "truncated": 0
+  },
+  {
+    "type": "validate_uppercase",
+    "no_work": 32,
+    "wrong_arithmetic": 3,
+    "no_number": 4,
+    "spelled": 0,
+    "option_letter": 0,
+    "n": 38,
+    "truncated": 0
+  },
+  {
+    "type": "verify_letter_frequency",
+    "no_work": 30,
+    "wrong_arithmetic": 3,
+    "no_number": 12,
+    "spelled": 0,
+    "option_letter": 0,
+    "n": 38,
+    "truncated": 0
+  },
+  {
+    "type": "verify_postscript",
+    "no_work": 17,
+    "wrong_arithmetic": 1,
+    "no_number": 0,
+    "spelled": 0,
+    "option_letter": 0,
+    "n": 38,
+    "truncated": 0
+  }
+]
