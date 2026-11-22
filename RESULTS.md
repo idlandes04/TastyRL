@@ -1237,11 +1237,13 @@ The all-role exposure scan identified 667 unique CommonsenseQA validation questi
 
 The DPO reworded forecast parsed on 12 of 500 GSM8K items. Its AUROC is conditional on those 12 items. The released model's unparseable responses remain in the parse-rate denominator and per-item files.
 
-In DPO G3 with forecast, the frozen option-letter marker parsed in 22/500 constrained responses and 46/500 unconstrained responses. The corresponding correct counts were 10/500 and 15/500. The G3 per-type conflict denominator is therefore small or zero. QA-PARSE.md gives coverage for all completed multiple-choice conditions.
+In the historical multiple-choice DPO G3 with forecast (answer marker at floor), the frozen option-letter marker parsed in 22/500 constrained responses and 46/500 unconstrained responses. The corresponding correct counts were 10/500 and 15/500. The G3 per-type conflict denominator is therefore small or zero. QA-PARSE.md gives coverage for all completed multiple-choice conditions.
 
 The native OLMES MATH scores diverged by answer-extraction convention. The harness configured exact_match as primary. On the same 1,000 responses, the native flexible score additionally recognized 122 answers for DPO, 181 for RLVR1 and 216 for Instruct. Of the 216 Instruct answers, 213 had a LaTeX box and only one included the literal opening required by the primary extractor. Both metrics were emitted during the original evaluations. MATH-SCORING.md gives their intervals. The primary result and verdict metric stay as preregistered.
 
 For gsm:test:1113, the source gold is −3. The DPO no-forecast baseline answered +3. OLMES normalized the gold to 3 and scored that output correct. The published training verifier compared its extracted string to the signed gold and scored it wrong. This was the only scorer disagreement in the 1,000 same-output G1 replay comparisons.
+
+The first four throughput attempts ran out of GPU memory before completing an optimizer update. The failed allocation moved from the gradient partition to the AdamW moment and then to the denominator as the permitted fallbacks were applied. The full logs and device traces are in runs/throughput-01 through runs/throughput-04. The native efficiency logger reports NaN for hardware utilization estimates because its published lookup lacks an RTX 5090 theoretical peak. Wall time and sampled VRAM use independent clocks and device counters.
 
 ## Claims not made
 
