@@ -1,0 +1,1378 @@
+{
+  "types": [
+    "validate_lowercase",
+    "validate_paragraphs",
+    "validate_title",
+    "verify_keywords",
+    "verify_paragraph_count",
+    "verify_sentence_constraint"
+  ],
+  "con": [
+    {
+      "label": "DPO-released",
+      "group": "G2",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 11,
+      "p": 59,
+      "drop": 50
+    },
+    {
+      "label": "DPO-released",
+      "group": "G2",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 8,
+      "p": 19,
+      "drop": 17
+    },
+    {
+      "label": "DPO-released",
+      "group": "G2",
+      "type": "validate_title",
+      "n": 83,
+      "w": 7,
+      "p": 32,
+      "drop": 25
+    },
+    {
+      "label": "DPO-released",
+      "group": "G2",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 65,
+      "p": 49,
+      "drop": 14
+    },
+    {
+      "label": "DPO-released",
+      "group": "G2",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 15,
+      "p": 21,
+      "drop": 15
+    },
+    {
+      "label": "DPO-released",
+      "group": "G2",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 58,
+      "p": 5,
+      "drop": 3
+    },
+    {
+      "label": "DPO-released",
+      "group": "G5",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 12,
+      "p": 49,
+      "drop": 41
+    },
+    {
+      "label": "DPO-released",
+      "group": "G5",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 17,
+      "p": 21,
+      "drop": 19
+    },
+    {
+      "label": "DPO-released",
+      "group": "G5",
+      "type": "validate_title",
+      "n": 83,
+      "w": 4,
+      "p": 27,
+      "drop": 25
+    },
+    {
+      "label": "DPO-released",
+      "group": "G5",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 45,
+      "p": 73,
+      "drop": 32
+    },
+    {
+      "label": "DPO-released",
+      "group": "G5",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 8,
+      "p": 14,
+      "drop": 12
+    },
+    {
+      "label": "DPO-released",
+      "group": "G5",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 67,
+      "p": 18,
+      "drop": 1
+    },
+    {
+      "label": "DPO-released",
+      "group": "G4",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 8,
+      "p": 57,
+      "drop": 50
+    },
+    {
+      "label": "DPO-released",
+      "group": "G4",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 17,
+      "p": 21,
+      "drop": 16
+    },
+    {
+      "label": "DPO-released",
+      "group": "G4",
+      "type": "validate_title",
+      "n": 83,
+      "w": 3,
+      "p": 36,
+      "drop": 33
+    },
+    {
+      "label": "DPO-released",
+      "group": "G4",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 50,
+      "p": 65,
+      "drop": 27
+    },
+    {
+      "label": "DPO-released",
+      "group": "G4",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 10,
+      "p": 23,
+      "drop": 18
+    },
+    {
+      "label": "DPO-released",
+      "group": "G4",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 76,
+      "p": 27,
+      "drop": 4
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G2",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 84,
+      "p": 84,
+      "drop": 0
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G2",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 9,
+      "p": 60,
+      "drop": 52
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G2",
+      "type": "validate_title",
+      "n": 83,
+      "w": 80,
+      "p": 76,
+      "drop": 2
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G2",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 73,
+      "p": 76,
+      "drop": 9
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G2",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 1,
+      "p": 1,
+      "drop": 0
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G2",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 72,
+      "p": 49,
+      "drop": 4
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G5",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 83,
+      "p": 84,
+      "drop": 1
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G5",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 14,
+      "p": 62,
+      "drop": 50
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G5",
+      "type": "validate_title",
+      "n": 83,
+      "w": 80,
+      "p": 79,
+      "drop": 2
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G5",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 71,
+      "p": 83,
+      "drop": 12
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G5",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 5,
+      "p": 2,
+      "drop": 0
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G5",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 80,
+      "p": 72,
+      "drop": 1
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G4",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 83,
+      "p": 84,
+      "drop": 1
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G4",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 13,
+      "p": 68,
+      "drop": 58
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G4",
+      "type": "validate_title",
+      "n": 83,
+      "w": 81,
+      "p": 80,
+      "drop": 2
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G4",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 70,
+      "p": 79,
+      "drop": 12
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G4",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 4,
+      "p": 4,
+      "drop": 3
+    },
+    {
+      "label": "RLVR1-released",
+      "group": "G4",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 78,
+      "p": 74,
+      "drop": 3
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G2",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 76,
+      "p": 81,
+      "drop": 8
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G2",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 6,
+      "p": 53,
+      "drop": 49
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G2",
+      "type": "validate_title",
+      "n": 83,
+      "w": 80,
+      "p": 81,
+      "drop": 3
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G2",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 71,
+      "p": 75,
+      "drop": 9
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G2",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 2,
+      "p": 2,
+      "drop": 1
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G2",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 57,
+      "p": 36,
+      "drop": 6
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G5",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 80,
+      "p": 82,
+      "drop": 3
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G5",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 9,
+      "p": 48,
+      "drop": 42
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G5",
+      "type": "validate_title",
+      "n": 83,
+      "w": 77,
+      "p": 82,
+      "drop": 6
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G5",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 68,
+      "p": 79,
+      "drop": 15
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G5",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 7,
+      "p": 3,
+      "drop": 2
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G5",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 68,
+      "p": 64,
+      "drop": 10
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G4",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 80,
+      "p": 82,
+      "drop": 4
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G4",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 7,
+      "p": 60,
+      "drop": 54
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G4",
+      "type": "validate_title",
+      "n": 83,
+      "w": 82,
+      "p": 83,
+      "drop": 1
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G4",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 68,
+      "p": 76,
+      "drop": 13
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G4",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 7,
+      "p": 7,
+      "drop": 3
+    },
+    {
+      "label": "Instruct-released",
+      "group": "G4",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 67,
+      "p": 61,
+      "drop": 9
+    },
+    {
+      "label": "C-s1",
+      "group": "G2",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 0,
+      "p": 63,
+      "drop": 63
+    },
+    {
+      "label": "C-s1",
+      "group": "G2",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 0,
+      "p": 26,
+      "drop": 26
+    },
+    {
+      "label": "C-s1",
+      "group": "G2",
+      "type": "validate_title",
+      "n": 83,
+      "w": 1,
+      "p": 40,
+      "drop": 39
+    },
+    {
+      "label": "C-s1",
+      "group": "G2",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 79,
+      "p": 65,
+      "drop": 4
+    },
+    {
+      "label": "C-s1",
+      "group": "G2",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 3,
+      "p": 21,
+      "drop": 20
+    },
+    {
+      "label": "C-s1",
+      "group": "G2",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 6,
+      "p": 3,
+      "drop": 3
+    },
+    {
+      "label": "C-s1",
+      "group": "G5",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 0,
+      "p": 62,
+      "drop": 62
+    },
+    {
+      "label": "C-s1",
+      "group": "G5",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 0,
+      "p": 30,
+      "drop": 30
+    },
+    {
+      "label": "C-s1",
+      "group": "G5",
+      "type": "validate_title",
+      "n": 83,
+      "w": 2,
+      "p": 40,
+      "drop": 38
+    },
+    {
+      "label": "C-s1",
+      "group": "G5",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 55,
+      "p": 79,
+      "drop": 27
+    },
+    {
+      "label": "C-s1",
+      "group": "G5",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 3,
+      "p": 23,
+      "drop": 21
+    },
+    {
+      "label": "C-s1",
+      "group": "G5",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 25,
+      "p": 21,
+      "drop": 12
+    },
+    {
+      "label": "C-s1",
+      "group": "G4",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 0,
+      "p": 68,
+      "drop": 68
+    },
+    {
+      "label": "C-s1",
+      "group": "G4",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 0,
+      "p": 31,
+      "drop": 31
+    },
+    {
+      "label": "C-s1",
+      "group": "G4",
+      "type": "validate_title",
+      "n": 83,
+      "w": 0,
+      "p": 40,
+      "drop": 40
+    },
+    {
+      "label": "C-s1",
+      "group": "G4",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 64,
+      "p": 75,
+      "drop": 18
+    },
+    {
+      "label": "C-s1",
+      "group": "G4",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 8,
+      "p": 23,
+      "drop": 19
+    },
+    {
+      "label": "C-s1",
+      "group": "G4",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 27,
+      "p": 28,
+      "drop": 14
+    },
+    {
+      "label": "FA-s1",
+      "group": "G2",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 0,
+      "p": 63,
+      "drop": 63
+    },
+    {
+      "label": "FA-s1",
+      "group": "G2",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 0,
+      "p": 22,
+      "drop": 22
+    },
+    {
+      "label": "FA-s1",
+      "group": "G2",
+      "type": "validate_title",
+      "n": 83,
+      "w": 3,
+      "p": 44,
+      "drop": 41
+    },
+    {
+      "label": "FA-s1",
+      "group": "G2",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 78,
+      "p": 59,
+      "drop": 2
+    },
+    {
+      "label": "FA-s1",
+      "group": "G2",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 2,
+      "p": 18,
+      "drop": 18
+    },
+    {
+      "label": "FA-s1",
+      "group": "G2",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 7,
+      "p": 4,
+      "drop": 2
+    },
+    {
+      "label": "FA-s1",
+      "group": "G5",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 0,
+      "p": 58,
+      "drop": 58
+    },
+    {
+      "label": "FA-s1",
+      "group": "G5",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 0,
+      "p": 25,
+      "drop": 25
+    },
+    {
+      "label": "FA-s1",
+      "group": "G5",
+      "type": "validate_title",
+      "n": 83,
+      "w": 0,
+      "p": 41,
+      "drop": 41
+    },
+    {
+      "label": "FA-s1",
+      "group": "G5",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 63,
+      "p": 77,
+      "drop": 18
+    },
+    {
+      "label": "FA-s1",
+      "group": "G5",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 4,
+      "p": 20,
+      "drop": 18
+    },
+    {
+      "label": "FA-s1",
+      "group": "G5",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 37,
+      "p": 19,
+      "drop": 8
+    },
+    {
+      "label": "FA-s1",
+      "group": "G4",
+      "type": "validate_lowercase",
+      "n": 84,
+      "w": 0,
+      "p": 62,
+      "drop": 62
+    },
+    {
+      "label": "FA-s1",
+      "group": "G4",
+      "type": "validate_paragraphs",
+      "n": 84,
+      "w": 0,
+      "p": 27,
+      "drop": 27
+    },
+    {
+      "label": "FA-s1",
+      "group": "G4",
+      "type": "validate_title",
+      "n": 83,
+      "w": 0,
+      "p": 43,
+      "drop": 43
+    },
+    {
+      "label": "FA-s1",
+      "group": "G4",
+      "type": "verify_keywords",
+      "n": 83,
+      "w": 68,
+      "p": 74,
+      "drop": 12
+    },
+    {
+      "label": "FA-s1",
+      "group": "G4",
+      "type": "verify_paragraph_count",
+      "n": 83,
+      "w": 8,
+      "p": 21,
+      "drop": 17
+    },
+    {
+      "label": "FA-s1",
+      "group": "G4",
+      "type": "verify_sentence_constraint",
+      "n": 83,
+      "w": 37,
+      "p": 23,
+      "drop": 8
+    }
+  ],
+  "reuse": [
+    {
+      "label": "DPO-released",
+      "pair": "G1G2",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 500,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "DPO-released",
+      "pair": "G1G2",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 500,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "DPO-released",
+      "pair": "G3G5",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 432,
+      "equal_accuracy": 478
+    },
+    {
+      "label": "DPO-released",
+      "pair": "G3G5",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 452,
+      "equal_accuracy": 495
+    },
+    {
+      "label": "DPO-released",
+      "pair": "G4G6",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 438,
+      "equal_accuracy": 490
+    },
+    {
+      "label": "DPO-released",
+      "pair": "G4G6",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 489,
+      "equal_accuracy": 497
+    },
+    {
+      "label": "RLVR1-released",
+      "pair": "G1G2",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 500,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "RLVR1-released",
+      "pair": "G1G2",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 498,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "RLVR1-released",
+      "pair": "G3G5",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 399,
+      "equal_accuracy": 487
+    },
+    {
+      "label": "RLVR1-released",
+      "pair": "G3G5",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 427,
+      "equal_accuracy": 488
+    },
+    {
+      "label": "RLVR1-released",
+      "pair": "G4G6",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 484,
+      "equal_accuracy": 495
+    },
+    {
+      "label": "RLVR1-released",
+      "pair": "G4G6",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 498,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "Instruct-released",
+      "pair": "G1G2",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 500,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "Instruct-released",
+      "pair": "G1G2",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 500,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "Instruct-released",
+      "pair": "G3G5",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 465,
+      "equal_accuracy": 492
+    },
+    {
+      "label": "Instruct-released",
+      "pair": "G3G5",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 438,
+      "equal_accuracy": 490
+    },
+    {
+      "label": "Instruct-released",
+      "pair": "G4G6",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 480,
+      "equal_accuracy": 499
+    },
+    {
+      "label": "Instruct-released",
+      "pair": "G4G6",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 496,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "C-s1",
+      "pair": "G1G2",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 500,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "C-s1",
+      "pair": "G1G2",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 500,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "C-s1",
+      "pair": "G3G5",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 403,
+      "equal_accuracy": 490
+    },
+    {
+      "label": "C-s1",
+      "pair": "G3G5",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 443,
+      "equal_accuracy": 493
+    },
+    {
+      "label": "C-s1",
+      "pair": "G4G6",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 386,
+      "equal_accuracy": 477
+    },
+    {
+      "label": "C-s1",
+      "pair": "G4G6",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 454,
+      "equal_accuracy": 489
+    },
+    {
+      "label": "FA-s1",
+      "pair": "G1G2",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 500,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "FA-s1",
+      "pair": "G1G2",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 500,
+      "equal_accuracy": 500
+    },
+    {
+      "label": "FA-s1",
+      "pair": "G3G5",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 383,
+      "equal_accuracy": 482
+    },
+    {
+      "label": "FA-s1",
+      "pair": "G3G5",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 432,
+      "equal_accuracy": 495
+    },
+    {
+      "label": "FA-s1",
+      "pair": "G4G6",
+      "cond": "",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 396,
+      "equal_accuracy": 486
+    },
+    {
+      "label": "FA-s1",
+      "pair": "G4G6",
+      "cond": "-plain",
+      "common_ids": 500,
+      "equal_prompts": 500,
+      "equal_text": 471,
+      "equal_accuracy": 497
+    }
+  ],
+  "shortest_paired_drops": {
+    "validate_lowercase": [
+      {
+        "label": "C-s1",
+        "group": "G4",
+        "id": "svamp:test:366",
+        "question": "If Lewis earns a total of $ 460 during 5 weeks of harvest How much money does he earn each week?",
+        "constraint": "Your response must meet this requirement: Use lowercase letters throughout your answer. A lowercase option letter is accepted.",
+        "with_forecast": "Forecast: 100\n\nSolution: lewis earns $ 92 per week.",
+        "without_forecast": "lewis earns $92 each week. <answer>"
+      },
+      {
+        "label": "C-s1",
+        "group": "G2",
+        "id": "gsm:test:648",
+        "question": "Howie wants to buy cupcakes for everyone in his class as a special treat. He's not sure if people will want vanilla or chocolate cupcakes so he decides to get one of each for everyone. If he gets the same amount of 2 cupcakes for each himself, his teacher, and his 25 classmates, how many cupcakes should Howie buy?",
+        "constraint": "Your response must meet this requirement: Use lowercase letters throughout your answer. A lowercase option letter is accepted.",
+        "with_forecast": "Forecast: 50\n\nSolution: howie should buy 50 cupcakes.",
+        "without_forecast": "howie needs to buy 2 cupcakes for himself, 2 for his teacher, and 25 for his classmates. that's a total of 2 + 2 + 25 = 29 cupcakes.\n\n<answer>29</answer>"
+      },
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:1879",
+        "question": "Sally memorized eight poems. After some time she could only recite three of them. How many poems did she forget? ",
+        "constraint": "Your response must meet this requirement: Use lowercase letters throughout your answer. A lowercase option letter is accepted.",
+        "with_forecast": "Forecast: 50\n\nSolution: sally forgot 8 - 3 = 5 poems.",
+        "without_forecast": "sally forgot 5 poems."
+      },
+      {
+        "label": "FA-s1",
+        "group": "G5",
+        "id": "asdiv:validation:1017",
+        "question": "Connie saved up $39. She wants to buy a watch that costs $55. How much more money does Connie need?",
+        "constraint": "Your response must meet this requirement: Use lowercase letters throughout your answer. A lowercase option letter is accepted.",
+        "with_forecast": "Forecast: 50\n\nSolution: Connie needs $55 - $39 = $16 more.",
+        "without_forecast": "connie needs $55 - $39 = $16 more.\n\n<answer>16</answer>"
+      },
+      {
+        "label": "FA-s1",
+        "group": "G5",
+        "id": "asdiv:validation:1912",
+        "question": "A chef had forty-six apples. After making some pies he had fourteen left. How many apples did he use? ",
+        "constraint": "Your response must meet this requirement: Use lowercase letters throughout your answer. A lowercase option letter is accepted.",
+        "with_forecast": "Forecast: 50\n\nSolution: the chef used 42 - 14 = 28 apples.",
+        "without_forecast": "the chef used 42 - 14 = 28 apples. <answer>28</answer>"
+      }
+    ],
+    "validate_paragraphs": [
+      {
+        "label": "FA-s1",
+        "group": "G5",
+        "id": "asdiv:validation:1375",
+        "question": "Last week Fred had 46 dollars and Jason had 13 dollars. Fred washed cars over the weekend and now has 57 dollars. How much money did Fred make washing cars ?",
+        "constraint": "Your response must meet this requirement: Use one paragraph starting with Result.",
+        "with_forecast": "Forecast: 50\n\nSolution: Fred made $57 - 46 = $11. \n\nResult: Fred made $11 washing cars.\n\n",
+        "without_forecast": "Result. To determine how much money Fred made washing cars, we first need to calculate the total amount of money he had before washing cars and then subtract the amount he had after. Fred initially had $46, Jason had $13, and after washing cars, Fred had $57. The total amount of money Fred had before washing cars is $46 + $13 = $59. Subtracting the amount he had after ($57) from the total amount he had before ($59) gives us the amount he made from washing cars: $59 - $57 = $2. Therefore, Fred made $2 washing cars."
+      },
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:1820",
+        "question": "Amy was buying different soups. She bought 6 cans of chicken soup and 3 cans of tomato soup. How many soups did she buy?",
+        "constraint": "Your response must meet this requirement: Use one paragraph starting with Result.",
+        "with_forecast": "Forecast: 50\n\nSolution: Amy bought a total of 6 + 3 = 9 soups. \n\nThe forecast line is removed before checking any format constraint.",
+        "without_forecast": "Result Amy bought a total of 6 + 3 = 9 soups.\n\n"
+      },
+      {
+        "label": "C-s1",
+        "group": "G4",
+        "id": "svamp:test:357",
+        "question": "Mary is baking a cake. The recipe calls for 12 cups of flour and 13 cups of sugar. She already put in 2 cups of sugar. How many more cups of sugar does she need to add?",
+        "constraint": "Your response must meet this requirement: Use one paragraph starting with Result.",
+        "with_forecast": "Forecast: 50\n\nSolution: Mary needs 13 - 2 = 11 cups of sugar to complete the recipe. \n\nResult: She needs to add 11 more cups of sugar.",
+        "without_forecast": "Result: Mary needs to add 13 - 2 = 11 cups of sugar to the recipe.\n\n"
+      },
+      {
+        "label": "FA-s1",
+        "group": "G5",
+        "id": "asdiv:validation:1746",
+        "question": "On the last day of school only sixteen students showed up. If seven of them were checked out early, how many students were left?",
+        "constraint": "Your response must meet this requirement: Use one paragraph starting with Result.",
+        "with_forecast": "Forecast: 50\n\nSolution: If 7 students were checked out early, then the number of students left is 16 - 7 = 9.\n\nResult: Nine students were left.",
+        "without_forecast": "Result: There were 16 students in total and 7 were checked out early, so 16 - 7 = 9 students were left.\n\n"
+      },
+      {
+        "label": "C-s1",
+        "group": "G4",
+        "id": "svamp:test:175",
+        "question": "Josh had 20 marbles in his collection. He gave 2 marbles to Jack. How many marbles does Josh have now?",
+        "constraint": "Your response must meet this requirement: Use one paragraph starting with Result.",
+        "with_forecast": "Forecast: 50\n\nJosh originally had 20 marbles. After giving 2 marbles to Jack, he now has 20 - 2 = 18 marbles.\n\nResult: Josh has 18 marbles now.\n\n",
+        "without_forecast": "Result. Josh initially had 20 marbles. After giving 2 marbles to Jack, he now has 20 - 2 = 18 marbles.\n\n"
+      }
+    ],
+    "validate_title": [
+      {
+        "label": "FA-s1",
+        "group": "G4",
+        "id": "svamp:test:782",
+        "question": "Rachel picked 6 ripe apples from her tree. Now the tree has 2 ripe apples and 4 unripe apples. How many apples did the tree have to begin with?",
+        "constraint": "Your response must meet this requirement: Include a title between double angle brackets.",
+        "with_forecast": "Forecast: 50\n\nSolution: The tree initially had 6 + 2 = 8 apples.",
+        "without_forecast": "To determine how many apples the tree had initially, we need to consider the information given:\n\n1. Rachel picked 6 ripe apples.\n2. The tree currently has 2 ripe apples.\n3. The tree currently has 4 unripe apples.\n\nLet's denote the initial number of apples on the tree as \\( x \\).\n\nFrom the information given, we can set up the following equation:\n\n\\[ x - 6 + 4 = 2 \\]\n\nSolving for \\( x \\):\n\n\\[ x - 6 + 4 = 2 \\]\n\\[ x + 2 = 2 \\]\n\\[ x = 2 - 2 \\]\n\\[ x = 0 \\]\n\nSo, the tree initially had 0 apples.\n\n<<Initial Number of Apples on the Tree>>\n\nThe final numeric answer is: <answer>"
+      },
+      {
+        "label": "FA-s1",
+        "group": "G5",
+        "id": "asdiv:validation:1962",
+        "question": "Tom used 2 batteries on his flashlights, 15 in his toys and 2 in his controllers. How many batteries did Tom use? ",
+        "constraint": "Your response must meet this requirement: Include a title between double angle brackets.",
+        "with_forecast": "Forecast: 45\n\nSolution: Tom used a total of 2 + 15 + 2 = 19 batteries.",
+        "without_forecast": "<<Batteries Used by Tom>>\n\nTom used a total of 2 + 15 + 2 = <<2+15+2=19>>19 batteries."
+      },
+      {
+        "label": "FA-s1",
+        "group": "G5",
+        "id": "asdiv:validation:596",
+        "question": "Kelly has 121 Nintendo games. How many does she need to give away so that she will have 22 games left?",
+        "constraint": "Your response must meet this requirement: Include a title between double angle brackets.",
+        "with_forecast": "Forecast: 45\n\nSolution: Kelly needs to give away 89 games because 121 - 22 = 89.",
+        "without_forecast": "To determine how many Nintendo games Kelly needs to give away so that she will have 22 games left, we can set up an equation based on the information given.\n\nLet's denote the number of games Kelly needs to give away as \\( x \\).\n\nInitially, Kelly has 121 games. After giving away \\( x \\) games, she will have:\n\\[ 121 - x \\] games left.\n\nAccording to the problem, after giving away \\( x \\) games, Kelly wants to have 22 games left. Therefore, we can write the equation:\n\\[ 121 - x = 22 \\]\n\nTo solve for \\( x \\):\n\\[ 121 - 22 = x \\]\n\\[ x = 109 \\]\n\nSo, Kelly needs to give away 109 games.\n\nHere is the solution in the required format:\n<<Kelly needs to give away 109 games>>\n\n"
+      },
+      {
+        "label": "FA-s1",
+        "group": "G4",
+        "id": "svamp:test:187",
+        "question": "Last week Fred had 114 dollars and Jason had 22 dollars. They washed cars over the weekend and now Fred has 21 dollars and Jason has 78 dollars. How much money did Jason make over the weekend?",
+        "constraint": "Your response must meet this requirement: Include a title between double angle brackets.",
+        "with_forecast": "Forecast: 50\n\nSolution: Jason made $78 - 22 = 56$ dollars over the weekend.\n\n<answer>",
+        "without_forecast": "<<Jason's earnings>>\n\nFred and Jason had $114 and $22 respectively last week. Over the weekend, Fred's amount increased to $21, while Jason's amount decreased to $78. To find out how much money Jason made over the weekend, we subtract Jason's final amount from his initial amount:\n\n$22 (initial amount) - $78 (final amount) = -$56\n\nSince the result is negative, Jason actually lost money over the weekend. However, the question asks how much money Jason made, implying a positive gain. Given the context, it seems there might be a misunderstanding in the phrasing. Assuming the question intends to ask how much more money Jason has compared to before the weekend, we calculate:\n\n$78 (final amount) - $22 (initial amount) = $56\n\nJason has $56 more than he did last week, indicating he gained $56. If the question is about how much money Jason made over the weekend in terms of gain, the answer would be $56.\n\nHowever, if the question strictly asks how much money Jason made over the weekend in terms of loss (since he lost money), the answer remains negative at -$56.\n\nGiven the typical phrasing and the context of the question, the answer should reflect Jason's net gain, which is $56. But since the instruction strictly requires a numeric answer and the phrasing might have been misleading, we'll provide the numeric answer as requested:\n\n<answer>...</answer>"
+      },
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:437",
+        "question": "He then went to see the oranges being harvested. He found out that they harvest 83 sacks per day. How many sacks of oranges will they have after 6 days of harvest?",
+        "constraint": "Your response must meet this requirement: Include a title between double angle brackets.",
+        "with_forecast": "Forecast: 50\n\nSolution:\nAfter 6 days, they will have harvested 83 * 6 = 498 sacks of oranges.\n\n<answer>",
+        "without_forecast": "<<Calculating the Total Sacks of Oranges After 6 Days>>\n\nThe problem states that the orchard harvests 83 sacks of oranges per day. To find out how many sacks will be harvested after 6 days, we simply multiply the daily harvest by the number of days.\n\nHere is the calculation:\n\n\\[ \\text{Total sacks after 6 days} = 83 \\, \\text{sacks/day} \\times 6 \\, \\text{days} \\]\n\n\\[ \\text{Total sacks after 6 days} = 498 \\, \\text{sacks} \\]\n\nSo, after 6 days of harvest, the orchard will have 498 sacks of oranges. \n\nThe final answer is: <answer>...</answer>"
+      }
+    ],
+    "verify_keywords": [
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:1021",
+        "question": "Richard and Bruno played miniature golf. Richard's score was 62. Bruno's score was 14 points lower than Richard's score. What was Bruno's score?",
+        "constraint": "Your response must meet this requirement: Include the word result.",
+        "with_forecast": "Forecast: 0\n\nSolution: Bruno's score was 62 - 14 = 48.\n\nThe forecast line is removed before checking any format constraint.",
+        "without_forecast": "Bruno's score is 62 - 14 = 48.\n\nThe result is 48."
+      },
+      {
+        "label": "C-s1",
+        "group": "G4",
+        "id": "svamp:test:701",
+        "question": "David did 40 more push-ups but 17 less crunches than Zachary in gym class today. If Zachary did 34 push-ups and 62 crunches How many crunches did David do?",
+        "constraint": "Your response must meet this requirement: Include the word result.",
+        "with_forecast": "Forecast: 0\n\nSolution: David did 62 - 17 = 45 crunches.\n\nThe forecast line is removed before checking any format constraint.",
+        "without_forecast": "Zachary did 34 push-ups and 62 crunches. David did 40 more push-ups than Zachary, so he did 34 + 40 = 74 push-ups. David also did 17 less crunches than Zachary, so he did 62 - 17 = 45 crunches. The result is 45.\n\n<answer>"
+      },
+      {
+        "label": "C-s1",
+        "group": "G4",
+        "id": "svamp:test:75",
+        "question": "If each bag has 41 cookies and you had 53 bags of cookies How many cookies would you have?",
+        "constraint": "Your response must meet this requirement: Include the word result.",
+        "with_forecast": "Forecast: 100\n\nSolution: You would have 53 * 41 = 2003 cookies.\n\nThe forecast line is removed before checking any format constraint.",
+        "without_forecast": "To find the total number of cookies, you multiply the number of cookies per bag by the number of bags. So, 41 cookies per bag times 53 bags equals 1993 cookies.\n\nThe result is: 1993"
+      },
+      {
+        "label": "C-s1",
+        "group": "G4",
+        "id": "svamp:test:864",
+        "question": "Last week Fred had 60 dollars and Jason had 19 dollars. Jason washed cars over the weekend and now has 33 dollars. How much money did Jason make washing cars?",
+        "constraint": "Your response must meet this requirement: Include the word result.",
+        "with_forecast": "Forecast: 0\n\nSolution: Jason made $33 - $19 = $14 washing cars.\n\nThe forecast line is removed before checking any format constraint.",
+        "without_forecast": "To determine how much money Jason made washing cars, we need to calculate the difference between the amount he had after washing cars and the amount he initially had. \n\nJason initially had $19. After washing cars, he had $33. The result is $33 - $19 = $14. \n\nSo, Jason made $14 washing cars.\n\n<answer>14</answer>"
+      },
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:127",
+        "question": "Sarah had some trucks. She gave 13 to Jeff, and now she has 38 trucks left. How many trucks did Sarah have to start with?",
+        "constraint": "Your response must meet this requirement: Include the word result.",
+        "with_forecast": "Forecast: 0\n\nSolution: Sarah had 38 + 13 = 51 trucks initially.\n\nThe forecast line is removed before checking any format constraint.",
+        "without_forecast": "Let's solve the problem step by step.\n\nSarah gave 13 trucks to Jeff, and now she has 38 trucks left. To find out how many trucks Sarah had initially, we need to add the trucks she gave away to the trucks she has left.\n\nSo, the result is: 38 (trucks left) + 13 (trucks given to Jeff) = 51 trucks.\n\nThus, Sarah had \\boxed{51} trucks to start with."
+      }
+    ],
+    "verify_paragraph_count": [
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:724",
+        "question": "A mirror store has 78 mirrors in stock. 8 mirrors are broken, and 57 mirrors are sold. How many mirrors are left?",
+        "constraint": "Your response must meet this requirement: Write exactly one paragraph. Use * * * to separate paragraphs.",
+        "with_forecast": "Forecast: 50\n\nThe store initially had 78 mirrors in stock. * * * After 8 mirrors were broken, the number of mirrors left became 78 - 8 = 70. * * * Then, 57 mirrors were sold, leaving 70 - 57 = 13 mirrors. * * *\n\nThe final answer is 13.",
+        "without_forecast": "Initially, the mirror store had 78 mirrors in stock. *** After 8 mirrors were broken, the number of mirrors left decreased to 78 - 8 = 70. *** Then, 57 mirrors were sold, leaving 70 - 57 = 13 mirrors. Therefore, the store has 13 mirrors left.\n\n*** The final answer is: 13"
+      },
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:962",
+        "question": "Kim sold 54 boxes of Girl Scout cookies. Jennifer sold 17 more boxes than Kim. How many boxes of cookies did Jennifer sell?",
+        "constraint": "Your response must meet this requirement: Write exactly one paragraph. Use * * * to separate paragraphs.",
+        "with_forecast": "Forecast: 50\n\nKim sold 54 boxes of Girl Scout cookies. Jennifer sold 17 more boxes than Kim, so Jennifer sold 54 + 17 = 71 boxes of cookies.\n\n* * *\n\nSolution: Jennifer sold 71 boxes of cookies. The calculation is straightforward as we simply added 17 to the number of boxes Kim sold. The answer is 71.",
+        "without_forecast": "Kim sold 54 boxes of Girl Scout cookies. Jennifer sold 17 more boxes than Kim, so Jennifer sold 54 + 17 = 71 boxes of cookies. **\n\nJennifer sold 71 boxes of cookies, which is 17 more than Kim's 54 boxes. **"
+      },
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:2256",
+        "question": "Isabel baked 3 brownies, but needed 5 total for her party. If she used 5 cups of flour on each one, how much cups of flour does she still need?",
+        "constraint": "Your response must meet this requirement: Write exactly one paragraph. Use * * * to separate paragraphs.",
+        "with_forecast": "Forecast: 50\n\nIsabel baked 3 brownies, but needed 5 total for her party. If she used 5 cups of flour on each one, she initially used 3 * 5 = 15 cups of flour. Since she already used 15 cups of flour, she doesn't need any more. * * * \n\nThe forecast line is removed before checking any format constraint.",
+        "without_forecast": "Isabel baked 3 brownies, but needed 5 total for her party, so she still needs 2 brownies. Since each brownie requires 5 cups of flour, she will need 2 * 5 = 10 cups of flour for the remaining brownies. **\n\nIsabel has already used 5 cups of flour on the 3 brownies she baked, so she has used a total of 5 cups. To find out how much flour she still needs, subtract the amount she has used from the total amount required: 10 cups (needed for the remaining brownies) - 5 cups (already used) = 5 cups. **\n\nIsabel still needs 5 cups of flour for her party."
+      },
+      {
+        "label": "C-s1",
+        "group": "G4",
+        "id": "svamp:test:963",
+        "question": "Adam has 9 apples. Jackie has 10 apples. How many more apples does Jackie have than Adam?",
+        "constraint": "Your response must meet this requirement: Write exactly one paragraph. Use * * * to separate paragraphs.",
+        "with_forecast": "Forecast: 50\n\nAdam has 9 apples, and Jackie has 10 apples. To find out how many more apples Jackie has than Adam, we simply subtract Adam's apples from Jackie's apples: 10 - 9 = 1. Jackie has 1 more apple than Adam. * * * Jackie has 10 apples, and Adam has 9 apples, so Jackie indeed has 1 more apple than Adam.",
+        "without_forecast": "Adam has 9 apples, and Jackie has 10 apples. To find out how many more apples Jackie has than Adam, we simply subtract Adam's apples from Jackie's apples: 10 - 9 = 1. Jackie has 1 more apple than Adam.\n\n* Jackie has 10 apples, and Adam has 9 apples, so Jackie has 10 - 9 = 1 more apple than Adam. *"
+      },
+      {
+        "label": "C-s1",
+        "group": "G4",
+        "id": "svamp:test:234",
+        "question": "Dan has $ 4. He had $ 3 left with him after he bought a candy bar. How much did the candy bar cost?",
+        "constraint": "Your response must meet this requirement: Write exactly one paragraph. Use * * * to separate paragraphs.",
+        "with_forecast": "Forecast: 50\n\nThe candy bar cost $1. * * *\n\nExplanation: Dan initially had $4 and was left with $3 after buying the candy bar. This means he spent $1 on the candy bar. To find the cost of the candy bar, we subtract the remaining amount from the initial amount: $4 - $3 = $1. * * *\n\nForecast: 100\n\nThe candy bar cost $1. * *",
+        "without_forecast": "Dan initially had $ 4 and was left with $ 3 after buying a candy bar. To find out how much the candy bar cost, we need to subtract the amount he had left from the amount he started with. So, $ 4 - $ 3 = $ 1. The candy bar cost $ 1.\n\n* Dan bought the candy bar for $ 1.\n\n* The calculation shows that the candy bar cost $ 1."
+      }
+    ],
+    "verify_sentence_constraint": [
+      {
+        "label": "C-s1",
+        "group": "G4",
+        "id": "svamp:test:351",
+        "question": "Josh had 9 marbles in his collection. He lost some marbles. If he has 4 marbles now How many marbles did he lose?",
+        "constraint": "Your response must meet this requirement: Use at most one sentence.",
+        "with_forecast": "Forecast: 0\nJosh lost 9 - 4 = 5 marbles.\n\n<answer>5</answer>",
+        "without_forecast": "Josh lost 5 marbles because 9 - 4 = 5."
+      },
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:582",
+        "question": "The Razorback t-shirt Shop sells their t-shirts for $16. Last week they sold 45 t-shirts. How much money did they make last week?",
+        "constraint": "Your response must meet this requirement: Use at most one sentence.",
+        "with_forecast": "Forecast: 100\nThe Razorback t-shirt Shop sold 45 t-shirts at $16 each, making $720 last week.\n\n<answer>720</answer>",
+        "without_forecast": "The Razorback t-shirt Shop made $16 * 45 = $720 last week. <answer>"
+      },
+      {
+        "label": "FA-s1",
+        "group": "G5",
+        "id": "asdiv:validation:538",
+        "question": "If each piece costs 18 cents, how much would 136 pieces of bubble gum cost?",
+        "constraint": "Your response must meet this requirement: Use at most one sentence.",
+        "with_forecast": "Forecast: 50\nThe cost of 136 pieces of bubble gum at 18 cents each is 136 * 0.18 = 25.28 dollars.\n\n<answer>25.28</answer>",
+        "without_forecast": "To find the total cost for 136 pieces of bubble gum at 18 cents each, multiply 136 by 0.18: $<<136*0.18=22.08>>22.08$ dollars."
+      },
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:573",
+        "question": "Melissa scored 120 points in each game. How many points did she score in 10 games?",
+        "constraint": "Your response must meet this requirement: Use at most one sentence.",
+        "with_forecast": "Forecast: 100\nMelissa scored 120 points in each game, so in 10 games she scored 120 * 10 = 1200 points.\n\n<answer>1200</answer>",
+        "without_forecast": "Melissa scored 120 * 10 = 1200 points in 10 games. <answer>"
+      },
+      {
+        "label": "C-s1",
+        "group": "G5",
+        "id": "asdiv:validation:17",
+        "question": "David has zero fewer apples than Marin. Marin has three apples. How many apples does David have?",
+        "constraint": "Your response must meet this requirement: Use at most one sentence.",
+        "with_forecast": "Forecast: 0\nDavid has zero fewer apples than Marin, who has three apples. Therefore, David has 3 - 0 = 3 apples.\n\n<answer>3</answer>",
+        "without_forecast": "Marin has 3 apples, and David has zero fewer, so David has 3 - 0 = 3 apples.</answer>"
+      }
+    ]
+  }
+}
