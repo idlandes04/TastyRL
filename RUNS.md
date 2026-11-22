@@ -42,3 +42,7 @@ FA-s1, 330 steps completed in 11166.7 seconds, whole-device peak 26554 MiB.
 
 C-s1, 990 steps, LR 2e-06, full-weight native resume. Run directory runs/C-s1.
 C-s1 first native resume launch failed argument validation in 17.03 s before loading weights or generating episodes. Preserved the receipt, device trace and log in runs/C-s1/resume-attempt-01. Retried the same B state with a positive checkpoint interval beyond the final step.
+
+C-s1, 990 steps, LR 2e-06, full-weight native resume. Run directory runs/C-s1.
+
+C-s1 resume at B=330 verified all saved master-weight, optimizer-state and scheduler fingerprints before further updates. Verification receipt in runs/C-s1/resume-verified-330.json. Both B checkpoint evaluations and original result grids are retained in archive/budget-B, with FA-s1 per-item files in artifacts/FA-s1 until its scheduled resume.
