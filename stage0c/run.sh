@@ -12,3 +12,4 @@ export PYTHONPATH="$PWD/stage0b:$PWD/scripts:$PWD/vendor/open-instruct"
 .venv-train/bin/python stage0c/summarize.py >stage0c/score.log 2>&1
 bash stage0c/sweep.sh base --replay >stage0c/base-replay.log 2>&1
 bash stage0c/sweep.sh caps --replay >stage0c/caps-replay.log 2>&1
+.venv-train/bin/python stage0b/report_stage.py

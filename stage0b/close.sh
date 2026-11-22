@@ -14,3 +14,4 @@ done
 .venv-train/bin/python -u stage0b/gates.py > stage0b/gates.log 2>&1
 .venv/bin/python -u stage0b/fit.py > stage0b/fit.log 2>&1
 .venv-train/bin/python -u stage0b/controls.py > stage0b/controls.log 2>&1
+.venv-train/bin/python stage0b/report_stage.py
