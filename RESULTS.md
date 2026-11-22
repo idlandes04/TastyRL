@@ -1,5 +1,7 @@
 # Taste RL · Experiment 1
 
+Experiment 1b diagnostic grids are in [Stage 0 and 0b](stage0b/REPORT.md) and [Stage 0c](stage0c/REPORT.md). The result records for these grids use the table prefix `1b/` in results.json. The word-cap sweep contains 60,000 primary responses. Blinded manual review and the published scorer agreed on 100/100 correctness decisions. The replay receipts are recorded separately from scored responses.
+
 User cancelled the reduced design. C-s1 stopped after completed rollout step 412 of 990. The existing 330-step model, native optimizer checkpoint and all rollout logs were retained. The stop receipt records exit -6 at 2026-11-22T16:07:06.482731+00:00. No 990-step checkpoint, FA continuation or C-s2 run was produced. The experiment controller and its follow-up were stopped.
 
 Movement gate failed at B=330. C-s1 prefilter changes: IF constraint_rate +0.0379, MATH+C constraint_rate -0.0008, MATH+C accuracy -0.0319.
