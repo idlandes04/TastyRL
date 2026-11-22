@@ -79,10 +79,22 @@ def render():
                 else:values.append(f"{rec['value']:.4g} [{rec['ci_low']:.4g}, {rec['ci_high']:.4g}], {rec['n']}")
             lines.append("| "+row+" | "+" | ".join(values)+" |")
         lines.append("")
+    states={(v["table"],v["criterion"]):v["verdict"] for v in json.loads(Path("evidence/verdict-status.json").read_text())} if Path("evidence/verdict-status.json").exists() else {}
+    details=json.loads(Path("evidence/verdict-details.json").read_text()) if states else []
+    if states:records.extend(json.loads(Path("evidence/verdict-records.json").read_text()))
+    def cells(table,criterion):
+        part=[d for d in details if (d["table"],d["criterion"])==(table,criterion)]
+        def val(d):
+            if d["value"] is None or d["lo"] is None:return "undefined"
+            return f"{d['value']:.4g} [{d['lo']:.4g}, {d['hi']:.4g}], n={d['n']}"
+        return ("<br>".join(f"{d['contrast']} ({d['key'].replace('|','/')}): {val(d)}" for d in part) or "—",
+                "<br>".join(f"{d['noise_floor']:.4g}" if d["noise_floor"] is not None else "undefined" for d in part) or "—")
     lines+=["## Table F · Verdicts","","| Criterion | Estimate | Noise floor | Verdict |","|---|---:|---:|---|"]
     for k in ["L0","L1","L2","L3a","L3b","L3c","L4a","L4b","L4c","L5","L6","L7"]:
-        lines.append(f"| {k} | — | — | "+("Descriptive" if k=="L0" else "Unassessed")+" |")
-        records.append(dict(checkpoint="comparison",table="F",family_or_dataset=k,condition="criterion",metric="verdict",value=None,ci_low=None,ci_high=None,n=0,method_id="unmeasured"))
+        estimate,floor=cells("F",k)
+        verdict=states.get(("F",k),"Descriptive" if k=="L0" else "Unassessed")
+        lines.append(f"| {k} | {estimate} | {floor} | {verdict} |")
+        records.append(dict(checkpoint="comparison",table="F",family_or_dataset=k,condition="criterion",metric="verdict",value=verdict if states else None,ci_low=None,ci_high=None,n=0,method_id="F-paired" if states else "unmeasured"))
     if Path("QA-PARSE.md").exists():
         lines+=[Path("QA-PARSE.md").read_text(),""]
         records.extend(v for v in known.values() if v["table"]=="diagnostic")
@@ -92,8 +104,10 @@ def render():
     lines+=["","## Table F2 · Pilot-level verdicts","","| Criterion | Priority | Estimate [95% interval], n | Floor | Pilot-level verdict |","|---|---|---:|---:|---|"]
     for k in ["L1","L1-G3","L1-G4","L2a","L2b","L3a","L3b","L3c","L4a","L4b","L4c","L5","L6","L7"]:
         priority="Primary" if k in ("L1","L2a","L4a") else "Exploratory" if k=="L7" else "Secondary"
-        lines.append(f"| {k} | {priority} | — | — | Unassessed |")
-        records.append(dict(checkpoint="comparison",table="F2",family_or_dataset=k,condition="pilot-level",metric="verdict",value=None,ci_low=None,ci_high=None,n=0,method_id="unmeasured"))
+        estimate,floor=cells("F2",k)
+        verdict=states.get(("F2",k),"Unassessed")
+        lines.append(f"| {k} | {priority} | {estimate} | {floor} | {verdict} |")
+        records.append(dict(checkpoint="comparison",table="F2",family_or_dataset=k,condition="pilot-level",metric="verdict",value=verdict if states else None,ci_low=None,ci_high=None,n=0,method_id="F2-paired" if states else "unmeasured"))
     from checklist import checklist
     lines += ["",checklist(),""]
     lines+=["","### Health checks","","Forecast SD is evaluated for every arm, including C. Forecast-paid arms additionally require parse rate and MATH accuracy checks. Training is pending.","",
