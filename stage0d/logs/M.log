@@ -1,0 +1,27 @@
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/backends/__init__.py:46: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  self.setter(val)
+identical-gradient capture 1
+identical-gradient capture 2
+identical-gradient capture 3
+identical-gradient capture 4
+identical-gradient capture 5
+identical-gradient capture 6
+identical-gradient capture 7
+identical-gradient capture 8
+identical-gradient capture 9
+identical-gradient capture 10
+identical-gradient capture 11
+identical-gradient capture 12
+identical-gradient capture 13
+identical-gradient capture 14
+identical-gradient capture 15
+identical-gradient capture 16
+identical-gradient capture 17
+identical-gradient capture 18
+identical-gradient capture 19
+identical-gradient capture 20
+model.embed_tokens.weight {'shape': [100352, 2048], 'elements': 205520896, 'eight_bit': {'cosine': 0.9995119341084671, 'norm_ratio': 0.9909308449539695, 'reference_norm': 0.012722626756471758, 'candidate_norm': 0.01260724328182454}, 'fp32_peak': {'allocated_MiB': 4768.0029296875, 'increment_above_parameter_MiB': 3920.0}, 'eight_bit_peak': {'allocated_MiB': 2030.1298828125, 'increment_above_parameter_MiB': 1182.126953125}}
+lm_head.weight {'shape': [100352, 2048], 'elements': 205520896, 'eight_bit': {'cosine': 0.9956776748277479, 'norm_ratio': 1.003579312798344, 'reference_norm': 0.050671190682531085, 'candidate_norm': 0.050852558723848404}, 'fp32_peak': {'allocated_MiB': 4768.0029296875, 'increment_above_parameter_MiB': 3920.0}, 'eight_bit_peak': {'allocated_MiB': 2030.1298828125, 'increment_above_parameter_MiB': 1182.126953125}}
+model.layers.0.self_attn.q_proj.weight {'shape': [2048, 2048], 'elements': 4194304, 'eight_bit': {'cosine': 0.9997292901721214, 'norm_ratio': 0.999939605304029, 'reference_norm': 0.018506996729309867, 'candidate_norm': 0.018505879004869066}, 'fp32_peak': {'allocated_MiB': 160.0029296875, 'increment_above_parameter_MiB': 80.0}, 'eight_bit_peak': {'allocated_MiB': 104.1298828125, 'increment_above_parameter_MiB': 24.126953125}}
+model.layers.15.mlp.down_proj.weight {'shape': [2048, 8192], 'elements': 16777216, 'eight_bit': {'cosine': 0.9996214709025508, 'norm_ratio': 1.0000951546140289, 'reference_norm': 0.05720507062660858, 'candidate_norm': 0.05721051395302455}, 'fp32_peak': {'allocated_MiB': 448.0029296875, 'increment_above_parameter_MiB': 320.0}, 'eight_bit_peak': {'allocated_MiB': 224.5048828125, 'increment_above_parameter_MiB': 96.501953125}}
+[W1122 13:20:52.191119672 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

@@ -1,0 +1,12 @@
+{
+  "seconds": 11.128041418996872,
+  "groups": 32,
+  "samples": 256,
+  "actual_weight_dtype": [
+    {
+      "torch.float32": 1484916736
+    }
+  ],
+  "peak_allocated": 24220876288,
+  "max_tokens": 512
+}

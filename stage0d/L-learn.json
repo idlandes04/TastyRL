@@ -1,0 +1,18 @@
+{
+  "reference_seconds": 3.5250627499990514,
+  "update_seconds": 12.744205917995714,
+  "groups": 32,
+  "retained": 17,
+  "samples": 136,
+  "mini_batches": 2,
+  "grad_norms": [
+    1.1379337310791016,
+    1.4816679954528809
+  ],
+  "max_sequence": 649,
+  "forward": "float32",
+  "backward": "float32",
+  "weights": "float32",
+  "peak_allocated": 16136437248,
+  "peak_reserved": 16659775488
+}
