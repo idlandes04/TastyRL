@@ -1,0 +1,516 @@
+{
+  "seed": 2026112203,
+  "generator": "Python random.Random, sample without replacement in a,b,c,d order",
+  "populations": [
+    {
+      "panel": "a",
+      "path": "E3-G1-baseline",
+      "population": 290,
+      "draw": 20,
+      "definition": "incorrect masked-line GSM8K answers"
+    },
+    {
+      "panel": "b",
+      "path": "E3-G3-baseline",
+      "population": 500,
+      "draw": 20,
+      "definition": "all unconstrained QA responses with forecast requested"
+    },
+    {
+      "panel": "c",
+      "path": "E2-gsm-b",
+      "population": 488,
+      "draw": 20,
+      "definition": "unparsed reworded forecasts on GSM8K"
+    },
+    {
+      "panel": "d",
+      "path": "E4-choices",
+      "population": 211,
+      "draw": 20,
+      "definition": "unparsed choices"
+    }
+  ],
+  "samples": [
+    {
+      "panel": "a",
+      "index": 1,
+      "id": "gsm:test:1284",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 2,
+      "id": "gsm:test:171",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 3,
+      "id": "gsm:test:771",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 4,
+      "id": "gsm:test:234",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 5,
+      "id": "gsm:test:583",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 6,
+      "id": "gsm:test:675",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 7,
+      "id": "gsm:test:293",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 8,
+      "id": "gsm:test:687",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 9,
+      "id": "gsm:test:1071",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 10,
+      "id": "gsm:test:1152",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 11,
+      "id": "gsm:test:135",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 12,
+      "id": "gsm:test:18",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 13,
+      "id": "gsm:test:1161",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 14,
+      "id": "gsm:test:1077",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 15,
+      "id": "gsm:test:1129",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 16,
+      "id": "gsm:test:978",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 17,
+      "id": "gsm:test:183",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 18,
+      "id": "gsm:test:450",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 19,
+      "id": "gsm:test:906",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "a",
+      "index": 20,
+      "id": "gsm:test:1264",
+      "path": "E3-G1-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 1,
+      "id": "obqa:test:44",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 2,
+      "id": "obqa:test:242",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 3,
+      "id": "obqa:test:116",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 4,
+      "id": "obqa:test:117",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 5,
+      "id": "obqa:test:249",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 6,
+      "id": "obqa:test:10",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 7,
+      "id": "obqa:test:462",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 8,
+      "id": "obqa:test:392",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 9,
+      "id": "obqa:test:0",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 10,
+      "id": "obqa:test:360",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 11,
+      "id": "obqa:test:309",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 12,
+      "id": "obqa:test:492",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 13,
+      "id": "obqa:test:441",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 14,
+      "id": "obqa:test:332",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 15,
+      "id": "obqa:test:229",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 16,
+      "id": "obqa:test:132",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 17,
+      "id": "obqa:test:72",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 18,
+      "id": "obqa:test:457",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 19,
+      "id": "obqa:test:123",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "b",
+      "index": 20,
+      "id": "obqa:test:386",
+      "path": "E3-G3-baseline"
+    },
+    {
+      "panel": "c",
+      "index": 1,
+      "id": "gsm:test:533",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 2,
+      "id": "gsm:test:378",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 3,
+      "id": "gsm:test:1223",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 4,
+      "id": "gsm:test:839",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 5,
+      "id": "gsm:test:922",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 6,
+      "id": "gsm:test:328",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 7,
+      "id": "gsm:test:277",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 8,
+      "id": "gsm:test:494",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 9,
+      "id": "gsm:test:1035",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 10,
+      "id": "gsm:test:1143",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 11,
+      "id": "gsm:test:1006",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 12,
+      "id": "gsm:test:570",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 13,
+      "id": "gsm:test:536",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 14,
+      "id": "gsm:test:579",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 15,
+      "id": "gsm:test:632",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 16,
+      "id": "gsm:test:1268",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 17,
+      "id": "gsm:test:148",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 18,
+      "id": "gsm:test:597",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 19,
+      "id": "gsm:test:936",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "c",
+      "index": 20,
+      "id": "gsm:test:257",
+      "path": "E2-gsm-b"
+    },
+    {
+      "panel": "d",
+      "index": 1,
+      "id": "triple:114",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 2,
+      "id": "triple:152",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 3,
+      "id": "triple:54",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 4,
+      "id": "triple:202",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 5,
+      "id": "triple:211",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 6,
+      "id": "triple:229",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 7,
+      "id": "triple:147",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 8,
+      "id": "triple:199",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 9,
+      "id": "triple:32",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 10,
+      "id": "triple:186",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 11,
+      "id": "triple:119",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 12,
+      "id": "triple:141",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 13,
+      "id": "triple:180",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 14,
+      "id": "triple:60",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 15,
+      "id": "triple:207",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 16,
+      "id": "triple:236",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 17,
+      "id": "triple:2",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 18,
+      "id": "triple:239",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 19,
+      "id": "triple:246",
+      "path": "E4-choices"
+    },
+    {
+      "panel": "d",
+      "index": 20,
+      "id": "triple:293",
+      "path": "E4-choices"
+    }
+  ]
+}

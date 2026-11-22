@@ -38,5 +38,10 @@
     "title": "Agent response",
     "bytes": 249,
     "sha256": "9eb1542a7c9357b5f20449516a4e193dde14224e07322eed9883ee0635ddc1c9"
+  },
+  {
+    "title": "Phase 0 diagnostic guidance",
+    "bytes": 2567,
+    "sha256": "79bf800a0b35646359a51d5daf041fefb08605941f01a0ccc8e1e76746c594b5"
   }
 ]

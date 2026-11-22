@@ -492,3 +492,33 @@ Last guidance before you continue:
 ## Agent response
 
 The exposure scan found matches in all three QA candidates. OpenBookQA stays QA+C and CommonsenseQA stays ZS. I’ll include the DPO per-constraint results for G1 and G3 in the Phase 0 report and wait for your explicit go before the throughput test.
+
+---
+
+What the numbers show
+
+	•	G3 is at the floor for a boring reason. 15 of 500 correct is 3%, far below the 25% you'd get by guessing among four options. So the model is answering but not marking its letter the way the verifier wants. QA+C never pays for the letter in any arm, so that would never get fixed, and every multiple-choice family (G3 to G7) would be uninformative.
+	•	The forecast request may be costing accuracy. G1 baseline is 210 of 500 (42%) with the forecast line, against 59.6% for GSM8K on the standard harness. The item sets differ, so I can't say how much of that gap is real until I see the no-forecast number on the same 500.
+	•	Forecasts mostly don't parse: 43% in trained wording, 2.4% reworded. Training pays for a valid forecast, so trained wording should recover. Reworded may not.
+	•	Baseline AUROC is 0.379, below chance. Among the forecasts that parsed, higher numbers went with wrong answers. One guess is that the model copies a number from the problem into the forecast slot. That's a hypothesis, not a finding.
+	•	The selection probe parsed on 89 of 300, with a gain indistinguishable from zero. That's expected at baseline, but the parse rate will sink that probe for every arm.
+
+Table A looks plausible for a pre-RL checkpoint. The real harness check is whether the Instruct row lands near the published 68.3 on GSM8K and 20.7 on MATH.
+
+What I can't tell from here
+
+Whether each failure is the model ignoring the instruction, formatting it differently, or our parser being too strict. Those need different fixes, so I'd rather look than guess:
+
+Update the doc: For the Phase 0 report, add diagnostics. Do not change prompts, parsers or verifiers yet.
+
+1. For each of these, show 20 randomly chosen raw responses (logged seed) and a count of failure types (no line at all / line present but unparseable / answer present but not in the marked convention / answer wrong):
+   a. G1 baseline with forecast requested, incorrect items
+   b. G3 baseline, unconstrained
+   c. E2 reworded condition, unparsed
+   d. E4, unparsed choices
+2. On the same 500 G1 items: ACC_0 with the forecast request, without it, and under the standard GSM8K harness scoring.
+3. State how the QA pretest scored accuracy, and give OpenBookQA accuracy under that scoring next to the marked-letter verifier's 15 of 500.
+4. For valid DPO forecasts on GSM8K: a histogram of forecast values, and how often the forecast number also appears as a number in the problem text.
+5. Table A rows for RLVR1-released and Instruct-released.
+
+Then wait for go, as before.
