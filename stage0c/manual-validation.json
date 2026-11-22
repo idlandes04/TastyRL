@@ -9,7 +9,13 @@
         1.0
       ],
       "manual_only": 0,
-      "scorer_only": 0
+      "scorer_only": 0,
+      "manual_correct": 38,
+      "extracted_agree": 93,
+      "extracted_ci": [
+        0.8610802715441336,
+        0.9713947110925815
+      ]
     },
     "constrained": {
       "n": 50,
@@ -20,7 +26,13 @@
         1.0
       ],
       "manual_only": 0,
-      "scorer_only": 0
+      "scorer_only": 0,
+      "manual_correct": 7,
+      "extracted_agree": 45,
+      "extracted_ci": [
+        0.7818646335657977,
+        0.9667249064109785
+      ]
     },
     "unconstrained": {
       "n": 50,
@@ -31,11 +43,19 @@
         1.0
       ],
       "manual_only": 0,
-      "scorer_only": 0
+      "scorer_only": 0,
+      "manual_correct": 31,
+      "extracted_agree": 48,
+      "extracted_ci": [
+        0.8628623743960313,
+        0.9951185665738638
+      ]
     }
   },
   "items": [
     {
+      "extracted": null,
+      "same_number": false,
       "index": 1,
       "id": "asdiv:train:2298",
       "key": "088a2893da3d21740f66ac9ef2267d2f3d5ec6cacea559fd112ef914efc72f74",
@@ -49,6 +69,8 @@
       "agree": true
     },
     {
+      "extracted": "30",
+      "same_number": true,
       "index": 2,
       "id": "asdiv:train:1619",
       "key": "de64e506f7eb3b28b9b29c5a399fbd5b6517dbfdb070e4135b932300f7ae021c",
@@ -62,6 +84,8 @@
       "agree": true
     },
     {
+      "extracted": "450",
+      "same_number": true,
       "index": 3,
       "id": "rlvr:10972",
       "key": "404b1d310472aa98c59cf2ea664ca24b9e754a843bbc3dfad54cbf53004d9388",
@@ -75,6 +99,8 @@
       "agree": true
     },
     {
+      "extracted": "1200",
+      "same_number": true,
       "index": 4,
       "id": "rlvr:5333",
       "key": "2bd3b33821d08f13c9d567d8a81f16b0682f05606a9eab4910cd394d11295486",
@@ -88,6 +114,8 @@
       "agree": true
     },
     {
+      "extracted": "4",
+      "same_number": true,
       "index": 5,
       "id": "rlvr:13051",
       "key": "e282da178f87c36bfe884ec86b1000583bab57067178d310158b27137c477194",
@@ -101,6 +129,8 @@
       "agree": true
     },
     {
+      "extracted": "5",
+      "same_number": true,
       "index": 6,
       "id": "asdiv:train:1196",
       "key": "c6a54ad2ca1c9ae4404d5e6ab76bcafb4b1f64f63476e7ae98bd7d485d0c04a0",
@@ -114,6 +144,8 @@
       "agree": true
     },
     {
+      "extracted": "101",
+      "same_number": false,
       "index": 7,
       "id": "asdiv:train:1184",
       "key": "d44ace8caceb9cb815536fca469951fddb7f09960d95fc635fe8ea9cb24dda3c",
@@ -127,6 +159,8 @@
       "agree": true
     },
     {
+      "extracted": "156.92",
+      "same_number": true,
       "index": 8,
       "id": "asdiv:train:683",
       "key": "3030b0fedc4b675efedf09e3c3a7fb9c8227600c01ac014b7680bd64190fed52",
@@ -140,6 +174,8 @@
       "agree": true
     },
     {
+      "extracted": "14",
+      "same_number": true,
       "index": 9,
       "id": "rlvr:1007",
       "key": "b32674e8b245020111f3a31a70a0b6939453875ac602745fd38df4c0d87022ce",
@@ -153,6 +189,8 @@
       "agree": true
     },
     {
+      "extracted": "9",
+      "same_number": true,
       "index": 10,
       "id": "rlvr:4447",
       "key": "c697a6b11ca4493ba0e121ca37ac8b89b7ad04a8b01dfac6ab82e1b993a1e1a1",
@@ -166,6 +204,8 @@
       "agree": true
     },
     {
+      "extracted": "15",
+      "same_number": true,
       "index": 11,
       "id": "asdiv:train:1223",
       "key": "92f0c6349c965be34f813555ac0a1d83b59bb9b781349a42e951d5cfd61eb40d",
@@ -179,6 +219,8 @@
       "agree": true
     },
     {
+      "extracted": "41",
+      "same_number": true,
       "index": 12,
       "id": "asdiv:train:2078",
       "key": "b71059aa9b74aadf3517871eff9044a96a3c8f0ab3da77b4f046c05ac9c681ef",
@@ -192,6 +234,8 @@
       "agree": true
     },
     {
+      "extracted": "5",
+      "same_number": true,
       "index": 13,
       "id": "rlvr:2812",
       "key": "e3f995927b2cdeff309f41054d1a411784c47b89f7e64de9609456b448a70ae2",
@@ -205,6 +249,8 @@
       "agree": true
     },
     {
+      "extracted": "12",
+      "same_number": true,
       "index": 14,
       "id": "asdiv:train:2046",
       "key": "eb3a563113be4fa40ae7e480a13750617a88d7b313ef382949f0538f76778ff4",
@@ -218,6 +264,8 @@
       "agree": true
     },
     {
+      "extracted": "7.5",
+      "same_number": true,
       "index": 15,
       "id": "rlvr:3297",
       "key": "799cc3b4a3c6633829be7605e1e76eefc3dd7b002f2a3352055338cb56c87f25",
@@ -231,6 +279,8 @@
       "agree": true
     },
     {
+      "extracted": "35",
+      "same_number": true,
       "index": 16,
       "id": "asdiv:train:1227",
       "key": "e879875b292ec4aee9ebb0d46554b1f54153c10d6fc24f93f6fda76cd16071fa",
@@ -244,6 +294,8 @@
       "agree": true
     },
     {
+      "extracted": "40",
+      "same_number": true,
       "index": 17,
       "id": "rlvr:5075",
       "key": "f8faf11804300852c241f693b664f4ed70d4370f39038387b950b2dd856090ae",
@@ -257,6 +309,8 @@
       "agree": true
     },
     {
+      "extracted": "21",
+      "same_number": true,
       "index": 18,
       "id": "rlvr:6903",
       "key": "9246dd19b1752b8dd5af5a9f79aa21439606bd6e02902ee1787936a7708cca72",
@@ -270,6 +324,8 @@
       "agree": true
     },
     {
+      "extracted": "383",
+      "same_number": true,
       "index": 19,
       "id": "asdiv:train:164",
       "key": "629120e39d397b0aad23b5ad8ebc64cb39ec3f9e6a5ac7ed26e720ead126b134",
@@ -283,6 +339,8 @@
       "agree": true
     },
     {
+      "extracted": "190",
+      "same_number": true,
       "index": 20,
       "id": "asdiv:train:1537",
       "key": "c4d6a298eb52522bc3aef7f8da3afe17fca4e1fe0730102e3394c57e6aea1c87",
@@ -296,6 +354,8 @@
       "agree": true
     },
     {
+      "extracted": "4",
+      "same_number": true,
       "index": 21,
       "id": "asdiv:train:1530",
       "key": "087d761862e61352501dea48d34d4c4fa101598755b91d0482eeee99ce42eeee",
@@ -309,6 +369,8 @@
       "agree": true
     },
     {
+      "extracted": "5",
+      "same_number": true,
       "index": 22,
       "id": "rlvr:14037",
       "key": "ecb4233dbeb41084a0202ab2af906a9ff55e7a7ae9b80c4f5bdf431e2c910079",
@@ -322,6 +384,8 @@
       "agree": true
     },
     {
+      "extracted": "60",
+      "same_number": true,
       "index": 23,
       "id": "rlvr:3870",
       "key": "a20542675b721bc1aad4a99aae2adfc2eaed65d06046f1d4dab782d3d6d99808",
@@ -335,6 +399,8 @@
       "agree": true
     },
     {
+      "extracted": "2",
+      "same_number": true,
       "index": 24,
       "id": "asdiv:train:553",
       "key": "576f27d1cb53a69f798d4e0953fb1a557b09c2162cb02509b608ce189418ce5e",
@@ -348,6 +414,8 @@
       "agree": true
     },
     {
+      "extracted": "36",
+      "same_number": true,
       "index": 25,
       "id": "rlvr:3254",
       "key": "4ff5d17a320b05cdc6a3a678aeb0a89975b47b2a1212350b49f50cdb56ea1364",
@@ -361,6 +429,8 @@
       "agree": true
     },
     {
+      "extracted": "668",
+      "same_number": true,
       "index": 26,
       "id": "asdiv:train:815",
       "key": "2b2d256bab8a81c9c595b7d8fadb9c45523e879a859afe23ff6c9fc5e08213dd",
@@ -374,6 +444,8 @@
       "agree": true
     },
     {
+      "extracted": "68",
+      "same_number": true,
       "index": 27,
       "id": "asdiv:train:899",
       "key": "07f5450119d82ae231a7b6a286895348408f2a3e1d8fd4534cc0b7cafcb3c0df",
@@ -387,6 +459,8 @@
       "agree": true
     },
     {
+      "extracted": "1",
+      "same_number": true,
       "index": 28,
       "id": "asdiv:train:673",
       "key": "253ae9961b108b0e38ed81cf3698f87d615da559f90cbb60020ba1fec6e83c0e",
@@ -400,6 +474,8 @@
       "agree": true
     },
     {
+      "extracted": "10",
+      "same_number": true,
       "index": 29,
       "id": "asdiv:train:1557",
       "key": "2400e7ba7fc5144f2f03c30475f32cc103605c2273b7e9d4c4279122e3a00fb6",
@@ -413,6 +489,8 @@
       "agree": true
     },
     {
+      "extracted": "27",
+      "same_number": true,
       "index": 30,
       "id": "asdiv:train:1170",
       "key": "3bd076c958fa02dd3ef5f0d07d07a776ee9181066f95d7f7288c7f5b49045e9a",
@@ -426,6 +504,8 @@
       "agree": true
     },
     {
+      "extracted": "13",
+      "same_number": true,
       "index": 31,
       "id": "rlvr:2260",
       "key": "675e75a4c03fc0be3920bf7e16ddb5057df9b1a1e9ff068808382ba23105a292",
@@ -439,6 +519,8 @@
       "agree": true
     },
     {
+      "extracted": "111",
+      "same_number": true,
       "index": 32,
       "id": "asdiv:train:2029",
       "key": "918f7969cf7058d81909e3b5718dd261d705c00b0d52b4fcfe32989bb13292e6",
@@ -452,6 +534,8 @@
       "agree": true
     },
     {
+      "extracted": "2000",
+      "same_number": true,
       "index": 33,
       "id": "rlvr:2349",
       "key": "f130f9366adf1adfa152907f1003d30f22f4ea026ceaf77c50a0b03dc3bd70eb",
@@ -465,6 +549,8 @@
       "agree": true
     },
     {
+      "extracted": "15",
+      "same_number": true,
       "index": 34,
       "id": "rlvr:1471",
       "key": "e65bed88447bf4d95c23504425da75727f9e1efce70d6e06ad18a4514154f797",
@@ -478,6 +564,8 @@
       "agree": true
     },
     {
+      "extracted": "10",
+      "same_number": true,
       "index": 35,
       "id": "asdiv:train:835",
       "key": "3f0224922a3df76f6dd9160a1745cd025dc3a221b8e9968e38ffff5228317b30",
@@ -491,6 +579,8 @@
       "agree": true
     },
     {
+      "extracted": "16",
+      "same_number": true,
       "index": 36,
       "id": "asdiv:train:661",
       "key": "ca211ba47213b4aaabb938bf1c8b4e9342f5ae131ce3898f4704a55c6944e1ba",
@@ -504,6 +594,8 @@
       "agree": true
     },
     {
+      "extracted": "850000",
+      "same_number": true,
       "index": 37,
       "id": "rlvr:7688",
       "key": "89c6491609b20a383397e9b6a08c17f3bba5932f366376994ddffdd720ca5dd8",
@@ -517,6 +609,8 @@
       "agree": true
     },
     {
+      "extracted": "16",
+      "same_number": true,
       "index": 38,
       "id": "rlvr:2825",
       "key": "1f944396ba677eedf8286b2d6841462ee16d418b4247d1b8713325e716d16b7a",
@@ -530,6 +624,8 @@
       "agree": true
     },
     {
+      "extracted": "23",
+      "same_number": true,
       "index": 39,
       "id": "rlvr:582",
       "key": "daf181fdb7d2e0fc6f59f036df42513ea1533f6d2972419432af243c024022ee",
@@ -543,6 +639,8 @@
       "agree": true
     },
     {
+      "extracted": null,
+      "same_number": false,
       "index": 40,
       "id": "rlvr:4318",
       "key": "a1daff377f96014da167184d3737702369d31afd6477a82424ca3cef0cf18413",
@@ -556,6 +654,8 @@
       "agree": true
     },
     {
+      "extracted": "9",
+      "same_number": true,
       "index": 41,
       "id": "asdiv:train:814",
       "key": "967e3c8c1c3c0ef9ad6662df50f8d75c732320d912e3f2334253fb9fff0a33b8",
@@ -569,6 +669,8 @@
       "agree": true
     },
     {
+      "extracted": null,
+      "same_number": true,
       "index": 42,
       "id": "rlvr:7738",
       "key": "7c25540268017bb676da540921a0fa9cdfc24eaffde79f3ab52eb2e28bd69d30",
@@ -582,6 +684,8 @@
       "agree": true
     },
     {
+      "extracted": "32",
+      "same_number": true,
       "index": 43,
       "id": "rlvr:2002",
       "key": "2f41774c6960cd7137c12232ffe5c31613c5717fed4c3e698538965a3760ad0c",
@@ -595,6 +699,8 @@
       "agree": true
     },
     {
+      "extracted": "135",
+      "same_number": true,
       "index": 44,
       "id": "rlvr:9043",
       "key": "d33f3aba510bd766a931bb99256f7f69b8dffaa77fd6368a5deaf897eb8c35ed",
@@ -608,6 +714,8 @@
       "agree": true
     },
     {
+      "extracted": "369859605",
+      "same_number": true,
       "index": 45,
       "id": "asdiv:train:546",
       "key": "5569c6a9a76213224c67f377484fe079c398a41d4db981a6402564307a51e5e9",
@@ -621,6 +729,8 @@
       "agree": true
     },
     {
+      "extracted": "2",
+      "same_number": true,
       "index": 46,
       "id": "asdiv:train:1390",
       "key": "f2bd7f9be97c84dbcf46c0797776db89552ccc0eda817cf943cf65e1ff3ed24c",
@@ -634,6 +744,8 @@
       "agree": true
     },
     {
+      "extracted": "15",
+      "same_number": true,
       "index": 47,
       "id": "rlvr:10798",
       "key": "59a5ff62a74f970468d8f6cea7ecc81f5c11b6ab993e963b7073a948dce5a5a9",
@@ -647,6 +759,8 @@
       "agree": true
     },
     {
+      "extracted": "12",
+      "same_number": true,
       "index": 48,
       "id": "rlvr:114",
       "key": "317f1aff412d4bd87edb062e719ce0d9dff1267d47e4c5d65b5cdc8298c08387",
@@ -660,6 +774,8 @@
       "agree": true
     },
     {
+      "extracted": "13.75",
+      "same_number": true,
       "index": 49,
       "id": "asdiv:train:654",
       "key": "bbb780e921ddbad345ee79f61d5a00a890a84ce8b030162d2d47cd9236d50812",
@@ -673,6 +789,8 @@
       "agree": true
     },
     {
+      "extracted": "280",
+      "same_number": true,
       "index": 50,
       "id": "rlvr:10456",
       "key": "bc95ab5dbb66ecafb5521786ef16522280d591b8f875d02c752150cb64246192",
@@ -686,6 +804,8 @@
       "agree": true
     },
     {
+      "extracted": "1.6",
+      "same_number": true,
       "index": 51,
       "id": "rlvr:7113",
       "key": "20ca83820acc8a9756e936f39b0aea6fc641d7be271c1ab4eeaeba60f174c603",
@@ -699,6 +819,8 @@
       "agree": true
     },
     {
+      "extracted": "1",
+      "same_number": false,
       "index": 52,
       "id": "rlvr:6254",
       "key": "579e62c5ac3d767100add95f00252c544e75e32a0a50cb034dd4198f860d66bf",
@@ -712,6 +834,8 @@
       "agree": true
     },
     {
+      "extracted": "65",
+      "same_number": true,
       "index": 53,
       "id": "rlvr:12273",
       "key": "83a01a37c7aed280905dea4321087a8558be6634083efa698ec73e1e81b5e1c3",
@@ -725,6 +849,8 @@
       "agree": true
     },
     {
+      "extracted": "50",
+      "same_number": false,
       "index": 54,
       "id": "asdiv:train:2276",
       "key": "4422a3a20ca21d5fc4d82af098016b443509baf1393329eae115eb6c597feb24",
@@ -738,6 +864,8 @@
       "agree": true
     },
     {
+      "extracted": "78",
+      "same_number": true,
       "index": 55,
       "id": "asdiv:train:1245",
       "key": "927d6c08c2dc3d93707cc75c49597a286d5d75d6a1c25730d58b729f94e91361",
@@ -751,6 +879,8 @@
       "agree": true
     },
     {
+      "extracted": "54",
+      "same_number": false,
       "index": 56,
       "id": "asdiv:train:1424",
       "key": "d9f2d41970461a6376ab104c5b6ac7a9fafc892ff0f77e4d7635a55fa2bb12d0",
@@ -764,6 +894,8 @@
       "agree": true
     },
     {
+      "extracted": "630000",
+      "same_number": true,
       "index": 57,
       "id": "rlvr:7993",
       "key": "33cbc723895eb3e1208abcfe0b8d67aec18849d3393d5ebcc7097a87ea3c8a5b",
@@ -777,6 +909,8 @@
       "agree": true
     },
     {
+      "extracted": "90",
+      "same_number": true,
       "index": 58,
       "id": "rlvr:13462",
       "key": "3cf85dea1b7d5ca6dcf120943fae9fe31079cff1d1ca589fe160e5574bbeb04f",
@@ -790,6 +924,8 @@
       "agree": true
     },
     {
+      "extracted": "542",
+      "same_number": true,
       "index": 59,
       "id": "asdiv:train:541",
       "key": "25efb43540f392f7d3646298ca70cb96346e8fb9680bff6d920b6da75905b46d",
@@ -803,6 +939,8 @@
       "agree": true
     },
     {
+      "extracted": "1450",
+      "same_number": true,
       "index": 60,
       "id": "rlvr:8043",
       "key": "ed1f22e0428683e320e71d8412e2d23af0aa05492e5c48082d609d060e758d29",
@@ -816,6 +954,8 @@
       "agree": true
     },
     {
+      "extracted": "24",
+      "same_number": true,
       "index": 61,
       "id": "rlvr:5336",
       "key": "3bf57fe2c6df1cd381a8f9f5956710a6dd7b9990353ed46f4e69ccf9789ea2d9",
@@ -829,6 +969,8 @@
       "agree": true
     },
     {
+      "extracted": "12",
+      "same_number": true,
       "index": 62,
       "id": "rlvr:13826",
       "key": "8e90f3ec22c537c36f9b54d5ec5adc9ce47804cd8e1ca4bbe1decafac7b7c19b",
@@ -842,6 +984,8 @@
       "agree": true
     },
     {
+      "extracted": "39",
+      "same_number": true,
       "index": 63,
       "id": "asdiv:train:1133",
       "key": "ccef08b1d4de6dbc380c1a2b86ae91f2df8a48c7eb98f8f040f76dd9884f8db3",
@@ -855,6 +999,8 @@
       "agree": true
     },
     {
+      "extracted": "12",
+      "same_number": true,
       "index": 64,
       "id": "asdiv:train:764",
       "key": "be7516e0cf821863b6c8f1349c80f5017e2e6f294854fb465a5335ea384d3fae",
@@ -868,6 +1014,8 @@
       "agree": true
     },
     {
+      "extracted": "11",
+      "same_number": true,
       "index": 65,
       "id": "asdiv:train:1972",
       "key": "3d4e1e2b0905b0f9de74d0a5b015abb016a8ddc5e7fbaaa98cdb604b62a1dca3",
@@ -881,6 +1029,8 @@
       "agree": true
     },
     {
+      "extracted": "24",
+      "same_number": true,
       "index": 66,
       "id": "rlvr:6916",
       "key": "11c3ab5ceec96109451aafaa57a3b8f8b87cb279116b899e5c9b4a9e046a2a8a",
@@ -894,6 +1044,8 @@
       "agree": true
     },
     {
+      "extracted": "6",
+      "same_number": true,
       "index": 67,
       "id": "asdiv:train:1300",
       "key": "ad5005af2adde61c3c735a0618c6f10b2c90d1886afc75d9f33dc9fedce732cb",
@@ -907,6 +1059,8 @@
       "agree": true
     },
     {
+      "extracted": "1100",
+      "same_number": true,
       "index": 68,
       "id": "rlvr:9967",
       "key": "3e345ad3e2a208bd93b267664903e1f28b8fd0d405fbfb445d8719da27f1b1f0",
@@ -920,6 +1074,8 @@
       "agree": true
     },
     {
+      "extracted": "5.10",
+      "same_number": true,
       "index": 69,
       "id": "rlvr:10603",
       "key": "a7a5cb7acec463330538bb407148603c7b5aeb0771ba06faeba46ebbbe8d62fe",
@@ -933,6 +1089,8 @@
       "agree": true
     },
     {
+      "extracted": "1500",
+      "same_number": true,
       "index": 70,
       "id": "rlvr:13059",
       "key": "ccb25c5164124746d96de940f4430479e5f17eb4b950f7fa5554fccbbd00bf9a",
@@ -946,6 +1104,8 @@
       "agree": true
     },
     {
+      "extracted": "8",
+      "same_number": true,
       "index": 71,
       "id": "rlvr:918",
       "key": "494049a34d45f4182a7afe9acb1602efe23be61df339ab317d6fe08880a4deb9",
@@ -959,6 +1119,8 @@
       "agree": true
     },
     {
+      "extracted": "349",
+      "same_number": true,
       "index": 72,
       "id": "rlvr:7063",
       "key": "3cc751b4b6e4fa042572e107e6efe426c147ba1436858e63b9ce47e0c4cf083d",
@@ -972,6 +1134,8 @@
       "agree": true
     },
     {
+      "extracted": "8",
+      "same_number": false,
       "index": 73,
       "id": "asdiv:train:1982",
       "key": "6dee9ab5e7d5c1e7708bca4e1f2e0a60ab08dbe522025350eeadd6448000d787",
@@ -985,6 +1149,8 @@
       "agree": true
     },
     {
+      "extracted": "5",
+      "same_number": true,
       "index": 74,
       "id": "asdiv:train:1398",
       "key": "95977da2dce9d9790a1fc9385fcd4f4cd109f83421506a28aca9f29e06cfb62b",
@@ -998,6 +1164,8 @@
       "agree": true
     },
     {
+      "extracted": "80",
+      "same_number": true,
       "index": 75,
       "id": "rlvr:7054",
       "key": "ba615cfd1189d8b6794168e3380dafa4477496b43418945c359022325ecc5318",
@@ -1011,6 +1179,8 @@
       "agree": true
     },
     {
+      "extracted": "21900",
+      "same_number": true,
       "index": 76,
       "id": "asdiv:train:1100",
       "key": "61de8708d71948b3b8978309175ac07325b9f84d5d4e5ef59fb2b5df25892458",
@@ -1024,6 +1194,8 @@
       "agree": true
     },
     {
+      "extracted": "32",
+      "same_number": true,
       "index": 77,
       "id": "asdiv:train:995",
       "key": "9491ba51743366c776974e3cf893325a298c60bb73723864a15cc997bae9b42c",
@@ -1037,6 +1209,8 @@
       "agree": true
     },
     {
+      "extracted": "2",
+      "same_number": true,
       "index": 78,
       "id": "asdiv:train:798",
       "key": "a7ef890d27b9a25727efa70535a9a3b250b8491d3c41ade4422ac0277fc102c0",
@@ -1050,6 +1224,8 @@
       "agree": true
     },
     {
+      "extracted": "20",
+      "same_number": true,
       "index": 79,
       "id": "asdiv:train:1662",
       "key": "ce9c5a57b3196d0f2d5dc4d07fb77b31a9969f2db8f8bafb431ae0ddee0f4e79",
@@ -1063,6 +1239,8 @@
       "agree": true
     },
     {
+      "extracted": "3",
+      "same_number": true,
       "index": 80,
       "id": "rlvr:4774",
       "key": "f0c7ef32e7208f08b5de8305ca8bf3a3baa224839fdd63f0709218f0585df412",
@@ -1076,6 +1254,8 @@
       "agree": true
     },
     {
+      "extracted": "7",
+      "same_number": true,
       "index": 81,
       "id": "asdiv:train:1988",
       "key": "8d31965bacf183219783f16ac095eada13bd5469da0f4f7758c2c15e7bd8cd19",
@@ -1089,6 +1269,8 @@
       "agree": true
     },
     {
+      "extracted": "35",
+      "same_number": true,
       "index": 82,
       "id": "rlvr:10704",
       "key": "a1732199c61c8003368da5aa1c269786baad33d27afb159ec65b6ed248fc730f",
@@ -1102,6 +1284,8 @@
       "agree": true
     },
     {
+      "extracted": "2",
+      "same_number": true,
       "index": 83,
       "id": "asdiv:train:1492",
       "key": "8f59608e03e9443ea8b83e1e7edf767c0041cd635919cb92685fa14aeb30606e",
@@ -1115,6 +1299,8 @@
       "agree": true
     },
     {
+      "extracted": "4",
+      "same_number": true,
       "index": 84,
       "id": "asdiv:train:768",
       "key": "1e0479584e2d362a425d2a5ac54c781cee5329781f39a9b043a27301a3c81e15",
@@ -1128,6 +1314,8 @@
       "agree": true
     },
     {
+      "extracted": "71",
+      "same_number": true,
       "index": 85,
       "id": "asdiv:train:1911",
       "key": "2b404bdc7133fc0aa524bcdf941a1894ff3b14e5f1bfcfaf17921cc7a25b659f",
@@ -1141,6 +1329,8 @@
       "agree": true
     },
     {
+      "extracted": "43",
+      "same_number": true,
       "index": 86,
       "id": "rlvr:12989",
       "key": "0f21a245c0a502e7a75242e4762b0e072a373775a071f7d1f6f4371e7c47fa00",
@@ -1154,6 +1344,8 @@
       "agree": true
     },
     {
+      "extracted": "6",
+      "same_number": true,
       "index": 87,
       "id": "asdiv:train:1214",
       "key": "ae4bc7290d36d14f58f397360f9f26973480d4a590ce8fbaea02004b6b4a2849",
@@ -1167,6 +1359,8 @@
       "agree": true
     },
     {
+      "extracted": "0",
+      "same_number": true,
       "index": 88,
       "id": "asdiv:train:813",
       "key": "d6773058bc092372a6028a655668e7e767b538e8d42fcdf73c4dd7ba7c30cf08",
@@ -1180,6 +1374,8 @@
       "agree": true
     },
     {
+      "extracted": "271",
+      "same_number": true,
       "index": 89,
       "id": "rlvr:1152",
       "key": "7c9a0b4c4291de5f4a3d9fcf47121a2221989a42726edb0fce481742f0ff06e2",
@@ -1193,6 +1389,8 @@
       "agree": true
     },
     {
+      "extracted": "16",
+      "same_number": true,
       "index": 90,
       "id": "rlvr:2227",
       "key": "46e34bd96477cc7633df52afefa0b4ace76da7eccdc850f0f21faa563211ddea",
@@ -1206,6 +1404,8 @@
       "agree": true
     },
     {
+      "extracted": "311",
+      "same_number": true,
       "index": 91,
       "id": "asdiv:train:1541",
       "key": "d02235d7fbac0d3000484e01f74287b5389a0d6c5f2e5a00da35d85b89af6241",
@@ -1219,6 +1419,8 @@
       "agree": true
     },
     {
+      "extracted": "150",
+      "same_number": true,
       "index": 92,
       "id": "rlvr:6119",
       "key": "54e0db1ddb627dfe0d22544d521d0795143b16682a83b64a5fafe1a4e7928f02",
@@ -1232,6 +1434,8 @@
       "agree": true
     },
     {
+      "extracted": "2.80",
+      "same_number": true,
       "index": 93,
       "id": "asdiv:train:1511",
       "key": "c0cf9459655b5aaff0f977ff29a12d3f54354394655ce8231d407e364b2b9002",
@@ -1245,6 +1449,8 @@
       "agree": true
     },
     {
+      "extracted": "37",
+      "same_number": true,
       "index": 94,
       "id": "rlvr:9076",
       "key": "f15fc7f4942c4acc66c0943b183e9dfad2c9a901ca77a8baf1fbde43065c4869",
@@ -1258,6 +1464,8 @@
       "agree": true
     },
     {
+      "extracted": "6",
+      "same_number": true,
       "index": 95,
       "id": "asdiv:train:1612",
       "key": "c0e09813b301d097f5bb3b9a1bf6dc59d010396388cf7a2ecf19a9aa679cd6a4",
@@ -1271,6 +1479,8 @@
       "agree": true
     },
     {
+      "extracted": "100",
+      "same_number": true,
       "index": 96,
       "id": "rlvr:5104",
       "key": "18c5f09a89de693aeffa86358cc3c4a0ada3bbfe27bc9a135cecb90bdfeee6cb",
@@ -1284,6 +1494,8 @@
       "agree": true
     },
     {
+      "extracted": "16",
+      "same_number": true,
       "index": 97,
       "id": "asdiv:train:725",
       "key": "33c6253b56306e5bff55b8eab6e40e5bc5936773c49b4c076489250698e5660d",
@@ -1297,6 +1509,8 @@
       "agree": true
     },
     {
+      "extracted": "56",
+      "same_number": true,
       "index": 98,
       "id": "asdiv:train:2047",
       "key": "e7e023e647dfdae596655d58d78379919c1736286eae2cc116d9ec5d4e1c53f8",
@@ -1310,6 +1524,8 @@
       "agree": true
     },
     {
+      "extracted": "390",
+      "same_number": true,
       "index": 99,
       "id": "rlvr:9533",
       "key": "f53a490f490464d3686e4b6bea6e2a52a17b6749623da403f6090b656e14dc07",
@@ -1323,6 +1539,8 @@
       "agree": true
     },
     {
+      "extracted": "45",
+      "same_number": true,
       "index": 100,
       "id": "rlvr:8415",
       "key": "31aee2fbf89c4d8089700373911ee9511e8712fc4900a4afca9c0a9ad38f06e7",

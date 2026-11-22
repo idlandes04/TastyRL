@@ -6,7 +6,7 @@ import random
 import numpy as np
 from scipy.stats import binomtest
 from open_instruct.ground_truth_utils import GSM8KVerifier, IFEvalVerifierOld, remove_thinking_section
-from archived import numeric
+from archived import native_value, numeric
 
 ROOT=Path("stage0c")
 def read(p):return [json.loads(l) for l in p.open()]
@@ -97,12 +97,19 @@ def validate():
         j=str(r['index']);a=hand[j];g=items[r['id']]['gold']
         right=a is not None and numeric(a)==numeric(g)
         machine=bool(v([],r['text'],g).score)
-        rows.append(dict(index=r['index'],id=r['id'],key=r['key'],sample=r['sample'],family=r['family'],
+        extracted = native_value(r['text'])
+        same_number = ((a is None and extracted is None) or
+                       (a is not None and extracted is not None and numeric(a) == numeric(extracted)))
+        rows.append(dict(extracted=extracted, same_number=same_number, index=r['index'],id=r['id'],key=r['key'],sample=r['sample'],family=r['family'],
                          constrained=r['constrained'],gold=g,manual=a,manual_correct=right,scorer_correct=machine,agree=right==machine))
     result={}
     for k,set_ in [('all',rows),('constrained',[r for r in rows if r['constrained']]),('unconstrained',[r for r in rows if not r['constrained']])]:
         n=len(set_);ok=sum(r['agree'] for r in set_);ci=binomtest(ok,n).proportion_ci()
         result[k]=dict(n=n,agree=ok,rate=ok/n,ci=list(ci),manual_only=sum(r['manual_correct'] and not r['scorer_correct'] for r in set_),scorer_only=sum(not r['manual_correct'] and r['scorer_correct'] for r in set_))
+        numeric_agreements = sum(r['same_number'] for r in set_)
+        result[k].update(manual_correct=sum(r['manual_correct'] for r in set_),
+                         extracted_agree=numeric_agreements,
+                         extracted_ci=list(binomtest(numeric_agreements, n).proportion_ci()))
     (ROOT/'manual-validation.json').write_text(json.dumps(dict(summary=result,items=rows),indent=2)+'\n')
 if __name__=='__main__':
     import sys

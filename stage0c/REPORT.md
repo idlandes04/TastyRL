@@ -20,7 +20,7 @@ FP32 weights, fixed decode batches, eight samples per unique prompt. Caps are in
 | all | 50 | 1500 | 45.0 | 0.9822 [0.9794, 0.9849] | 0.1350 [0.1253, 0.1449] | 0.1293 [0.1198, 0.1393] | 0.4647 [0.4387, 0.4893] | 0.4640 [0.4380, 0.4893] | 0.0033 [0.0021, 0.0046] | 0.0003 [0.0000, 0.0008] |
 | all | 25 | 1500 | 22.0 | 0.9648 [0.9610, 0.9684] | 0.0645 [0.0582, 0.0710] | 0.0578 [0.0519, 0.0640] | 0.2600 [0.2387, 0.2807] | 0.2593 [0.2380, 0.2800] | 0.0044 [0.0030, 0.0058] | 0.0000 [0.0000, 0.0000] |
 
-base fresh-process byte-identical verification: 12/1500 distinct prompts; eight samples each.
+base fresh-process byte-identical verification: 168/1500 distinct prompts; eight samples each.
 
 ## Manual scorer validation
 
@@ -31,4 +31,13 @@ Blind response interpretation by the coding agent. Gold and machine verdicts joi
 | all | 100/100 | [0.9637833073548094, 1.0] | 0 | 0 |
 | constrained | 50/50 | [0.9288782635357954, 1.0] | 0 | 0 |
 | unconstrained | 50/50 | [0.9288782635357954, 1.0] | 0 | 0 |
+
+
+The supplementary extraction check compares the actual last number with the answer the reviewer read, including cases where both score as incorrect. Values are compared numerically.
+
+| Subset | Reviewer scored correct | Numeric extraction agreed | 95% binomial interval |
+|---|---|---|---|
+| all | 38/100 | 93/100 | [0.8610802715441336, 0.9713947110925815] |
+| constrained | 7/50 | 45/50 | [0.7818646335657977, 0.9667249064109785] |
+| unconstrained | 31/50 | 48/50 | [0.8628623743960313, 0.9951185665738638] |
 

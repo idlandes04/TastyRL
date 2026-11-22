@@ -79,5 +79,7 @@ def main():
         if (C/'manual-validation.json').exists():
             validation=load(C/'manual-validation.json');lines+=['','## Manual scorer validation','','Blind response interpretation by the coding agent. Gold and machine verdicts joined only after labels were saved.']
             table(lines,['Subset','Agreements / n','95% binomial interval','Manual only','Scorer only'],[[k,f"{v['agree']}/{v['n']}",str(v['ci']),v['manual_only'],v['scorer_only']] for k,v in validation['summary'].items()])
+            lines+=['','The supplementary extraction check compares the actual last number with the answer the reviewer read, including cases where both score as incorrect. Values are compared numerically.']
+            table(lines,['Subset','Reviewer scored correct','Numeric extraction agreed','95% binomial interval'],[[k,f"{v['manual_correct']}/{v['n']}",f"{v['extracted_agree']}/{v['n']}",str(v['extracted_ci'])] for k,v in validation['summary'].items()])
         (C/'REPORT.md').write_text('\n'.join(lines)+'\n')
 if __name__=='__main__':main()

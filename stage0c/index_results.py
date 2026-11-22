@@ -51,6 +51,9 @@ def main():
     for split, row in load("stage0c/manual-validation.json")["summary"].items():
         add("RLVR1", "validation", "GSM8K+ASDiv", split, "correctness-agreement",
             dict(value=row["rate"], ci=row["ci"]), row["n"], "1b-blind-scoring")
+        add("RLVR1", "validation", "GSM8K+ASDiv", split, "numeric-extraction-agreement",
+            dict(value=row["extracted_agree"] / row["n"], ci=row["extracted_ci"]),
+            row["n"], "1b-blind-scoring")
     temporary = target.with_suffix(".new")
     temporary.write_text(json.dumps(records, indent=2, ensure_ascii=False, allow_nan=False) + "\n")
     temporary.replace(target)
