@@ -114,6 +114,12 @@ def resolve():
     frozen=set(held)
     for p in (MAN/"E2-gsm.jsonl",MAN/"E3-G1.jsonl",MAN/"E4-pool.jsonl"):
         frozen.update(scan_key(r["question"]) for r in read(p))
+    for path in Path("data/e1").glob("*/*/*/test*.parquet"):
+        for record in pq.read_table(path).to_pylist():
+            stem=record.get("problem") or record.get("question") or record.get("input")
+            if stem:frozen.add(scan_key(stem))
+    frozen.update(scan_key(r["question"]) for r in pq.read_table("data/gsm-test.parquet").to_pylist())
+    frozen.update(scan_key(r["prompt"]) for r in read("data/ifeval.jsonl"))
     if name:frozen.update(scan_key(r["question"]) for r in load_nt()[name])
     # Keep all original benchmark-exposure exclusions, including math evaluation overlaps.
     fold0=set((BASE/"fold0.txt").read_text().split())

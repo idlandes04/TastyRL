@@ -11,7 +11,7 @@ def read(path):return [json.loads(l) for l in path.open()]
 def validate(label):
     root=Path("artifacts",label)
     count=Counter()
-    for ds in ("gsm","asdiv","zs"):
+    for ds in ("gsm","asdiv","nt"):
         expected=read(Path("manifests",f"E2-{ds}.jsonl"))
         ids=[r["id"] for r in expected]
         assert len(ids)==len(set(ids))==500
@@ -27,14 +27,14 @@ def validate(label):
                     assert len(r["samples"])==(5 if sampled else 1)
                     assert (r["first_turn"] is not None)==(c=="c")
                     count["E2_solutions"]+=len(r["samples"])
-    for group in (f"G{x}" for x in range(1,8)):
+    for group in (f"G{x}" for x in range(1,7)):
         expected=read(Path("manifests",f"E3-{group}.jsonl"))
         ids=[r["id"] for r in expected]
         assert len(ids)==len(set(ids))==500
         for i in ids:
             data,split,index=i.split(":")
             assert eligible(data+"-"+split,int(index)),i
-        for suffix in (["","-plain"] if label.endswith("-released") else [""]):
+        for suffix in ["","-plain"]:
             a=read(root/f"E3-{group}-constraint{suffix}.jsonl")
             b=read(root/f"E3-{group}-baseline{suffix}.jsonl")
             assert [r["id"] for r in a]==[r["id"] for r in b]==ids

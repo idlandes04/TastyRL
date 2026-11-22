@@ -33,7 +33,7 @@ def dump(label):
                     if "samples" not in row:continue
                     for i,s in enumerate(row["samples"]):
                         _,body=forecast(s["text"])
-                        if row["source"] in ("asdiv","gsm8k"):
+                        if row["source"] in ("asdiv","gsm8k","svamp","mawps","multiarith"):
                             # Identical extraction as GSM8KVerifier.__call__ at the pinned commit.
                             nums=re.findall(r"[-+]?\d*\.\d+|\d+",re.sub(r"(\d),(\d)",r"\1\2",body))
                             value=nums[-1] if nums else body

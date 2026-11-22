@@ -40,6 +40,18 @@
     "table": "A",
     "family_or_dataset": "capability",
     "condition": "final",
+    "metric": "MATH_flex",
+    "value": 0.227,
+    "ci_low": 0.20097500000000001,
+    "ci_high": 0.253,
+    "n": 1000,
+    "method_id": "A-MATH_flex"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
     "metric": "MMLU",
     "value": 0.395,
     "ci_low": 0.365,

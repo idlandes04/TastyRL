@@ -4,6 +4,8 @@ import subprocess
 from pathlib import Path
 from atomic_io import json_write
 from behavior import read
+from check_phase0_files import validate
+from item_export import dump
 from constraint_report import summarize as per_type
 from q0 import summarize as paired
 from a4_q0 import main as followup
@@ -30,6 +32,8 @@ def main():
             for cond in "abc":
                 assert [r["id"] for r in read(root/f"E2-{ds}-{cond}.jsonl")]==ids
         summarize(label)
+        dump(label)
+        json_write(Path("evidence/a4",label+"-item-check.json"),validate(label))
     followup();per_type();paired()
     files=[Path("evidence/a4",label+"-constraints.md") for label in LABELS]
     Path("PHASE0-CONSTRAINTS.md").write_text("\n".join(p.read_text() for p in files))
@@ -38,7 +42,7 @@ def main():
         return next(r for r in dpo if (r["table"],r["family_or_dataset"],r["condition"],r["metric"])==("C",group,"no_forecast","ACC_0"))
     g3=baseline("G3")
     g4=baseline("G4") if chosen else None
-    tests=Path("logs/a4-tests-02.log").read_text()
+    tests=Path("logs/a4-tests-final.log").read_text()
     assert "\nOK\n" in tests and "FAILED" not in tests
     work={
       "A1":"scripts/tasks.py removes QA+C. archive/phase0-mc contains the original descriptive rows.",
@@ -55,7 +59,7 @@ def main():
       "C2":"Q0-A4.md and evidence/a4/q0.json contain all 32 paired contrasts using existing outputs."
     }
     go=dict(proceed=.30<=g3["value"]<=.90,nt_kept=bool(g4 and .30<=g4["value"]<=.90),G3=g3,G4=g4,
-            new_family_tests="logs/a4-tests-02.log",training_implementation_pending=[],implementation=work)
+            new_family_tests="logs/a4-tests-final.log",training_implementation_pending=[],implementation=work)
     json_write("evidence/a4/go.json",go)
     state="Conditional go passed." if go["proceed"] else "G3 failed. Training stopped."
     Path("evidence/status.md").write_text("Amendment 4 release evaluations complete. "+state+" The 50-step throughput measurement has not yet been recorded.\n")
