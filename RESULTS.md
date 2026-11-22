@@ -1,6 +1,6 @@
 # Taste RL · Experiment 1
 
-FA-s1 final evaluation complete. Tables A through E updated.
+Movement gate failed at B=330. C-s1 prefilter changes: IF constraint_rate +0.0379, MATH+C constraint_rate -0.0008, MATH+C accuracy -0.0319.
 
 A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.
 
@@ -35,6 +35,16 @@ TRAIN_C and HELDOUT_C describe the pilot's split. For the three released checkpo
 [Attempt register and failure causes](RUNS.md). Whole-device peaks use one-second sampling.
 
 Training and evaluation code for Phase 2a · experiment-1-pre-phase-2a · 807594a8431ca71b5f70e1b231331a75c7e1ab06.
+
+## Movement gate at 330 steps
+
+| C-s1 pre-filter measure | First 10% | Last 10% | Change |
+|---|---:|---:|---:|
+| IF constraint_rate | 0.2340 | 0.2719 | +0.0379 |
+| MATH+C constraint_rate | 0.5079 | 0.5071 | -0.0008 |
+| MATH+C accuracy | 0.4452 | 0.4132 | -0.0319 |
+
+Decision · underpowered at B, reduced 3B design.
 
 ### Q0 · Paired release differences
 
@@ -1183,7 +1193,7 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 |---|---|---|
 | 1.1 | DONE | Pre-2a tag recorded in evidence/a4/tag.json. |
 | 1.2 | DONE | Complete discard validated by scripts/phase1_budget.py. Each later row is validated before publication by scripts/training_report.py. |
-| 1.3 | PENDING | scripts/training_report.py computes identical-reward fractions, filter/keep/resample counts by decile and family. No trained groups. |
+| 1.3 | DONE | runs/*/summary-*/ contains prefilter deciles and health measurements. evidence/a4/movement-gate.json gives the control gate. Native resumes verify full optimizer fingerprints. |
 | 1.4 | DONE | evidence/advantage-lines.txt and METHODS.md give upstream normalization, filter and active-sampling settings. Amendment 2 changes credit and filter granularity. |
 | 1.5 | NOT APPLICABLE | Original MC G5/G6 are descriptive under Amendment 4. Historical rows are in archive/phase0-mc. |
 | 1.6 | DONE | RESULTS.md retains original Table F and a separate F2. Trained comparisons pending. |
@@ -1191,8 +1201,8 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 | A2 | DONE | scripts/rewards.py, scripts/behavior.py and scripts/e1.py strip recognized first-line forecasts for answer and constraint verifiers; affected preliminary artifacts are archived. |
 | A3 | DONE | scripts/spans.py, patches/open-instruct.patch, tests/test_spans.py and logs/amendment2-unit-03.log. Split spans passed all three requested autograd tests. Fallback unused. |
 | A4 | DONE | scripts/tasks.py and scripts/train_hooks.py construct seeded ordered occurrences; scripts/rewards.py hashes seed and occurrence ID. tests/test_rewards.py checks audit-arm agreement. |
-| A5 | PENDING | scripts/train_hooks.py and scripts/training_report.py implement pre-filter logs. METHODS.md specifies loss normalization. Empirical deciles await runs. |
-| A6 | PENDING | scripts/training_report.py implements amended movement gate. Empirical control curve and full optimizer resume verification require training. |
+| A5 | DONE | runs/*/summary-*/ contains prefilter deciles and health measurements. evidence/a4/movement-gate.json gives the control gate. Native resumes verify full optimizer fingerprints. |
+| A6 | DONE | runs/*/summary-*/ contains prefilter deciles and health measurements. evidence/a4/movement-gate.json gives the control gate. Native resumes verify full optimizer fingerprints. |
 | B1 | DONE | manifests/e1-config.jsonl, scripts/e1.py and OLMES per-item requests. E1 uses native benchmark prompts. |
 | B2 | DONE | scripts/behavior.py runs both E3 forecast conditions on every release; see artifacts/*-released/E3-*.jsonl. |
 | B3 | NOT APPLICABLE | G7 retired by Amendment 4. All original release results retained. |
@@ -1202,7 +1212,7 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 | C3 | PENDING | scripts/verdicts.py implements pilot-level MET, REVERSED and INCONCLUSIVE; no trained paired comparisons. |
 | C4 | PENDING | scripts/verdicts.py and the Table F2 index in scripts/report.py implement contrasts, prerequisites and guards. |
 | C5 | DONE | RESULTS.md Table F2 identifies L1, L2a and L4a as primary. |
-| C6 | PENDING | AMENDMENTS.md and RESULTS.md Health checks include C; all training SDs await runs. |
+| C6 | DONE | runs/*/summary-*/ contains prefilter deciles and health measurements. evidence/a4/movement-gate.json gives the control gate. Native resumes verify full optimizer fingerprints. |
 | D | DONE | evidence/olmo2.md:232 and :285, METHODS.md and Q0 in RESULTS.md identify the legacy script and original and reproduction commits. |
 | 3.1 | DONE | scripts/constraint_report.py, PHASE0-CONSTRAINTS.md and artifacts/DPO-released/constraint-summary.json. Separate G1 and G3 tables for both forecast conditions. |
 | 3.2 | DONE | Original report delivered. Amendment 4 section D supplies conditional go. |
