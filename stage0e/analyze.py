@@ -2,7 +2,7 @@ from collections import defaultdict
 import sys
 import numpy as np
 from common import read
-from statistics_e import ROOT,save,array,distribution,means,within
+from statistics_e import ROOT,save,array,distribution,means,within,fraction_over_items
 
 def main(model):
     rows=read(ROOT/f'{model}-scored.jsonl')
@@ -46,11 +46,18 @@ def main(model):
         m=dict(acc=y.mean(1),words=w.mean(1),delta=(y.astype(float)-ref).mean(1),token_cap=array(group,'truncated').mean(1))
         if case not in ('uncapped','brief'):
             con=array(group,'con');m.update(con=con.mean(1),joint=(con&y).mean(1))
+        if case in ('minimum','permissive','scratch'):
+            comparable=[r for r in bins['sweep',src,100,'gsm'] if r['id'] in ids]
+            assert [r['id'] for r in comparable]==[r['id'] for r in group]
+            m['delta_vs_cap']=(y.astype(float)-array(comparable,'correct')).mean(1)
+        extra={}
         if case=='scratch':
             valid=array(group,'format_ok');cap=array(group,'cap_only');s=array(group,'scratch_words');a=array(group,'answer_words')
+            extra=dict(accuracy_when_valid=fraction_over_items((valid&y).sum(1),valid.sum(1)),
+                       accuracy_when_invalid=fraction_over_items(((~valid)&y).sum(1),(~valid).sum(1)))
             m.update(format=valid.mean(1),cap_only=cap.mean(1),scratch_words=s.mean(1),answer_words=a.mean(1),
                 untagged=(array(group,'tags')==0).mean(1),valid_and_correct=(valid&y).mean(1))
-        variants.append(dict(model=model,case=case,source=src,n=500,responses=4000,metrics=means(m)))
+        variants.append(dict(model=model,case=case,source=src,n=500,responses=4000,metrics=means(m),**extra))
     save(model+'-sweep.json',sweep);save(model+'-within.json',length)
     save(model+'-base.json',base);save(model+'-variants.json',variants)
 if __name__=='__main__':main(sys.argv[1])

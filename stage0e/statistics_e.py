@@ -39,3 +39,14 @@ def within(length,correct):
         ties=int((length==m).sum()),ineligible=int((~ok).sum()),
         excluded_non_ties=int(((above|below)[~ok]).sum()),
         **(means(dict(above=high,below=low,difference=high-low)) if ok.any() else {}))
+
+def fraction_over_items(numerator,denominator):
+    """Ratio of totals, bootstrapping paired item counts for a conditional rate."""
+    a=np.asarray(numerator);b=np.asarray(denominator);n=len(a)
+    assert n==len(b) and np.all(a<=b)
+    if not b.sum():return None
+    vals=[];rng=np.random.default_rng(SEED)
+    for _ in range(80):
+        ix=rng.integers(0,n,(25,n));d=b[ix].sum(1);keep=d>0
+        vals.extend(a[ix].sum(1)[keep]/d[keep])
+    return dict(**cell(a.sum()/b.sum(),vals,n),draws=int(b.sum()),valid_bootstraps=len(vals))
