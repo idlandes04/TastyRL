@@ -5,6 +5,7 @@ from pathlib import Path
 import subprocess
 from constraint_report import summarize as constraints
 from item_export import dump
+from check_phase0_files import validate
 from q0 import summarize as release_contrasts
 from qa_parse_diagnostic import summarize as qa_coverage
 from report import main as grid
@@ -17,6 +18,7 @@ def read(path):
 
 def main():
     digest_by_label={}
+    checks={}
     for label in LABELS:
         folder=Path("artifacts", label)
         assert (folder/"olmes/metrics.json").is_file()
@@ -45,9 +47,11 @@ def main():
                 doc_count+=1
         assert doc_count==4860, (label,doc_count)
         digest_by_label[label]=digest.hexdigest()
+        checks[label]=validate(label)
         dump(label)
     assert len(set(digest_by_label.values()))==1,digest_by_label
     Path("evidence/e1-paired-docs.json").write_text(json.dumps(digest_by_label,indent=2)+"\n")
+    Path("evidence/phase0-item-audit.json").write_text(json.dumps(checks,indent=2)+"\n")
     constraints()
     assert len(read("artifacts/DPO-released/constraint-summary.json"))==260
     release_contrasts()
