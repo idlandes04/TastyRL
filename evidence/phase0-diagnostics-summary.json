@@ -74,6 +74,30 @@
   {
     "checkpoint": "DPO-released",
     "table": "diagnostic",
+    "family_or_dataset": "G1",
+    "condition": "forecast",
+    "metric": "native_replay_accuracy",
+    "method_id": "G1-native-replay",
+    "value": 0.42,
+    "ci_low": 0.378,
+    "ci_high": 0.464,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G1",
+    "condition": "plain",
+    "metric": "native_replay_accuracy",
+    "method_id": "G1-native-replay",
+    "value": 0.452,
+    "ci_low": 0.408,
+    "ci_high": 0.496,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
     "family_or_dataset": "OpenBookQA test",
     "condition": "pretest-likelihood",
     "metric": "accuracy",

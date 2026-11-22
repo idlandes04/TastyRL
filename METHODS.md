@@ -155,6 +155,7 @@ Behavioral generation, scorer inputs, OLMES runner, and final clean item-selecti
 | QA-pretest-unconstrained | same 768 validation items | scripts/unconstrained_qa.py; maximum candidate likelihood | Pretest |
 | QA-pretest-clean | same pretest after all-role normalized exclusions | scripts/exposure_report.py:summarize | Exposure |
 | exact-exposure-census | all source shards; target counts in EXPOSURE.md | scripts/exposure_all.py:scan | Exposure |
+| G1-native-replay | both sets of 500 existing DPO pilot-format G1 outputs | scripts/g1_native_replay.py; unchanged GSM8K._extract_answer and exact_match_hf_evaluate in OLMES | Diagnostic |
 | G1-matched-harness | DPO 500 G1 baseline IDs paired to both forecast conditions and native GSM8K predictions | scripts/phase0_diagnostics.py:main | Diagnostic |
 | G3-pretest-replay | same 500 DPO OpenBookQA G3 test IDs and 32-item validation reproducibility control | scripts/g3_likelihood.py:run and scripts/phase0_diagnostics.py | Diagnostic |
 | forecast-literal-match | valid forecasts in each DPO E2 GSM8K condition; original question only | scripts/phase0_diagnostics.py:main numeric literal regex and decimal comparison | Diagnostic |

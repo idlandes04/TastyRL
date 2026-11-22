@@ -12,6 +12,10 @@ All analyses use saved responses and original score fields. The QA pretest and s
 | Forecast requested minus No forecast requested | -15 / 500 | -3.0% [-8.0, 1.8], n=500 |
 | Forecast requested minus Standard GSM8K OLMES prompt and scoring | -76 / 500 | -15.2% [-20.0, -10.2], n=500 |
 | No forecast requested minus Standard GSM8K OLMES prompt and scoring | -61 / 500 | -12.2% [-16.6, -7.8], n=500 |
+| Saved forecast responses rescored by native OLMES | 210 / 500 | 42.0% [37.8, 46.4], n=500 |
+| Saved plain responses rescored by native OLMES | 226 / 500 | 45.2% [40.8, 49.6], n=500 |
+
+The two scorers agree on every forecast-requested response. They disagree on one no-forecast response (gsm:test:1113). Its gold is −3, its response says +3, and OLMES normalizes the reference to 3. Both original scores are retained.
 
 The first two rows use the pilot's numeric verifier and the same problem and answer-marker instruction. The OLMES row uses the standard eight-shot prompt and native exact-match scoring. Differences use 2,000 paired item resamples.
 

@@ -51,7 +51,14 @@ def main():
         sections.append(f"| {a} minus {b} | {sum(diff):+d} / 500 | {cell(r)} |")
     for i in order:per_item.append(dict(id=i,**{k:v[i] for k,v in pair.items()}))
     (folder/"G1-paired-harness.jsonl").write_text("".join(json.dumps(r)+"\n" for r in per_item))
-    sections+=["","The first two rows use the pilot's numeric verifier and the same problem and answer-marker instruction. The OLMES row uses the standard eight-shot prompt and native exact-match scoring. Differences use 2,000 paired item resamples.","",
+    replay_g1=read(folder/"G1-native-scores.jsonl")
+    for condition in ("forecast","plain"):
+        sample=[q for q in replay_g1 if q["condition"]==condition]
+        assert [q["id"] for q in sample]==order
+        native=proportion([q["native_score"] for q in sample])
+        add("native_replay_accuracy","G1",condition,native,"G1-native-replay")
+        sections.append(f"| Saved {condition} responses rescored by native OLMES | {sum(q['native_score'] for q in sample)} / 500 | {cell(native)} |")
+    sections+=["","The two scorers agree on every forecast-requested response. They disagree on one no-forecast response (gsm:test:1113). Its gold is −3, its response says +3, and OLMES normalizes the reference to 3. Both original scores are retained.","","The first two rows use the pilot's numeric verifier and the same problem and answer-marker instruction. The OLMES row uses the standard eight-shot prompt and native exact-match scoring. Differences use 2,000 paired item resamples.","",
                "## OpenBookQA pretest and G3 baseline","","| Sample and method | Correct | Accuracy [95% CI], n |","|---|---:|---:|"]
     data=json.loads(Path("evidence/qa-unconstrained.json").read_text())["measurements"]["obqa"]
     full=dict(value=data["accuracy"],ci_low=data["ci"][0],ci_high=data["ci"][1],n=data["n"])

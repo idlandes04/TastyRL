@@ -18,3 +18,5 @@ DPO E1 attempt 05 completed all 93 tasks. Amendment 2 and the exposure clarifica
 The one-line record of each completed command is written before and after its invocation by scripts/phase0.py. The Phase 0 delivery verifier checks all required release outputs, joins the OLMES raw requests to their predictions and materializes the DPO per-type table before delivery. It has no training entry point.
 
 DPO G3 likelihood diagnostic completed on the same 500 OpenBookQA test items as the original G3 baseline. The run used the original validation pretest method, verified against all four stored option log probabilities on the first original batch of 32. See logs/DPO-G3-likelihood.log. Existing prompts, parsers, verifiers, scores and selection assignments were preserved.
+
+DPO G1 OLMES scoring replay completed on 1,000 saved baseline responses, with the standard-harness item scores reproduced as a control. See logs/DPO-G1-native-replay.log. The replay used the unchanged native scorer offline and did not generate responses.
