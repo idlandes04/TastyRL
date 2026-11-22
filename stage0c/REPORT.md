@@ -20,7 +20,8 @@ FP32 weights, fixed decode batches, eight samples per unique prompt. Caps are in
 | all | 50 | 1500 | 45.0 | 0.9822 [0.9794, 0.9849] | 0.1350 [0.1253, 0.1449] | 0.1293 [0.1198, 0.1393] | 0.4647 [0.4387, 0.4893] | 0.4640 [0.4380, 0.4893] | 0.0033 [0.0021, 0.0046] | 0.0003 [0.0000, 0.0008] |
 | all | 25 | 1500 | 22.0 | 0.9648 [0.9610, 0.9684] | 0.0645 [0.0582, 0.0710] | 0.0578 [0.0519, 0.0640] | 0.2600 [0.2387, 0.2807] | 0.2593 [0.2380, 0.2800] | 0.0044 [0.0030, 0.0058] | 0.0000 [0.0000, 0.0000] |
 
-base fresh-process byte-identical verification: 168/1500 distinct prompts; eight samples each.
+base fresh-process byte-identical verification: 1500/1500 distinct prompts; eight samples each.
+caps fresh-process byte-identical verification: 6000/6000 distinct prompts; eight samples each.
 
 ## Manual scorer validation
 
