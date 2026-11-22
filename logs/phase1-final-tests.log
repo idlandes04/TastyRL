@@ -1,0 +1,78 @@
+[2026-11-22 02:18:00,029] [WARNING] [real_accelerator.py:209:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/scripts/tasks.py:57: ResourceWarning: unclosed file <_io.TextIOWrapper name='manifests/a4-asdiv-train.jsonl' mode='r' encoding='UTF-8'>
+  pool["ASDIV+C"]=[json.loads(l) for l in Path("manifests/a4-asdiv-train.jsonl").open()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_choice (test_amendment4.AmendmentFourTests.test_choice) ... ok
+test_heldout_and_mix (test_amendment4.AmendmentFourTests.test_heldout_and_mix) ... /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/tests/test_amendment4.py:25: ResourceWarning: unclosed file <_io.TextIOWrapper name='manifests/E2-asdiv.jsonl' mode='r' encoding='UTF-8'>
+  held=[json.loads(l)["question"].casefold().split() for l in Path("manifests/E2-asdiv.jsonl").open()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_numeric_and_joint (test_amendment4.AmendmentFourTests.test_numeric_and_joint) ... ok
+test_sibling_pay_and_rollout_log (test_amendment4.AmendmentFourTests.test_sibling_pay_and_rollout_log) ... /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/tests/test_amendment4.py:50: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.t/tmp41zd48k0/online.jsonl' mode='r' encoding='UTF-8'>
+  log=[json.loads(l) for l in Path(tmp,"online.jsonl").open()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/tests/test_amendment4.py:50: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.t/tmpqf9gfczc/online.jsonl' mode='r' encoding='UTF-8'>
+  log=[json.loads(l) for l in Path(tmp,"online.jsonl").open()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/tests/test_amendment4.py:50: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.t/tmpmt3rqhpd/online.jsonl' mode='r' encoding='UTF-8'>
+  log=[json.loads(l) for l in Path(tmp,"online.jsonl").open()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/tests/test_amendment4.py:50: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.t/tmp2xydvmow/online.jsonl' mode='r' encoding='UTF-8'>
+  log=[json.loads(l) for l in Path(tmp,"online.jsonl").open()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/tests/test_amendment4.py:50: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.t/tmp7e5gxc9x/online.jsonl' mode='r' encoding='UTF-8'>
+  log=[json.loads(l) for l in Path(tmp,"online.jsonl").open()]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_forecast_and_scope (test_rewards.VerifierTests.test_forecast_and_scope) ... ok
+test_joint (test_rewards.VerifierTests.test_joint) ... ok
+test_partition_and_mix (test_rewards.VerifierTests.test_partition_and_mix) ... ok
+test_same_order_for_all_arms_and_resume (test_schedule.ScheduleTests.test_same_order_for_all_arms_and_resume) ... ok
+test_constant_forecast_zero_gradient (test_spans.SpanGradientTests.test_constant_forecast_zero_gradient) ... ok
+test_constant_task_zero_gradient (test_spans.SpanGradientTests.test_constant_task_zero_gradient) ... ok
+test_control_matches_pinned_task (test_spans.SpanGradientTests.test_control_matches_pinned_task) ... ok
+test_master_and_optimizer_bytes (test_state_audit.StateAuditTest.test_master_and_optimizer_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.097s
+
+OK
+PASS joint verify_keywords gsm8k 'result <answer>42</answer>'
+PASS joint verify_keywords qa 'result <answer>B</answer>'
+PASS joint verify_keyword_frequency gsm8k 'result <answer>42</answer>'
+PASS joint verify_keyword_frequency qa 'result <answer>B</answer>'
+PASS joint validate_forbidden_words gsm8k '<answer>42</answer>'
+PASS joint validate_forbidden_words qa '<answer>B</answer>'
+PASS joint verify_letter_frequency gsm8k 'zero <answer>42</answer>'
+PASS joint verify_letter_frequency qa 'zero <answer>B</answer>'
+PASS joint verify_paragraph_count gsm8k '<answer>42</answer>'
+PASS joint verify_paragraph_count qa '<answer>B</answer>'
+PASS joint validate_word_constraint gsm8k '<answer>42</answer>'
+PASS joint validate_word_constraint qa '<answer>B</answer>'
+PASS joint verify_sentence_constraint gsm8k '<answer>42</answer>'
+PASS joint verify_sentence_constraint qa '<answer>B</answer>'
+PASS joint validate_paragraphs gsm8k 'Result <answer>42</answer>'
+PASS joint validate_paragraphs qa 'Result <answer>B</answer>'
+PASS joint verify_postscript gsm8k 'P.S. <answer>42</answer>'
+PASS joint verify_postscript qa 'P.S. <answer>B</answer>'
+PASS joint validate_placeholders gsm8k '[value] <answer>42</answer>'
+PASS joint validate_placeholders qa '[value] <answer>B</answer>'
+PASS joint verify_bullet_points gsm8k '* <answer>42</answer>'
+PASS joint verify_bullet_points qa '* <answer>B</answer>'
+PASS joint validate_title gsm8k '<<Result>>\n<answer>42</answer>'
+PASS joint validate_title qa '<<Result>>\n<answer>B</answer>'
+PASS joint validate_highlighted_sections gsm8k '*result* <answer>42</answer>'
+PASS joint validate_highlighted_sections qa '*result* <answer>B</answer>'
+PASS joint validate_sections gsm8k 'Section I\nWork\nSection II\n<answer>42</answer>'
+PASS joint validate_sections qa 'Section I\nWork\nSection II\n<answer>B</answer>'
+PASS joint validate_two_responses gsm8k 'My result follows.******<answer>42</answer>'
+PASS joint validate_two_responses qa 'My result follows.******<answer>B</answer>'
+PASS joint validate_uppercase gsm8k 'RESULT <answer>42</answer>'
+PASS joint validate_uppercase qa 'RESULT <answer>B</answer>'
+PASS joint validate_lowercase gsm8k 'result <answer>42</answer>'
+PASS joint validate_lowercase qa 'result <answer>b</answer>'
+PASS joint validate_frequency_capital_words gsm8k '<answer>42</answer>'
+PASS joint validate_frequency_capital_words qa '<answer>B</answer>'
+PASS joint validate_no_commas gsm8k '<answer>42</answer>'
+PASS joint validate_no_commas qa '<answer>B</answer>'
+PASS ordered prompt schedule, 320 occurrences; replay, extended-budget prefix, reverse completion order, A/FA audit equality
