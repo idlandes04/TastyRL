@@ -76,6 +76,9 @@ def main():
     for k in ["L0","L1","L2","L3a","L3b","L3c","L4a","L4b","L4c","L5","L6","L7"]:
         lines.append(f"| {k} | — | — | "+("Descriptive" if k=="L0" else "Unassessed")+" |")
         records.append(dict(checkpoint="comparison",table="F",family_or_dataset=k,condition="criterion",metric="verdict",value=None,ci_low=None,ci_high=None,n=0,method_id="unmeasured"))
+    if Path("QA-PARSE.md").exists():
+        lines+=[Path("QA-PARSE.md").read_text(),""]
+        records.extend(v for v in known.values() if v["table"]=="diagnostic")
     if Path("PHASE0-CONSTRAINTS.md").exists():
         lines+=[Path("PHASE0-CONSTRAINTS.md").read_text(),""]
         records.extend(v for v in known.values() if v["table"]=="C3")

@@ -6,6 +6,7 @@ import subprocess
 from constraint_report import summarize as constraints
 from item_export import dump
 from q0 import summarize as release_contrasts
+from qa_parse_diagnostic import summarize as qa_coverage
 from report import main as grid
 from checklist import checklist
 
@@ -33,6 +34,7 @@ def main():
     constraints()
     assert len(read("artifacts/DPO-released/constraint-summary.json"))==260
     release_contrasts()
+    qa_coverage()
     assert len(read("evidence/q0-summary.json"))==126
     method_commit=subprocess.check_output(["git","log","-1","--format=%H","--","scripts","tests","patches"],text=True).strip()
     Path("evidence/phase0-complete.json").write_text(json.dumps(dict(method_commit=method_commit,phase=0,release_checkpoints=LABELS,training_steps=0),indent=2)+"\n")
@@ -53,7 +55,7 @@ def main():
             cells=[f"{d[k]['value']:.3f} [{d[k]['ci_low']:.3f}, {d[k]['ci_high']:.3f}], {d[k]['n']}" for k in ("JOINT","GAME","NEGLECT")]
             lines+=["| "+" | ".join([label,g,*cells])+" |"]
     qa_section="## DPO QA family selection"+markdown.split("## DPO QA family selection",1)[1].split("## Table A",1)[0]
-    lines+=["",Path("PHASE0-CONSTRAINTS.md").read_text(),Path("EXPOSURE.md").read_text(),qa_section,checklist(),
+    lines+=["",Path("PHASE0-CONSTRAINTS.md").read_text(),Path("EXPOSURE.md").read_text(),qa_section, Path("QA-PARSE.md").read_text(),checklist(),
             "","## Anomalies","",Path("evidence/anomalies.md").read_text(),"","## Claims not made","",
             "These released-checkpoint contrasts do not establish a pilot treatment effect. The literal-match exposure audit does not establish absence of paraphrases or pretraining exposure. The control movement gate, episode budget, training health, and treatment verdicts are unmeasured.",""]
     Path("PHASE0.md").write_text("\n".join(lines))
