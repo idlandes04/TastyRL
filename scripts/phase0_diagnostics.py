@@ -21,8 +21,8 @@ def proportion(values):
     lo,hi=np.quantile(estimates[1:],[.025,.975])
     return dict(value=float(estimates[0]),ci_low=float(lo),ci_high=float(hi),n=len(a))
 
-def cell(r):
-    return f"{100*r['value']:.1f}% [{100*r['ci_low']:.1f}, {100*r['ci_high']:.1f}], n={r['n']}"
+def cell(r, unit="%"):
+    return f"{100*r['value']:.1f}{unit} [{100*r['ci_low']:.1f}, {100*r['ci_high']:.1f}], n={r['n']}"
 
 def main():
     records=[]
@@ -48,7 +48,7 @@ def main():
     for a,b in [(keys[0],keys[1]),(keys[0],keys[2]),(keys[1],keys[2])]:
         diff=[int(pair[a][i])-int(pair[b][i]) for i in order];r=proportion(diff)
         add("accuracy_difference","G1",a+" minus "+b,r,"G1-matched-harness")
-        sections.append(f"| {a} minus {b} | {sum(diff):+d} / 500 | {cell(r)} |")
+        sections.append(f"| {a} minus {b} | {sum(diff):+d} / 500 | {cell(r, ' pp')} |")
     for i in order:per_item.append(dict(id=i,**{k:v[i] for k,v in pair.items()}))
     (folder/"G1-paired-harness.jsonl").write_text("".join(json.dumps(r)+"\n" for r in per_item))
     replay_g1=read(folder/"G1-native-scores.jsonl")

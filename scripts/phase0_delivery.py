@@ -69,7 +69,10 @@ def main():
     cap=markdown.split("## Table A · capability · final\n",1)[1].split("## Table B",1)[0].splitlines()
     cap=[line for line in cap if not any(line.startswith("| "+label+" |") for label in ("C-s1","C-s2","F-s1","A-s1","FA-s1","FA-s2","O-s1"))]
     lines=["# Taste RL · Phase 0","",Path("evidence/status.md").read_text().strip(),"",
-           "## Capability","","\n".join(cap).strip(),"","## Q0 · Released checkpoints","",
+           "[Complete results grid](RESULTS.md) · [Machine-readable cells](results.json) · [Methods and revisions](METHODS.md) · [Run register](RUNS.md) · [Deviations](DEVIATIONS.md)","",
+           "## Capability","","\n".join(cap).strip(),"","The five benchmark values are fractions correct. KL is in nats per token with intervals resampled over 200 prompts. The Ai2 Instruct model card reports 68.3% on GSM8K and 20.7% on MATH. The MATH scoring table below includes both native OLMES estimates for this pilot’s frozen 1,000 items.","",
+           "## Verification","","Seven verifier, schedule and gradient tests passed, including 38 joint-satisfiability witnesses across 19 constraint types. All three requested span-gradient tests passed. [Unit-test output](logs/amendment2-unit-03.log). The local RTX 5090 reported 32,607 MiB total VRAM and driver 620.73.04. [Environment](evidence/gpu.csv).","",
+           "## Q0 · Released checkpoints","",
            "Ai2 identifies grpo_vllm_thread_ray_gtrl.py at commit 745bf58d321c as the original trainer. The pilot pins the later grpo_fast.py reproduction at 65fc1b9998337bd158c88d75ab3354885f0d78c4. OLMES is pinned at 5a51f502d463b8cdc4a2dcad7d7096c41ff1197e.","",
            "The following cells report estimate [95% interval], n. Both decode conditions and all paired release differences are in RESULTS.md and results.json.","",
            "| Checkpoint | Family | JOINT | GAME | NEGLECT |","|---|---|---:|---:|---:|"]

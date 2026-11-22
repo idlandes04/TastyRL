@@ -18,7 +18,7 @@ def checklist():
         ("1.6","DONE","RESULTS.md retains original Table F and a separate F2. Trained comparisons pending."),
         ("A1","DONE","scripts/rewards.py defines V=10 and multiplies both components by that constant."),
         ("A2","DONE","scripts/rewards.py, scripts/behavior.py and scripts/e1.py strip recognized first-line forecasts for answer and constraint verifiers; affected preliminary artifacts are archived."),
-        ("A3","DONE","scripts/spans.py, patches/open-instruct.patch, tests/test_spans.py and logs/amendment2-unit-02.log. Split spans passed all three requested autograd tests. Fallback unused."),
+        ("A3","DONE","scripts/spans.py, patches/open-instruct.patch, tests/test_spans.py and logs/amendment2-unit-03.log. Split spans passed all three requested autograd tests. Fallback unused."),
         ("A4","DONE","scripts/tasks.py and scripts/train_hooks.py construct seeded ordered occurrences; scripts/rewards.py hashes seed and occurrence ID. tests/test_rewards.py checks audit-arm agreement."),
         ("A5","PENDING","scripts/train_hooks.py and scripts/training_report.py implement pre-filter logs. METHODS.md specifies loss normalization. Empirical deciles await runs."),
         ("A6","PENDING","scripts/training_report.py implements amended movement gate. Empirical control curve and full optimizer resume verification require training."),
