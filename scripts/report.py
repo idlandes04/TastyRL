@@ -45,6 +45,19 @@ def main():
         lines.append("")
     records=json.loads(Path("evidence/exposure-summary.json").read_text()) if Path("evidence/exposure-summary.json").exists() else []
     records.extend(contrasts)
+    lines+=["## DPO QA family selection","","| Candidate | Initial answer-tag accuracy [95% interval], n | Unconstrained letter accuracy [95% interval], n |","|---|---:|---:|"]
+    initial=json.loads(Path("evidence/qa-base.json").read_text())["measurements"]
+    untagged=json.loads(Path("evidence/qa-unconstrained.json").read_text())["measurements"]
+    for ds in ["arc","csqa","obqa"]:
+        cells=[]
+        for condition,method,data in [("initial-tagged","QA-pretest",initial),("unconstrained","QA-pretest-unconstrained",untagged)]:
+            m=data[ds]
+            cells.append(f"{m['accuracy']:.4f} [{m['ci'][0]:.4f}, {m['ci'][1]:.4f}], {m['n']}")
+            records.append(dict(checkpoint="DPO-released",table="pretest",family_or_dataset=ds,condition=condition,metric="accuracy",
+                                value=m["accuracy"],ci_low=m["ci"][0],ci_high=m["ci"][1],n=m["n"],method_id=method))
+        lines.append("| "+ds+" | "+" | ".join(cells)+" |")
+    lines.extend(["","The first method parsed 90 of 768 outputs. The corrected full pretest assigned OpenBookQA to QA+C and CommonsenseQA to ZS before exposure filtering.",""])
+
     for table,data,cond,metrics,rows in grids():
         lines.extend([f"## Table {table} · {data} · {cond}","", "| Checkpoint | "+" | ".join(metrics)+" |","|---|"+"---:|"*len(metrics)])
         for row in rows:

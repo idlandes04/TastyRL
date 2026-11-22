@@ -1,5 +1,5 @@
 diff --git a/open_instruct/data_loader.py b/open_instruct/data_loader.py
-index 6391fd0..98baa0c 100644
+index 6391fd0..48d8f22 100644
 --- a/open_instruct/data_loader.py
 +++ b/open_instruct/data_loader.py
 @@ -627,7 +627,8 @@ def accumulate_inference_batches(
@@ -12,7 +12,7 @@ index 6391fd0..98baa0c 100644
              if not active_sampling:
                  num_prompts_sampled += 1
                  progress_bar.update(1)
-@@ -930,20 +931,12 @@ class DataPreparationActor:
+@@ -930,26 +931,20 @@ class DataPreparationActor:
  
      def _data_preparation_loop(self):
          logger.info("[DataPreparationActor] Starting _data_preparation_loop")
@@ -35,7 +35,16 @@ index 6391fd0..98baa0c 100644
  
              logger.info(
                  f"[DataPreparationActor] Step {step}: calling accumulate_inference_batches for {self.global_batch_size} prompts"
-@@ -958,7 +951,7 @@ class DataPreparationActor:
+             )
++            from train_hooks import OrderedResults
++            ordered_results = OrderedResults(self.inference_results_Q, step*self.global_batch_size, self.global_batch_size)
+             result, batch, reward_metrics, batch_stats = accumulate_inference_batches(
+-                self.inference_results_Q,
++                ordered_results,
+                 self.generation_config,
+                 num_prompts=self.global_batch_size,
+                 model_dims=self.model_dims,
+@@ -958,7 +953,7 @@ class DataPreparationActor:
                  actor_manager=self.actor_manager,
                  active_sampling=self.config.active_sampling,
                  filter_zero_std_samples=self.config.filter_zero_std_samples,
@@ -44,7 +53,7 @@ index 6391fd0..98baa0c 100644
                  no_resampling_pass_rate=self.config.no_resampling_pass_rate,
                  iter_dataloader=self.iter_dataloader,
                  param_prompt_Q=self.param_prompt_Q,
-@@ -1043,7 +1036,8 @@ class DataPreparationActor:
+@@ -1043,7 +1038,8 @@ class DataPreparationActor:
                  torch.tensor(lookup_advantages[packed_mask], dtype=torch.float32)
                  for packed_mask in packed_sequences.response_masks
              ]
@@ -55,7 +64,7 @@ index 6391fd0..98baa0c 100644
              collated_data = prepare_collated_data_for_workers(
                  packed_sequences, self.dp_world_size, self.per_device_train_batch_size, self.tokenizer.pad_token_id
 diff --git a/open_instruct/grpo_fast.py b/open_instruct/grpo_fast.py
-index 0b71f5d..2eefca6 100644
+index 0b71f5d..e99534b 100644
 --- a/open_instruct/grpo_fast.py
 +++ b/open_instruct/grpo_fast.py
 @@ -1396,6 +1396,9 @@ def setup_datasets(
@@ -77,6 +86,21 @@ index 0b71f5d..2eefca6 100644
  
      tool_actors, tool_definitions, tool_stop_sequences = initialize_tools(tools_config, tokenizer)
      logger.info(
+@@ -2340,10 +2343,10 @@ def main(
+     checkpoint_state = None
+     data_prep_actor_state = None
+     if args.checkpoint_state_dir and os.path.exists(args.checkpoint_state_dir):
+-        checkpoint_path = os.path.join(args.checkpoint_state_dir, "global_0", "state.pt")
+-        if os.path.exists(checkpoint_path):
+-            checkpoint_state = torch.load(checkpoint_path, map_location="cpu", weights_only=False)
+-            logger.info(f"Loaded checkpoint state from {checkpoint_path}")
++        from train_hooks import load_driver_state
++        checkpoint_state = load_driver_state(args.checkpoint_state_dir)
++        if checkpoint_state:
++            logger.info(f"Loaded native client state from {args.checkpoint_state_dir}")
+             data_prep_actor_state = checkpoint_state.get("data_prep_actor_state")
+             if data_prep_actor_state:
+                 # Use trainer's authoritative training_step for DataPreparationActor.
 diff --git a/open_instruct/utils.py b/open_instruct/utils.py
 index 1779595..91cfa73 100644
 --- a/open_instruct/utils.py

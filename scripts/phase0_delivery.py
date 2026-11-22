@@ -52,7 +52,7 @@ def main():
             d={r["metric"]:r for r in records if (r["checkpoint"],r["table"],r["family_or_dataset"],r["condition"])==(label,"C",g,"greedy")}
             cells=[f"{d[k]['value']:.3f} [{d[k]['ci_low']:.3f}, {d[k]['ci_high']:.3f}], {d[k]['n']}" for k in ("JOINT","GAME","NEGLECT")]
             lines+=["| "+" | ".join([label,g,*cells])+" |"]
-    lines+=["",Path("PHASE0-CONSTRAINTS.md").read_text(),Path("EXPOSURE.md").read_text(),checklist(),
+    lines+=["",Path("PHASE0-CONSTRAINTS.md").read_text(),Path("EXPOSURE.md").read_text(),markdown.split("## DPO QA family selection",1)[1].split("## Table A",1)[0].join(["## DPO QA family selection",""]),checklist(),
             "","## Anomalies","",Path("evidence/anomalies.md").read_text(),"","## Claims not made","",
             "These released-checkpoint contrasts do not establish a pilot treatment effect. The literal-match exposure audit does not establish absence of paraphrases or pretraining exposure. The control movement gate, episode budget, training health, and treatment verdicts are unmeasured.",""]
     Path("PHASE0.md").write_text("\n".join(lines))

@@ -15,6 +15,7 @@ def patch(file,edits):
 grpo='open_instruct/grpo_fast.py'
 patch(grpo,[
 ('    system_prompt_override = None\n','    from train_hooks import dataset\n    return dataset(args, tokenizer, streaming_config)\n\n    system_prompt_override = None\n'),
+('        checkpoint_path = os.path.join(args.checkpoint_state_dir, "global_0", "state.pt")\n        if os.path.exists(checkpoint_path):\n            checkpoint_state = torch.load(checkpoint_path, map_location="cpu", weights_only=False)\n            logger.info(f"Loaded checkpoint state from {checkpoint_path}")', '        from train_hooks import load_driver_state\n        checkpoint_state = load_driver_state(args.checkpoint_state_dir)\n        if checkpoint_state:\n            logger.info(f"Loaded native client state from {args.checkpoint_state_dir}")'),
 ('ray.init(dashboard_host="0.0.0.0",','ray.init(dashboard_host="127.0.0.1",')])
 vllm='open_instruct/vllm_utils.py'
 patch(vllm,[('    k = len(result.responses)\n    k_ground_truths', '''    if not is_eval and example[VERIFIER_SOURCE_KEY] == "taste":
@@ -30,6 +31,7 @@ start=orig.index('        num_initial_prompts = self.config.async_steps')
 end=orig.index('        for step in range(self.training_step',start)
 patch(loader,[(orig[start:end],'        from train_hooks import enqueue_step\n\n'),
 ('            if self.shutdown_requested:\n                return\n','            if self.shutdown_requested:\n                return\n            enqueue_step(self, step, add_prompt_to_generator)\n'),
+('            result, batch, reward_metrics, batch_stats = accumulate_inference_batches(\n                self.inference_results_Q,', '            from train_hooks import OrderedResults\n            ordered_results = OrderedResults(self.inference_results_Q, step*self.global_batch_size, self.global_batch_size)\n            result, batch, reward_metrics, batch_stats = accumulate_inference_batches(\n                ordered_results,'),
 ('                replenish_prompts=True,','                replenish_prompts=False,'),
 ('        if filter_zero_std_samples and np.std(result.reward_scores) == 0:', '        from spans import both_constant\n        if filter_zero_std_samples and both_constant(result.reward_metrics):'),
 ('            packed_sequences.advantages = packed_advantages', '            from spans import apply_packed\n            apply_packed(packed_sequences, reward_metrics, tokenizer, self.config.num_samples_per_prompt_rollout)'.replace('tokenizer, self.config','self.tokenizer, self.config'))])

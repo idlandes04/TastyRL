@@ -62,3 +62,41 @@ def enqueue_step(actor,step,queue_func):
     for slot in range(actor.global_batch_size):
         row=actor.dataset[step*actor.global_batch_size+slot]
         queue_func(row,0,actor.param_prompt_Q,actor.generation_config,is_eval=False)
+
+class OrderedResults:
+    """Return the issued prompt groups in slot order, regardless of generation latency."""
+    def __init__(self, source, first, count):
+        self.source = source
+        self.next = first
+        self.stop = first + count
+        self.pending = {}
+
+    def get(self, timeout):
+        while self.next not in self.pending:
+            row = self.source.get(timeout=timeout)
+            if not hasattr(row, "index"):
+                return row  # upstream shutdown sentinel
+            if not self.next <= row.index < self.stop or row.index in self.pending:
+                raise ValueError(f"Unexpected generation index {row.index}, next={self.next}")
+            self.pending[row.index] = row
+        row = self.pending.pop(self.next)
+        self.next += 1
+        return row
+
+
+def load_driver_state(path):
+    """Read the same selected native DeepSpeed checkpoint as the learner."""
+    import torch
+    folder = Path(path)
+    tag = (folder / "latest").read_text().strip()
+    if Path(tag).name != tag or not tag.startswith("global_step"):
+        raise ValueError(f"Invalid local DeepSpeed checkpoint tag {tag!r}")
+    states = list((folder / tag).glob("*model_states.pt"))
+    if len(states) != 1:
+        raise RuntimeError("Expected one native single-rank model state")
+    checkpoint = torch.load(states[0], mmap=True, weights_only=False, map_location="cpu")
+    required = ("training_step","episode","num_total_tokens","dataloader_state","data_prep_actor_state","rng_states")
+    if not all(k in checkpoint for k in required):
+        raise RuntimeError("Native checkpoint lacks required client or RNG state")
+    # The model, optimizer and LR scheduler are separately restored by DeepSpeed.
+    return {k:checkpoint[k] for k in required if k != "rng_states"}
