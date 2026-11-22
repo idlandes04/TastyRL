@@ -83,4 +83,9 @@ The following counts are direct syntax and original-verifier observations. A rec
 | E2-zs-b | 404 | 0 | 287 | 117 | 395 |
 | E4-choices | 211 | 0 | 138 | 73 | N/A |
 
+### Additional random sample across all three reworded datasets
+
+Across all 1,382 unparsed reworded responses, an independent uniform sample of 20 had 16 absent forecast lines and 4 attempted lines in the wrong format or position. 17 stated answers outside the requested marker and 6 gave a visibly wrong answer. [All 20 pooled responses and classifications](RAW-REWORDED-ALL.md).
+
+
 [Read all 80 raw responses with their item IDs, annotations and original scorer outputs.](RAW-RESPONSES.md)

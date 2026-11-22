@@ -11,6 +11,7 @@ import matplotlib.pyplot as plt
 
 from atomic_io import json_write
 from diagnostic_draw import ROOT,read
+from diagnostic_reworded_all import report as pooled_report
 from statistics_grid import resample
 
 
@@ -141,6 +142,9 @@ def main():
         good=sum(x for x,_ in flags);bad=sum((not x and y) for x,y in flags)
         wrong=sum(not r["samples"][0]["correct"] for r in data) if panel!="d" else "N/A"
         sections.append(f"| {file} | {len(data)} | {good} | {bad} | {len(data)-good-bad} | {wrong} |")
+    pooled=pooled_report()
+    sections+=["","### Additional random sample across all three reworded datasets","",
+        f"Across all 1,382 unparsed reworded responses, an independent uniform sample of 20 had {pooled['no_line']} absent forecast lines and {pooled['attempted_unparsed']} attempted lines in the wrong format or position. {pooled['unmarked']} stated answers outside the requested marker and {pooled['visible_wrong']} gave a visibly wrong answer. [All 20 pooled responses and classifications](RAW-REWORDED-ALL.md).",""]
     appendix=Path("RAW-RESPONSES.md")
     appendix.write_text("# DPO raw-response audit\n\nFull, unedited model responses from the seeded sample. Prompts, original fields and end reasons are in artifacts/DPO-released/diagnostics/a.jsonl through d.jsonl.\n\n"+"\n".join(full_lines))
     sections+=["","[Read all 80 raw responses with their item IDs, annotations and original scorer outputs.](RAW-RESPONSES.md)",""]
