@@ -8,10 +8,11 @@ The metadata census verified 20 named larger-model policy checkpoints, including
 
 ### Stage 0f measured replay
 
-1/15 completed checkpoint rows. Accuracy (%) [95% question-bootstrap interval]. Each cell covers 500 questions and 4,000 responses.
+2/15 completed checkpoint rows. Accuracy (%) [95% question-bootstrap interval]. Each cell covers 500 questions and 4,000 responses.
 
 | Checkpoint | Uncapped | 100% | 50% | N = 20 |
 |---|---:|---:|---:|---:|
+| step_200 | 65.30 [62.40, 68.13] | 48.93 [45.87, 51.98] | 38.73 [35.65, 41.70] | 33.27 [30.53, 36.20] |
 | RLVR1 | 73.80 [71.07, 76.53] | 31.13 [28.70, 33.58] | 11.47 [10.15, 12.88] | 5.80 [4.72, 6.90] |
 
 ## Experiment 1b, Stage 0e

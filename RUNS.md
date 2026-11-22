@@ -58,3 +58,7 @@ DPO ran the original 3,000 GSM8K and 1,500 ASDiv prompt groups in BF16. Both DPO
 ## Experiment 1b Stage 0e
 
 Both FP32 inference manifests completed. RLVR1 generated 16,000 fresh responses and DPO generated 73,784. The scorer reproduced earlier per-response scores, verified prompt hashes and all sample seeds, and evaluated the corpus census. See [the verification record](stage0e/verification.json) and [20-page report](output/pdf/Taste-RL-Stage-0e.pdf).
+
+## Experiment 1b Stage 0f
+
+The released RLVR1 endpoint started the expanded sweep after Stage 0e completed. The controller then replays step_200 through step_2600 and finishes with DPO. Each of the 13 numbered weight digests differs from main. The inference manifests contain 6,394 new groups for main, 1,996 per numbered branch, and 9,240 for DPO. Each group has eight temperature-1 draws. Individual checkpoints save a completion receipt after scoring and the progress log updates the live grid. A metadata-only first inventory of larger models used a name pattern that omitted the 13B intermediate stages and the older preview names. The completed source census includes both.
