@@ -75,7 +75,7 @@ def new_document():
     paragraph('At the tightest caps the conditional denominator can be very small. Bootstrap draws with no fitting response have undefined conditional accuracy and are omitted from that interval. '+('; '.join(f"{family(r['family'])}, {r['level']}%: {r['valid_conditional_bootstraps']}/2,000 valid" for r in few) if few else 'All conditional intervals had 2,000 valid draws')+'.')
     page('C  /  Greedy test and prompt controls','C3 uses the original 500 held-out G1 test questions with new native numeric prompts. Caps come from eight uncapped temperature-1 draws per test item. C4 and C5 use the same first 500 GSM8K training items in the randomized Stage 0c manifest.')
     heading('Greedy GSM8K test · 500 questions')
-    table(['Condition','CON','Accuracy','JOINT','Accuracy change from uncapped'],[['Uncapped','—',fmt(rl['C3-greedy-base']['acc']),'—','—'],['100% word cap',fmt(rl['C3-greedy-cap']['con']),fmt(rl['C3-greedy-cap']['acc']),fmt(rl['C3-greedy-cap']['joint']),fmt(pd['C3/accuracy'])]],[190,125,125,125,160])
+    table(['Condition','CON','Accuracy','JOINT','Accuracy change from uncapped'],[['Uncapped, assessed against its cap',fmt(get('C3-natural.json')['con']),fmt(rl['C3-greedy-base']['acc']),fmt(get('C3-natural.json')['joint']),'—'],['100% word cap',fmt(rl['C3-greedy-cap']['con']),fmt(rl['C3-greedy-cap']['acc']),fmt(rl['C3-greedy-cap']['joint']),fmt(pd['C3/accuracy'])]],[190,125,125,125,160])
     heading('GSM8K train · 500 questions, 4,000 responses per condition')
     saved=get('C4-saved-controls.json');rows=[]
     for k,c in [('0','Original uncapped'),('100','Original 100% word cap')]:

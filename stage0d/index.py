@@ -17,6 +17,11 @@ def main():
                 if case.startswith('J-'):continue
                 for k,v in r.items():
                     if isinstance(v,dict):add(label+'-released',case[0],r['family'],case,k,v,r['n'])
+    for k,v in load(ROOT/'C3-natural.json').items():
+        add('RLVR1-released','C','gsm','C3-greedy-base-natural',k,v,500)
+    for r in load(ROOT/'greedy-census.json'):
+        for k,v in r.items():
+            if k not in ('type','n'):add('RLVR1-released','G',r['type'],'original greedy manual census',k,v,r['n'])
     for r in load(ROOT/'admission.json'):
         for k in ('con','acc','base','drop','admitted'):add('RLVR1-released','J','gsm',r['type'],k,r[k],r['n'])
     for r in load(ROOT/'G-all-counts.json'):

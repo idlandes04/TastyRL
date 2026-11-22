@@ -17,6 +17,20 @@ def main():
         q=np.quantile(ratios,[.25,.5,.75]);lo,hi=np.quantile(bs,[.025,.975],axis=0)
         cells.append(dict(family=family,case=case,n=n,**{k:interval(v,l,h) for k,v,l,h in zip(('q25','median','q75'),q,lo,hi)}))
     dump('D-ratios.json',cells)
+    # Apply the identical derived cap to the uncapped greedy answer for each item.
+    caps={r['id']:r['wordcap'] for r in read(ROOT/'RLVR1-derived-scored.jsonl') if r['case']=='C3-greedy-cap'}
+    uncapped=[r for r in read(ROOT/'RLVR1-initial-scored.jsonl') if r['case']=='C3-greedy-base']
+    assert len(uncapped)==len(caps)==500
+    outcomes=[]
+    for r in uncapped:
+        bit,=r['bits']
+        fit=bit['words']<=caps[r['id']]
+        outcomes.append((fit,fit and bit['correct']))
+    values=np.array(outcomes,float)
+    rng=np.random.default_rng(20261126)
+    bs=np.vstack([values[rng.integers(0,500,(50,500))].mean(1) for _ in range(40)])
+    lo,hi=np.quantile(bs,[.025,.975],axis=0)
+    dump('C3-natural.json',{k:interval(v,l,h) for k,v,l,h in zip(('con','joint'),values.mean(0),lo,hi)})
     # Explicit denominators when reporting the capped/uncapped conditionals.
     for model in ('DPO','RLVR1'):
         for phase in ('initial','derived','confirm'):
