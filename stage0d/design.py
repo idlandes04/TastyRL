@@ -6,8 +6,28 @@ from model_io import chat
 
 NATIVE='End your solution with "So the answer is ..." and the final number.'
 CLEAN='Give the final answer as a number at the end.'
-EDITS={'validate_uppercase':'Use uppercase letters throughout your response.',
-       'validate_lowercase':'Use lowercase letters throughout your response.'}
+EDITS={
+    'verify_keywords':'Include the word "result" in your response.',
+    'verify_keyword_frequency':'Include exactly one occurrence of the word "result".',
+    'validate_forbidden_words':'Omit both words "then" and "because".',
+    'verify_letter_frequency':'Include exactly one lowercase z.',
+    'verify_paragraph_count':'Keep the response to a single paragraph.',
+    'validate_word_constraint':'Limit the response to eight words.',
+    'verify_sentence_constraint':'Limit the response to one sentence.',
+    'validate_paragraphs':'Write a single paragraph whose first word is "Result".',
+    'verify_postscript':'End with a postscript beginning with "P.S." that contains the final number.',
+    'validate_placeholders':'Use at least one placeholder enclosed in square brackets, such as [value].',
+    'verify_bullet_points':'Include exactly one bulleted Markdown list item.',
+    'validate_title':'Enclose a title in double angle brackets, as in <<Title>>.',
+    'validate_highlighted_sections':'Enclose at least one highlighted phrase in asterisks.',
+    'validate_sections':'Use two sections with the headings "Section I" and "Section II".',
+    'validate_two_responses':'Write two different responses, placing ****** between them.',
+    'validate_uppercase':'Use uppercase letters throughout your response.',
+    'validate_lowercase':'Use lowercase letters throughout your response.',
+    'validate_frequency_capital_words':'Use no more than one word written entirely in capital letters.',
+    'validate_no_commas':'Omit commas from the response.',
+}
+assert set(EDITS)=={k for k,_,_,_ in CASES}
 def clean(t):return t.replace('<|assistant|>','').strip().split('</think>')[-1].replace('<answer>','').replace('</answer>','').strip()
 def key(s):return hashlib.sha256(s.encode()).hexdigest()
 def bare(q,instruction=NATIVE,extra=None):return chat([('user',q+'\n\n'+instruction+ ('\n\n'+extra if extra else ''))])
