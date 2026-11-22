@@ -95,6 +95,9 @@ def render():
         verdict=states.get(("F",k),"Descriptive" if k=="L0" else "Unassessed")
         lines.append(f"| {k} | {estimate} | {floor} | {verdict} |")
         records.append(dict(checkpoint="comparison",table="F",family_or_dataset=k,condition="criterion",metric="verdict",value=verdict if states else None,ci_low=None,ci_high=None,n=0,method_id="F-paired" if states else "unmeasured"))
+    if Path("MATH-SCORING.md").exists():
+        lines+=[Path("MATH-SCORING.md").read_text(),""]
+        records.extend(json.loads(Path("evidence/math-native-secondary.json").read_text()))
     if Path("QA-PARSE.md").exists():
         lines+=[Path("QA-PARSE.md").read_text(),""]
         records.extend(v for v in known.values() if v["table"]=="diagnostic")

@@ -29,6 +29,7 @@ def main():
         ("QA-pretest-unconstrained","same 768 validation items","scripts/unconstrained_qa.py; maximum candidate likelihood","Pretest"),
         ("QA-pretest-clean","same pretest after all-role normalized exclusions","scripts/exposure_report.py:summarize","Exposure"),
         ("exact-exposure-census","all source shards; target counts in EXPOSURE.md","scripts/exposure_all.py:scan","Exposure"),
+        ("MATH-native-secondary","same 1,000 MATH items and same native OLMES predictions","scripts/math_native_diagnostic.py and the native exact_match_flex field","Diagnostic"),
         ("QA-marker-coverage","multiple-choice E3 contexts, 500 each","scripts/qa_parse_diagnostic.py:summarize","Diagnostic"),
         ("E-group","all logged training episodes or prompt groups in each reported window","scripts/training_report.py:process","Training"),
         ("E-run-observation","one run; recorded settings, actual steps, elapsed duration and 1 Hz device peak","scripts/trainer.py and training_report.py","Training"),
