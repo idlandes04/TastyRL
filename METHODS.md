@@ -41,3 +41,7 @@ D-triples-greedy uses the same behavioral commands. Partition 900 disjoint GSM8K
 ## Intervals
 
 `scripts/statistics_grid.py:resample` uses NumPy default_rng(11212026) for 2,000 bootstrap samples over items (triples for D). Matched arms use the same item order and bootstrap indices. Intervals use the 2.5th and 97.5th percentiles of finite replicates. Missing or degenerate point estimates have null intervals. Denominators and bootstrap arrays are retained. Unmeasured cells use method_id `unmeasured`, null values and n = 0.
+
+## QA-pretest-unconstrained
+
+The answer-tag pretest parsed 90 of 768 responses and rejected complete, explicit choices. The replacement uses the same 768 fixed validation items and the same estimate, interval and tie rules. Each prompt presents only the original question and options in Tulu chat format. Use the fixed assistant prefix “The answer is” and compare the log probabilities of each space-prefixed candidate letter. The answer is the highest-likelihood candidate. Score one forward pass of the unmodified DPO model in BF16. Save prompts, every candidate probability in log space and the selected letter. There is no tag request. The code and this definition were committed before running the replacement. The original tagged pretest remains available. Command: `.venv-train/bin/python scripts/unconstrained_qa.py`.

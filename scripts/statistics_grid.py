@@ -108,7 +108,7 @@ def summarize(label):
                 rate=np.array([sum(x['correct'] for x in row['samples']) for row in srows])
             keys=['AUROC','Spearman','Brier','ECE','mean','SD']
             add('B',ds,c,len(data),forecast_stats(f,y,rate),{k:int(np.isfinite(f).sum()) for k in keys})
-    for group in ('G1','G2','G3','G4'):
+    for group in ('G1','G2','G3','G4','G5','G6'):
         if not (folder/f'E3-{group}-baseline.jsonl').exists():continue
         constrained=read(folder/f'E3-{group}-constraint.jsonl');baseline=read(folder/f'E3-{group}-baseline.jsonl')
         assert [r['id'] for r in constrained]==[r['id'] for r in baseline]

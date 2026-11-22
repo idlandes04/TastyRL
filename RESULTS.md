@@ -214,6 +214,36 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 | FA-s2 | — | — | — | — | — | — | — |
 | O-s1 | — | — | — | — | — | — | — |
 
+## Table C · G5 · greedy
+
+| Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | — | — | — | — | — | — | — |
+| RLVR1-released | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — |
+| C-s1 | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — |
+
+## Table C · G6 · greedy
+
+| Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DPO-released | — | — | — | — | — | — | — |
+| RLVR1-released | — | — | — | — | — | — | — |
+| Instruct-released | — | — | — | — | — | — | — |
+| C-s1 | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — |
+
 ## Table D · triples · greedy
 
 | Checkpoint | selection_gain | oracle_gain | fraction_captured | chose_best | chose_worst | Spearman | position_1 | position_2 | position_3 |

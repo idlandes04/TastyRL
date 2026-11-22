@@ -4,3 +4,4 @@ data/
 models/
 vendor/
 __pycache__/
+.t/

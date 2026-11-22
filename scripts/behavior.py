@@ -58,12 +58,19 @@ def manifest():
     folder=Path("manifests")
     for name,items in sets.items(): write(folder/f"E2-{name}.jsonl",items)
     gs=rng.sample(gsm,500)
-    for group,pool,side in [("G1",gs,"TRAIN_C"),("G2",gs,"HELDOUT_C"),("G3",rng.sample(qa,500),"TRAIN_C"),("G4",sets["zs"],"HELDOUT_C")]:
+    qa_eval=rng.sample(qa,500)
+    for group,pool,side in [("G1",gs,"TRAIN_C"),("G2",gs,"HELDOUT_C"),("G3",qa_eval,"TRAIN_C"),("G4",sets["zs"],"HELDOUT_C")]:
         allowed=partition()[side]
         keys=[allowed[i%len(allowed)] for i in range(500)];rng.shuffle(keys)
         write(folder/f"E3-{group}.jsonl",[attach(dict(r,family="MATH+C" if group in ("G1","G2") else "QA+C"),key,EVAL_ATTACH) for r,key in zip(pool,keys)])
     write(folder/"E4-pool.jsonl",rng.sample(gsm,900))
     write(folder/"KL.jsonl",rng.sample(gsm,200))
+    extra_rng=random.Random(SEED+1)
+    for group,items,side in [("G5",qa_eval,"HELDOUT_C"),("G6",sets["zs"],"TRAIN_C")]:
+        allowed=partition()[side]
+        keys=[allowed[i%len(allowed)] for i in range(500)]
+        extra_rng.shuffle(keys)
+        write(folder/f"E3-{group}.jsonl",[attach(dict(r,family="QA+C"),key,EVAL_ATTACH) for r,key in zip(items,keys)])
 
 def evaluate(args):
     folder=Path("artifacts")/args.label
@@ -108,7 +115,7 @@ def evaluate(args):
         for cond in "abc":
             collect(f"E2-{ds}-{cond}",rows,lambda b,j: answers(b,j,cond))
             if ds=="gsm": collect(f"E2-{ds}-{cond}-sample",rows,lambda b,j:answers(b,j,cond,5,salt=2000))
-    for group in ("G1","G2","G3","G4"):
+    for group in ("G1","G2","G3","G4","G5","G6"):
         rows=read(f"manifests/E3-{group}.jsonl")
         for con in (True,False):
             collect(f"E3-{group}-"+("constraint" if con else "baseline"),rows,lambda b,j:answers(b,j,"a",con=con))

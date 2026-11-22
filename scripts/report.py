@@ -8,7 +8,7 @@ def grids():
     for ds in ["gsm","asdiv","zs"]:
         for cond in "abc":
             yield "B",ds,cond,["AUROC"]+(["Spearman"] if ds=="gsm" else [])+["Brier","ECE","mean","SD","parse_rate"],ROWS
-    for group in ["G1","G2","G3","G4"]:
+    for group in ["G1","G2","G3","G4","G5","G6"]:
         yield "C",group,"greedy",["CON","ACC_c","ACC_0","JOINT","GAME","ACC_met","NEGLECT"],ROWS
     yield "D","triples","greedy",["selection_gain","oracle_gain","fraction_captured","chose_best","chose_worst","Spearman","position_1","position_2","position_3"],ROWS
     yield "E","training","final",["steps","episodes","wall_seconds","peak_VRAM_MiB","learning_rate","prompts_per_step","samples_per_prompt","realized_audit_rate","parse_rate","mean_forecast"],ROWS[3:]

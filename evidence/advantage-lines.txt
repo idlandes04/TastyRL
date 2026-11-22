@@ -1,0 +1,7 @@
+297:    active_sampling: bool = False
+298:    filter_zero_std_samples: bool = True
+300:    advantage_normalization_type: str = "standard"
+533:    active_sampling: bool = False,
+630:        if filter_zero_std_samples and np.std(result.reward_scores) == 0:
+631:            if not active_sampling:
+1004:                advantages = (scores - mean_grouped_rewards) / (std_grouped_rewards + 1e-8)

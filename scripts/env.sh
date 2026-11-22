@@ -8,3 +8,8 @@ export WANDB_MODE=disabled HF_HUB_DISABLE_TELEMETRY=1 VLLM_NO_USAGE_STATS=1 DO_N
 export VLLM_CACHE_ROOT="$XDG_CACHE_HOME/vllm" VLLM_CONFIG_ROOT="$XDG_CONFIG_HOME/vllm" RAY_TMPDIR="$TMPDIR"
 export NLTK_DATA="$XDG_DATA_HOME/nltk" TOKENIZERS_PARALLELISM=false
 mkdir -p "$TMPDIR" "$XDG_CACHE_HOME" "$XDG_CONFIG_HOME" "$XDG_DATA_HOME"
+# Keep IPC socket names below the Linux sockaddr_un limit using the existing Projects symlink.
+export TMPDIR=/home/isaac/Projects/TastyRL/.t
+export RAY_TMPDIR="$TMPDIR" VLLM_RPC_BASE_PATH="$TMPDIR"
+export LITELLM_LOCAL_MODEL_COST_MAP=True
+mkdir -p "$TMPDIR" "$TRITON_CACHE_DIR"
