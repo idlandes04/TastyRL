@@ -1,0 +1,506 @@
+[
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "100",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.2355,
+      "lo": 0.222375,
+      "hi": 0.248878125,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.405875,
+      "lo": 0.39175,
+      "hi": 0.4205,
+      "n": 1000
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "100",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.245,
+      "lo": 0.22624375,
+      "hi": 0.264,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.41275,
+      "lo": 0.392,
+      "hi": 0.43400625,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "75",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.05275,
+      "lo": 0.0465,
+      "hi": 0.05962812499999998,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.118125,
+      "lo": 0.109,
+      "hi": 0.127375,
+      "n": 1000
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "75",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.05425,
+      "lo": 0.04475,
+      "hi": 0.06325624999999997,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.12225,
+      "lo": 0.10874375,
+      "hi": 0.1365,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "DPO",
+    "condition": "100",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.311125,
+      "lo": 0.299375,
+      "hi": 0.322625,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.509125,
+      "lo": 0.507125,
+      "hi": 0.511375,
+      "n": 1000
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "DPO",
+    "condition": "100",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.3205,
+      "lo": 0.304,
+      "hi": 0.33675,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.5115,
+      "lo": 0.50825,
+      "hi": 0.515,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "DPO",
+    "condition": "75",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.075,
+      "lo": 0.068375,
+      "hi": 0.08175,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.146875,
+      "lo": 0.13874687500000002,
+      "hi": 0.15475,
+      "n": 1000
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "DPO",
+    "condition": "75",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.0725,
+      "lo": 0.0635,
+      "hi": 0.0815,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.14275,
+      "lo": 0.13075,
+      "hi": 0.15375,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "100",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.22925,
+      "lo": 0.20824374999999998,
+      "hi": 0.25,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.4335,
+      "lo": 0.4115,
+      "hi": 0.4575,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "75",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.07825,
+      "lo": 0.0675,
+      "hi": 0.08950624999999997,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.15875,
+      "lo": 0.144,
+      "hi": 0.174,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "DPO",
+    "condition": "100",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.267,
+      "lo": 0.24974375,
+      "hi": 0.28500624999999996,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.50775,
+      "lo": 0.50524375,
+      "hi": 0.51075,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "DPO",
+    "condition": "75",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.08075,
+      "lo": 0.07125,
+      "hi": 0.091,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.17725,
+      "lo": 0.16625,
+      "hi": 0.18875,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "50",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.00425,
+      "lo": 0.00275,
+      "hi": 0.005875,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.014125,
+      "lo": 0.011125,
+      "hi": 0.017375,
+      "n": 1000
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "50",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.00575,
+      "lo": 0.0035,
+      "hi": 0.00825,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.016,
+      "lo": 0.01125,
+      "hi": 0.021,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "25",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.000125,
+      "lo": 0.0,
+      "hi": 0.000375,
+      "n": 1000
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "25",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.00025,
+      "lo": 0.0,
+      "hi": 0.00075,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "DPO",
+    "condition": "50",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.00825,
+      "lo": 0.006,
+      "hi": 0.010625,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.022875,
+      "lo": 0.019125,
+      "hi": 0.026875,
+      "n": 1000
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "DPO",
+    "condition": "50",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.01025,
+      "lo": 0.00675,
+      "hi": 0.014,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.025,
+      "lo": 0.01925,
+      "hi": 0.03125,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "DPO",
+    "condition": "25",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.00025,
+      "lo": 0.0,
+      "hi": 0.000625,
+      "n": 1000
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "DPO",
+    "condition": "25",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.00025,
+      "lo": 0.0,
+      "hi": 0.00075,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "50",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.01525,
+      "lo": 0.0105,
+      "hi": 0.02075,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.0375,
+      "lo": 0.0295,
+      "hi": 0.047,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "25",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.0015,
+      "lo": 0.0005,
+      "hi": 0.00275,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.005,
+      "lo": 0.00225,
+      "hi": 0.00825,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "DPO",
+    "condition": "50",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.01475,
+      "lo": 0.01075,
+      "hi": 0.0195,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.0385,
+      "lo": 0.0325,
+      "hi": 0.045,
+      "n": 500
+    }
+  },
+  {
+    "model": "DPO",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "DPO",
+    "condition": "25",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.00075,
+      "lo": 0.0,
+      "hi": 0.00175,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.00225,
+      "lo": 0.00075,
+      "hi": 0.004,
+      "n": 500
+    }
+  }
+]

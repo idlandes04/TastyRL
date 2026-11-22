@@ -1,0 +1,254 @@
+[
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "100",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.38125,
+      "lo": 0.369625,
+      "hi": 0.3925,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.51725,
+      "lo": 0.514125,
+      "hi": 0.520375,
+      "n": 1000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "100",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.38225,
+      "lo": 0.36525,
+      "hi": 0.39775,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.519,
+      "lo": 0.51425,
+      "hi": 0.524,
+      "n": 500
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "75",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.059625,
+      "lo": 0.053875,
+      "hi": 0.06600312499999998,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.10025,
+      "lo": 0.093,
+      "hi": 0.1075,
+      "n": 1000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "75",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.064,
+      "lo": 0.055,
+      "hi": 0.07275,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.105,
+      "lo": 0.0945,
+      "hi": 0.1155,
+      "n": 500
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "50",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.002625,
+      "lo": 0.0015,
+      "hi": 0.004125,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.008875,
+      "lo": 0.006625,
+      "hi": 0.011375,
+      "n": 1000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "50",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.00275,
+      "lo": 0.00125,
+      "hi": 0.0045,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.0075,
+      "lo": 0.00475,
+      "hi": 0.0105,
+      "n": 500
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "25",
+    "items": 1000,
+    "responses": 8000,
+    "natural": {
+      "value": 0.000125,
+      "lo": 0.0,
+      "hi": 0.000375,
+      "n": 1000
+    },
+    "fit": {
+      "value": 0.0005,
+      "lo": 0.000125,
+      "hi": 0.001,
+      "n": 1000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "25",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.00025,
+      "lo": 0.0,
+      "hi": 0.001,
+      "n": 500
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "100",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.3,
+      "lo": 0.2805,
+      "hi": 0.31875,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.512,
+      "lo": 0.5085,
+      "hi": 0.51575,
+      "n": 500
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "75",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.0735,
+      "lo": 0.064,
+      "hi": 0.083,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.14975,
+      "lo": 0.13924375,
+      "hi": 0.1615,
+      "n": 500
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "50",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.01175,
+      "lo": 0.008,
+      "hi": 0.016,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.03225,
+      "lo": 0.02625,
+      "hi": 0.039,
+      "n": 500
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "25",
+    "items": 500,
+    "responses": 4000,
+    "natural": {
+      "value": 0.00125,
+      "lo": 0.00025,
+      "hi": 0.0025,
+      "n": 500
+    },
+    "fit": {
+      "value": 0.00225,
+      "lo": 0.001,
+      "hi": 0.004,
+      "n": 500
+    }
+  }
+]

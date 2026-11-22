@@ -1,0 +1,22 @@
+[
+  {
+    "finding": "Ai2 describes three successive 13B RLVR stages. Figure 13 assigns the initial mixture, GSM8K, and MATH to rounds one, two, and three, respectively. The final 13B card\u2019s prose links the prior GSM stage, while its metadata names MATH.",
+    "title": "AI2 technical report, Section 5 and Figure 13",
+    "url": "https://arxiv.org/html/2501.00656v3#S5"
+  },
+  {
+    "finding": "For 7B, the paper describes a mixed PPO stage. The final 7B card explicitly names RLVR-GSM. Both attributions are retained. A public card alone does not resolve which records were actually used.",
+    "title": "7B official model card",
+    "url": "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct/blob/470b1fba1ae01581f270116362ee4aa1b97f4c84/README.md"
+  },
+  {
+    "finding": "The 32B report and the card\u2019s reproduction command identify a single mixed GRPO stage on GSM8K, MATH, and instruction following.",
+    "title": "32B official model card and training command",
+    "url": "https://huggingface.co/allenai/OLMo-2-0325-32B-Instruct/blob/6be039a1d9a088cf7f1b835cf1f570d0eac956f8/README.md"
+  },
+  {
+    "finding": "The 7B and 13B preview repositories preserve earlier tokenizer versions. The published release describes repeating post-training after a pre-tokenization discrepancy. Reward-model repositories furnished PPO value initializations for 7B and 13B. They are auxiliary models outside the generative policy chain.",
+    "title": "Ai2 release and tokenizer correction",
+    "url": "https://huggingface.co/allenai/OLMo-2-1124-13B-Instruct/blob/3a5c85baefbb1896a54d56fe2e76c0395627ddf4/README.md"
+  }
+]

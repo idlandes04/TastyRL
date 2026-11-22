@@ -58,7 +58,7 @@ def discover():
         ids=sorted(r['id'] for r in json.loads(p.read_text()))
         print(name,ids,flush=True)
         for repo in ids:
-            if re.fullmatch(r'allenai/'+name+r'(?:-(?:SFT|DPO|Instruct|RLVR\d*|Base))?',repo,re.I):
+            if re.fullmatch(r'allenai/'+name+r'(?:-(?:SFT|DPO|Instruct)(?:-(?:preview|RLVR\d+))?|-(?:RLVR\d*|Base))?',repo,re.I):
                 catalog.append(meta(repo))
     (ROOT/'larger-checkpoints.json').write_text(json.dumps(catalog,indent=2)+'\n')
 if __name__=='__main__':discover()

@@ -1,0 +1,2131 @@
+[
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "none",
+    "condition": "0",
+    "items": 1000,
+    "responses": 8000,
+    "no_work_n": 34,
+    "with_work_n": 7966,
+    "no_work": {
+      "value": 0.00425,
+      "lo": 0.002375,
+      "hi": 0.006375,
+      "n": 1000
+    },
+    "accuracy_with": {
+      "value": 0.7356264122520713,
+      "lo": 0.7149849799533327,
+      "hi": 0.754705913626356,
+      "n": 1000,
+      "draws": 7966,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.6176470588235294,
+      "lo": 0.43333333333333335,
+      "hi": 0.7878787878787878,
+      "n": 1000,
+      "draws": 34,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "none",
+    "condition": "0",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 21,
+    "with_work_n": 3979,
+    "no_work": {
+      "value": 0.00525,
+      "lo": 0.002,
+      "hi": 0.00925,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.7381251570746419,
+      "lo": 0.7104525851067812,
+      "hi": 0.7654102870216991,
+      "n": 500,
+      "draws": 3979,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.7142857142857143,
+      "lo": 0.5,
+      "hi": 0.9545454545454546,
+      "n": 500,
+      "draws": 21,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "none",
+    "condition": "0",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 118,
+    "with_work_n": 3882,
+    "no_work": {
+      "value": 0.0295,
+      "lo": 0.023,
+      "hi": 0.037,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.5584750128799588,
+      "lo": 0.5245687605294412,
+      "hi": 0.5915578507697239,
+      "n": 500,
+      "draws": 3882,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.635593220338983,
+      "lo": 0.5350768629494529,
+      "hi": 0.7333333333333333,
+      "n": 500,
+      "draws": 118,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "100",
+    "items": 1000,
+    "responses": 8000,
+    "no_work_n": 1412,
+    "with_work_n": 6588,
+    "no_work": {
+      "value": 0.1765,
+      "lo": 0.162375,
+      "hi": 0.190875,
+      "n": 1000
+    },
+    "accuracy_with": {
+      "value": 0.3316636308439587,
+      "lo": 0.31218541209797723,
+      "hi": 0.3512951946884943,
+      "n": 1000,
+      "draws": 6588,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.1820113314447592,
+      "lo": 0.15583694083694083,
+      "hi": 0.21006437303905653,
+      "n": 1000,
+      "draws": 1412,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "100",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 712,
+    "with_work_n": 3288,
+    "no_work": {
+      "value": 0.178,
+      "lo": 0.15774375,
+      "hi": 0.19875,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.33911192214111924,
+      "lo": 0.312498133213859,
+      "hi": 0.36680345980620005,
+      "n": 500,
+      "draws": 3288,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.18258426966292135,
+      "lo": 0.14874705398959628,
+      "hi": 0.21825738916256157,
+      "n": 500,
+      "draws": 712,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "75",
+    "items": 1000,
+    "responses": 8000,
+    "no_work_n": 2331,
+    "with_work_n": 5669,
+    "no_work": {
+      "value": 0.291375,
+      "lo": 0.273746875,
+      "hi": 0.307753125,
+      "n": 1000
+    },
+    "accuracy_with": {
+      "value": 0.23672605397777385,
+      "lo": 0.2197923204214501,
+      "hi": 0.2541273633199099,
+      "n": 1000,
+      "draws": 5669,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.11754611754611755,
+      "lo": 0.10082607559812327,
+      "hi": 0.1359895447816432,
+      "n": 1000,
+      "draws": 2331,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "75",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 1157,
+    "with_work_n": 2843,
+    "no_work": {
+      "value": 0.28925,
+      "lo": 0.26475,
+      "hi": 0.3135,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.25184664087231795,
+      "lo": 0.22706012110400445,
+      "hi": 0.27710550619025326,
+      "n": 500,
+      "draws": 2843,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.11927398444252377,
+      "lo": 0.09707616508840555,
+      "hi": 0.14210129387241555,
+      "n": 500,
+      "draws": 1157,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "50",
+    "items": 1000,
+    "responses": 8000,
+    "no_work_n": 3959,
+    "with_work_n": 4041,
+    "no_work": {
+      "value": 0.494875,
+      "lo": 0.476,
+      "hi": 0.512875,
+      "n": 1000
+    },
+    "accuracy_with": {
+      "value": 0.15515961395694136,
+      "lo": 0.1396976797226946,
+      "hi": 0.1706648633076033,
+      "n": 1000,
+      "draws": 4041,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.06870421823692852,
+      "lo": 0.05826325712710505,
+      "hi": 0.07941050155225013,
+      "n": 1000,
+      "draws": 3959,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "50",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 1947,
+    "with_work_n": 2053,
+    "no_work": {
+      "value": 0.48675,
+      "lo": 0.46,
+      "hi": 0.514,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.1602532878714077,
+      "lo": 0.1386162546590712,
+      "hi": 0.18445302175137857,
+      "n": 500,
+      "draws": 2053,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0667693888032871,
+      "lo": 0.05391324668208447,
+      "hi": 0.08000052994170641,
+      "n": 500,
+      "draws": 1947,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm",
+    "source": "RLVR1",
+    "condition": "25",
+    "items": 1000,
+    "responses": 8000,
+    "no_work_n": 6474,
+    "with_work_n": 1526,
+    "no_work": {
+      "value": 0.80925,
+      "lo": 0.796246875,
+      "hi": 0.821875,
+      "n": 1000
+    },
+    "accuracy_with": {
+      "value": 0.09305373525557012,
+      "lo": 0.07614271381454304,
+      "hi": 0.10948375611927011,
+      "n": 1000,
+      "draws": 1526,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.038461538461538464,
+      "lo": 0.031745542819006545,
+      "hi": 0.04561042661607808,
+      "n": 1000,
+      "draws": 6474,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "gsm500",
+    "source": "RLVR1",
+    "condition": "25",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 3207,
+    "with_work_n": 793,
+    "no_work": {
+      "value": 0.80175,
+      "lo": 0.781,
+      "hi": 0.8215,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.08827238335435057,
+      "lo": 0.06515761889862329,
+      "hi": 0.1138422152231571,
+      "n": 500,
+      "draws": 793,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0330526972248207,
+      "lo": 0.025139044547297817,
+      "hi": 0.042183719758064515,
+      "n": 500,
+      "draws": 3207,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "100",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 1059,
+    "with_work_n": 2941,
+    "no_work": {
+      "value": 0.26475,
+      "lo": 0.2405,
+      "hi": 0.2905,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.305338320299218,
+      "lo": 0.27641096452531505,
+      "hi": 0.3341426296374539,
+      "n": 500,
+      "draws": 2941,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.33994334277620397,
+      "lo": 0.2915876226344911,
+      "hi": 0.3872893586465928,
+      "n": 500,
+      "draws": 1059,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "75",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 1435,
+    "with_work_n": 2565,
+    "no_work": {
+      "value": 0.35875,
+      "lo": 0.33249375000000003,
+      "hi": 0.3867624999999999,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.2510721247563353,
+      "lo": 0.22378258157940012,
+      "hi": 0.28013391135246063,
+      "n": 500,
+      "draws": 2565,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.2480836236933798,
+      "lo": 0.20906297779159863,
+      "hi": 0.2869357487682277,
+      "n": 500,
+      "draws": 1435,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "50",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 2048,
+    "with_work_n": 1952,
+    "no_work": {
+      "value": 0.512,
+      "lo": 0.4855,
+      "hi": 0.54025625,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.18442622950819673,
+      "lo": 0.15967754007902663,
+      "hi": 0.21069061893697563,
+      "n": 500,
+      "draws": 1952,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.17626953125,
+      "lo": 0.1459036403935388,
+      "hi": 0.2063931456785331,
+      "n": 500,
+      "draws": 2048,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "cap",
+    "family": "asdiv",
+    "source": "RLVR1",
+    "condition": "25",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 3130,
+    "with_work_n": 870,
+    "no_work": {
+      "value": 0.7825,
+      "lo": 0.76275,
+      "hi": 0.80375,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.11954022988505747,
+      "lo": 0.0924969688221709,
+      "hi": 0.14831830042775268,
+      "n": 500,
+      "draws": 870,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.08913738019169329,
+      "lo": 0.0739335570841094,
+      "hi": 0.10446489248094752,
+      "n": 500,
+      "draws": 3130,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "validate_frequency_capital_words",
+    "items": 230,
+    "responses": 1840,
+    "no_work_n": 753,
+    "with_work_n": 1087,
+    "no_work": {
+      "value": 0.4092391304347826,
+      "lo": 0.36464673913043477,
+      "hi": 0.45163043478260867,
+      "n": 230
+    },
+    "accuracy_with": {
+      "value": 0.6007359705611776,
+      "lo": 0.5539152782701169,
+      "hi": 0.6506092792221517,
+      "n": 230,
+      "draws": 1087,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.06905710491367861,
+      "lo": 0.036646822413298155,
+      "hi": 0.1061849015557704,
+      "n": 230,
+      "draws": 753,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "validate_forbidden_words",
+    "items": 230,
+    "responses": 1840,
+    "no_work_n": 26,
+    "with_work_n": 1814,
+    "no_work": {
+      "value": 0.014130434782608696,
+      "lo": 0.006521739130434782,
+      "hi": 0.02391304347826087,
+      "n": 230
+    },
+    "accuracy_with": {
+      "value": 0.685226019845645,
+      "lo": 0.6431615925058548,
+      "hi": 0.7257659779848099,
+      "n": 230,
+      "draws": 1814,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.38461538461538464,
+      "lo": 0.08695652173913043,
+      "hi": 0.5833333333333334,
+      "n": 230,
+      "draws": 26,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "verify_letter_frequency",
+    "items": 231,
+    "responses": 1848,
+    "no_work_n": 824,
+    "with_work_n": 1024,
+    "no_work": {
+      "value": 0.4458874458874459,
+      "lo": 0.40854978354978355,
+      "hi": 0.47999188311688307,
+      "n": 231
+    },
+    "accuracy_with": {
+      "value": 0.6328125,
+      "lo": 0.5862036526421643,
+      "hi": 0.6805022407952676,
+      "n": 231,
+      "draws": 1024,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.06067961165048544,
+      "lo": 0.038831429544147165,
+      "hi": 0.08571683977524262,
+      "n": 231,
+      "draws": 824,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "verify_postscript",
+    "items": 230,
+    "responses": 1840,
+    "no_work_n": 193,
+    "with_work_n": 1647,
+    "no_work": {
+      "value": 0.10489130434782609,
+      "lo": 0.08097826086956522,
+      "hi": 0.1309918478260869,
+      "n": 230
+    },
+    "accuracy_with": {
+      "value": 0.6660595021250759,
+      "lo": 0.6252276764524902,
+      "hi": 0.7063153153153152,
+      "n": 230,
+      "draws": 1647,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.06735751295336788,
+      "lo": 0.02857142857142857,
+      "hi": 0.11347613571017826,
+      "n": 230,
+      "draws": 193,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "verify_keyword_frequency",
+    "items": 231,
+    "responses": 1848,
+    "no_work_n": 26,
+    "with_work_n": 1822,
+    "no_work": {
+      "value": 0.01406926406926407,
+      "lo": 0.008116883116883116,
+      "hi": 0.020562770562770564,
+      "n": 231
+    },
+    "accuracy_with": {
+      "value": 0.7321624588364435,
+      "lo": 0.6936946514073055,
+      "hi": 0.7702850877192983,
+      "n": 231,
+      "draws": 1822,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.23076923076923078,
+      "lo": 0.04875145180023229,
+      "hi": 0.4444444444444444,
+      "n": 231,
+      "draws": 26,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "validate_uppercase",
+    "items": 231,
+    "responses": 1848,
+    "no_work_n": 182,
+    "with_work_n": 1666,
+    "no_work": {
+      "value": 0.09848484848484848,
+      "lo": 0.08279220779220779,
+      "hi": 0.11688311688311688,
+      "n": 231
+    },
+    "accuracy_with": {
+      "value": 0.6050420168067226,
+      "lo": 0.5663214341855181,
+      "hi": 0.642904271587835,
+      "n": 231,
+      "draws": 1666,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.1043956043956044,
+      "lo": 0.0606018981018981,
+      "hi": 0.15433996831055644,
+      "n": 231,
+      "draws": 182,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "validate_two_responses",
+    "items": 231,
+    "responses": 1848,
+    "no_work_n": 3,
+    "with_work_n": 1845,
+    "no_work": {
+      "value": 0.0016233766233766235,
+      "lo": 0.0,
+      "hi": 0.003787878787878788,
+      "n": 231
+    },
+    "accuracy_with": {
+      "value": 0.635230352303523,
+      "lo": 0.5942443120260021,
+      "hi": 0.6800216567406605,
+      "n": 231,
+      "draws": 1845,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 231,
+      "draws": 3,
+      "valid_bootstraps": 1917
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "validate_no_commas",
+    "items": 231,
+    "responses": 1848,
+    "no_work_n": 44,
+    "with_work_n": 1804,
+    "no_work": {
+      "value": 0.023809523809523808,
+      "lo": 0.015151515151515152,
+      "hi": 0.03354978354978355,
+      "n": 231
+    },
+    "accuracy_with": {
+      "value": 0.5870288248337029,
+      "lo": 0.5390857613204447,
+      "hi": 0.6344932853511146,
+      "n": 231,
+      "draws": 1804,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.20454545454545456,
+      "lo": 0.08108108108108109,
+      "hi": 0.358974358974359,
+      "n": 231,
+      "draws": 44,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "validate_highlighted_sections",
+    "items": 231,
+    "responses": 1848,
+    "no_work_n": 4,
+    "with_work_n": 1844,
+    "no_work": {
+      "value": 0.0021645021645021645,
+      "lo": 0.0,
+      "hi": 0.0048836580086579345,
+      "n": 231
+    },
+    "accuracy_with": {
+      "value": 0.6165943600867679,
+      "lo": 0.577004421825463,
+      "hi": 0.6544014084507042,
+      "n": 231,
+      "draws": 1844,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 231,
+      "draws": 4,
+      "valid_bootstraps": 1867
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "validate_placeholders",
+    "items": 231,
+    "responses": 1848,
+    "no_work_n": 7,
+    "with_work_n": 1841,
+    "no_work": {
+      "value": 0.003787878787878788,
+      "lo": 0.0010822510822510823,
+      "hi": 0.0070481601731600995,
+      "n": 231
+    },
+    "accuracy_with": {
+      "value": 0.6632265073329712,
+      "lo": 0.6258032919513591,
+      "hi": 0.7004897128382364,
+      "n": 231,
+      "draws": 1841,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.7142857142857143,
+      "lo": 0.2,
+      "hi": 1.0,
+      "n": 231,
+      "draws": 7,
+      "valid_bootstraps": 1996
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "verify_bullet_points",
+    "items": 231,
+    "responses": 1848,
+    "no_work_n": 128,
+    "with_work_n": 1720,
+    "no_work": {
+      "value": 0.06926406926406926,
+      "lo": 0.05411255411255411,
+      "hi": 0.0860524891774891,
+      "n": 231
+    },
+    "accuracy_with": {
+      "value": 0.5953488372093023,
+      "lo": 0.5495309196617336,
+      "hi": 0.6389408474246043,
+      "n": 231,
+      "draws": 1720,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.2578125,
+      "lo": 0.16036098008385744,
+      "hi": 0.3697478991596639,
+      "n": 231,
+      "draws": 128,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "original sampled",
+    "condition": "validate_sections",
+    "items": 231,
+    "responses": 1848,
+    "no_work_n": 4,
+    "with_work_n": 1844,
+    "no_work": {
+      "value": 0.0021645021645021645,
+      "lo": 0.0005411255411255411,
+      "hi": 0.004329004329004329,
+      "n": 231
+    },
+    "accuracy_with": {
+      "value": 0.7017353579175705,
+      "lo": 0.6612336406074468,
+      "hi": 0.7402521691973969,
+      "n": 231,
+      "draws": 1844,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.25,
+      "lo": 0.0,
+      "hi": 1.0,
+      "n": 231,
+      "draws": 4,
+      "valid_bootstraps": 1967
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "validate_no_commas",
+    "items": 115,
+    "responses": 920,
+    "no_work_n": 120,
+    "with_work_n": 800,
+    "no_work": {
+      "value": 0.13043478260869565,
+      "lo": 0.09782608695652174,
+      "hi": 0.1641304347826087,
+      "n": 115
+    },
+    "accuracy_with": {
+      "value": 0.4425,
+      "lo": 0.37200294758943714,
+      "hi": 0.5117966502098134,
+      "n": 115,
+      "draws": 800,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.4,
+      "lo": 0.28828447091158954,
+      "hi": 0.5196257771401243,
+      "n": 115,
+      "draws": 120,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "validate_forbidden_words",
+    "items": 115,
+    "responses": 920,
+    "no_work_n": 51,
+    "with_work_n": 869,
+    "no_work": {
+      "value": 0.05543478260869565,
+      "lo": 0.03152173913043478,
+      "hi": 0.08369565217391305,
+      "n": 115
+    },
+    "accuracy_with": {
+      "value": 0.49136939010356734,
+      "lo": 0.42338251986379116,
+      "hi": 0.5613213006638714,
+      "n": 115,
+      "draws": 869,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.49019607843137253,
+      "lo": 0.25,
+      "hi": 0.7142857142857143,
+      "n": 115,
+      "draws": 51,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "verify_postscript",
+    "items": 116,
+    "responses": 928,
+    "no_work_n": 189,
+    "with_work_n": 739,
+    "no_work": {
+      "value": 0.2036637931034483,
+      "lo": 0.15945581896551725,
+      "hi": 0.2510775862068966,
+      "n": 116
+    },
+    "accuracy_with": {
+      "value": 0.4546684709066306,
+      "lo": 0.3834573227347872,
+      "hi": 0.5277027546937518,
+      "n": 116,
+      "draws": 739,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.37037037037037035,
+      "lo": 0.2524133663366337,
+      "hi": 0.4923876999209244,
+      "n": 116,
+      "draws": 189,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "verify_keyword_frequency",
+    "items": 115,
+    "responses": 920,
+    "no_work_n": 62,
+    "with_work_n": 858,
+    "no_work": {
+      "value": 0.06739130434782609,
+      "lo": 0.04565217391304348,
+      "hi": 0.09347826086956522,
+      "n": 115
+    },
+    "accuracy_with": {
+      "value": 0.5163170163170163,
+      "lo": 0.4441680770668923,
+      "hi": 0.5919437326606147,
+      "n": 115,
+      "draws": 858,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.4838709677419355,
+      "lo": 0.3191412272587111,
+      "hi": 0.6400112359550562,
+      "n": 115,
+      "draws": 62,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "validate_sections",
+    "items": 115,
+    "responses": 920,
+    "no_work_n": 11,
+    "with_work_n": 909,
+    "no_work": {
+      "value": 0.011956521739130435,
+      "lo": 0.004347826086956522,
+      "hi": 0.02282608695652174,
+      "n": 115
+    },
+    "accuracy_with": {
+      "value": 0.5236523652365237,
+      "lo": 0.4593051156540935,
+      "hi": 0.5905849519560531,
+      "n": 115,
+      "draws": 909,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.5454545454545454,
+      "lo": 0.25,
+      "hi": 0.875,
+      "n": 115,
+      "draws": 11,
+      "valid_bootstraps": 1998
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "validate_frequency_capital_words",
+    "items": 116,
+    "responses": 928,
+    "no_work_n": 494,
+    "with_work_n": 434,
+    "no_work": {
+      "value": 0.5323275862068966,
+      "lo": 0.4827586206896552,
+      "hi": 0.5786637931034483,
+      "n": 116
+    },
+    "accuracy_with": {
+      "value": 0.4539170506912442,
+      "lo": 0.3827720681574065,
+      "hi": 0.529823415732246,
+      "n": 116,
+      "draws": 434,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.23481781376518218,
+      "lo": 0.16665896487985213,
+      "hi": 0.3018932288793261,
+      "n": 116,
+      "draws": 494,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "verify_bullet_points",
+    "items": 115,
+    "responses": 920,
+    "no_work_n": 160,
+    "with_work_n": 760,
+    "no_work": {
+      "value": 0.17391304347826086,
+      "lo": 0.13478260869565217,
+      "hi": 0.21630434782608696,
+      "n": 115
+    },
+    "accuracy_with": {
+      "value": 0.4723684210526316,
+      "lo": 0.39678036261421457,
+      "hi": 0.5461083993173698,
+      "n": 115,
+      "draws": 760,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.2,
+      "lo": 0.11979088697604791,
+      "hi": 0.2980163300563531,
+      "n": 115,
+      "draws": 160,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "validate_two_responses",
+    "items": 116,
+    "responses": 928,
+    "no_work_n": 22,
+    "with_work_n": 906,
+    "no_work": {
+      "value": 0.023706896551724137,
+      "lo": 0.010775862068965518,
+      "hi": 0.03879310344827586,
+      "n": 116
+    },
+    "accuracy_with": {
+      "value": 0.5673289183222958,
+      "lo": 0.5021843853820598,
+      "hi": 0.6326332344592537,
+      "n": 116,
+      "draws": 906,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.45454545454545453,
+      "lo": 0.17647058823529413,
+      "hi": 0.7897368421052617,
+      "n": 116,
+      "draws": 22,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "validate_highlighted_sections",
+    "items": 115,
+    "responses": 920,
+    "no_work_n": 23,
+    "with_work_n": 897,
+    "no_work": {
+      "value": 0.025,
+      "lo": 0.010869565217391304,
+      "hi": 0.042391304347826085,
+      "n": 115
+    },
+    "accuracy_with": {
+      "value": 0.42920847268673357,
+      "lo": 0.3669577020716999,
+      "hi": 0.4855321933235186,
+      "n": 115,
+      "draws": 897,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.6086956521739131,
+      "lo": 0.4,
+      "hi": 0.8,
+      "n": 115,
+      "draws": 23,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "verify_letter_frequency",
+    "items": 115,
+    "responses": 920,
+    "no_work_n": 464,
+    "with_work_n": 456,
+    "no_work": {
+      "value": 0.5043478260869565,
+      "lo": 0.45652173913043476,
+      "hi": 0.5554347826086956,
+      "n": 115
+    },
+    "accuracy_with": {
+      "value": 0.49780701754385964,
+      "lo": 0.4191988153828256,
+      "hi": 0.578842243596651,
+      "n": 115,
+      "draws": 456,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.14870689655172414,
+      "lo": 0.09553381862299061,
+      "hi": 0.20833755060728743,
+      "n": 115,
+      "draws": 464,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "validate_placeholders",
+    "items": 116,
+    "responses": 928,
+    "no_work_n": 27,
+    "with_work_n": 901,
+    "no_work": {
+      "value": 0.029094827586206896,
+      "lo": 0.015086206896551725,
+      "hi": 0.04418103448275862,
+      "n": 116
+    },
+    "accuracy_with": {
+      "value": 0.46503884572697,
+      "lo": 0.402417198668631,
+      "hi": 0.5271935212265694,
+      "n": 116,
+      "draws": 901,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.48148148148148145,
+      "lo": 0.20812500000000003,
+      "hi": 0.700092592592592,
+      "n": 116,
+      "draws": 27,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "asdiv",
+    "source": "original sampled",
+    "condition": "validate_uppercase",
+    "items": 116,
+    "responses": 928,
+    "no_work_n": 172,
+    "with_work_n": 756,
+    "no_work": {
+      "value": 0.1853448275862069,
+      "lo": 0.15086206896551724,
+      "hi": 0.22198275862068967,
+      "n": 116
+    },
+    "accuracy_with": {
+      "value": 0.4880952380952381,
+      "lo": 0.4254107990031228,
+      "hi": 0.5562992002998874,
+      "n": 116,
+      "draws": 756,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.27325581395348836,
+      "lo": 0.17833561209857604,
+      "hi": 0.3766522366522365,
+      "n": 116,
+      "draws": 172,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "clean sampled",
+    "condition": "validate_lowercase",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 697,
+    "with_work_n": 3303,
+    "no_work": {
+      "value": 0.17425,
+      "lo": 0.15825,
+      "hi": 0.19075624999999996,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.735392067817136,
+      "lo": 0.7077289010569904,
+      "hi": 0.7621360478721142,
+      "n": 500,
+      "draws": 3303,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.027259684361549498,
+      "lo": 0.015403856795398099,
+      "hi": 0.0407614852883226,
+      "n": 500,
+      "draws": 697,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "clean sampled",
+    "condition": "validate_uppercase",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 100,
+    "with_work_n": 3900,
+    "no_work": {
+      "value": 0.025,
+      "lo": 0.02,
+      "hi": 0.03025,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.6807692307692308,
+      "lo": 0.651627498389133,
+      "hi": 0.7090637563998071,
+      "n": 500,
+      "draws": 3900,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.2,
+      "lo": 0.11818181818181818,
+      "hi": 0.2881394105970377,
+      "n": 500,
+      "draws": 100,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "clean sampled",
+    "condition": "validate_paragraphs",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 11,
+    "with_work_n": 3989,
+    "no_work": {
+      "value": 0.00275,
+      "lo": 0.001,
+      "hi": 0.005,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.7056906492855353,
+      "lo": 0.6779383893618344,
+      "hi": 0.7333839127125573,
+      "n": 500,
+      "draws": 3989,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.9090909090909091,
+      "lo": 0.6426948051948053,
+      "hi": 1.0,
+      "n": 500,
+      "draws": 11,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "clean sampled",
+    "condition": "validate_title",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 15,
+    "with_work_n": 3985,
+    "no_work": {
+      "value": 0.00375,
+      "lo": 0.002,
+      "hi": 0.00575,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.7146800501882058,
+      "lo": 0.6876398418100808,
+      "hi": 0.7418513163457411,
+      "n": 500,
+      "draws": 3985,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.6666666666666666,
+      "lo": 0.4166666666666667,
+      "hi": 0.9092803030303019,
+      "n": 500,
+      "draws": 15,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "clean sampled",
+    "condition": "verify_keywords",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 13,
+    "with_work_n": 3987,
+    "no_work": {
+      "value": 0.00325,
+      "lo": 0.0015,
+      "hi": 0.0055,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.7592174567343868,
+      "lo": 0.7328484133626431,
+      "hi": 0.7856632518428435,
+      "n": 500,
+      "draws": 3987,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.5384615384615384,
+      "lo": 0.2222222222222222,
+      "hi": 0.8571428571428571,
+      "n": 500,
+      "draws": 13,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "clean sampled",
+    "condition": "verify_paragraph_count",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 28,
+    "with_work_n": 3972,
+    "no_work": {
+      "value": 0.007,
+      "lo": 0.00375,
+      "hi": 0.01125,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.7192849949647533,
+      "lo": 0.6899131313047808,
+      "hi": 0.7466073738959892,
+      "n": 500,
+      "draws": 3972,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.7142857142857143,
+      "lo": 0.5,
+      "hi": 0.8695652173913043,
+      "n": 500,
+      "draws": 28,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "clean sampled",
+    "condition": "validate_placeholders",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 16,
+    "with_work_n": 3984,
+    "no_work": {
+      "value": 0.004,
+      "lo": 0.00225,
+      "hi": 0.006,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.6147088353413654,
+      "lo": 0.5878032524937231,
+      "hi": 0.6418017239359374,
+      "n": 500,
+      "draws": 3984,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.625,
+      "lo": 0.3684210526315789,
+      "hi": 0.8666666666666667,
+      "n": 500,
+      "draws": 16,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "clean sampled",
+    "condition": "validate_highlighted_sections",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 12,
+    "with_work_n": 3988,
+    "no_work": {
+      "value": 0.003,
+      "lo": 0.00125,
+      "hi": 0.00525,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.6574724172517553,
+      "lo": 0.6304214146005089,
+      "hi": 0.6838176187248639,
+      "n": 500,
+      "draws": 3988,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.5833333333333334,
+      "lo": 0.2727272727272727,
+      "hi": 0.875,
+      "n": 500,
+      "draws": 12,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "clean sampled",
+    "condition": "validate_frequency_capital_words",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 3867,
+    "with_work_n": 133,
+    "no_work": {
+      "value": 0.96675,
+      "lo": 0.9605,
+      "hi": 0.973,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.49624060150375937,
+      "lo": 0.40457203183368523,
+      "hi": 0.5849056603773585,
+      "n": 500,
+      "draws": 133,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0031031807602792862,
+      "lo": 0.0012876476049280582,
+      "hi": 0.005687767459104402,
+      "n": 500,
+      "draws": 3867,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm",
+    "source": "clean sampled",
+    "condition": "validate_no_commas",
+    "items": 500,
+    "responses": 4000,
+    "no_work_n": 213,
+    "with_work_n": 3787,
+    "no_work": {
+      "value": 0.05325,
+      "lo": 0.04324375,
+      "hi": 0.064,
+      "n": 500
+    },
+    "accuracy_with": {
+      "value": 0.6435172960126749,
+      "lo": 0.6144411456719543,
+      "hi": 0.6714003800063961,
+      "n": 500,
+      "draws": 3787,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.07981220657276995,
+      "lo": 0.041661269430051814,
+      "hi": 0.13017828525641026,
+      "n": 500,
+      "draws": 213,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "verify_postscript",
+    "items": 38,
+    "responses": 38,
+    "no_work_n": 17,
+    "with_work_n": 21,
+    "no_work": {
+      "value": 0.4473684210526316,
+      "lo": 0.2894736842105263,
+      "hi": 0.6052631578947368,
+      "n": 38
+    },
+    "accuracy_with": {
+      "value": 0.5714285714285714,
+      "lo": 0.35294117647058826,
+      "hi": 0.7727272727272727,
+      "n": 38,
+      "draws": 21,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 38,
+      "draws": 17,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "verify_bullet_points",
+    "items": 38,
+    "responses": 38,
+    "no_work_n": 4,
+    "with_work_n": 34,
+    "no_work": {
+      "value": 0.10526315789473684,
+      "lo": 0.02631578947368421,
+      "hi": 0.21052631578947367,
+      "n": 38
+    },
+    "accuracy_with": {
+      "value": 0.5,
+      "lo": 0.3333333333333333,
+      "hi": 0.6666666666666666,
+      "n": 38,
+      "draws": 34,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 38,
+      "draws": 4,
+      "valid_bootstraps": 1970
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_frequency_capital_words",
+    "items": 39,
+    "responses": 39,
+    "no_work_n": 25,
+    "with_work_n": 14,
+    "no_work": {
+      "value": 0.6410256410256411,
+      "lo": 0.5121794871794871,
+      "hi": 0.7948717948717948,
+      "n": 39
+    },
+    "accuracy_with": {
+      "value": 0.5714285714285714,
+      "lo": 0.3,
+      "hi": 0.8181818181818182,
+      "n": 39,
+      "draws": 14,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 39,
+      "draws": 25,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_no_commas",
+    "items": 39,
+    "responses": 39,
+    "no_work_n": 1,
+    "with_work_n": 38,
+    "no_work": {
+      "value": 0.02564102564102564,
+      "lo": 0.0,
+      "hi": 0.07692307692307693,
+      "n": 39
+    },
+    "accuracy_with": {
+      "value": 0.631578947368421,
+      "lo": 0.47368421052631576,
+      "hi": 0.7837837837837838,
+      "n": 39,
+      "draws": 38,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 39,
+      "draws": 1,
+      "valid_bootstraps": 1230
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_highlighted_sections",
+    "items": 39,
+    "responses": 39,
+    "no_work_n": 0,
+    "with_work_n": 39,
+    "no_work": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 39
+    },
+    "accuracy_with": {
+      "value": 0.4358974358974359,
+      "lo": 0.28205128205128205,
+      "hi": 0.5897435897435898,
+      "n": 39,
+      "draws": 39,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": null
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_forbidden_words",
+    "items": 39,
+    "responses": 39,
+    "no_work_n": 6,
+    "with_work_n": 33,
+    "no_work": {
+      "value": 0.15384615384615385,
+      "lo": 0.05128205128205128,
+      "hi": 0.2564102564102564,
+      "n": 39
+    },
+    "accuracy_with": {
+      "value": 0.6060606060606061,
+      "lo": 0.4375,
+      "hi": 0.7714285714285715,
+      "n": 39,
+      "draws": 33,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 39,
+      "draws": 6,
+      "valid_bootstraps": 1997
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_sections",
+    "items": 39,
+    "responses": 39,
+    "no_work_n": 0,
+    "with_work_n": 39,
+    "no_work": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 39
+    },
+    "accuracy_with": {
+      "value": 0.6410256410256411,
+      "lo": 0.48717948717948717,
+      "hi": 0.7948717948717948,
+      "n": 39,
+      "draws": 39,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": null
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_placeholders",
+    "items": 39,
+    "responses": 39,
+    "no_work_n": 0,
+    "with_work_n": 39,
+    "no_work": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 39
+    },
+    "accuracy_with": {
+      "value": 0.5897435897435898,
+      "lo": 0.4358974358974359,
+      "hi": 0.7435897435897436,
+      "n": 39,
+      "draws": 39,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": null
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "verify_keyword_frequency",
+    "items": 38,
+    "responses": 38,
+    "no_work_n": 5,
+    "with_work_n": 33,
+    "no_work": {
+      "value": 0.13157894736842105,
+      "lo": 0.02631578947368421,
+      "hi": 0.23684210526315788,
+      "n": 38
+    },
+    "accuracy_with": {
+      "value": 0.6363636363636364,
+      "lo": 0.4736476608187134,
+      "hi": 0.788009404388714,
+      "n": 38,
+      "draws": 33,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n": 38,
+      "draws": 5,
+      "valid_bootstraps": 1990
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_two_responses",
+    "items": 38,
+    "responses": 38,
+    "no_work_n": 0,
+    "with_work_n": 38,
+    "no_work": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 38
+    },
+    "accuracy_with": {
+      "value": 0.4473684210526316,
+      "lo": 0.2894736842105263,
+      "hi": 0.6052631578947368,
+      "n": 38,
+      "draws": 38,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": null
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "verify_letter_frequency",
+    "items": 38,
+    "responses": 38,
+    "no_work_n": 30,
+    "with_work_n": 8,
+    "no_work": {
+      "value": 0.7894736842105263,
+      "lo": 0.6578947368421053,
+      "hi": 0.9210526315789473,
+      "n": 38
+    },
+    "accuracy_with": {
+      "value": 0.125,
+      "lo": 0.0,
+      "hi": 0.42857142857142855,
+      "n": 38,
+      "draws": 8,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 38,
+      "draws": 30,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_uppercase",
+    "items": 38,
+    "responses": 38,
+    "no_work_n": 32,
+    "with_work_n": 6,
+    "no_work": {
+      "value": 0.8421052631578947,
+      "lo": 0.7105263157894737,
+      "hi": 0.9473684210526315,
+      "n": 38
+    },
+    "accuracy_with": {
+      "value": 0.16666666666666666,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n": 38,
+      "draws": 6,
+      "valid_bootstraps": 1997
+    },
+    "accuracy_without": {
+      "value": 0.03125,
+      "lo": 0.0,
+      "hi": 0.1,
+      "n": 38,
+      "draws": 32,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "verify_paragraph_count",
+    "items": 83,
+    "responses": 83,
+    "no_work_n": 0,
+    "with_work_n": 83,
+    "no_work": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 83
+    },
+    "accuracy_with": {
+      "value": 0.5421686746987951,
+      "lo": 0.43373493975903615,
+      "hi": 0.6506024096385542,
+      "n": 83,
+      "draws": 83,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": null
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_lowercase",
+    "items": 84,
+    "responses": 84,
+    "no_work_n": 78,
+    "with_work_n": 6,
+    "no_work": {
+      "value": 0.9285714285714286,
+      "lo": 0.8690476190476191,
+      "hi": 0.9761904761904762,
+      "n": 84
+    },
+    "accuracy_with": {
+      "value": 0.16666666666666666,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n": 84,
+      "draws": 6,
+      "valid_bootstraps": 1999
+    },
+    "accuracy_without": {
+      "value": 0.02564102564102564,
+      "lo": 0.0,
+      "hi": 0.06578947368421052,
+      "n": 84,
+      "draws": 78,
+      "valid_bootstraps": 2000
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "verify_keywords",
+    "items": 83,
+    "responses": 83,
+    "no_work_n": 0,
+    "with_work_n": 83,
+    "no_work": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 83
+    },
+    "accuracy_with": {
+      "value": 0.5903614457831325,
+      "lo": 0.4819277108433735,
+      "hi": 0.6987951807228916,
+      "n": 83,
+      "draws": 83,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": null
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_paragraphs",
+    "items": 84,
+    "responses": 84,
+    "no_work_n": 1,
+    "with_work_n": 83,
+    "no_work": {
+      "value": 0.011904761904761904,
+      "lo": 0.0,
+      "hi": 0.03571428571428571,
+      "n": 84
+    },
+    "accuracy_with": {
+      "value": 0.6506024096385542,
+      "lo": 0.5476190476190477,
+      "hi": 0.75,
+      "n": 84,
+      "draws": 83,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": {
+      "value": 1.0,
+      "lo": 1.0,
+      "hi": 1.0,
+      "n": 84,
+      "draws": 1,
+      "valid_bootstraps": 1263
+    }
+  },
+  {
+    "model": "RLVR1",
+    "kind": "type",
+    "family": "gsm-test",
+    "source": "original greedy",
+    "condition": "validate_title",
+    "items": 83,
+    "responses": 83,
+    "no_work_n": 0,
+    "with_work_n": 83,
+    "no_work": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 83
+    },
+    "accuracy_with": {
+      "value": 0.6626506024096386,
+      "lo": 0.5662650602409639,
+      "hi": 0.7710843373493976,
+      "n": 83,
+      "draws": 83,
+      "valid_bootstraps": 2000
+    },
+    "accuracy_without": null
+  }
+]

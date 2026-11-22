@@ -1,5 +1,11 @@
 # Taste RL · Experiment 1
 
+## Experiment 1b, Stage 0f
+
+Saved-data analysis is complete. On the shared 500 GSM8K questions, DPO unconstrained accuracy was 60.63% [57.77%, 63.45%] and RLVR1 was 73.80% [71.07%, 76.53%]. At the common 25% median cap, the visible-work detector found no work in 6.93% of DPO responses and 80.18% of RLVR1 responses. Each checkpoint supplied 4,000 samples per condition. [DPO rows](stage0f/DPO-saved-work.json) · [RLVR1 rows](stage0f/RLVR1-saved-work.json).
+
+The metadata census verified 20 named larger-model policy checkpoints, including the six preview releases, and 62 intermediate RL snapshots. The per-size estimated resident memory at BF16 / 8-bit / 4-bit is 17.09 / 11.07 / 8.42 GiB (7B), 30.17 / 18.36 / 13.19 GiB (13B), and 62.54 / 33.50 / 20.76 GiB (32B). [Named models](stage0f/larger-checkpoints.json) · [Intermediate RL checkpoints](stage0f/larger-rl-snapshots.csv). The 1B replay and expanded N sweep are underway.
+
 ## Experiment 1b, Stage 0e
 
 Both released checkpoints finished Stage 0e. The verified outputs contain 89,784 new responses and 1,058 result records. On the common 500 GSM8K questions, RLVR1 accuracy was 73.8% uncapped, 31.1% with an ordinary median cap, and 59.7% with the permissive cap. [Full PDF](output/pdf/Taste-RL-Stage-0e.pdf) · [Methods](stage0e/METHODS.md) · [Output hashes](stage0e/verification.json).

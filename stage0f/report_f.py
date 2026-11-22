@@ -120,19 +120,30 @@ def sweep():
             para('Cells are percentages. First assign each of the eight samples to a bin within its own question, then average those item histograms. The attached compressed CSV includes the individual eight word counts and both raw-word and cap-relative bin counts for every question. Intervals for each average are in the numeric grid.')
 def catalog():
     rows=get('larger-checkpoints.json');notes=get('larger-sources.json')
-    page('4  /  Released checkpoints and RL data','Ai2 public release metadata, model cards and cited training descriptions. Download sizes count one standard weight format plus the tokenizer and configuration files needed for inference, in decimal GB. No 7B, 13B or 32B weights were downloaded or executed.')
     for fam in ('7B','13B','32B'):
-        head('OLMo 2 '+fam)
-        subset=[x for x in rows if '-'+fam in x['repo']]
-        subset.sort(key=lambda x:notes[x['repo']]['order'])
-        table(['Checkpoint','Stage','Weights (GB)','Inference download (GB)','RL dataset for this stage'],[[x['repo'].split('/')[-1],notes[x['repo']]['stage'],f"{x['weights_bytes']/1e9:.3f}",f"{x['download_bytes']/1e9:.3f}",notes[x['repo']]['dataset']] for x in subset],[245,86,90,106,258],8.4,2.4)
+        page('4  /  OLMo 2 '+fam+' release chain','Each named policy checkpoint is listed by training stage. Sizes count one standard weight format and the tokenizer and inference configuration, in decimal GB. Fit estimates appear on the following pages. The source check used metadata only.')
+        for preview in (False,True):
+            subset=[x for x in rows if '-'+fam in x['repo'] and notes[x['repo']]['preview']==preview]
+            if not subset:continue
+            head('Earlier tokenizer release' if preview else 'Published chain')
+            subset.sort(key=lambda x:notes[x['repo']]['order'])
+            table(['Checkpoint','Stage','Weights (GB)','Inference download (GB)','RL dataset named by source'],[[x['repo'].split('/')[-1],notes[x['repo']]['stage'],f"{x['weights_bytes']/1e9:.3f}",f"{x['download_bytes']/1e9:.3f}",notes[x['repo']]['dataset']] for x in subset],[230,60,89,106,290],8.4,3)
+        import csv
+        with (root/'larger-rl-snapshots.csv').open() as fp:snaps=[r for r in csv.DictReader(fp) if '-'+fam in r['repo']]
+        head('Intermediate RL snapshots')
+        for repo in sorted({r['repo'] for r in snaps}):
+            rr=[r for r in snaps if r['repo']==repo]
+            para(repo.split('/')[-1]+' · steps '+', '.join(r['branch'].split('_')[1] for r in rr)+'. The attached CSV gives each revision, byte count and estimated memory requirement.')
     page('4  /  Estimated fit on a 32 GiB card','Inference only, one active sequence at 4,096 tokens, BF16 KV cache, all weights on the device and 1.5 GiB of working space. The estimates use the published scalar counts and layer geometry. Available memory also depends on other processes and the selected engine.')
-    table(['Checkpoint','Parameters (B)','BF16 (GiB) / fit','8-bit (GiB) / fit','4-bit (GiB) / fit'],[[x['repo'].split('/')[-1],f"{x['params']/1e9:.3f}",*[f"{x['memory'][b]['estimated_GiB']:.2f} · {x['memory'][b]['verdict']}" for b in ('BF16','8-bit','4-bit')]] for x in rows],[239,94,145,145,145],8.5,2.5)
+    by_size=[next(x for x in rows if x['repo'].endswith(fam)) for fam in ('7B','13B','32B')]
+    table(['Architecture','Parameters (B)','BF16 (GiB) / fit','8-bit (GiB) / fit','4-bit (GiB) / fit'],[[x['repo'].split('/')[-1],f"{x['params']/1e9:.3f}",*[f"{x['memory'][b]['estimated_GiB']:.2f} · {x['memory'][b]['verdict']}" for b in ('BF16','8-bit','4-bit')]] for x in by_size],[239,94,145,145,145],9,4)
+    para('Every checkpoint within each size has the same parameter count and inference geometry, verified from its configuration. The estimates apply to all stages and intermediate RL snapshots of that size. The larger FP32 base-model downloads account for the difference between download size and BF16 resident weight size.')
     para('8-bit estimates store linear matrices as int8 plus FP32 row scales. The 4-bit estimates use NF4 with one FP32 scale per block of 64 linear weights. Both retain embeddings, output heads and other non-linear tensors in BF16. Engine-specific load peaks, display memory and large parallel batches can alter fit.')
     page('4  /  Larger-model sources')
     for x in rows:
         h=notes[x['repo']];title=x['repo'].split('/')[-1]
         layout.story.append(Paragraph(f'<link href="{escape(x["card"])}" color="#006D67">{escape(title)} · official model card</link>',layout.body))
+    page('4  /  Source discrepancies and training data')
     for row in get('larger-evidence.json'):
         para(row['finding'])
         layout.story.append(Paragraph(f'<link href="{escape(row["url"])}" color="#006D67">{escape(row["title"])}</link>',layout.body))
@@ -152,6 +163,6 @@ def main():
     doc.addPageTemplates([PageTemplate(id='main',frames=[Frame(26,34,792,582,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)],onPage=footer)])
     doc.build(layout.story);writer=PdfWriter();writer.append(PdfReader(buf))
     writer.add_metadata({'/Title':'Taste RL | Stage 0f'})
-    for p in [root/n for n in ('within-item-histograms.csv.gz','numeric-grid.csv.gz','DPO-saved-bins.json','RLVR1-saved-bins.json','verification.json','branches.json','larger-checkpoints.json')]:writer.add_attachment(p.name,p.read_bytes())
+    for p in [root/n for n in ('within-item-histograms.csv.gz','numeric-grid.csv.gz','DPO-saved-bins.json','RLVR1-saved-bins.json','verification.json','branches.json','larger-checkpoints.json','larger-rl-snapshots.csv')]:writer.add_attachment(p.name,p.read_bytes())
     with out.open('wb') as f_:writer.write(f_)
 if __name__=='__main__':main()

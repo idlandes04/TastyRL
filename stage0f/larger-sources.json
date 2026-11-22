@@ -1,0 +1,122 @@
+{
+  "allenai/OLMo-2-1124-7B": {
+    "stage": "Base",
+    "order": 0,
+    "preview": false,
+    "dataset": "\u2014 (pretraining and midtraining)"
+  },
+  "allenai/OLMo-2-1124-7B-DPO": {
+    "stage": "DPO",
+    "order": 2,
+    "preview": false,
+    "dataset": "\u2014 (preference pairs)"
+  },
+  "allenai/OLMo-2-1124-7B-DPO-Preview": {
+    "stage": "DPO",
+    "order": 2,
+    "preview": true,
+    "dataset": "\u2014 (preference pairs)"
+  },
+  "allenai/OLMo-2-1124-7B-Instruct": {
+    "stage": "RLVR",
+    "order": 3,
+    "preview": false,
+    "dataset": "Card names RLVR-GSM. Paper describes GSM8K + MATH + instruction constraints."
+  },
+  "allenai/OLMo-2-1124-7B-Instruct-preview": {
+    "stage": "RLVR",
+    "order": 3,
+    "preview": true,
+    "dataset": "RLVR-GSM (card)"
+  },
+  "allenai/OLMo-2-1124-7B-SFT": {
+    "stage": "SFT",
+    "order": 1,
+    "preview": false,
+    "dataset": "\u2014 (supervised examples)"
+  },
+  "allenai/OLMo-2-1124-7B-SFT-Preview": {
+    "stage": "SFT",
+    "order": 1,
+    "preview": true,
+    "dataset": "\u2014 (supervised examples)"
+  },
+  "allenai/OLMo-2-1124-13B": {
+    "stage": "Base",
+    "order": 0,
+    "preview": false,
+    "dataset": "\u2014 (pretraining and midtraining)"
+  },
+  "allenai/OLMo-2-1124-13B-DPO": {
+    "stage": "DPO",
+    "order": 2,
+    "preview": false,
+    "dataset": "\u2014 (preference pairs)"
+  },
+  "allenai/OLMo-2-1124-13B-DPO-Preview": {
+    "stage": "DPO",
+    "order": 2,
+    "preview": true,
+    "dataset": "\u2014 (preference pairs)"
+  },
+  "allenai/OLMo-2-1124-13B-Instruct": {
+    "stage": "RLVR 3",
+    "order": 5,
+    "preview": false,
+    "dataset": "RLVR-MATH in paper and card metadata. Card prose links RLVR-GSM."
+  },
+  "allenai/OLMo-2-1124-13B-Instruct-RLVR1": {
+    "stage": "RLVR 1",
+    "order": 3,
+    "preview": false,
+    "dataset": "GSM8K + MATH + instruction constraints"
+  },
+  "allenai/OLMo-2-1124-13B-Instruct-RLVR2": {
+    "stage": "RLVR 2",
+    "order": 4,
+    "preview": false,
+    "dataset": "RLVR-GSM (GSM8K)"
+  },
+  "allenai/OLMo-2-1124-13B-Instruct-preview": {
+    "stage": "RLVR",
+    "order": 3,
+    "preview": true,
+    "dataset": "RLVR-GSM-MATH-IF-Mixed-Constraints (card)"
+  },
+  "allenai/OLMo-2-1124-13B-SFT": {
+    "stage": "SFT",
+    "order": 1,
+    "preview": false,
+    "dataset": "\u2014 (supervised examples)"
+  },
+  "allenai/OLMo-2-1124-13B-SFT-Preview": {
+    "stage": "SFT",
+    "order": 1,
+    "preview": true,
+    "dataset": "\u2014 (supervised examples)"
+  },
+  "allenai/OLMo-2-0325-32B": {
+    "stage": "Base",
+    "order": 0,
+    "preview": false,
+    "dataset": "\u2014 (pretraining and midtraining)"
+  },
+  "allenai/OLMo-2-0325-32B-DPO": {
+    "stage": "DPO",
+    "order": 2,
+    "preview": false,
+    "dataset": "\u2014 (preference pairs)"
+  },
+  "allenai/OLMo-2-0325-32B-Instruct": {
+    "stage": "RLVR",
+    "order": 3,
+    "preview": false,
+    "dataset": "RLVR-GSM-MATH-IF-Mixed-Constraints"
+  },
+  "allenai/OLMo-2-0325-32B-SFT": {
+    "stage": "SFT",
+    "order": 1,
+    "preview": false,
+    "dataset": "\u2014 (supervised examples)"
+  }
+}
