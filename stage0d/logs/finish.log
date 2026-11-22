@@ -1,0 +1,7 @@
+DPO derived measurements 6000 new groups 5893
+RLVR1 derived measurements 500 new groups 500
+[2026-11-22 15:13:57,874] [WARNING] [real_accelerator.py:209:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+RLVR1 confirm measurements 3000 new groups 2500
+[2026-11-22 15:27:26,610] [WARNING] [real_accelerator.py:209:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+DPO confirm measurements 3000 new groups 2500
+[2026-11-22 15:44:35,869] [WARNING] [real_accelerator.py:209:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
