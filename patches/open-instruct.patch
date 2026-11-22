@@ -1,5 +1,5 @@
 diff --git a/open_instruct/data_loader.py b/open_instruct/data_loader.py
-index 6391fd0..48d8f22 100644
+index 6391fd0..c30a743 100644
 --- a/open_instruct/data_loader.py
 +++ b/open_instruct/data_loader.py
 @@ -627,7 +627,8 @@ def accumulate_inference_batches(
@@ -12,8 +12,18 @@ index 6391fd0..48d8f22 100644
              if not active_sampling:
                  num_prompts_sampled += 1
                  progress_bar.update(1)
-@@ -930,26 +931,20 @@ class DataPreparationActor:
+@@ -926,30 +927,31 @@ class DataPreparationActor:
+             logger.info(f"[DataPreparationActor] Restored state: training_step={self.training_step}")
  
+         self._executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="DataPrepActor")
++        self.generation_ready = threading.Event()
++        if initial_state is None:
++            self.generation_ready.set()
+         self._prep_future = self._executor.submit(self._data_preparation_loop)
+ 
++    def allow_generation(self):
++        self.generation_ready.set()
++
      def _data_preparation_loop(self):
          logger.info("[DataPreparationActor] Starting _data_preparation_loop")
 -        num_initial_prompts = self.config.async_steps * self.global_batch_size
@@ -27,6 +37,7 @@ index 6391fd0..48d8f22 100644
 -                is_eval=False,
 -            )
 +        from train_hooks import enqueue_step
++        self.generation_ready.wait()
  
          for step in range(self.training_step, self.num_training_steps):
              if self.shutdown_requested:
@@ -44,7 +55,7 @@ index 6391fd0..48d8f22 100644
                  self.generation_config,
                  num_prompts=self.global_batch_size,
                  model_dims=self.model_dims,
-@@ -958,7 +953,7 @@ class DataPreparationActor:
+@@ -958,7 +960,7 @@ class DataPreparationActor:
                  actor_manager=self.actor_manager,
                  active_sampling=self.config.active_sampling,
                  filter_zero_std_samples=self.config.filter_zero_std_samples,
@@ -53,7 +64,7 @@ index 6391fd0..48d8f22 100644
                  no_resampling_pass_rate=self.config.no_resampling_pass_rate,
                  iter_dataloader=self.iter_dataloader,
                  param_prompt_Q=self.param_prompt_Q,
-@@ -1043,7 +1038,8 @@ class DataPreparationActor:
+@@ -1043,7 +1045,8 @@ class DataPreparationActor:
                  torch.tensor(lookup_advantages[packed_mask], dtype=torch.float32)
                  for packed_mask in packed_sequences.response_masks
              ]
@@ -64,7 +75,7 @@ index 6391fd0..48d8f22 100644
              collated_data = prepare_collated_data_for_workers(
                  packed_sequences, self.dp_world_size, self.per_device_train_batch_size, self.tokenizer.pad_token_id
 diff --git a/open_instruct/grpo_fast.py b/open_instruct/grpo_fast.py
-index 0b71f5d..e99534b 100644
+index 0b71f5d..7ac9f42 100644
 --- a/open_instruct/grpo_fast.py
 +++ b/open_instruct/grpo_fast.py
 @@ -1396,6 +1396,9 @@ def setup_datasets(
@@ -77,7 +88,18 @@ index 0b71f5d..e99534b 100644
      system_prompt_override = None
      if streaming_config.system_prompt_override_file is not None:
          logger.info(f"Loading system prompt override from {streaming_config.system_prompt_override_file}")
-@@ -2285,7 +2288,7 @@ def main(
+@@ -1628,6 +1631,10 @@ def create_model_and_optimizer(
+         desc="Setting up model update group",
+     )
+     logger.info("======== ✅ model update group setup successfully =========")
++    if data_prep_actor_state is not None:
++        assert resume_training_step == data_prep_actor_state["training_step"] + 1
++        ray.get([m.broadcast_to_vllm.remote() for m in policy_group.models])
++        ray.get(_data_prep_actor.allow_generation.remote())
+ 
+     return (policy_group, vllm_engines, resume_training_step, episode, actor_manager, model_dims, _data_prep_actor)
+ 
+@@ -2285,7 +2292,7 @@ def main(
      beaker_config, wandb_url = setup_experiment_tracking(args, tc, model_config)
  
      # We have to initialize ray earlier for constructing Tools (they are implemented as ray actors).
@@ -86,7 +108,7 @@ index 0b71f5d..e99534b 100644
  
      tool_actors, tool_definitions, tool_stop_sequences = initialize_tools(tools_config, tokenizer)
      logger.info(
-@@ -2340,10 +2343,10 @@ def main(
+@@ -2340,10 +2347,10 @@ def main(
      checkpoint_state = None
      data_prep_actor_state = None
      if args.checkpoint_state_dir and os.path.exists(args.checkpoint_state_dir):
