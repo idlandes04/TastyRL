@@ -1,0 +1,50 @@
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:1348: SyntaxWarning: invalid escape sequence '\$'
+  "answer_format_regex": "(?i)Answer[ \t]*:[ \t]*\$?([A-D])\$?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:3570: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:3571: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:3616: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:3617: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:3662: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:3663: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:4496: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:4497: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:4537: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:4538: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:4584: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:4585: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:5814: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:5816: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:5863: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:5865: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:5912: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:5914: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:5958: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:5960: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:6005: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:6007: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:6058: SyntaxWarning: invalid escape sequence '\s'
+  "[\s\S]*?\\\\boxed\\{(.*?)\\}[\s\S]*?",
+/home/isaac/Projects/TastyRL/vendor/olmes/oe_eval/configs/tasks.py:6060: SyntaxWarning: invalid escape sequence '\.'
+  "(.*)\.?",

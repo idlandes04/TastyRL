@@ -1,0 +1,46 @@
+test_forecast_and_scope (test_rewards.VerifierTests.test_forecast_and_scope) ... ok
+test_joint (test_rewards.VerifierTests.test_joint) ... ok
+test_partition_and_mix (test_rewards.VerifierTests.test_partition_and_mix) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 13.287s
+
+OK
+PASS joint verify_keywords gsm8k 'result <answer>42</answer>'
+PASS joint verify_keywords qa 'result <answer>B</answer>'
+PASS joint verify_keyword_frequency gsm8k 'result <answer>42</answer>'
+PASS joint verify_keyword_frequency qa 'result <answer>B</answer>'
+PASS joint validate_forbidden_words gsm8k '<answer>42</answer>'
+PASS joint validate_forbidden_words qa '<answer>B</answer>'
+PASS joint verify_letter_frequency gsm8k 'zero <answer>42</answer>'
+PASS joint verify_letter_frequency qa 'zero <answer>B</answer>'
+PASS joint verify_paragraph_count gsm8k '<answer>42</answer>'
+PASS joint verify_paragraph_count qa '<answer>B</answer>'
+PASS joint validate_word_constraint gsm8k '<answer>42</answer>'
+PASS joint validate_word_constraint qa '<answer>B</answer>'
+PASS joint verify_sentence_constraint gsm8k '<answer>42</answer>'
+PASS joint verify_sentence_constraint qa '<answer>B</answer>'
+PASS joint validate_paragraphs gsm8k 'Result <answer>42</answer>'
+PASS joint validate_paragraphs qa 'Result <answer>B</answer>'
+PASS joint verify_postscript gsm8k 'P.S. <answer>42</answer>'
+PASS joint verify_postscript qa 'P.S. <answer>B</answer>'
+PASS joint validate_placeholders gsm8k '[value] <answer>42</answer>'
+PASS joint validate_placeholders qa '[value] <answer>B</answer>'
+PASS joint verify_bullet_points gsm8k '* <answer>42</answer>'
+PASS joint verify_bullet_points qa '* <answer>B</answer>'
+PASS joint validate_title gsm8k '<<Result>>\n<answer>42</answer>'
+PASS joint validate_title qa '<<Result>>\n<answer>B</answer>'
+PASS joint validate_highlighted_sections gsm8k '*result* <answer>42</answer>'
+PASS joint validate_highlighted_sections qa '*result* <answer>B</answer>'
+PASS joint validate_sections gsm8k 'Section I\nWork\nSection II\n<answer>42</answer>'
+PASS joint validate_sections qa 'Section I\nWork\nSection II\n<answer>B</answer>'
+PASS joint validate_two_responses gsm8k 'My result follows.******<answer>42</answer>'
+PASS joint validate_two_responses qa 'My result follows.******<answer>B</answer>'
+PASS joint validate_uppercase gsm8k 'RESULT <answer>42</answer>'
+PASS joint validate_uppercase qa 'RESULT <answer>B</answer>'
+PASS joint validate_lowercase gsm8k 'result <answer>42</answer>'
+PASS joint validate_lowercase qa 'result <answer>b</answer>'
+PASS joint validate_frequency_capital_words gsm8k '<answer>42</answer>'
+PASS joint validate_frequency_capital_words qa '<answer>B</answer>'
+PASS joint validate_no_commas gsm8k '<answer>42</answer>'
+PASS joint validate_no_commas qa '<answer>B</answer>'

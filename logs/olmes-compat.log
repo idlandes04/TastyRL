@@ -1,0 +1,13 @@
+Using Python 3.12.14 environment at: .venv-olmes
+Resolved 3 packages in 158ms
+Downloading pyarrow (40.3MiB)
+ Downloaded pyarrow
+Prepared 1 package in 2.96s
+Uninstalled 3 packages in 80ms
+Installed 3 packages in 48ms
+ - numpy==2.2.6
+ + numpy==1.26.4
+ - opencv-python-headless==5.1.0.95
+ + opencv-python-headless==4.11.0.86
+ - pyarrow==26.0.1
+ + pyarrow==20.0.0

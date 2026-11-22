@@ -1,0 +1,1 @@
+Phase 0 is in progress. Three verifier tests passed, including 38 joint witnesses across 19 constraint types. No training run has started. The throughput budget, movement gate, and time estimates remain unmeasured.

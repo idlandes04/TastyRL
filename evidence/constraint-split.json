@@ -1,0 +1,25 @@
+{
+  "TRAIN_C": [
+    "validate_forbidden_words",
+    "validate_frequency_capital_words",
+    "validate_highlighted_sections",
+    "validate_no_commas",
+    "validate_placeholders",
+    "validate_sections",
+    "validate_two_responses",
+    "validate_uppercase",
+    "validate_word_constraint",
+    "verify_bullet_points",
+    "verify_keyword_frequency",
+    "verify_letter_frequency",
+    "verify_postscript"
+  ],
+  "HELDOUT_C": [
+    "validate_lowercase",
+    "validate_paragraphs",
+    "validate_title",
+    "verify_keywords",
+    "verify_paragraph_count",
+    "verify_sentence_constraint"
+  ]
+}

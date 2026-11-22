@@ -1,0 +1,499 @@
+Using Python 3.12.14 environment at: .venv-olmes
+   Updating https://github.com/tatsu-lab/alpaca_eval.git (cd543a149df89434d8a54582c0151c0b945c3d20)
+   Updating https://github.com/allenai/OLMo.git (main)
+    Updated https://github.com/allenai/OLMo.git (090253dac6688f2532509daa7aa2eb5fae50e956)
+    Updated https://github.com/tatsu-lab/alpaca_eval.git (cd543a149df89434d8a54582c0151c0b945c3d20)
+WARN Fixing invalid version specifier by removing star after comparison operator other than equal and not equal (before: `>=3.5.*`; after: `>=3.5`)
+WARN Fixing invalid version specifier by removing star after comparison operator other than equal and not equal (before: `>=3.6.*`; after: `>=3.6`)
+WARN Fixing invalid version specifier by removing stray quotes (before: `>= '2.7'`; after: `>= 2.7`)
+Resolved 215 packages in 34.77s
+   Building ai2-olmes @ file:///home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/vendor/olmes
+   Updating https://github.com/allenai/olmes-docker.git (main)
+   Building ai2-olmo @ git+https://github.com/allenai/OLMo.git@090253dac6688f2532509daa7aa2eb5fae50e956
+   Building alpaca-eval @ git+https://github.com/tatsu-lab/alpaca_eval.git@cd543a149df89434d8a54582c0151c0b945c3d20
+Downloading pygments (1.2MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading tiktoken (1.1MiB)
+Downloading thinc (4.1MiB)
+Downloading blis (13.6MiB)
+Downloading tokenizers (3.1MiB)
+Downloading wandb (19.9MiB)
+Downloading google-api-python-client (16.4MiB)
+Downloading nvidia-cufft-cu12 (184.2MiB)
+Downloading bitsandbytes (41.1MiB)
+Downloading nvidia-cufile-cu12 (1.1MiB)
+Downloading nvidia-nccl-cu12 (307.4MiB)
+Downloading statsmodels (11.5MiB)
+Downloading lm-eval (1.6MiB)
+Downloading srsly (1.2MiB)
+Downloading nvidia-nvjitlink-cu12 (37.4MiB)
+Downloading nltk (1.4MiB)
+Downloading torch (847.9MiB)
+Downloading lxml (5.0MiB)
+Downloading zstandard (5.3MiB)
+Downloading transformers (11.4MiB)
+Downloading spacy (33.9MiB)
+Downloading nvidia-cuda-cupti-cu12 (9.8MiB)
+Downloading nvidia-cusolver-cu12 (255.1MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (84.0MiB)
+Downloading cryptography (4.5MiB)
+Downloading triton (148.4MiB)
+Downloading pandas (10.3MiB)
+Downloading botocore (16.1MiB)
+Downloading scipy (33.6MiB)
+Downloading torchao (6.8MiB)
+Downloading openai (2.3MiB)
+Downloading nvidia-cublas-cu12 (566.8MiB)
+Downloading nvidia-cusparse-cu12 (274.9MiB)
+Downloading nvidia-curand-cu12 (60.7MiB)
+Downloading aiohttp (1.8MiB)
+Downloading litellm (41.8MiB)
+      Built ai2-olmes @ file:///home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/vendor/olmes
+    Updated https://github.com/allenai/olmes-docker.git (d655f775c983cec17e9c0a98b07d2f95adbd9e2d)
+   Building olmes-docker @ git+https://github.com/allenai/olmes-docker.git@d655f775c983cec17e9c0a98b07d2f95adbd9e2d
+      Built alpaca-eval @ git+https://github.com/tatsu-lab/alpaca_eval.git@cd543a149df89434d8a54582c0151c0b945c3d20
+      Built olmes-docker @ git+https://github.com/allenai/olmes-docker.git@d655f775c983cec17e9c0a98b07d2f95adbd9e2d
+ Downloaded nvidia-cufile-cu12
+ Downloaded tiktoken
+ Downloaded srsly
+ Downloaded pygments
+ Downloaded nltk
+ Downloaded aiohttp
+   Building sqlitedict==2.1.0
+   Building rouge-score==0.1.2
+   Building pytrec-eval==0.5
+   Building word2number==1.1
+ Downloaded lm-eval
+      Built word2number==1.1
+      Built sqlitedict==2.1.0
+      Built rouge-score==0.1.2
+ Downloaded pydantic-core
+      Built ai2-olmo @ git+https://github.com/allenai/OLMo.git@090253dac6688f2532509daa7aa2eb5fae50e956
+ Downloaded openai
+ Downloaded tokenizers
+  × Failed to build `pytrec-eval==0.5`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta:__legacy__.build_wheel` failed (exit
+      status: 1)
+
+      [stdout]
+      Fetching trec_eval from
+      https://github.com/usnistgov/trec_eval/archive/v9.0.8.tar.gz.
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-312/pytrec_eval
+      copying py/__init__.py -> build/lib.linux-x86_64-cpython-312/pytrec_eval
+      running build_ext
+      building 'pytrec_eval_ext' extension
+      cc -pthread -fno-strict-overflow -Wsign-compare -Wunreachable-code
+      -DNDEBUG -g -O3 -Wall -O3 -fstack-protector -fstack-clash-protection
+      -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer
+      -mno-omit-leaf-frame-pointer -fPIC -fPIC -DVERSIONID=\"pytrec_eval\"
+      -D_GLIBCXX_USE_CXX11_ABI=0 -DP_NEEDS_GNU_CXX_NAMESPACE=1 -UNDEBUG
+      -I/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8
+      -I/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/cache/uv/builds-v0/.tmpyXNYiQ/include
+      -I/home/isaac/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/include/python3.12
+      -c
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/convert_zscores.c
+      -o
+      build/temp.linux-x86_64-cpython-312/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/convert_zscores.o
+      -g -Wall -O3
+      cc -pthread -fno-strict-overflow -Wsign-compare -Wunreachable-code
+      -DNDEBUG -g -O3 -Wall -O3 -fstack-protector -fstack-clash-protection
+      -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer
+      -mno-omit-leaf-frame-pointer -fPIC -fPIC -DVERSIONID=\"pytrec_eval\"
+      -D_GLIBCXX_USE_CXX11_ABI=0 -DP_NEEDS_GNU_CXX_NAMESPACE=1 -UNDEBUG
+      -I/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8
+      -I/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/cache/uv/builds-v0/.tmpyXNYiQ/include
+      -I/home/isaac/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/include/python3.12
+      -c
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c
+      -o
+      build/temp.linux-x86_64-cpython-312/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.o
+      -g -Wall -O3
+
+      [stderr]
+      <string>:39: DeprecationWarning: Python 3.14 will, by default, filter
+      extracted tar archives and reject files or modify their metadata. Use
+      the filter argument to control this behavior.
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/cache/uv/builds-v0/.tmpyXNYiQ/lib/python3.12/site-packages/setuptools/dist.py:599:
+      SetuptoolsDeprecationWarning: Invalid dash-separated key
+      'description-file' in 'metadata' (setup.cfg), please use the underscore
+      name 'description_file' instead.
+      !!
+
+      
+      ********************************************************************************
+              Usage of dash-separated 'description-file' will not be supported
+      in future
+              versions. Please use the underscore name 'description_file'
+      instead.
+              (Affected: pytrec_eval).
+
+              Available configuration options are listed in:
+      
+      https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
+
+              This deprecation is overdue, please update your project and
+      remove deprecated
+              calls to avoid build errors in the future.
+
+              See https://github.com/pypa/setuptools/discussions/5011 for
+      details.
+      
+      ********************************************************************************
+
+      !!
+        opt = self._enforce_underscore(opt, section)
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/cache/uv/builds-v0/.tmpyXNYiQ/lib/python3.12/site-packages/setuptools/dist.py:765:
+      SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+
+      
+      ********************************************************************************
+              Please consider removing the following classifiers in favor of a
+      SPDX license expression:
+
+              License :: OSI Approved :: MIT License
+
+              See
+      https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license
+      for details.
+      
+      ********************************************************************************
+
+      !!
+        self._finalize_license_expression()
+      warning: build_py: byte-compiling is disabled, skipping.
+
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      In function ‘form_jg_pa’:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:560:19:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        560 |     for (i = 0; i < pa->num_judged; i++) {
+            |                   ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      In function ‘add_transitives’:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:632:24:
+      warning: comparison of integer expressions of different signedness:
+      ‘long unsigned int’ and ‘long int’ [-Wsign-compare]
+        632 |     if (pa->num_judged != saved_num_judged) {
+            |                        ^~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:635:23:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        635 |         for (i = 0; i < pa->num_judged; i++) {
+            |                       ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:642:19:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        642 |     for (i = 0; i < pa->num_judged; i++) {
+            |                   ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:658:23:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        658 |         for (i = 0; i < pa->num_judged; i++) {
+            |                       ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:659:27:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        659 |             for (j = 0; j <pa-> num_judged; j++) {
+            |                           ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:666:19:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        666 |     for (i = 0; i < pa->num_judged; i++) {
+            |                   ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:671:19:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        671 |     for (i = 0; i < pa->num_judged; i++) {
+            |                   ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:672:23:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        672 |         for (j = 0; j <pa-> num_judged; j++) {
+            |                       ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      In function ‘mult_and_check_change’:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:773:19:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        773 |     for (i = 0; i < a1->num_judged; i++) {
+            |                   ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:774:23:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        774 |         for (j = 0; j < a1->num_judged; j++) {
+            |                       ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:776:27:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        776 |             for (k = 0; k < a1->num_judged; k++) {
+            |                           ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      In function ‘form_prefs_and_ranks’:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:818:12:
+      error: passing argument 4 of ‘qsort’ from incompatible pointer type
+      [-Wincompatible-pointer-types]
+        818 |            comp_sim_docno);
+            |            ^~~~~~~~~~~~~~
+            |            |
+            |            int (*)(void)
+      In file included from
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/sysfunc.h:24,
+                       from
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:10:
+      /usr/include/stdlib.h:999:34: note: expected ‘__compar_fn_t’ {aka
+      ‘int (*)(const void *, const void *)’} but argument is of type ‘int
+      (*)(void)’
+        999 |                    __compar_fn_t __compar) __nonnull ((1, 4));
+            |                    ~~~~~~~~~~~~~~^~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:142:12:
+      note: ‘comp_sim_docno’ declared here
+        142 | static int comp_sim_docno (), comp_docno (),
+      comp_results_inc_rank ();
+            |            ^~~~~~~~~~~~~~
+      /usr/include/stdlib.h:970:15: note: ‘__compar_fn_t’ declared here
+        970 | typedef int (*__compar_fn_t) (const void *, const void *);
+            |               ^~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:835:12:
+      error: passing argument 4 of ‘qsort’ from incompatible pointer type
+      [-Wincompatible-pointer-types]
+        835 |            comp_docno);
+            |            ^~~~~~~~~~
+            |            |
+            |            int (*)(void)
+      /usr/include/stdlib.h:999:34: note: expected ‘__compar_fn_t’ {aka
+      ‘int (*)(const void *, const void *)’} but argument is of type ‘int
+      (*)(void)’
+        999 |                    __compar_fn_t __compar) __nonnull ((1, 4));
+            |                    ~~~~~~~~~~~~~~^~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:142:31:
+      note: ‘comp_docno’ declared here
+        142 | static int comp_sim_docno (), comp_docno (),
+      comp_results_inc_rank ();
+            |                               ^~~~~~~~~~
+      /usr/include/stdlib.h:970:15: note: ‘__compar_fn_t’ declared here
+        970 | typedef int (*__compar_fn_t) (const void *, const void *);
+            |               ^~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:860:12:
+      error: passing argument 4 of ‘qsort’ from incompatible pointer type
+      [-Wincompatible-pointer-types]
+        860 |            comp_prefs_and_ranks_docno);
+            |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+            |            |
+            |            int (*)(void)
+      /usr/include/stdlib.h:999:34: note: expected ‘__compar_fn_t’ {aka
+      ‘int (*)(const void *, const void *)’} but argument is of type ‘int
+      (*)(void)’
+        999 |                    __compar_fn_t __compar) __nonnull ((1, 4));
+            |                    ~~~~~~~~~~~~~~^~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:141:12:
+      note: ‘comp_prefs_and_ranks_docno’ declared here
+        141 | static int comp_prefs_and_ranks_docno();
+            |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      /usr/include/stdlib.h:970:15: note: ‘__compar_fn_t’ declared here
+        970 | typedef int (*__compar_fn_t) (const void *, const void *);
+            |               ^~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:891:12:
+      error: passing argument 4 of ‘qsort’ from incompatible pointer type
+      [-Wincompatible-pointer-types]
+        891 |            comp_results_inc_rank);
+            |            ^~~~~~~~~~~~~~~~~~~~~
+            |            |
+            |            int (*)(void)
+      /usr/include/stdlib.h:999:34: note: expected ‘__compar_fn_t’ {aka
+      ‘int (*)(const void *, const void *)’} but argument is of type ‘int
+      (*)(void)’
+        999 |                    __compar_fn_t __compar) __nonnull ((1, 4));
+            |                    ~~~~~~~~~~~~~~^~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:142:46:
+      note: ‘comp_results_inc_rank’ declared here
+        142 | static int comp_sim_docno (), comp_docno (),
+      comp_results_inc_rank ();
+            |                                              ^~~~~~~~~~~~~~~~~~~~~
+      /usr/include/stdlib.h:970:15: note: ‘__compar_fn_t’ declared here
+        970 | typedef int (*__compar_fn_t) (const void *, const void *);
+            |               ^~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:911:12:
+      error: passing argument 4 of ‘qsort’ from incompatible pointer type
+      [-Wincompatible-pointer-types]
+        911 |            comp_docno);
+            |            ^~~~~~~~~~
+            |            |
+            |            int (*)(void)
+      /usr/include/stdlib.h:999:34: note: expected ‘__compar_fn_t’ {aka
+      ‘int (*)(const void *, const void *)’} but argument is of type ‘int
+      (*)(void)’
+        999 |                    __compar_fn_t __compar) __nonnull ((1, 4));
+            |                    ~~~~~~~~~~~~~~^~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:142:31:
+      note: ‘comp_docno’ declared here
+        142 | static int comp_sim_docno (), comp_docno (),
+      comp_results_inc_rank ();
+            |                               ^~~~~~~~~~
+      /usr/include/stdlib.h:970:15: note: ‘__compar_fn_t’ declared here
+        970 | typedef int (*__compar_fn_t) (const void *, const void *);
+            |               ^~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:953:12:
+      error: passing argument 4 of ‘qsort’ from incompatible pointer type
+      [-Wincompatible-pointer-types]
+        953 |            comp_prefs_and_ranks_jg_rel_level);
+            |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+            |            |
+            |            int (*)(void)
+      /usr/include/stdlib.h:999:34: note: expected ‘__compar_fn_t’ {aka
+      ‘int (*)(const void *, const void *)’} but argument is of type ‘int
+      (*)(void)’
+        999 |                    __compar_fn_t __compar) __nonnull ((1, 4));
+            |                    ~~~~~~~~~~~~~~^~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:140:12:
+      note: ‘comp_prefs_and_ranks_jg_rel_level’ declared here
+        140 | static int comp_prefs_and_ranks_jg_rel_level ();
+            |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      /usr/include/stdlib.h:970:15: note: ‘__compar_fn_t’ declared here
+        970 | typedef int (*__compar_fn_t) (const void *, const void *);
+            |               ^~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      In function ‘init_prefs_array’:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:976:19:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        976 |     for (i = 0; i < pa->num_judged; i++) {
+            |                   ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      In function ‘init_counts_array’:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:991:19:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+        991 |     for (i = 0; i < ca->num_judged; i++) {
+            |                   ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      At top level:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:999:1:
+      error: conflicting types for ‘comp_prefs_and_ranks_docno’; have
+      ‘int(PREFS_AND_RANKS *, PREFS_AND_RANKS *)’
+        999 | comp_prefs_and_ranks_docno (PREFS_AND_RANKS *ptr1,
+      PREFS_AND_RANKS *ptr2)
+            | ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:141:12:
+      note: previous declaration of ‘comp_prefs_and_ranks_docno’ with type
+      ‘int(void)’
+        141 | static int comp_prefs_and_ranks_docno();
+            |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1005:1:
+      error: conflicting types for ‘comp_prefs_and_ranks_jg_rel_level’; have
+      ‘int(PREFS_AND_RANKS *, PREFS_AND_RANKS *)’
+       1005 | comp_prefs_and_ranks_jg_rel_level (PREFS_AND_RANKS *ptr1,
+      PREFS_AND_RANKS *ptr2)
+            | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:140:12:
+      note: previous declaration of ‘comp_prefs_and_ranks_jg_rel_level’ with
+      type ‘int(void)’
+        140 | static int comp_prefs_and_ranks_jg_rel_level ();
+            |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      In function ‘comp_sim_docno’:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1017:1:
+      warning: old-style function definition [-Wold-style-definition]
+       1017 | comp_sim_docno (ptr1, ptr2)
+            | ^~~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      At top level:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1029:1:
+      error: conflicting types for ‘comp_docno’; have ‘int(DOCNO_RESULTS *,
+      DOCNO_RESULTS *)’
+       1029 | comp_docno (DOCNO_RESULTS *ptr1, DOCNO_RESULTS *ptr2)
+            | ^~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:142:31:
+      note: previous declaration of ‘comp_docno’ with type ‘int(void)’
+        142 | static int comp_sim_docno (), comp_docno (),
+      comp_results_inc_rank ();
+            |                               ^~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1035:1:
+      error: conflicting types for ‘comp_results_inc_rank’; have
+      ‘int(DOCNO_RESULTS *, DOCNO_RESULTS *)’
+       1035 | comp_results_inc_rank (DOCNO_RESULTS *ptr1, DOCNO_RESULTS *ptr2)
+            | ^~~~~~~~~~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:142:46:
+      note: previous declaration of ‘comp_results_inc_rank’ with type
+      ‘int(void)’
+        142 | static int comp_sim_docno (), comp_docno (),
+      comp_results_inc_rank ();
+            |                                              ^~~~~~~~~~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      In function ‘debug_print_prefs_array’:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1088:19:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+       1088 |     for (i = 0; i < pa->num_judged; i++) {
+            |                   ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1090:23:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+       1090 |         for (j = 0; j < pa->num_judged; j++) {
+            |                       ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      In function ‘debug_print_counts_array’:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1104:19:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+       1104 |     for (i = 0; i < ca->num_judged; i++) {
+            |                   ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1106:23:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+       1106 |         for (j = 0; j < ca->num_judged; j++) {
+            |                       ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      In function ‘debug_print_jg’:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1134:23:
+      warning: comparison of integer expressions of different signedness:
+      ‘long int’ and ‘long unsigned int’ [-Wsign-compare]
+       1134 |         for (i = 0; i < jg->prefs_array.num_judged; i++) {
+            |                       ^
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:
+      At top level:
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1035:1:
+      warning: ‘comp_results_inc_rank’ defined but not used
+      [-Wunused-function]
+       1035 | comp_results_inc_rank (DOCNO_RESULTS *ptr1, DOCNO_RESULTS *ptr2)
+            | ^~~~~~~~~~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1029:1:
+      warning: ‘comp_docno’ defined but not used [-Wunused-function]
+       1029 | comp_docno (DOCNO_RESULTS *ptr1, DOCNO_RESULTS *ptr2)
+            | ^~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:1005:1:
+      warning: ‘comp_prefs_and_ranks_jg_rel_level’ defined but not used
+      [-Wunused-function]
+       1005 | comp_prefs_and_ranks_jg_rel_level (PREFS_AND_RANKS *ptr1,
+      PREFS_AND_RANKS *ptr2)
+            | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c:999:1:
+      warning: ‘comp_prefs_and_ranks_docno’ defined but not used
+      [-Wunused-function]
+        999 | comp_prefs_and_ranks_docno (PREFS_AND_RANKS *ptr1,
+      PREFS_AND_RANKS *ptr2)
+            | ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      error: Command '['cc', '-pthread', '-fno-strict-overflow',
+      '-Wsign-compare', '-Wunreachable-code', '-DNDEBUG', '-g', '-O3',
+      '-Wall', '-O3', '-fstack-protector', '-fstack-clash-protection',
+      '-U_FORTIFY_SOURCE', '-D_FORTIFY_SOURCE=2', '-fno-omit-frame-pointer',
+      '-mno-omit-leaf-frame-pointer', '-fPIC', '-fPIC',
+      '-DVERSIONID="pytrec_eval"', '-D_GLIBCXX_USE_CXX11_ABI=0',
+      '-DP_NEEDS_GNU_CXX_NAMESPACE=1', '-UNDEBUG',
+      '-I/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8',
+      '-I/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/cache/uv/builds-v0/.tmpyXNYiQ/include',
+      '-I/home/isaac/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/include/python3.12',
+      '-c',
+      '/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.c',
+      '-o',
+      'build/temp.linux-x86_64-cpython-312/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/tmpzs0n3qz4/trec_eval-9.0.8/form_prefs_counts.o',
+      '-g', '-Wall', '-O3']' returned non-zero exit status 1.
+
+
+hint: `pytrec-eval` (v0.5) was included because `ai2-olmes` (v0.1.0) depends on `pytrec-eval`
+hint: Build failures usually indicate a problem with the package or the build environment

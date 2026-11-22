@@ -1,0 +1,50 @@
+INFO 11-21 23:51:15 [utils.py:253] non-default args: {'dtype': 'bfloat16', 'seed': 1, 'max_model_len': 4096, 'gpu_memory_utilization': 0.5, 'max_num_seqs': 96, 'disable_log_stats': True, 'enforce_eager': True, 'generation_config': 'vllm', 'model': '/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO'}
+INFO 11-21 23:51:38 [model.py:637] Resolved architecture: Olmo2ForCausalLM
+INFO 11-21 23:51:38 [model.py:1750] Using max model len 4096
+INFO 11-21 23:51:39 [scheduler.py:228] Chunked prefill is enabled with max_num_batched_tokens=8192.
+WARNING 11-21 23:51:39 [vllm.py:601] Enforce eager set, overriding optimization level to -O0
+INFO 11-21 23:51:39 [vllm.py:707] Cudagraph is disabled under eager mode
+Traceback (most recent call last):
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/scripts/qa_selection.py", line 64, in <module>
+    {"prepare":prepare,"score":score,"summarize":summarize}[sys.argv[1]]()
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/scripts/qa_selection.py", line 42, in score
+    llm=engine("models/DPO")
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/scripts/model_io.py", line 16, in engine
+    return LLM(model=str(Path(checkpoint).resolve()), dtype="bfloat16",
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/vllm/entrypoints/llm.py", line 334, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 183, in from_engine_args
+    return cls(
+           ^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/vllm/v1/engine/llm_engine.py", line 109, in __init__
+    self.engine_core = EngineCoreClient.make_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 93, in make_client
+    return SyncMPClient(vllm_config, executor_class, log_stats)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 642, in __init__
+    super().__init__(
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 471, in __init__
+    with launch_core_engines(vllm_config, executor_class, log_stats) as (
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 878, in launch_core_engines
+    with zmq_socket_ctx(
+         ^^^^^^^^^^^^^^^
+  File "/home/isaac/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/vllm/utils/network_utils.py", line 326, in zmq_socket_ctx
+    yield make_zmq_socket(ctx, path, socket_type, bind=bind, identity=identity)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/vllm/utils/network_utils.py", line 307, in make_zmq_socket
+    socket.bind(path)
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/zmq/sugar/socket.py", line 320, in bind
+    super().bind(addr)
+  File "zmq/backend/cython/_zmq.py", line 1002, in zmq.backend.cython._zmq.Socket.bind
+zmq.error.ZMQError: ipc path "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/e343cbd1-0225-40c0-bb4b-beacbaecf3cf" is longer than 107 characters (sizeof(sockaddr_un.sun_path)). zmq.IPC_PATH_MAX_LEN constant can be used to check addr length (if it is defined). (addr='ipc:///home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.local/tmp/e343cbd1-0225-40c0-bb4b-beacbaecf3cf')
