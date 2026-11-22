@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "102562db4ebc515d2c1cee028a0bc4eac7df39e0",
+    "node_id": "C_kwDOJtb2ltoAKDEwMjU2MmRiNGViYzUxNWQyYzFjZWUwMjhhMGJjNGVhYzdkZjM5ZTA",
+    "commit": {
+      "author": {
+        "name": "Hamish Ivison",
+        "email": "hamishivi@gmail.com",
+        "date": "2025-04-22T22:50:07Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-04-22T22:50:07Z"
+      },
+      "message": "Length Control Reward + other cleanup (#657)\n\n* first pass at mult verifies + max length check\n\n* update\n\n* minor tweak\n\n* fix bug\n\n* fix\n\n* bug fixes\n\n* push changes\n\n* quick change\n\n* add sequence length eval\n\n* trying a new reward function\n\n* fix\n\n* fix\n\n* better logging\n\n* add tokens per second metric\n\n* allow training with mini batches\n\n* fix index out of bound issues\n\n* return to previous setting\n\n* change it back, but per_device_train_batch_size > 1 does not work.\n\n* ok now pdbs>1 should work, accumulation steps was wrong\n\n* update tokens per second calculation based on iteration instead\n\n* add data thread\n\n* graceful shutdown\n\n* making the save logic works\n\n* refactor\n\n* Fixes here\n\n* remove unused\n\n* add better traceback\n\n* pin collatoed tensors\n\n* send the queries data early, so as not to block the data preparation thread.\n\n* push GRPO scripts\n\n* Apply suggestions from code review\n\nCo-authored-by: Nathan Lambert <nathanl@allenai.org>\n\n* update docs, remove unused stuff\n\n* refactor\n\n* change how tps is calculated\n\n* auto set gpu memory utilization for single gpu\n\n* add a manual eos token for starting from base\n\n* try up to\n\n* fix\n\n* fix\n\n* make reward_fn more accessible\n\n* quick change\n\n* add arithmetic reward\n\n* push changes\n\n* initial stab at more advanced verifiers\n\n* fix\n\n* swap to numeric scores always\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* i am silly\n\n* fix max len func\n\n* fix bug\n\n* fix bug\n\n* fix bug\n\n* fix bug\n\n* fix bug\n\n* fix logging?\n\n* fix logging?\n\n* fix logging?\n\n* fix logging?\n\n* lint\n\n* edits for grpo fast\n\n* lint\n\n* trying sometibg\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* add comment\n\n* Update open_instruct/grpo_fast.py\n\nCo-authored-by: Costa Huang <costa.huang@outlook.com>\n\n* costa comment\n\n* edit ppo\n\n* fix\n\n* fix\n\n* fix\n\n* dbl len\n\n* higher weight\n\n* fix padding thing\n\n* fix padding thing\n\n* fix\n\n* try neg\n\n* try original stuff\n\n* fix epoch logging\n\n* mean instead of sum KL logging\n\n* fix\n\n* tulu thinker template\n\n* tulu thinker dataset\n\n* add thinker reward, edit base format reward\n\n* fix\n\n* update data creation scripts\n\n* new format for tulu thinker\n\n* some fixes\n\n* further data tweaks\n\n* some fixes\n\n* fix reward\n\n* fix reward\n\n* fix data formatting.\n\n* remove thinking removal in chat template\n\n* tryin something\n\n* new reewards, downweight\n\n* new reward stuff\n\n* fix\n\n* cleanup for pr\n\n* cleanup\n\n* lint\n\n* remove todo\n\n* feedback\n\n---------\n\nCo-authored-by: Costa Huang <costa.huang@outlook.com>\nCo-authored-by: Nathan Lambert <nathanl@allenai.org>",
+      "tree": {
+        "sha": "81e9f47a60f8c4a079d74d8e148b83f46b7b32b7",
+        "url": "https://api.github.com/repos/allenai/open-instruct/git/trees/81e9f47a60f8c4a079d74d8e148b83f46b7b32b7"
+      },
+      "url": "https://api.github.com/repos/allenai/open-instruct/git/commits/102562db4ebc515d2c1cee028a0bc4eac7df39e0",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoCB0fCRC1aQ7uu5UhlAAAGPoQAKA/A5Y0lu3LLIRylpXS4pAA\nR7AkgSQnfPcMuKHWmCwGf7DCMRbLL56qaorViq5IMZuLDT06PFykCweENlN4pvjj\nA5Bo5bBOCbQxYWfdSRU8UjLM93qrlLOkJA+5uaZh61rl+GND8gyIZ94qFjz9EBFk\nfCHMJMsUEezIfdPkFojRK5YE4PQZ94FlYi6RTrLLBIV3BUJ+QMhlm7uHyxQPyiAr\nb5GO1Er7WDt6X0j5F1JZEZbaUqQCQy2xJb9HTH6WPKV1z03v3Faovr1RtTaDX9nF\nnCVAEW04xQVyffm5El9E+0sYpMlkMdZAOZOHlc6sUunF4fsEDgaq4uh26EwcOhpy\nUlS2hxIX8Z6OI4W+ZKCsz0GdZcZYm5wxxkY+l+YvWEEIdElrifb4DwwgXQZh/qrk\nPtdiZC1W1EtIVSIP2SZQNyI/UbPgyhxgvjV8F1snCyqpKZsJ3gm40y/t5BV8Wlk4\n5yihRd6IR76AM52C+vSbxeyBz4H9lBeT7TxDxCeO5dMmWcrSokNYB0FMpJaZfsYk\nq9yevkLzE7V73rL8+96bLVblnQ4bOR0HigG/Yww08PiNr+RRVUKU2HZNDiukgLuH\n+9EGKCS8kP+dHXOdYeBuDbTsvoucPDHskbh+jiC/iGRNIzpasU4Ohi47IVHEiBZb\nikvIqXmcwTCbNKhzFpx1\n=uatq\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 81e9f47a60f8c4a079d74d8e148b83f46b7b32b7\nparent b5f60321d8186500d10660e3d7b575ae619a678b\nauthor Hamish Ivison <hamishivi@gmail.com> 1745362207 +1000\ncommitter GitHub <noreply@github.com> 1745362207 +1000\n\nLength Control Reward + other cleanup (#657)\n\n* first pass at mult verifies + max length check\n\n* update\n\n* minor tweak\n\n* fix bug\n\n* fix\n\n* bug fixes\n\n* push changes\n\n* quick change\n\n* add sequence length eval\n\n* trying a new reward function\n\n* fix\n\n* fix\n\n* better logging\n\n* add tokens per second metric\n\n* allow training with mini batches\n\n* fix index out of bound issues\n\n* return to previous setting\n\n* change it back, but per_device_train_batch_size > 1 does not work.\n\n* ok now pdbs>1 should work, accumulation steps was wrong\n\n* update tokens per second calculation based on iteration instead\n\n* add data thread\n\n* graceful shutdown\n\n* making the save logic works\n\n* refactor\n\n* Fixes here\n\n* remove unused\n\n* add better traceback\n\n* pin collatoed tensors\n\n* send the queries data early, so as not to block the data preparation thread.\n\n* push GRPO scripts\n\n* Apply suggestions from code review\n\nCo-authored-by: Nathan Lambert <nathanl@allenai.org>\n\n* update docs, remove unused stuff\n\n* refactor\n\n* change how tps is calculated\n\n* auto set gpu memory utilization for single gpu\n\n* add a manual eos token for starting from base\n\n* try up to\n\n* fix\n\n* fix\n\n* make reward_fn more accessible\n\n* quick change\n\n* add arithmetic reward\n\n* push changes\n\n* initial stab at more advanced verifiers\n\n* fix\n\n* swap to numeric scores always\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* i am silly\n\n* fix max len func\n\n* fix bug\n\n* fix bug\n\n* fix bug\n\n* fix bug\n\n* fix bug\n\n* fix logging?\n\n* fix logging?\n\n* fix logging?\n\n* fix logging?\n\n* lint\n\n* edits for grpo fast\n\n* lint\n\n* trying sometibg\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* fix\n\n* add comment\n\n* Update open_instruct/grpo_fast.py\n\nCo-authored-by: Costa Huang <costa.huang@outlook.com>\n\n* costa comment\n\n* edit ppo\n\n* fix\n\n* fix\n\n* fix\n\n* dbl len\n\n* higher weight\n\n* fix padding thing\n\n* fix padding thing\n\n* fix\n\n* try neg\n\n* try original stuff\n\n* fix epoch logging\n\n* mean instead of sum KL logging\n\n* fix\n\n* tulu thinker template\n\n* tulu thinker dataset\n\n* add thinker reward, edit base format reward\n\n* fix\n\n* update data creation scripts\n\n* new format for tulu thinker\n\n* some fixes\n\n* further data tweaks\n\n* some fixes\n\n* fix reward\n\n* fix reward\n\n* fix data formatting.\n\n* remove thinking removal in chat template\n\n* tryin something\n\n* new reewards, downweight\n\n* new reward stuff\n\n* fix\n\n* cleanup for pr\n\n* cleanup\n\n* lint\n\n* remove todo\n\n* feedback\n\n---------\n\nCo-authored-by: Costa Huang <costa.huang@outlook.com>\nCo-authored-by: Nathan Lambert <nathanl@allenai.org>",
+        "verified_at": "2025-04-22T22:50:11Z"
+      }
+    },
+    "url": "https://api.github.com/repos/allenai/open-instruct/commits/102562db4ebc515d2c1cee028a0bc4eac7df39e0",
+    "html_url": "https://github.com/allenai/open-instruct/commit/102562db4ebc515d2c1cee028a0bc4eac7df39e0",
+    "comments_url": "https://api.github.com/repos/allenai/open-instruct/commits/102562db4ebc515d2c1cee028a0bc4eac7df39e0/comments",
+    "author": {
+      "login": "hamishivi",
+      "id": 17692805,
+      "node_id": "MDQ6VXNlcjE3NjkyODA1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17692805?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/hamishivi",
+      "html_url": "https://github.com/hamishivi",
+      "followers_url": "https://api.github.com/users/hamishivi/followers",
+      "following_url": "https://api.github.com/users/hamishivi/following{/other_user}",
+      "gists_url": "https://api.github.com/users/hamishivi/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/hamishivi/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/hamishivi/subscriptions",
+      "organizations_url": "https://api.github.com/users/hamishivi/orgs",
+      "repos_url": "https://api.github.com/users/hamishivi/repos",
+      "events_url": "https://api.github.com/users/hamishivi/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/hamishivi/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b5f60321d8186500d10660e3d7b575ae619a678b",
+        "url": "https://api.github.com/repos/allenai/open-instruct/commits/b5f60321d8186500d10660e3d7b575ae619a678b",
+        "html_url": "https://github.com/allenai/open-instruct/commit/b5f60321d8186500d10660e3d7b575ae619a678b"
+      }
+    ]
+  }
+]

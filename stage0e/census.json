@@ -1,0 +1,74 @@
+{
+  "total": 29946,
+  "dataset": {
+    "MATH": 7500,
+    "gsm8k": 7473,
+    "ifeval": 14973
+  },
+  "functions": {
+    "validate_lowercase": 622,
+    "verify_paragraph_count": 614,
+    "validate_no_commas": 628,
+    "verify_keyword_frequency": 648,
+    "validate_quotation": 647,
+    "validate_highlighted_sections": 646,
+    "validate_repeat_prompt": 604,
+    "validate_paragraphs": 614,
+    "validate_json_format": 624,
+    "verify_letter_frequency": 619,
+    "validate_frequency_capital_words": 618,
+    "verify_sentence_constraint": 605,
+    "validate_end": 618,
+    "validate_uppercase": 631,
+    "validate_sections": 655,
+    "validate_forbidden_words": 617,
+    "validate_choice": 615,
+    "validate_title": 610,
+    "validate_word_constraint": 618,
+    "verify_postscript": 643,
+    "validate_placeholders": 629,
+    "verify_bullet_points": 621,
+    "validate_two_responses": 617,
+    "verify_keywords": 610
+  },
+  "bounds": [
+    {
+      "unit": "sentences",
+      "quantifier": "around",
+      "count": 198
+    },
+    {
+      "unit": "sentences",
+      "quantifier": "at least",
+      "count": 201
+    },
+    {
+      "unit": "sentences",
+      "quantifier": "at most",
+      "count": 206
+    },
+    {
+      "unit": "words",
+      "quantifier": "around",
+      "count": 209
+    },
+    {
+      "unit": "words",
+      "quantifier": "at least",
+      "count": 221
+    },
+    {
+      "unit": "words",
+      "quantifier": "at most",
+      "count": 188
+    }
+  ],
+  "hard": 816,
+  "length": 1223,
+  "sha256": "d4ff1f9c054129bfad71876be125c58c5eb18b4d57e8729c86fcfc126f2df300",
+  "unique_hard_rendered": 816,
+  "unique_hard_base": 731,
+  "attachment_matches": {
+    "1": 1223
+  }
+}
