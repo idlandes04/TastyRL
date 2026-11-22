@@ -1,1 +1,1 @@
-Phase 1 complete. 33.51 s/step, B=330 steps and 84480 episodes per run. Estimated training time 3.07 hours per B. Phase ETAs in evidence/a4/eta.json.
+Pre-Phase 2a code tag experiment-1-pre-phase-2a at 807594a8431ca71b5f70e1b231331a75c7e1ab06.

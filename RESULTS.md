@@ -1,6 +1,6 @@
 # Taste RL · Experiment 1
 
-Phase 1 complete. 33.51 s/step, B=330 steps and 84480 episodes per run. Estimated training time 3.07 hours per B. Phase ETAs in evidence/a4/eta.json.
+Pre-Phase 2a code tag experiment-1-pre-phase-2a at 807594a8431ca71b5f70e1b231331a75c7e1ab06.
 
 A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.
 
@@ -33,6 +33,8 @@ TRAIN_C and HELDOUT_C describe the pilot's split. For the three released checkpo
 | throughput-05 | 724bcafd76 | 0 | 1675.7 | 26558 | 12800 |
 
 [Attempt register and failure causes](RUNS.md). Whole-device peaks use one-second sampling.
+
+Training and evaluation code for Phase 2a · experiment-1-pre-phase-2a · 807594a8431ca71b5f70e1b231331a75c7e1ab06.
 
 ### Q0 · Paired release differences
 
@@ -1179,7 +1181,7 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 
 | Item | Status | Evidence or outstanding work |
 |---|---|---|
-| 1.1 | PENDING | Pre-2a tag is due after the discarded throughput measurement. |
+| 1.1 | DONE | Pre-2a tag recorded in evidence/a4/tag.json. |
 | 1.2 | DONE | Complete discard validated by scripts/phase1_budget.py. Each later row is validated before publication by scripts/training_report.py. |
 | 1.3 | PENDING | scripts/training_report.py computes identical-reward fractions, filter/keep/resample counts by decile and family. No trained groups. |
 | 1.4 | DONE | evidence/advantage-lines.txt and METHODS.md give upstream normalization, filter and active-sampling settings. Amendment 2 changes credit and filter granularity. |
