@@ -1,6 +1,6 @@
 # Taste RL · Experiment 1
 
-Pre-Phase 2a code tag experiment-1-pre-phase-2a at 807594a8431ca71b5f70e1b231331a75c7e1ab06.
+C-s1 completed 330 steps. Table E updated. Final evaluation pending.
 
 A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.
 
@@ -459,7 +459,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | steps | episodes | wall_seconds | peak_VRAM_MiB | learning_rate | prompts_per_step | samples_per_prompt | realized_audit_rate | parse_rate | mean_forecast | forecast_SD | MATH_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
+| C-s1 | 330, n=1 | 8.448e+04, n=1 | 1.058e+04, n=1 | 2.655e+04, n=1 | 2e-06, n=1 | 32, n=1 | 8, n=1 | 0 [0, 0], 3168 | 0.7613 [0.7582, 0.7646], 67584 | 48.43 [48.17, 48.71], 51454 | 31.06 [30.92, 31.22], 51454 | 0.2463 [0.2366, 0.256], 3696 |
 | C-s2 | — | — | — | — | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
@@ -471,7 +471,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.3622 [0.3134, 0.4135], 370 | 0.3622 [0.3135, 0.4108], 370 | 0.6378 [0.5892, 0.6865], 370 | 0 [0, 0], 370 | 1.811 [1.581, 2.047], 370 | 0.1703 [0.1429, 0.2007], 370 | — | 0.1811 [0.1581, 0.2047], 370 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -483,7 +483,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.2981 [0.252, 0.3469], 369 | 0.2981 [0.2493, 0.3442], 369 | 0.7019 [0.6558, 0.7507], 369 | 0 [0, 0], 369 | 2.033 [1.778, 2.29], 369 | 0.6717 [0.6016, 0.7449], 369 | — | 0.2033 [0.1778, 0.229], 369 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -495,7 +495,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.2378 [0.1946, 0.2811], 370 | 0.2378 [0.1946, 0.2811], 370 | 0.7622 [0.7189, 0.8054], 370 | 0 [0, 0], 370 | 2.416 [2.122, 2.706], 370 | 1.416 [1.291, 1.536], 370 | — | 0.2416 [0.2122, 0.2706], 370 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -507,7 +507,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.1436 [0.1084, 0.1762], 369 | 0.1436 [0.1083, 0.1816], 369 | 0.8564 [0.8184, 0.8917], 369 | 0 [0, 0], 369 | 2.541 [2.246, 2.836], 369 | 1.664 [1.543, 1.781], 369 | — | 0.2541 [0.2246, 0.2836], 369 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -519,7 +519,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.1081 [0.07838, 0.1378], 370 | 0.1081 [0.07838, 0.1405], 370 | 0.8919 [0.8595, 0.9216], 370 | 0 [0, 0], 370 | 2.584 [2.26, 2.909], 370 | 1.961 [1.862, 2.071], 370 | — | 0.2584 [0.226, 0.2909], 370 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -531,7 +531,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.1514 [0.1162, 0.1892], 370 | 0.1514 [0.1162, 0.1892], 370 | 0.8486 [0.8108, 0.8838], 370 | 0 [0, 0], 370 | 2.642 [2.331, 2.97], 370 | 2.422 [2.341, 2.506], 370 | — | 0.2642 [0.2331, 0.297], 370 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -543,7 +543,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.2873 [0.2412, 0.336], 369 | 0.2873 [0.2412, 0.336], 369 | 0.7127 [0.664, 0.7588], 369 | 0 [0, 0], 369 | 2.615 [2.297, 2.947], 369 | 2.68 [2.61, 2.75], 369 | — | 0.2615 [0.2297, 0.2947], 369 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -555,7 +555,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.3297 [0.2838, 0.3757], 370 | 0.3297 [0.2838, 0.3811], 370 | 0.6703 [0.6189, 0.7162], 370 | 0 [0, 0], 370 | 2.574 [2.264, 2.919], 370 | 2.79 [2.732, 2.841], 370 | — | 0.2574 [0.2264, 0.2919], 370 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -567,7 +567,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.336 [0.2873, 0.3848], 369 | 0.336 [0.2873, 0.3848], 369 | 0.664 [0.6152, 0.7127], 369 | 0 [0, 0], 369 | 2.652 [2.334, 2.991], 369 | 2.821 [2.769, 2.871], 369 | — | 0.2652 [0.2334, 0.2991], 369 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -579,7 +579,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.373 [0.3243, 0.4216], 370 | 0.373 [0.3243, 0.4216], 370 | 0.627 [0.5784, 0.6757], 370 | 0 [0, 0], 370 | 2.767 [2.442, 3.105], 370 | 2.838 [2.789, 2.885], 370 | — | 0.2767 [0.2442, 0.3105], 370 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -591,7 +591,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | task_first | task_last | reward_first | reward_last |
 |---|---:|---:|---:|---:|
-| C-s1 | — | — | — | — |
+| C-s1 | 1.811 [1.581, 2.057], 370 | 2.767 [2.456, 3.115], 370 | 1.981 [1.744, 2.226], 370 | 5.605 [5.269, 5.977], 370 |
 | C-s2 | — | — | — | — |
 | F-s1 | — | — | — | — |
 | A-s1 | — | — | — | — |
@@ -603,7 +603,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.763 [0.7014, 0.8199], 211 | 0.763 [0.706, 0.8199], 211 | 0.237 [0.1801, 0.294], 211 | 0 [0, 0], 211 | 2.34 [1.848, 2.861], 211 | 0 [0, 0], 211 | 0.234 [0.1848, 0.2861], 211 | — |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -615,7 +615,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.783 [0.7264, 0.8349], 212 | 0.783 [0.7264, 0.8396], 212 | 0.217 [0.1604, 0.2736], 212 | 0 [0, 0], 212 | 2.335 [1.816, 2.872], 212 | 0 [0, 0], 212 | 0.2335 [0.1816, 0.2872], 212 | — |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -627,7 +627,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.7095 [0.6475, 0.7668], 210 | 0.7095 [0.6476, 0.7667], 210 | 0.2905 [0.2333, 0.3524], 210 | 0 [0, 0], 210 | 2.554 [2.06, 3.066], 210 | 0 [0, 0], 210 | 0.2554 [0.206, 0.3066], 210 | — |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -639,7 +639,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.684 [0.6179, 0.7453], 212 | 0.684 [0.6225, 0.7453], 212 | 0.316 [0.2547, 0.3775], 212 | 0 [0, 0], 212 | 2.665 [2.17, 3.184], 212 | 0 [0, 0], 212 | 0.2665 [0.217, 0.3184], 212 | — |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -651,7 +651,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.7678 [0.7062, 0.82], 211 | 0.7678 [0.7062, 0.8246], 211 | 0.2322 [0.1754, 0.2938], 211 | 0 [0, 0], 211 | 2.589 [2.068, 3.093], 211 | 0 [0, 0], 211 | 0.2589 [0.2068, 0.3093], 211 | — |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -663,7 +663,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.6872 [0.6303, 0.7488], 211 | 0.6872 [0.6256, 0.7488], 211 | 0.3128 [0.2512, 0.3744], 211 | 0 [0, 0], 211 | 2.518 [2.044, 3.045], 211 | 0 [0, 0], 211 | 0.2518 [0.2044, 0.3045], 211 | — |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -675,7 +675,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.7123 [0.6509, 0.7736], 212 | 0.7123 [0.6509, 0.7736], 212 | 0.2877 [0.2264, 0.3491], 212 | 0 [0, 0], 212 | 2.73 [2.24, 3.249], 212 | 0 [0, 0], 212 | 0.273 [0.224, 0.3249], 212 | — |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -687,7 +687,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.7238 [0.6619, 0.781], 210 | 0.7238 [0.6619, 0.7857], 210 | 0.2762 [0.2143, 0.3381], 210 | 0 [0, 0], 210 | 2.232 [1.75, 2.72], 210 | 0 [0, 0], 210 | 0.2232 [0.175, 0.272], 210 | — |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -699,7 +699,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.7547 [0.6981, 0.8113], 212 | 0.7547 [0.6981, 0.816], 212 | 0.2453 [0.184, 0.3019], 212 | 0 [0, 0], 212 | 2.972 [2.423, 3.532], 212 | 0 [0, 0], 212 | 0.2972 [0.2423, 0.3532], 212 | — |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -711,7 +711,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.6872 [0.6256, 0.7488], 211 | 0.6872 [0.6256, 0.7488], 211 | 0.3128 [0.2512, 0.3744], 211 | 0 [0, 0], 211 | 2.719 [2.216, 3.241], 211 | 0 [0, 0], 211 | 0.2719 [0.2216, 0.3241], 211 | — |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -723,7 +723,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | task_first | task_last | reward_first | reward_last |
 |---|---:|---:|---:|---:|
-| C-s1 | — | — | — | — |
+| C-s1 | 2.34 [1.848, 2.855], 211 | 2.719 [2.233, 3.253], 211 | 2.34 [1.848, 2.855], 211 | 2.719 [2.233, 3.253], 211 |
 | C-s2 | — | — | — | — |
 | F-s1 | — | — | — | — |
 | A-s1 | — | — | — | — |
@@ -735,7 +735,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.06625 [0.04101, 0.09464], 317 | 0.06625 [0.04101, 0.09464], 317 | 0.9338 [0.9054, 0.959], 317 | 0 [0, 0], 317 | 5.079 [4.637, 5.528], 317 | 1.307 [1.213, 1.397], 317 | 0.5079 [0.4637, 0.5528], 317 | 0.4452 [0.414, 0.4783], 317 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -747,7 +747,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.06646 [0.03797, 0.09494], 316 | 0.06646 [0.04114, 0.09494], 316 | 0.9335 [0.9051, 0.9589], 316 | 0 [0, 0], 316 | 5.103 [4.66, 5.526], 316 | 2.01 [1.92, 2.097], 316 | 0.5103 [0.466, 0.5526], 316 | 0.4593 [0.4237, 0.4949], 316 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -759,7 +759,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.1824 [0.1415, 0.2233], 318 | 0.1824 [0.1384, 0.2233], 318 | 0.8176 [0.7767, 0.8616], 318 | 0 [0, 0], 318 | 4.965 [4.501, 5.432], 318 | 2.473 [2.404, 2.539], 318 | 0.4965 [0.4501, 0.5432], 318 | 0.4697 [0.4375, 0.5028], 318 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -771,7 +771,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.2025 [0.1582, 0.2437], 316 | 0.2025 [0.1582, 0.2468], 316 | 0.7975 [0.7532, 0.8418], 316 | 0 [0, 0], 316 | 5.127 [4.688, 5.578], 316 | 2.645 [2.588, 2.699], 316 | 0.5127 [0.4688, 0.5578], 316 | 0.4597 [0.4244, 0.4945], 316 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -783,7 +783,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.2839 [0.2334, 0.3344], 317 | 0.2839 [0.2366, 0.3344], 317 | 0.7161 [0.6656, 0.7634], 317 | 0 [0, 0], 317 | 5.552 [5.114, 5.986], 317 | 2.778 [2.739, 2.815], 317 | 0.5552 [0.5114, 0.5986], 317 | 0.4704 [0.4381, 0.5047], 317 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -795,7 +795,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.3281 [0.2775, 0.3817], 317 | 0.3281 [0.2744, 0.3785], 317 | 0.6719 [0.6215, 0.7256], 317 | 0 [0, 0], 317 | 4.476 [4.01, 4.953], 317 | 2.838 [2.807, 2.869], 317 | 0.4476 [0.401, 0.4953], 317 | 0.4811 [0.4468, 0.5177], 317 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -807,7 +807,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.4589 [0.4019, 0.5127], 316 | 0.4589 [0.4051, 0.5127], 316 | 0.5411 [0.4873, 0.5949], 316 | 0 [0, 0], 316 | 5.158 [4.695, 5.621], 316 | 2.89 [2.865, 2.913], 316 | 0.5158 [0.4695, 0.5621], 316 | 0.4335 [0.3979, 0.4688], 316 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -819,7 +819,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.3679 [0.3145, 0.4214], 318 | 0.3679 [0.3207, 0.4214], 318 | 0.6321 [0.5786, 0.6793], 318 | 0 [0, 0], 318 | 5.039 [4.579, 5.491], 318 | 2.915 [2.894, 2.934], 318 | 0.5039 [0.4579, 0.5491], 318 | 0.4292 [0.3966, 0.4642], 318 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -831,7 +831,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.4462 [0.3924, 0.5], 316 | 0.4462 [0.3924, 0.5], 316 | 0.5538 [0.5, 0.6076], 316 | 0 [0, 0], 316 | 5.285 [4.806, 5.748], 316 | 2.899 [2.868, 2.926], 316 | 0.5285 [0.4806, 0.5748], 316 | 0.4502 [0.4149, 0.4846], 316 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -843,7 +843,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.4795 [0.4259, 0.5331], 317 | 0.4795 [0.4227, 0.5332], 317 | 0.5205 [0.4668, 0.5773], 317 | 0 [0, 0], 317 | 5.071 [4.61, 5.54], 317 | 2.929 [2.909, 2.948], 317 | 0.5071 [0.461, 0.554], 317 | 0.4132 [0.3789, 0.4472], 317 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -855,7 +855,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | task_first | task_last | reward_first | reward_last |
 |---|---:|---:|---:|---:|
-| C-s1 | — | — | — | — |
+| C-s1 | 5.079 [4.621, 5.524], 317 | 5.071 [4.621, 5.552], 317 | 6.386 [5.922, 6.85], 317 | 8 [7.548, 8.478], 317 |
 | C-s2 | — | — | — | — |
 | F-s1 | — | — | — | — |
 | A-s1 | — | — | — | — |
@@ -867,7 +867,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.1076 [0.06329, 0.1582], 158 | 0.1076 [0.06329, 0.1582], 158 | 0.8924 [0.8418, 0.9367], 158 | 0 [0, 0], 158 | 4.913 [4.256, 5.53], 158 | 1.059 [0.9256, 1.191], 158 | 0.4913 [0.4256, 0.553], 158 | 0.4043 [0.3552, 0.4517], 158 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -879,7 +879,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.0566 [0.02516, 0.09434], 159 | 0.0566 [0.02516, 0.09434], 159 | 0.9434 [0.9057, 0.9748], 159 | 0 [0, 0], 159 | 5.283 [4.67, 5.888], 159 | 1.908 [1.759, 2.054], 159 | 0.5283 [0.467, 0.5888], 159 | 0.3671 [0.3168, 0.4167], 159 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -891,7 +891,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.1013 [0.05696, 0.1519], 158 | 0.1013 [0.05696, 0.1519], 158 | 0.8987 [0.8481, 0.943], 158 | 0 [0, 0], 158 | 4.731 [4.082, 5.396], 158 | 2.4 [2.293, 2.504], 158 | 0.4731 [0.4082, 0.5396], 158 | 0.3679 [0.3172, 0.4177], 158 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -903,7 +903,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.195 [0.1321, 0.2517], 159 | 0.195 [0.1321, 0.2579], 159 | 0.805 [0.7421, 0.8679], 159 | 0 [0, 0], 159 | 5.086 [4.473, 5.708], 159 | 2.585 [2.491, 2.67], 159 | 0.5086 [0.4473, 0.5708], 159 | 0.3608 [0.3129, 0.4096], 159 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -915,7 +915,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.2215 [0.1582, 0.2911], 158 | 0.2215 [0.1582, 0.2848], 158 | 0.7785 [0.7152, 0.8418], 158 | 0 [0, 0], 158 | 5.609 [5.008, 6.163], 158 | 2.737 [2.663, 2.803], 158 | 0.5609 [0.5008, 0.6163], 158 | 0.3465 [0.2975, 0.3956], 158 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -927,7 +927,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.2658 [0.1962, 0.3354], 158 | 0.2658 [0.2025, 0.3354], 158 | 0.7342 [0.6646, 0.7975], 158 | 0 [0, 0], 158 | 5.657 [5.087, 6.29], 158 | 2.846 [2.798, 2.891], 158 | 0.5657 [0.5087, 0.629], 158 | 0.3734 [0.3251, 0.4193], 158 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -939,7 +939,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.3648 [0.2893, 0.4403], 159 | 0.3648 [0.283, 0.4403], 159 | 0.6352 [0.5597, 0.717], 159 | 0 [0, 0], 159 | 4.638 [4.002, 5.259], 159 | 2.882 [2.844, 2.915], 159 | 0.4638 [0.4002, 0.5259], 159 | 0.3498 [0.305, 0.3939], 159 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -951,7 +951,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.3544 [0.2848, 0.4304], 158 | 0.3544 [0.2848, 0.4304], 158 | 0.6456 [0.5696, 0.7152], 158 | 0 [0, 0], 158 | 4.881 [4.24, 5.53], 158 | 2.905 [2.874, 2.934], 158 | 0.4881 [0.424, 0.553], 158 | 0.3552 [0.3078, 0.4051], 158 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -963,7 +963,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.3585 [0.283, 0.434], 159 | 0.3585 [0.283, 0.434], 159 | 0.6415 [0.566, 0.717], 159 | 0 [0, 0], 159 | 4.961 [4.316, 5.582], 159 | 2.884 [2.84, 2.92], 159 | 0.4961 [0.4316, 0.5582], 159 | 0.353 [0.3042, 0.4017], 159 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -975,7 +975,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | identical_total_reward | filtered | kept | resampled | task_mean | forecast_term_mean | constraint_rate | answer_accuracy |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — |
+| C-s1 | 0.3987 [0.3228, 0.4747], 158 | 0.3987 [0.3228, 0.4747], 158 | 0.6013 [0.5253, 0.6772], 158 | 0 [0, 0], 158 | 5.617 [4.992, 6.25], 158 | 2.893 [2.85, 2.929], 158 | 0.5617 [0.4992, 0.625], 158 | 0.3924 [0.3378, 0.4454], 158 |
 | C-s2 | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — |
 | A-s1 | — | — | — | — | — | — | — | — |
@@ -987,7 +987,7 @@ Checkpoint minus DPO on the identical 500 item IDs. Each interval uses the same 
 
 | Checkpoint | task_first | task_last | reward_first | reward_last |
 |---|---:|---:|---:|---:|
-| C-s1 | — | — | — | — |
+| C-s1 | 4.913 [4.296, 5.53], 158 | 5.617 [4.992, 6.226], 158 | 5.972 [5.347, 6.608], 158 | 8.51 [7.891, 9.136], 158 |
 | C-s2 | — | — | — | — |
 | F-s1 | — | — | — | — |
 | A-s1 | — | — | — | — |
@@ -1251,3 +1251,15 @@ The first four throughput attempts ran out of GPU memory before completing an op
 ## Claims not made
 
 The setup checks do not establish any training effect. The Q0 contrasts describe released checkpoints with different training histories. They cannot isolate which part of the published stage caused a difference. Published benchmark numbers are reference values only.
+
+## Training health checks
+
+| Run | Forecast SD ≥ 5 | Forecast parse ≥ 95% | MATH accuracy versus C |
+|---|---|---|---|
+| C-s1 | 31.06 (pass) | Not applicable | Not applicable |
+| C-s2 | Pending | Not applicable | Not applicable |
+| F-s1 | Pending | Pending | Awaiting control seed pair |
+| A-s1 | Pending | Not applicable | Not applicable |
+| FA-s1 | Pending | Pending | Awaiting control seed pair |
+| FA-s2 | Pending | Pending | Awaiting control seed pair |
+| O-s1 | Pending | Not applicable | Not applicable |

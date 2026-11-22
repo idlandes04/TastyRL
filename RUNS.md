@@ -29,3 +29,7 @@ Amendment 4 added a disjoint candidate pretest (logs/a4-nt-pretest.log) and six 
 - throughput-04, discarded C seed 1. Native BF16 masters, gradients and moments reached the AdamW denominator, where a 2.77 GiB temporary allocation failed. Zero optimizer updates, 116.09 s, peak 29,267 MiB. No reward-based restart.
 
 Discarded throughput-05: 50 completed steps, 12,800 episodes, 1675.7 seconds. No weights from it are used by any arm.
+
+C-s1, 330 steps, LR 2e-06, full-weight DPO start. Run directory runs/C-s1.
+
+C-s1, 330 steps completed in 10578.2 seconds, whole-device peak 26551 MiB.
