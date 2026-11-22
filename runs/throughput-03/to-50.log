@@ -1,0 +1,414 @@
+2026-11-22 02:03:05,124	INFO worker.py:2014 -- Started a local Ray instance. View the dashboard at [1m[32mhttp://127.0.0.1:8265 [39m[22m
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/ray/_private/worker.py:2062: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+2026-11-22 02:03:06 - INFO - grpo_fast.py:2297 - Initialized 0 tool actors with definitions: []
+[
+│   Args(
+│   │   exp_name='taste_C_s1',
+│   │   seed=1,
+│   │   run_name='taste_C_s1__1__1795334582',
+│   │   learning_rate=2e-06,
+│   │   lr_scheduler_type='constant',
+│   │   warm_up_steps=0,
+│   │   warmup_ratio=0.0,
+│   │   weight_decay=0.0,
+│   │   set_weight_decay_on_bias_and_norm=True,
+│   │   fused_optimizer=False,
+│   │   per_device_train_batch_size=1,
+│   │   total_episodes=12800,
+│   │   world_size=1,
+│   │   num_training_steps=50,
+│   │   local_eval_every=5,
+│   │   save_freq=-1,
+│   │   backend_timeout=120,
+│   │   num_epochs=1,
+│   │   num_mini_batches=2,
+│   │   beta=0.01,
+│   │   clip_lower=0.2,
+│   │   clip_higher=0.2,
+│   │   truncated_importance_sampling_ratio_cap=0.0,
+│   │   kl_estimator=3,
+│   │   loss_denominator='token',
+│   │   alpha=0.6,
+│   │   ref_policy_update_freq=None,
+│   │   load_ref_policy=True,
+│   │   loss_fn='dapo',
+│   │   record_entropy=False,
+│   │   use_vllm_logprobs=False,
+│   │   single_gpu_mode=True,
+│   │   num_learners_per_node=[1],
+│   │   sequence_parallel_size=1,
+│   │   deepspeed_stage=2,
+│   │   deepspeed_zpg=12,
+│   │   deepspeed_offload_param=False,
+│   │   deepspeed_offload_optimizer=False,
+│   │   gather_whole_model=True,
+│   │   enable_queue_dashboard=True,
+│   │   queue_dashboard_port=None,
+│   │   verbose=False,
+│   │   with_tracking=False,
+│   │   wandb_project_name='open_instruct_internal',
+│   │   wandb_entity=None,
+│   │   push_to_hub=False,
+│   │   hf_entity=None,
+│   │   hf_repo_id=None,
+│   │   hf_repo_revision=None,
+│   │   hf_repo_url=None,
+│   │   output_dir='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/runs/throughput-03/weights/taste_C_s1__1__1795334582',
+│   │   save_traces=False,
+│   │   cache_dataset_only=False,
+│   │   keep_last_n_checkpoints=3,
+│   │   checkpoint_state_freq=-1,
+│   │   checkpoint_state_dir=None,
+│   │   gs_checkpoint_state_dir=None,
+│   │   try_launch_beaker_eval_jobs_on_weka=False,
+│   │   try_auto_save_to_beaker=True,
+│   │   gs_bucket_path=None,
+│   │   oe_eval_tasks=None,
+│   │   oe_eval_max_length=4096,
+│   │   oe_eval_beaker_image=None,
+│   │   oe_eval_gpu_multiplier=None,
+│   │   eval_priority='normal',
+│   │   eval_workspace='ai2/tulu-3-results',
+│   │   send_slack_alerts=False,
+│   │   eval_on_step_0=False
+│   ),
+│   ModelConfig(
+│   │   model_name_or_path='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO',
+│   │   model_revision=None,
+│   │   dtype=None,
+│   │   attn_implementation='flash_attention_2',
+│   │   use_cache=False,
+│   │   gradient_checkpointing=True,
+│   │   use_peft=False,
+│   │   lora_r=16,
+│   │   lora_alpha=32,
+│   │   lora_dropout=0.05,
+│   │   lora_target_modules=None,
+│   │   lora_modules_to_save=None,
+│   │   lora_task_type='CAUSAL_LM',
+│   │   load_in_8bit=False,
+│   │   load_in_4bit=False,
+│   │   bnb_4bit_quant_type='nf4',
+│   │   use_bnb_nested_quant=False
+│   ),
+│   StreamingDataLoaderConfig(
+│   │   max_prompt_token_length=2048,
+│   │   response_length=512,
+│   │   pack_length=2560,
+│   │   async_steps=1,
+│   │   num_samples_per_prompt_rollout=8,
+│   │   num_unique_prompts_rollout=32,
+│   │   active_sampling=False,
+│   │   filter_zero_std_samples=True,
+│   │   no_resampling_pass_rate=None,
+│   │   advantage_normalization_type='standard',
+│   │   mask_truncated_completions=False,
+│   │   mask_tool_use=True,
+│   │   dataset_mixer_list=[
+│   │   │   'allenai/RLVR-GSM-MATH-IF-Mixed-Constraints',
+│   │   │   '1.0'
+│   │   ],
+│   │   dataset_mixer_eval_list=['ai2-adapt-dev/rlvr_gsm8k_zs', '1.0'],
+│   │   dataset_mixer_list_splits=['train'],
+│   │   dataset_mixer_eval_list_splits=['test'],
+│   │   dataset_transform_fn=['rlvr_tokenize_v1', 'rlvr_max_length_filter_v1'],
+│   │   dataset_cache_mode='local',
+│   │   dataset_local_cache_dir='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/local_dataset_cache',
+│   │   dataset_config_hash=None,
+│   │   dataset_config_eval_hash=None,
+│   │   dataset_skip_cache=False,
+│   │   shuffle_eval_dataset=False,
+│   │   system_prompt_override_file=None,
+│   │   temperature=1.0,
+│   │   stop_strings=['</answer>'],
+│   │   inflight_updates=False,
+│   │   apply_r1_style_format_reward=False,
+│   │   r1_style_format_reward=1.0,
+│   │   additive_format_reward=False,
+│   │   apply_verifiable_reward=True,
+│   │   verification_reward=10.0,
+│   │   remap_verifier='ifeval=ifeval_old',
+│   │   llm_judge_model='azure/gpt-4o-mini-standard',
+│   │   llm_judge_max_tokens=2048,
+│   │   llm_judge_max_context_length=8192,
+│   │   llm_judge_temperature=1.0,
+│   │   llm_judge_timeout=60,
+│   │   code_api_url='http://localhost:1234/test_program',
+│   │   code_max_execution_time=1.0,
+│   │   code_pass_rate_reward_threshold=0.0,
+│   │   code_apply_perf_penalty=False,
+│   │   max_length_verifier_max_length=32768,
+│   │   non_stop_penalty=False,
+│   │   non_stop_penalty_value=0.0,
+│   │   max_possible_score=10.0
+│   ),
+│   VLLMConfig(
+│   │   vllm_num_engines=1,
+│   │   vllm_tensor_parallel_size=1,
+│   │   vllm_enforce_eager=True,
+│   │   vllm_sync_backend='gloo',
+│   │   vllm_gpu_memory_utilization=0.3,
+│   │   vllm_enable_prefix_caching=False,
+│   │   vllm_top_p=1.0
+│   ),
+│   ToolsConfig(
+│   │   tools=[],
+│   │   tool_call_names=[],
+│   │   tool_configs=[],
+│   │   tool_parser_type='legacy',
+│   │   max_tool_calls=5,
+│   │   only_reward_good_outputs=False,
+│   │   pass_tools_to_chat_template=True,
+│   │   _parsed_tools=[]
+│   )
+]
+Waiting for placement group:   0%|          | 0/1 [00:00<?, ?it/s]
+Waiting for placement group: 100%|██████████| 1/1 [00:01<00:00,  1.29s/it]
+Waiting for placement group: 100%|██████████| 1/1 [00:01<00:00,  1.29s/it]
+
+Getting master address:   0%|          | 0/1 [00:00<?, ?it/s]
+[33m(raylet)[0m [2026-11-22 02:03:15,039 E 130109 130133] (raylet) file_system_monitor.cc:116: /home/isaac/Projects/TastyRL/.t/ray/session_2026-11-22_02-03-02_353538_129345 is over 95% full, available space: 25.4929 GB; capacity: 927.511 GB. Object creation will fail if spilling is required.
+[36m(ActorManager pid=132571)[0m 2026-11-22 02:03:23 - INFO - actor_manager.py:140 - Dashboard server started at http://cachyos-5090:36473
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:03:23 - INFO - data_loader.py:943 - [DataPreparationActor] Starting _data_preparation_loop
+Getting master address: 100%|██████████| 1/1 [00:14<00:00, 14.93s/it]
+Getting master address: 100%|██████████| 1/1 [00:14<00:00, 14.93s/it]
+
+2026-11-22 02:03:23 - INFO - vllm_utils.py:1073 - num_gpus: 0.5
+2026-11-22 02:03:23 - INFO - vllm_utils.py:1031 - Detected CUDA compute capabilities: ['12.0'], setting TORCH_CUDA_ARCH_LIST=12.0
+[36m(pid=132616)[0m [2026-11-22 02:03:17,829] [WARNING] [real_accelerator.py:209:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+Initializing vLLM engines:   0%|          | 0/1 [00:00<?, ?it/s]
+[33m(raylet)[0m [2026-11-22 02:03:25,043 E 130109 130133] (raylet) file_system_monitor.cc:116: /home/isaac/Projects/TastyRL/.t/ray/session_2026-11-22_02-03-02_353538_129345 is over 95% full, available space: 25.4929 GB; capacity: 927.511 GB. Object creation will fail if spilling is required.
+[33m(raylet)[0m [2026-11-22 02:03:35,047 E 130109 130133] (raylet) file_system_monitor.cc:116: /home/isaac/Projects/TastyRL/.t/ray/session_2026-11-22_02-03-02_353538_129345 is over 95% full, available space: 25.4924 GB; capacity: 927.511 GB. Object creation will fail if spilling is required.
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:03:36 - INFO - data_loader.py:952 - [DataPreparationActor] Step 0: calling accumulate_inference_batches for 32 prompts
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:03:36 - INFO - data_loader.py:574 - [accumulate_inference_batches] Starting to accumulate 32 prompts, training_step=0
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:03:36 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 1/32 from inference_results_Q
+[33m(raylet)[0m [2026-11-22 02:03:45,051 E 130109 130133] (raylet) file_system_monitor.cc:116: /home/isaac/Projects/TastyRL/.t/ray/session_2026-11-22_02-03-02_353538_129345 is over 95% full, available space: 25.4924 GB; capacity: 927.511 GB. Object creation will fail if spilling is required.
+[36m(PolicyTrainerRayProcess pid=132635)[0m Before initializing optimizer states
+[36m(PolicyTrainerRayProcess pid=132635)[0m MA 8.3 GB         Max_MA 8.3 GB         CA 8.3 GB         Max_CA 8 GB 
+[36m(PolicyTrainerRayProcess pid=132635)[0m CPU Virtual Memory:  used = 24.32 GB, percent = 19.3%
+[36m(pid=132571)[0m [2026-11-22 02:03:18,021] [WARNING] [real_accelerator.py:209:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[36m(PolicyTrainerRayProcess pid=132635)[0m After initializing optimizer states
+[36m(PolicyTrainerRayProcess pid=132635)[0m MA 8.3 GB         Max_MA 13.83 GB         CA 13.83 GB         Max_CA 14 GB 
+[36m(PolicyTrainerRayProcess pid=132635)[0m CPU Virtual Memory:  used = 24.35 GB, percent = 19.4%
+[36m(PolicyTrainerRayProcess pid=132635)[0m After initializing ZeRO optimizer
+[36m(PolicyTrainerRayProcess pid=132635)[0m MA 8.3 GB         Max_MA 8.3 GB         CA 13.83 GB         Max_CA 14 GB 
+[36m(PolicyTrainerRayProcess pid=132635)[0m CPU Virtual Memory:  used = 24.39 GB, percent = 19.4%
+[36m(PolicyTrainerRayProcess pid=132635)[0m begin bf16_optimizer
+[36m(PolicyTrainerRayProcess pid=132635)[0m MA 11.06 GB         Max_MA 11.06 GB         CA 13.83 GB         Max_CA 14 GB 
+[36m(PolicyTrainerRayProcess pid=132635)[0m CPU Virtual Memory:  used = 24.44 GB, percent = 19.4%
+[36m(PolicyTrainerRayProcess pid=132635)[0m end bf16_ optimizer
+[36m(PolicyTrainerRayProcess pid=132635)[0m MA 11.06 GB         Max_MA 11.06 GB         CA 13.83 GB         Max_CA 14 GB 
+[36m(PolicyTrainerRayProcess pid=132635)[0m CPU Virtual Memory:  used = 24.48 GB, percent = 19.5%
+[36m(_QueueActor pid=132154)[0m [2026-11-22 02:03:33,416] [WARNING] [real_accelerator.py:209:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[36m(LLMRayActor pid=133268)[0m INFO 11-22 02:03:39 [model.py:637] Resolved architecture: Olmo2ForCausalLM
+[36m(LLMRayActor pid=133268)[0m INFO 11-22 02:03:39 [model.py:1750] Using max model len 2560
+[36m(LLMRayActor pid=133268)[0m INFO 11-22 02:03:39 [arg_utils.py:1427] Using ray runtime env (env vars redacted): {'env_vars': {'BROWSER_USE_ACCESS_EXECUTOR_ID': '***', 'BROWSER_USE_ACCESS_PIPE_PATH': '***', 'BROWSER_USE_ACCESS_VERIFYING_IDENTITY': '***', 'CHROME_DESKTOP': '***', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '***', 'CODEX_APP_RUNTIME_CLI_PATH': '***', 'CODEX_APP_RUNTIME_GIT_PATH': '***', 'CODEX_APP_TOOLS_PIPE_PATH': '***', 'CODEX_CI': '***', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': '***', 'CODEX_MCP_NODE_PATH': '***', 'CODEX_SAGE_BACKFILL_TRACKER_TAB_REUSE': '***', 'CODEX_SESSION_ID': '***', 'CODEX_SHELL': '***', 'CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY': '***', 'CODEX_TECTONIC_PATH': '***', 'CODEX_THREAD_ID': '***', 'CODEX_TOOL_CALL_ID': '***', 'CODEX_VERSION': '***', 'COLORTERM': '***', 'CUDA_CACHE_PATH': '***', 'CUDA_DISABLE_PERF_BOOST': '***', 'CUDA_PATH': '***', 'CUDA_VISIBLE_DEVICES': '***', 'DBUS_SESSION_BUS_ADDRESS': '***', 'DEBUGINFOD_URLS': '***', 'DESKTOP_SESSION': '***', 'DISABLE_AUTO_UPDATE': '***', 'DISPLAY': '***', 'DO_NOT_TRACK': '***', 'FC_FONTATIONS': '***', 'GH_PAGER': '***', 'GIT_CONFIG_COUNT': '***', 'GIT_CONFIG_KEY_0': '***', 'GIT_CONFIG_KEY_1': '***', 'GIT_CONFIG_KEY_2': '***', 'GIT_CONFIG_KEY_3': '***', 'GIT_CONFIG_KEY_4': '***', 'GIT_CONFIG_KEY_5': '***', 'GIT_CONFIG_KEY_6': '***', 'GIT_CONFIG_KEY_7': '***', 'GIT_CONFIG_KEY_8': '***', 'GIT_CONFIG_KEY_9': '***', 'GIT_CONFIG_VALUE_0': '***', 'GIT_CONFIG_VALUE_1': '***', 'GIT_CONFIG_VALUE_2': '***', 'GIT_CONFIG_VALUE_3': '***', 'GIT_CONFIG_VALUE_4': '***', 'GIT_CONFIG_VALUE_5': '***', 'GIT_CONFIG_VALUE_6': '***', 'GIT_CONFIG_VALUE_7': '***', 'GIT_CONFIG_VALUE_8': '***', 'GIT_CONFIG_VALUE_9': '***', 'GIT_PAGER': '***', 'HF_HOME': '***', 'HF_HUB_DISABLE_TELEMETRY': '***', 'HF_HUB_OFFLINE': '***', 'HOME': '***', 'ICEAUTHORITY': '***', 'INVOCATION_ID': '***', 'JOURNAL_STREAM': '***', 'KDE_APPLICATIONS_AS_SCOPE': '***', 'KDE_FULL_SESSION': '***', 'KDE_SESSION_UID': '***', 'KDE_SESSION_VERSION': '***', 'LANG': '***', 'LC_ADDRESS': '***', 'LC_ALL': '***', 'LC_CTYPE': '***', 'LC_IDENTIFICATION': '***', 'LC_MEASUREMENT': '***', 'LC_MONETARY': '***', 'LC_NAME': '***', 'LC_NUMERIC': '***', 'LC_PAPER': '***', 'LC_TELEPHONE': '***', 'LC_TIME': '***', 'LITELLM_LOCAL_MODEL_COST_MAP': '***', 'LOGNAME': '***', 'LOG_FORMAT': '***', 'MAIL': '***', 'MANAGERPID': '***', 'MANAGERPIDFDID': '***', 'MANPAGER': '***', 'MANROFFOPT': '***', 'MEMORY_PRESSURE_WATCH': '***', 'MEMORY_PRESSURE_WRITE': '***', 'MOTD_SHOWN': '***', 'MPLCONFIGDIR': '***', 'NCCL_CUMEM_ENABLE': '***', 'NLTK_DATA': '***', 'NO_AT_BRIDGE': '***', 'NO_COLOR': '***', 'NUMBA_CACHE_DIR': '***', 'NVCC_CCBIN': '***', 'OMP_NUM_THREADS': '***', 'PAGER': '***', 'PAM_KWALLET5_LOGIN': '***', 'PATH': '***', 'PWD': '***', 'PYTHONDONTWRITEBYTECODE': '***', 'PYTHONPATH': '***', 'PYTORCH_NVML_BASED_CUDA_CHECK': '***', 'QT_WAYLAND_RECONNECT': '***', 'RAY_CLIENT_MODE': '***', 'RAY_TMPDIR': '***', 'RAY_USAGE_STATS_ENABLED': '***', 'ROCM_PATH': '***', 'RUST_LOG': '***', 'SESSION_MANAGER': '***', 'SHELL': '***', 'SHLVL': '***', 'SYSTEMD_EXEC_PID': '***', 'TASTY_ARM': '***', 'TASTY_ROOT': '***', 'TASTY_RUN': '***', 'TASTY_RUN_DIR': '***', 'TASTY_SEED': '***', 'TERM': '***', 'TIKTOKEN_CACHE_DIR': '***', 'TMPDIR': '***', 'TOKENIZERS_PARALLELISM': '***', 'TORCHINDUCTOR_CACHE_DIR': '***', 'TORCHINDUCTOR_COMPILE_THREADS': '***', 'TORCH_CUDA_ARCH_LIST': '***', 'TORCH_EXTENSIONS_DIR': '***', 'TORCH_HOME': '***', 'TRANSFORMERS_OFFLINE': '***', 'TRITON_CACHE_DIR': '***', 'USER': '***', 'UV_CACHE_DIR': '***', 'VIRTUAL_ENV_DISABLE_PROMPT': '***', 'VLLM_ALLOW_INSECURE_SERIALIZATION': '***', 'VLLM_CACHE_ROOT': '***', 'VLLM_CONFIG_ROOT': '***', 'VLLM_DISABLE_COMPILE_CACHE': '***', 'VLLM_ENABLE_V1_MULTIPROCESSING': '***', 'VLLM_NO_USAGE_STATS': '***', 'VLLM_RPC_BASE_PATH': '***', 'VLLM_USE_V1': '***', 'VSSCRIPT_PATH': '***', 'WANDB_DIR': '***', 'WANDB_MODE': '***', 'WAYLAND_DISPLAY': '***', 'XAUTHORITY': '***', 'XDG_CACHE_HOME': '***', 'XDG_CONFIG_DIRS': '***', 'XDG_CONFIG_HOME': '***', 'XDG_CURRENT_DESKTOP': '***', 'XDG_DATA_HOME': '***', 'XDG_MENU_PREFIX': '***', 'XDG_RUNTIME_DIR': '***', 'XDG_SEAT': '***', 'XDG_SEAT_PATH': '***', 'XDG_SESSION_CLASS': '***', 'XDG_SESSION_DESKTOP': '***', 'XDG_SESSION_ID': '***', 'XDG_SESSION_PATH': '***', 'XDG_SESSION_TYPE': '***', 'XDG_VTNR': '***', 'XKB_DEFAULT_LAYOUT': '***', 'XKB_DEFAULT_MODEL': '***', 'ZSH_TMUX_AUTOSTART': '***', 'ZSH_TMUX_AUTOSTARTED': '***', '_': '***', '_JAVA_AWT_WM_NONREPARENTING': '***'}}
+[36m(LLMRayActor pid=133268)[0m INFO 11-22 02:03:39 [scheduler.py:228] Chunked prefill is enabled with max_num_batched_tokens=2048.
+[36m(LLMRayActor pid=133268)[0m WARNING 11-22 02:03:39 [vllm.py:601] Enforce eager set, overriding optimization level to -O0
+[36m(LLMRayActor pid=133268)[0m INFO 11-22 02:03:39 [vllm.py:707] Cudagraph is disabled under eager mode
+[36m(LLMRayActor pid=133268)[0m WARNING 11-22 02:03:39 [serial_utils.py:58] Allowing insecure serialization using pickle due to VLLM_ALLOW_INSECURE_SERIALIZATION=1
+[36m(LLMRayActor pid=133268)[0m WARNING 11-22 02:03:39 [system_utils.py:136] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: In a Ray actor and can only be spawned; CUDA is initialized
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:47 [core.py:93] Initializing a V1 LLM engine (v0.12.0) with config: model='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO', speculative_config=None, tokenizer='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2560, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01), seed=1, served_model_name=/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'splitting_ops': [], 'compile_mm_encoder': False, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'eliminate_noops': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>}, 'local_cache_dir': None}[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) Loading pt checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) Loading pt checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.13it/s]
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) Loading pt checkpoint shards: 100% Completed | 1/1 [00:00<00:00,  1.13it/s]
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) 
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) 2026-11-22 02:03:53,694 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) 2026-11-22 02:03:53,699 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+[36m(LLMRayActor pid=133268)[0m [2026-11-22 02:03:54] INFO vllm_utils.py:701: Starting vLLM OpenAI API server on port 33245
+Initializing vLLM engines: 100%|██████████| 1/1 [00:30<00:00, 30.81s/it]
+Initializing vLLM engines: 100%|██████████| 1/1 [00:30<00:00, 30.81s/it]
+
+2026-11-22 02:03:54 - INFO - grpo_fast.py:1601 - ======== ✅ vLLM engines and actor_manager initialized =========
+2026-11-22 02:03:54 - WARNING - grpo_fast.py:1617 - kv_cache_max_concurrency (30) is lower than num_unique_prompts_rollout * num_samples_per_prompt_rollout // vllm_num_engines (256). This means actors will have to run multiple sequential batches, hurting performance. You might want to use more inference nodes (8 nodes to generate the entire batch simultaneously).
+
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:49 [worker_base.py:283] Injected <class 'open_instruct.vllm_utils_workerwrap.WorkerWrap'> into <class 'vllm.v1.worker.gpu_worker.Worker'> for extended collective_rpc calls ['init_process_group', 'update_weight', 'update_weight_cuda_ipc']
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:49 [parallel_state.py:1200] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://192.168.50.33:39693 backend=nccl
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:49 [parallel_state.py:1408] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:50 [gpu_model_runner.py:3467] Starting to load model /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/DPO...
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:50 [cuda.py:411] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION']
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:51 [default_loader.py:308] Loading weights took 0.89 seconds
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:52 [gpu_model_runner.py:3549] Model loading took 2.7669 GiB memory and 1.237533 seconds
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:53 [gpu_worker.py:359] Available KV cache memory: 6.10 GiB
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:53 [kv_cache_utils.py:1286] GPU KV cache size: 49,952 tokens
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:53 [kv_cache_utils.py:1291] Maximum concurrency for 2,560 tokens per request: 19.51x
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:53 [core.py:254] init engine (profile, create kv cache, warmup model) took 1.59 seconds
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) WARNING 11-22 02:03:54 [serial_utils.py:58] Allowing insecure serialization using pickle due to VLLM_ALLOW_INSECURE_SERIALIZATION=1
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) WARNING 11-22 02:03:54 [vllm.py:608] Inductor compilation was disabled by user settings,Optimizations settings that are only active duringInductor compilation will be ignored.
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:03:54 [vllm.py:707] Cudagraph is disabled under eager mode
+[36m(LLMRayActor pid=133268)[0m INFO 11-22 02:03:54 [api_server.py:1520] Supported tasks: ('generate',)
+Initializing models:   0%|          | 0/1 [00:00<?, ?it/s]
+Initializing models: 100%|██████████| 1/1 [00:00<00:00, 26214.40it/s]
+
+2026-11-22 02:03:54 - INFO - grpo_fast.py:1634 - ======== ✅ all models initialized =========
+Setting up model update group:   0%|          | 0/1 [00:00<?, ?it/s]
+[36m(LLMRayActor pid=133268)[0m [2026-11-22 02:03:54] INFO vllm_utils.py:736: Waiting for vLLM OpenAI API server to be ready at http://127.0.0.1:33245/v1
+[36m(LLMRayActor pid=133268)[0m [2026-11-22 02:03:54] INFO vllm_utils.py:739: vLLM OpenAI API server is ready
+[33m(raylet)[0m [2026-11-22 02:03:55,054 E 130109 130133] (raylet) file_system_monitor.cc:116: /home/isaac/Projects/TastyRL/.t/ray/session_2026-11-22_02-03-02_353538_129345 is over 95% full, available space: 25.4924 GB; capacity: 927.511 GB. Object creation will fail if spilling is required.
+[36m(PolicyTrainerRayProcess pid=132635)[0m Initializing vLLM process groups:   0%|          | 0/1 [00:00<?, ?it/s]
+[36m(PolicyTrainerRayProcess pid=132635)[0m Initializing vLLM process groups: 100%|██████████| 1/1 [00:00<00:00, 666.40it/s]
+[36m(PolicyTrainerRayProcess pid=132635)[0m 
+[36m(PolicyTrainerRayProcess pid=132635)[0m /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+[36m(PolicyTrainerRayProcess pid=132635)[0m   warnings.warn(  # warn only once
+[36m(PolicyTrainerRayProcess pid=132635)[0m [rank0]:[W1122 02:03:59.129481710 ProcessGroupNCCL.cpp:5068] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+Setting up model update group: 100%|██████████| 1/1 [00:04<00:00,  4.70s/it]
+Setting up model update group: 100%|██████████| 1/1 [00:04<00:00,  4.70s/it]
+
+2026-11-22 02:03:59 - INFO - grpo_fast.py:1640 - ======== ✅ model update group setup successfully =========
+[36m(PolicyTrainerRayProcess pid=132635)[0m [Gloo] Rank 0 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+Checking engines are ready to work:   0%|          | 0/1 [00:00<?, ?it/s]
+Checking engines are ready to work: 100%|██████████| 1/1 [00:00<00:00, 2059.06it/s]
+
+2026-11-22 02:03:59 - INFO - grpo_fast.py:2106 - ======== ✅ Dataloaders already initialized in actors =========
+2026-11-22 02:03:59 - INFO - grpo_fast.py:2163 - [Main Thread] didn't get train generation metrics
+[33m(raylet)[0m [2026-11-22 02:04:05,058 E 130109 130133] (raylet) file_system_monitor.cc:116: /home/isaac/Projects/TastyRL/.t/ray/session_2026-11-22_02-03-02_353538_129345 is over 95% full, available space: 25.4915 GB; capacity: 927.511 GB. Object creation will fail if spilling is required.
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 1/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 2/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 2/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 3/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 3/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 4/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 4/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 5/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 5/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 6/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 6/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:06 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 7/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:07 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 7/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:07 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 8/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:10 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 8/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:10 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 9/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:10 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 9/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:10 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 10/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:10 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 10/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:10 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 11/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:10 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 11/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:10 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 12/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:10 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 12/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:10 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 13/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:12 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 13/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:12 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 14/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:12 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 14/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:12 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 15/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:12 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 15/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:12 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 16/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:14 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 16/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:14 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 17/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:14 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 17/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:14 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 18/32 from inference_results_Q
+[33m(raylet)[0m [2026-11-22 02:04:15,060 E 130109 130133] (raylet) file_system_monitor.cc:116: /home/isaac/Projects/TastyRL/.t/ray/session_2026-11-22_02-03-02_353538_129345 is over 95% full, available space: 25.4915 GB; capacity: 927.511 GB. Object creation will fail if spilling is required.
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:15 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 18/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:15 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 19/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:16 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 19/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:16 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 20/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:16 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 20/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:16 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 21/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:18 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 21/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:18 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 22/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:18 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 22/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:18 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 23/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:18 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 23/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:18 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 24/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:19 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 24/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:19 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 25/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:19 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 25/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:19 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 26/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:19 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 26/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:19 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 27/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:20 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 27/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:20 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 28/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:20 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 28/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:20 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 29/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:21 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 29/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:21 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 30/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:21 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 30/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:21 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 31/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:22 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 31/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:22 - INFO - data_loader.py:579 - [accumulate_inference_batches] Waiting for result 32/32 from inference_results_Q
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:22 - INFO - data_loader.py:583 - [accumulate_inference_batches] Got result 32/32, type: GenerationResult
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:22 - INFO - data_loader.py:975 - [DataPreparationActor] Step 0: accumulate_inference_batches returned, result type: GenerationResult
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) init_process_group
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) init_process_group else
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) init_process_group: master_address=192.168.50.33, master_port=49507,  rank=1, world_size=2, group_name=openrlhf
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:04:23 [block_pool.py:428] Successfully reset prefix cache
+[36m(LLMRayActor pid=133268)[0m [Gloo] Rank 1 is connected to 1 peer ranks. Expected number of connected peer ranks is : 1
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:04:24 [cumem.py:239] CuMemAllocator: sleep freed 8.92 GiB memory in total, of which 2.80 GiB is backed up in CPU and the rest 6.12 GiB is discarded directly.
+Running training step 1:   0%|          | 0/1 [00:00<?, ?it/s]
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:24 - INFO - data_loader.py:1128 - [DataPreparationActor.get_data] rank=0 requesting step=0, current_prepared_step=0
+[36m(DataPreparationActor pid=132616)[0m 2026-11-22 02:04:24 - INFO - data_loader.py:1140 - [DataPreparationActor.get_data] rank=0 got data for step=0 after 0 waits
+[36m(PolicyTrainerRayProcess pid=132635)[0m 2026-11-22 02:04:24 - WARNING - grpo_fast.py:838 - 1 samples are dropped due to batch size 2
+[33m(raylet)[0m [2026-11-22 02:04:25,063 E 130109 130133] (raylet) file_system_monitor.cc:116: /home/isaac/Projects/TastyRL/.t/ray/session_2026-11-22_02-03-02_353538_129345 is over 95% full, available space: 25.4915 GB; capacity: 927.511 GB. Object creation will fail if spilling is required.
+[36m(PolicyTrainerRayProcess pid=132635)[0m 2026-11-22 02:04:29 - INFO - rl_utils.py:35 - Inference Calculation: 5.063 seconds
+[36m(PolicyTrainerRayProcess pid=132635)[0m /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+[36m(PolicyTrainerRayProcess pid=132635)[0m   warnings.warn(
+[36m(PolicyTrainerRayProcess pid=132635)[0m 2026-11-22 02:04:30 - INFO - rl_utils.py:35 - Old logprobs Calculation: 1.498 seconds
+[33m(raylet)[0m [2026-11-22 02:04:35,066 E 130109 130133] (raylet) file_system_monitor.cc:116: /home/isaac/Projects/TastyRL/.t/ray/session_2026-11-22_02-03-02_353538_129345 is over 95% full, available space: 25.4914 GB; capacity: 927.511 GB. Object creation will fail if spilling is required.
+Running training step 1:   0%|          | 0/1 [00:12<?, ?it/s]
+
+2026-11-22 02:04:37 - INFO - rl_utils.py:35 - [Main Thread] 🗡️ Training: 12.743 seconds
+2026-11-22 02:04:37 - INFO - grpo_fast.py:2020 - Signaling all actors to stop...
+2026-11-22 02:04:37 - INFO - grpo_fast.py:2022 - ✅ Signaled all actors to stop
+2026-11-22 02:04:37 - INFO - grpo_fast.py:2025 - Cleaning up ActorManager resources...
+[36m(ActorManager pid=132571)[0m 2026-11-22 02:04:37 - INFO - actor_manager.py:254 - Stopping queue polling thread...
+[36m(PolicyTrainerRayProcess pid=132635)[0m 2026-11-22 02:04:37 - INFO - rl_utils.py:35 - [Training Processes] Loss calculation: 6.149 seconds
+2026-11-22 02:04:37 - INFO - grpo_fast.py:2027 - ✅ ActorManager resources cleaned up
+2026-11-22 02:04:37 - INFO - grpo_fast.py:2029 - Pushing shutdown sentinel to queues...
+2026-11-22 02:04:37 - INFO - grpo_fast.py:2034 - Shutting down Ray queues...
+2026-11-22 02:04:37 - INFO - grpo_fast.py:2037 - Shutting down thread pool executor...
+2026-11-22 02:04:37 - INFO - grpo_fast.py:2008 - ✅ LLM judge clients cleaned up
+2026-11-22 02:04:37 - INFO - grpo_fast.py:2048 - Shutting down Ray...
+2026-11-22 02:04:38 - INFO - grpo_fast.py:2050 - ✅ Ray shut down
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:04:24 [gpu_worker.py:124] Sleep mode freed 9.46 GiB memory, 20.20 GiB memory is still in use.
+[36m(LLMRayActor pid=133268)[0m (EngineCore_DP0 pid=133612) INFO 11-22 02:04:24 [abstract.py:306] It took 1.191052 seconds to fall asleep.
+Traceback (most recent call last):
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/vendor/open-instruct/open_instruct/grpo_fast.py", line 2469, in <module>
+    main(args, tokenizer_config, model_config, streaming_config, vllm_config, tools_config)
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/vendor/open-instruct/open_instruct/grpo_fast.py", line 2393, in main
+    episode = run_training(
+              ^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/vendor/open-instruct/open_instruct/grpo_fast.py", line 2168, in run_training
+    num_step_tokens = one_training_step(
+                      ^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/vendor/open-instruct/open_instruct/grpo_fast.py", line 1746, in one_training_step
+    results, _ = ray_get_with_progress(
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/vendor/open-instruct/open_instruct/utils.py", line 218, in ray_get_with_progress
+    results[idx] = future.result()
+                   ^^^^^^^^^^^^^^^
+  File "/home/isaac/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+ray.exceptions.RayTaskError(OutOfMemoryError): [36mray::PolicyTrainerRayProcess.step()[39m (pid=132635, ip=192.168.50.33, actor_id=861604774dc6da3a568e696e01000000, repr=<grpo_fast.PolicyTrainerRayProcess object at 0x7f20400b5100>)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/vendor/open-instruct/open_instruct/grpo_fast.py", line 1055, in step
+    self.model.step()
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/deepspeed/runtime/engine.py", line 2680, in step
+    self._take_model_step(lr_kwargs)
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/deepspeed/runtime/engine.py", line 2575, in _take_model_step
+    self.optimizer.step()
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 2117, in step
+    self._optimizer_step(i)
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 2020, in _optimizer_step
+    self.optimizer.step()
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/optim/lr_scheduler.py", line 133, in wrapper
+    return func.__get__(opt, opt.__class__)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/optim/optimizer.py", line 517, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/optim/optimizer.py", line 82, in _use_grad
+    ret = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/optim/adam.py", line 237, in step
+    has_complex = self._init_group(
+                  ^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1044, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/optim/adam.py", line 177, in _init_group
+    state["exp_avg"] = torch.zeros_like(
+                       ^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 5.53 GiB. GPU 0 has a total capacity of 31.38 GiB of which 2.87 GiB is free. Process 1649 has 55.95 MiB memory in use. Process 2045 has 156.34 MiB memory in use. Process 2612 has 664.68 MiB memory in use. Process 48817 has 597.12 MiB memory in use. Including non-PyTorch memory, this process has 24.07 GiB memory in use. Process 133612 has 748.00 MiB memory in use. Of the allocated memory 19.38 GiB is allocated by PyTorch, and 2.75 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

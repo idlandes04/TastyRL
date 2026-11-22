@@ -15,6 +15,9 @@ def install(base):
         ("        engine_args.disable_log_stats = True","        engine_args.enable_sleep_mode = True\n        engine_args.disable_log_stats = True"),
         ("    def reset_prefix_cache(self) -> None:", "    def set_awake(self, awake):\n        operation = self.llm_engine.wake_up() if awake else self.llm_engine.sleep(level=1)\n        self._run_async(operation)\n\n    def reset_prefix_cache(self) -> None:")])
     edit("grpo_fast.py",[
+        ('        ds_config["train_micro_batch_size_per_gpu"] =', '        ds_config["bf16"].update(bf16_master_weights_and_grads=True, bf16_optimizer_states=True)\n        ds_config["train_micro_batch_size_per_gpu"] ='),
+        ('        client_state["rng_states"] = rng_states', '        from state_audit import fingerprint\n        client_state["full_state_fingerprint"] = fingerprint(self)\n        client_state["rng_states"] = rng_states'),
+        ('                optimization_steps_done = states["training_step"]', '                optimization_steps_done = states["training_step"]\n                from state_audit import verify\n                verify(self, states["full_state_fingerprint"], args.checkpoint_state_dir, optimization_steps_done)'),
         ("    def broadcast_to_vllm(self):","    def park_optimizer(self):\n        from alternate_gpu import park_optimizer\n        park_optimizer(self)\n\n    def restore_optimizer(self):\n        self.model.reload_states()\n\n    def broadcast_to_vllm(self):"),
         ('    logger.info("======== ✅ weight sync thread starts =========")','    from alternate_gpu import before_update, next_generation\n    prep = ray.get_actor("data_prep_singleton")'),
         ("""    weight_sync_trigger_event = threading.Event()

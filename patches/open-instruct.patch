@@ -80,10 +80,27 @@ index 6391fd0..a13d044 100644
              collated_data = prepare_collated_data_for_workers(
                  packed_sequences, self.dp_world_size, self.per_device_train_batch_size, self.tokenizer.pad_token_id
 diff --git a/open_instruct/grpo_fast.py b/open_instruct/grpo_fast.py
-index 0b71f5d..9223ca2 100644
+index 0b71f5d..35910dd 100644
 --- a/open_instruct/grpo_fast.py
 +++ b/open_instruct/grpo_fast.py
-@@ -676,6 +676,13 @@ class PolicyTrainerRayProcess(RayProcess):
+@@ -436,6 +436,7 @@ class PolicyTrainerRayProcess(RayProcess):
+             zpg=args.deepspeed_zpg,
+             sequence_parallel_size=args.sequence_parallel_size,
+         )
++        ds_config["bf16"].update(bf16_master_weights_and_grads=True, bf16_optimizer_states=True)
+         ds_config["train_micro_batch_size_per_gpu"] = args.per_device_train_batch_size
+         ds_config["gradient_accumulation_steps"] = 1
+         # @vwxyzjn: MAGIC: it's actually needed to initialize this `dschf`, so
+@@ -512,6 +513,8 @@ class PolicyTrainerRayProcess(RayProcess):
+                 if path is None:
+                     raise ValueError(f"Failed to load checkpoint from {args.checkpoint_state_dir}")
+                 optimization_steps_done = states["training_step"]
++                from state_audit import verify
++                verify(self, states["full_state_fingerprint"], args.checkpoint_state_dir, optimization_steps_done)
+ 
+                 rng_states = states["rng_states"]
+                 torch.set_rng_state(rng_states["torch_cpu_rng_state"])
+@@ -676,6 +679,13 @@ class PolicyTrainerRayProcess(RayProcess):
              ray_get_with_progress(refs, desc="Initializing vLLM process groups", timeout=600)
          torch.distributed.barrier()
  
@@ -97,7 +114,16 @@ index 0b71f5d..9223ca2 100644
      def broadcast_to_vllm(self):
          # avoid OOM
          torch.cuda.empty_cache()
-@@ -1396,6 +1403,9 @@ def setup_datasets(
+@@ -1092,6 +1102,8 @@ class PolicyTrainerRayProcess(RayProcess):
+             rng_states["torch_cuda_rng_state_all"] = torch.cuda.get_rng_state_all()
+ 
+         # Add RNG states to client_state
++        from state_audit import fingerprint
++        client_state["full_state_fingerprint"] = fingerprint(self)
+         client_state["rng_states"] = rng_states
+         client_state["rank"] = self.rank
+ 
+@@ -1396,6 +1408,9 @@ def setup_datasets(
      tool_definitions: list[dict[str, Any]],
  ):
      """Set up training and evaluation datasets."""
@@ -107,7 +133,7 @@ index 0b71f5d..9223ca2 100644
      system_prompt_override = None
      if streaming_config.system_prompt_override_file is not None:
          logger.info(f"Loading system prompt override from {streaming_config.system_prompt_override_file}")
-@@ -1628,6 +1638,11 @@ def create_model_and_optimizer(
+@@ -1628,6 +1643,11 @@ def create_model_and_optimizer(
          desc="Setting up model update group",
      )
      logger.info("======== ✅ model update group setup successfully =========")
@@ -119,7 +145,7 @@ index 0b71f5d..9223ca2 100644
  
      return (policy_group, vllm_engines, resume_training_step, episode, actor_manager, model_dims, _data_prep_actor)
  
-@@ -2080,18 +2095,8 @@ def run_training(
+@@ -2080,18 +2100,8 @@ def run_training(
          )
          logger.info("Restored dataloader state from checkpoint")
  
@@ -140,7 +166,7 @@ index 0b71f5d..9223ca2 100644
  
      """Run the main training loop with worker threads."""
      ray_get_with_progress(
-@@ -2101,7 +2106,6 @@ def run_training(
+@@ -2101,7 +2111,6 @@ def run_training(
      logger.info("======== ✅ Dataloaders already initialized in actors =========")
  
      def health_check_fn():
@@ -148,7 +174,7 @@ index 0b71f5d..9223ca2 100644
          ray_get_with_progress(
              [engine.check_background_threads.remote() for engine in vllm_engines],
              desc="Checking vLLM engine health",
-@@ -2160,6 +2164,7 @@ def run_training(
+@@ -2160,6 +2169,7 @@ def run_training(
  
          data_thread_metrics["time/health_check"] = health_check_time
  
@@ -156,7 +182,7 @@ index 0b71f5d..9223ca2 100644
          num_step_tokens = one_training_step(
              args,
              streaming_config,
-@@ -2212,7 +2217,8 @@ def run_training(
+@@ -2212,7 +2222,8 @@ def run_training(
                  logger.info(f"Saved checkpoint state at step {training_step} to {args.checkpoint_state_dir}")
  
          logger.debug(f"[Main Thread] Triggered weight sync for step {training_step}")
@@ -166,7 +192,7 @@ index 0b71f5d..9223ca2 100644
  
          maybe_evaluate(
              args,
-@@ -2285,7 +2291,7 @@ def main(
+@@ -2285,7 +2296,7 @@ def main(
      beaker_config, wandb_url = setup_experiment_tracking(args, tc, model_config)
  
      # We have to initialize ray earlier for constructing Tools (they are implemented as ray actors).
@@ -175,7 +201,7 @@ index 0b71f5d..9223ca2 100644
  
      tool_actors, tool_definitions, tool_stop_sequences = initialize_tools(tools_config, tokenizer)
      logger.info(
-@@ -2340,10 +2346,10 @@ def main(
+@@ -2340,10 +2351,10 @@ def main(
      checkpoint_state = None
      data_prep_actor_state = None
      if args.checkpoint_state_dir and os.path.exists(args.checkpoint_state_dir):

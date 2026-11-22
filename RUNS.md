@@ -25,3 +25,4 @@ Amendment 4 added a disjoint candidate pretest (logs/a4-nt-pretest.log) and six 
 
 - throughput-01, discarded Phase 1 C seed 1. Exited 1 after 125.09 s with no optimizer updates. Peak whole-device usage was 30,397 MiB. The log and rollout records are in runs/throughput-01.
 - throughput-02, discarded Phase 1 C seed 1. A 2,560-token packed microbatch hit the same 2.77 GiB allocation with 1.70 GiB free. No update completed. See runs/throughput-02 for device samples, duration and raw episodes.
+- throughput-03, discarded C seed 1. Serialized the generator and learner. All 256 rollouts of the first step were saved. Backward completed, then the first FP32 AdamW moment allocation exceeded device memory. Zero optimizer updates, 114.12 s, peak 30,373 MiB.
