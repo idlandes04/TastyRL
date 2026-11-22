@@ -1,6 +1,6 @@
 # Taste RL · Experiment 1
 
-Phase 0 complete. Phase 1 attempts 01–04 ended before their first optimizer update. Attempt 04 reached the BF16 AdamW denominator, where a 2.77 GiB allocation failed. Throughput-05 uses the specified 8-bit optimizer fallback. The training budget and movement gate are unmeasured.
+Amendment 4 Phase 0 complete. Throughput-05 completed 10 of 50 discard steps with 2,560 unique rollout records through that step. It uses alternating generation and learning, BF16 masters and 8-bit AdamW after four failed discards. B and treatment verdicts await the complete discard.
 
 A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.
 
