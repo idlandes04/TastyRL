@@ -32,7 +32,7 @@ def main():
             for metric, cell in metrics.items():
                 add(checkpoint, "neutral", "G1", condition, metric, cell, cell["n"], "1b-neutral")
     for family, data in load("stage0b/candidate-summary.json").items():
-        for constraint, row in [("all", data["aggregate"]), *data["types"].items()]:
+        for constraint, row in [("all", data["aggregate"]), *data.get("types", {}).items()]:
             for metric, cell in row.items():
                 if isinstance(cell, dict):
                     add("RLVR1", "candidate", family, constraint, metric, cell, row["questions"], "1b-candidate")
