@@ -23,9 +23,13 @@ def main():
     out['C3/accuracy']=paired(select(rl,'C3-greedy-cap'),select(rl,'C3-greedy-base'))
     held=select(rl,'C4a');base={r['id']:sum(s['correct'] for s in r['samples'])/8 for r in read('stage0c/scored.jsonl') if r['level']==0 and r['id'] in held}
     for v in ('C4a','C4b','C4c','C4d','C5'):out[v+'/accuracy']=paired(select(rl,v),base)
+    previous=read('stage0c/scored.jsonl')
     for f in ('gsm','asdiv'):
         for l in (100,75):
             for m in ('acc','joint'):
+                old={r['id']:np.mean([s['correct'] and (m=='acc' or s['con']) for s in r['samples']])
+                     for r in previous if r['family']==f and r['level']==l}
+                out[f'D/common-{f}/{l}/{m}']=paired(select(dpo,f'D-RLVR1-{l}',m,f),old)
                 out[f'D/{f}/{l}/{m}']=paired(select(dpo,f'D-DPO-{l}',m,f),select(dpo,f'D-RLVR1-{l}',m,f))
     for r in ('validate_lowercase','validate_uppercase'):
         for m in ('acc','con','joint'):out[f'H/{r}/{m}']=paired(select(rl,'H-'+r,m),select(dpo,'H-'+r,m))

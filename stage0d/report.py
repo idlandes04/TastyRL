@@ -94,6 +94,7 @@ def new_document():
         heading('Words used as a percentage of the individual cap')
         table(['Cap source / level','Mean use (%)','Q1 (%)','Median use (%)','Q3 (%)'],[[r['case'][2:],fmt(r['ratio']),*[fmt(ratios[r['case'],fam][k]) for k in ('q25','median','q75')]] for r in dd],[165,150,150,165,165])
         table(['DPO-derived minus RLVR1-derived cap','Paired accuracy difference','Paired JOINT difference'],[[f'{l}% of median',fmt(pd[f'D/{fam}/{l}/acc']),fmt(pd[f'D/{fam}/{l}/joint'])] for l in (100,75)],[290,238,238])
+        table(['Same RLVR1-sourced cap, DPO minus RLVR1','Accuracy difference','JOINT difference'],[[f'{l}% of median',fmt(pd[f'D/common-{fam}/{l}/acc']),fmt(pd[f'D/common-{fam}/{l}/joint'])] for l in (100,75)],[290,238,238])
     page('H  /  Clean lowercase and uppercase instructions','Both models used the same 500 GSM8K train questions and the common instruction “Give the final answer as a number at the end.” The case instruction follows on a new paragraph. The two case instructions contain no tag requirement, option-letter reference or fixed answer phrase.')
     rows=[]
     for k in ('validate_lowercase','validate_uppercase'):
