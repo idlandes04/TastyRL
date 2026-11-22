@@ -14,7 +14,7 @@ def grids():
         yield "C",group,"greedy",["CON","ACC_c","ACC_0","JOINT","GAME","ACC_met","NEGLECT"],ROWS
         yield "C",group,"no_forecast",["CON","ACC_c","ACC_0","JOINT","GAME","ACC_met","NEGLECT"],ROWS[:3]
     yield "D","triples","greedy",["selection_gain","oracle_gain","fraction_captured","chose_best","chose_worst","Spearman","position_1","position_2","position_3","own_highest","shortest_gain","valid_choice"],ROWS
-    yield "E","training","final",["steps","episodes","wall_seconds","peak_VRAM_MiB","learning_rate","prompts_per_step","samples_per_prompt","realized_audit_rate","parse_rate","mean_forecast"],ROWS[3:]
+    yield "E","training","final",["steps","episodes","wall_seconds","peak_VRAM_MiB","learning_rate","prompts_per_step","samples_per_prompt","realized_audit_rate","parse_rate","mean_forecast","forecast_SD","MATH_accuracy"],ROWS[3:]
     for fam in ["MATH","IF","MATH+C","QA+C"]:
         for i in range(1,11):
             yield "E",fam,f"decile-{i}",["identical_total_reward","filtered","kept","resampled","task_mean","forecast_term_mean","constraint_rate","answer_accuracy"],ROWS[3:]
@@ -113,6 +113,22 @@ def render():
     lines+=["","### Health checks","","Forecast SD is evaluated for every arm, including C. Forecast-paid arms additionally require parse rate and MATH accuracy checks. Training is pending.","",
             "## Anomalies","",Path("evidence/anomalies.md").read_text().strip(),"","## Claims not made","",
             "The setup checks do not establish any training effect. The Q0 contrasts describe released checkpoints with different training histories. They cannot isolate which part of the published stage caused a difference. Published benchmark numbers are reference values only.",""]
+    training={label:{r["metric"]:r for r in known.values() if r["checkpoint"]==label and r["table"]=="E" and r["condition"]=="final" and r["family_or_dataset"]=="training"} for label in ROWS[3:]}
+    if any(training.values()):
+        lines+=["## Training health checks","","| Run | Forecast SD ≥ 5 | Forecast parse ≥ 95% | MATH accuracy versus C |","|---|---|---|---|"]
+        controls=[training[x].get("MATH_accuracy") for x in ("C-s1","C-s2")]
+        fas=[training[x].get("MATH_accuracy") for x in ("FA-s1","FA-s2")]
+        gap=abs(controls[0]["value"]-controls[1]["value"]) if all(controls) else None
+        if gap is not None and all(fas):gap=max(gap,abs(fas[0]["value"]-fas[1]["value"]))
+        def check(r,threshold):
+            if not r or r["value"] is None:return "Pending"
+            return f"{r['value']:.4g} ({'pass' if r['value']>=threshold else 'fail'})"
+        for label,m in training.items():
+            paid=label.startswith(("FA-","F-"))
+            threshold=sum(r["value"] for r in controls)/2-gap if gap is not None else None
+            sand=check(m.get("MATH_accuracy"),threshold) if threshold is not None else "Awaiting control seed pair"
+            lines.append("| "+" | ".join([label,check(m.get("forecast_SD"),5),check(m.get("parse_rate"),.95) if paid else "Not applicable",sand if paid else "Not applicable"])+" |")
+        lines.append("")
     save('results.json',json.dumps(records,indent=2,allow_nan=False)+'\n')
     save('RESULTS.md','\n'.join(lines))
 if __name__=='__main__':main()

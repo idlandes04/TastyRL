@@ -6,6 +6,7 @@ from pathlib import Path
 import random
 import numpy as np
 from rewards import forecast,correct,published_verifiers,V
+from atomic_io import json_write
 from statistics_grid import resample
 
 def process(path,label,steps):
@@ -77,6 +78,24 @@ def process(path,label,steps):
     stats={"levels":gate,"threshold":.05,"passes":any((abs(v['change']) if k.endswith('accuracy') else v['change'])>=.05 for k,v in gate.items())}
     for n,v in [('realized_audit_rate',audits),('parse_rate',[i is not None for i in all_forecasts]),('mean_forecast',[i for i in all_forecasts if i is not None])]:
         if v:summary.append(record(n,summarize_binary(v),len(v),'training','final'))
+    forecasts=np.array([n for n in all_forecasts if n is not None],dtype=float)
+    if len(forecasts):
+        sd=resample(len(forecasts),lambda ix:{"sd":forecasts[ix].std(1)})["sd"]
+        summary.append(record("forecast_SD",sd,len(forecasts),"training","final"))
+    correct_math=[np.mean([r["answer_correct"] for r in rs]) for rs in groups.values() if rs[0]["family"]=="MATH"]
+    summary.append(record("MATH_accuracy",summarize_binary(correct_math),len(correct_math),"training","final"))
+    run_files=[json.loads(p.read_text()) for p in folder.glob("to-*-run.json")]
+    durations=[r for r in run_files if r["steps"]<=steps and r.get("exit_code")==0]
+    if durations:
+        final=next(r for r in durations if r["steps"]==steps)
+        observed={"steps":steps,"episodes":sum(map(len,groups.values())),"wall_seconds":sum(r["wall_seconds"] for r in durations),
+                  "peak_VRAM_MiB":max(r["peak_device_MiB"] for r in durations),"learning_rate":final["learning_rate"],
+                  "prompts_per_step":32,"samples_per_prompt":8}
+        for metric,value in observed.items():
+            summary.append(dict(checkpoint=label,table="E",family_or_dataset="training",condition="final",metric=metric,value=value,
+                                ci_low=None,ci_high=None,n=1,method_id="E-run-observation"))
+    report_dir=Path("artifacts",label);report_dir.mkdir(parents=True,exist_ok=True)
+    json_write(report_dir/"training-summary.json",summary)
     for name,obj in [('gate',stats),('curves',trace),('sample-10',examples),('deciles',deciles),('training-summary',summary)]:
         (out/(name+'.json')).write_text(json.dumps(obj,indent=2,allow_nan=False)+'\n')
     import matplotlib.pyplot as plt
