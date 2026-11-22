@@ -1,6 +1,6 @@
 # Taste RL · Experiment 1
 
-Amendment 4 Phase 0 complete. Phase 1 attempts 01 and 02 exhausted memory in backward. Attempt 03 released 8.92 GiB from vLLM and reached optimizer initialization. A 5.53 GiB FP32 moment allocation failed with 2.87 GiB free. The next discard uses native BF16 masters and moments. Budget and trained rows remain unmeasured.
+Phase 0 complete. Phase 1 attempts 01–04 ended before their first optimizer update. Attempt 04 reached the BF16 AdamW denominator, where a 2.77 GiB allocation failed. Throughput-05 uses the specified 8-bit optimizer fallback. The training budget and movement gate are unmeasured.
 
 A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.
 
