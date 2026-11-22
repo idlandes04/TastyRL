@@ -54,3 +54,7 @@ User cancelled the reduced design. C-s1 stopped after completed rollout step 412
 ## Experiment 1b Stage 0d
 
 DPO ran the original 3,000 GSM8K and 1,500 ASDiv prompt groups in BF16. Both DPO and RLVR1 then completed their FP32 initial, derived and confirmation manifests. The final [run inventory](stage0d/verification.json) gives the count, sample count and content hash of each output. There were 220,888 new evaluation responses. All planned inference passes completed. The [engineering log](stage0d/logs/engineering.log) records the discarded FP32 step, 20-update fidelity comparison and seed checks. There was no scientific training run in this stage. The inference/scoring controller completed at 21:44 UTC on November 22, 2026. PDF layout and verification followed.
+
+## Experiment 1b Stage 0e
+
+Both FP32 inference manifests completed. RLVR1 generated 16,000 fresh responses and DPO generated 73,784. The scorer reproduced earlier per-response scores, verified prompt hashes and all sample seeds, and evaluated the corpus census. See [the verification record](stage0e/verification.json) and [20-page report](output/pdf/Taste-RL-Stage-0e.pdf).

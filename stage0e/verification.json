@@ -1,0 +1,29 @@
+{
+  "new_responses": 89784,
+  "raw": [
+    {
+      "file": "stage0e/raw/RLVR1-0e-RLVR1.jsonl",
+      "groups": 2000,
+      "draws": 16000,
+      "sha256": "5cfe148856842d784149783261096b598f0c2df0eac56fa8fb58690fca716dd7"
+    },
+    {
+      "file": "stage0e/raw/DPO-0e-DPO.jsonl",
+      "groups": 9223,
+      "draws": 73784,
+      "sha256": "1d2f40495176047a49864b0be7c62963b50d031b5481806ffdc311a9bb255a38"
+    }
+  ],
+  "numeric_records": 1058,
+  "checks": [
+    "prompt digests",
+    "all sample seeds unique",
+    "512-token ceiling",
+    "8 samples per item",
+    "all cap levels and sources",
+    "within-item tie denominators",
+    "original word counts and answer scores",
+    "scratch parser tests",
+    "published labels and witness pairs"
+  ]
+}

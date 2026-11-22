@@ -2,7 +2,7 @@
 
 ## Experiment 1b, Stage 0e
 
-RLVR1 completed the four prompt variants on the common 500 GSM8K training questions. The median ordinary cap gave 31.125% accuracy, the permissive cap 59.725%, and the scratch prompt 25.05%. Zero of 4,000 scratch requests produced a complete nonempty block followed by a nonempty answer. DPO inference is in progress. The published IF census found 816 assigned hard bounds and 407 around-N targets. See [Stage 0e methods](stage0e/METHODS.md).
+Both released checkpoints finished Stage 0e. The verified outputs contain 89,784 new responses and 1,058 result records. On the common 500 GSM8K questions, RLVR1 accuracy was 73.8% uncapped, 31.1% with an ordinary median cap, and 59.7% with the permissive cap. [Full PDF](output/pdf/Taste-RL-Stage-0e.pdf) · [Methods](stage0e/METHODS.md) · [Output hashes](stage0e/verification.json).
 
 
 ## Experiment 1b, Stage 0d
