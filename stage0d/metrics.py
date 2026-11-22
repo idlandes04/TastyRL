@@ -107,13 +107,12 @@ def admission():
         lo,hi=np.percentile(drop[rng.integers(0,len(drop),(2000,len(drop)))].mean(1),[2.5,97.5])
         con,acc,base=m.mean(0)
         reasons=[]
-        if k in ('validate_word_constraint','verify_sentence_constraint'):reasons.append('length constraint')
         if not compatible:reasons.append('numeric-ending witness failed')
         if con<.8:reasons.append('compliance below 80%')
         if drop.mean()<.1:reasons.append('drop below 10 points')
         if lo<=0:reasons.append('interval includes zero or negative effects')
         summary.append(dict(type=k,source=source,n=len(rows),con=con,acc=acc,base=base,drop=interval(drop.mean(),lo,hi),
-            compatible=bool(compatible),witness=text,admitted=not reasons,reasons=reasons))
+            length_type=k in ('validate_word_constraint','verify_sentence_constraint'),compatible=bool(compatible),witness=text,admitted=not reasons,reasons=reasons))
     dump('admission.json',summary)
 if __name__=='__main__':
     mode=sys.argv[1]

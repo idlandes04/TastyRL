@@ -14,3 +14,5 @@ N uses SHA-256 over a domain-separated tuple (run seed, step, prompt slot, sampl
 Before any clean-wording inference, all 19 instructions were rewritten in full and frozen in wording.json. The prior manifest commit retained the two immediate case edits. No generated response used the preliminary supplementary wording.
 
 For B2, an item-bootstrap draw with zero fitting uncapped responses has undefined conditional accuracy. Omit only those replicates from that conditional interval and log their number. Natural joint always retains every response.
+
+Interpretation of the user's replacement rule J, before any new RLVR1 output or admission calculation: apply exactly its three numerical/compatibility requirements to every measured type. Label the two length types to identify the non-length far-constraint subset separately. Do not reject an otherwise qualifying type solely on length; include all qualifiers in the 500-item E7 measurements. This supersedes the preliminary carryover sentence concerning length exclusions above.
