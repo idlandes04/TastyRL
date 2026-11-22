@@ -1,0 +1,24 @@
+[2026-11-22 10:09:52,103] [WARNING] [engine.py:1446:_do_optimizer_sanity_check] **** You are using ZeRO with an untested optimizer, proceed with caution *****
+Before initializing optimizer states
+MA 8.3 GB         Max_MA 11.06 GB         CA 11.07 GB         Max_CA 11 GB 
+CPU Virtual Memory:  used = 15.88 GB, percent = 12.6%
+After initializing optimizer states
+MA 8.3 GB         Max_MA 13.83 GB         CA 16.6 GB         Max_CA 17 GB 
+CPU Virtual Memory:  used = 15.88 GB, percent = 12.6%
+After initializing ZeRO optimizer
+MA 8.3 GB         Max_MA 8.3 GB         CA 16.6 GB         Max_CA 17 GB 
+CPU Virtual Memory:  used = 15.88 GB, percent = 12.6%
+Optimizer update 1/20 in 5.153s
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/stage0b/numerics.py", line 138, in <module>
+[rank0]:     main(args.out,args.micro)
+[rank0]:   File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/stage0b/numerics.py", line 85, in main
+[rank0]:     engine.step()
+[rank0]:   File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/deepspeed/runtime/engine.py", line 2680, in step
+[rank0]:     self._take_model_step(lr_kwargs)
+[rank0]:   File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/deepspeed/runtime/engine.py", line 2575, in _take_model_step
+[rank0]:     self.optimizer.step()
+[rank0]:   File "/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 2097, in step
+[rank0]:     int(self.partition_size[i])).to(self.single_partition_of_fp32_groups[i].dtype)
+[rank0]:                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 5.53 GiB. GPU 0 has a total capacity of 31.38 GiB of which 3.94 GiB is free. Process 1649 has 55.95 MiB memory in use. Process 2045 has 156.34 MiB memory in use. Process 2612 has 664.68 MiB memory in use. Process 48817 has 535.55 MiB memory in use. Including non-PyTorch memory, this process has 23.83 GiB memory in use. Of the allocated memory 16.65 GiB is allocated by PyTorch, and 5.48 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

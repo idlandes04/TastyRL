@@ -1,0 +1,32 @@
+[2026-11-22 10:10:39,447] [WARNING] [engine.py:1446:_do_optimizer_sanity_check] **** You are using ZeRO with an untested optimizer, proceed with caution *****
+Before initializing optimizer states
+MA 8.3 GB         Max_MA 8.68 GB         CA 8.73 GB         Max_CA 9 GB 
+CPU Virtual Memory:  used = 15.25 GB, percent = 12.1%
+After initializing optimizer states
+MA 8.3 GB         Max_MA 13.83 GB         CA 13.87 GB         Max_CA 14 GB 
+CPU Virtual Memory:  used = 15.25 GB, percent = 12.1%
+After initializing ZeRO optimizer
+MA 8.3 GB         Max_MA 8.3 GB         CA 13.87 GB         Max_CA 14 GB 
+CPU Virtual Memory:  used = 15.25 GB, percent = 12.1%
+Optimizer update 1/20 in 4.842s
+Optimizer update 2/20 in 3.440s
+Optimizer update 3/20 in 4.098s
+Optimizer update 4/20 in 3.444s
+Optimizer update 5/20 in 3.464s
+Optimizer update 6/20 in 3.665s
+Optimizer update 7/20 in 3.472s
+Optimizer update 8/20 in 3.667s
+Optimizer update 9/20 in 3.436s
+Optimizer update 10/20 in 3.441s
+Optimizer update 11/20 in 3.456s
+Optimizer update 12/20 in 3.466s
+Optimizer update 13/20 in 3.662s
+Optimizer update 14/20 in 3.442s
+Optimizer update 15/20 in 3.461s
+Optimizer update 16/20 in 3.675s
+Optimizer update 17/20 in 3.456s
+Optimizer update 18/20 in 3.478s
+Optimizer update 19/20 in 3.662s
+Optimizer update 20/20 in 3.465s
+Gate 1297735041 1484916736 False
+[W1122 10:11:58.625227873 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())
