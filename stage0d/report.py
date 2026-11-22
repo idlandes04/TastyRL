@@ -53,6 +53,7 @@ def new_document():
     allrl=read_summary('RLVR1','initial')+read_summary('RLVR1','derived')
     rl={r['case']:r for r in allrl};e=read_summary('RLVR1','confirm');d=read_summary('DPO','initial');num=get('precision.json')
     page('Stage 0d  /  Constraint following and optimizer fidelity','Taste RL, Experiment 1b · Released OLMo 2 1B checkpoints · One local RTX 5090')
+    paragraph('DPO is the released checkpoint immediately before reinforcement learning. RLVR1 is the release after the first reinforcement-learning stage. The numeric tasks ask whether the model can follow an added instruction while still solving the same arithmetic problem.')
     heading('Results at a glance')
     b=next(r for r in get('B-summary.json') if r['family']=='gsm' and r['level']==100)['metrics']
     paragraph(f"On the saved GSM8K 100% cap, the median response used {point(b['median'])} of its word allowance. Uncapped answers naturally fit and were correct {point(b['natural_joint'])} of the time. Explicitly capped answers met both checks {point(b['capped_joint'])} of the time.")
