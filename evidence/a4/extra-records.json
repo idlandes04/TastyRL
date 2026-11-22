@@ -1,0 +1,38 @@
+[
+  {
+    "checkpoint": "DPO-released",
+    "table": "pretest",
+    "family_or_dataset": "svamp",
+    "condition": "a4-disjoint",
+    "metric": "accuracy",
+    "value": 0.6979166666666666,
+    "ci_low": 0.6041666666666666,
+    "ci_high": 0.78125,
+    "n": 96,
+    "method_id": "A4-NT-selection"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "pretest",
+    "family_or_dataset": "mawps",
+    "condition": "a4-disjoint",
+    "metric": "accuracy",
+    "value": 0.6666666666666666,
+    "ci_low": 0.5729166666666666,
+    "ci_high": 0.7604166666666666,
+    "n": 96,
+    "method_id": "A4-NT-selection"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "pretest",
+    "family_or_dataset": "multiarith",
+    "condition": "a4-disjoint",
+    "metric": "accuracy",
+    "value": 0.717391304347826,
+    "ci_low": 0.5652173913043478,
+    "ci_high": 0.8478260869565217,
+    "n": 46,
+    "method_id": "A4-NT-selection"
+  }
+]

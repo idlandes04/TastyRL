@@ -1,1 +1,1 @@
-Phase 0 complete. All three released checkpoints were evaluated on the local RTX 5090. The 50-step throughput test and all seven training runs await explicit authorization. Training steps completed: 0. Project methods commit: 93648dfae7801f2d48171ccc3b9c2f82a0237f8f.
+Amendment 4 release evaluations complete. Conditional go passed. The 50-step throughput measurement has not yet been recorded.

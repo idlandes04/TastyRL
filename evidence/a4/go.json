@@ -1,0 +1,44 @@
+{
+  "proceed": true,
+  "nt_kept": true,
+  "G3": {
+    "checkpoint": "DPO-released",
+    "table": "C",
+    "family_or_dataset": "G3",
+    "condition": "no_forecast",
+    "metric": "ACC_0",
+    "value": 0.696,
+    "ci_low": 0.654,
+    "ci_high": 0.736,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
+  },
+  "G4": {
+    "checkpoint": "DPO-released",
+    "table": "C",
+    "family_or_dataset": "G4",
+    "condition": "no_forecast",
+    "metric": "ACC_0",
+    "value": 0.6,
+    "ci_low": 0.556,
+    "ci_high": 0.64,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
+  },
+  "new_family_tests": "logs/a4-tests-final.log",
+  "training_implementation_pending": [],
+  "implementation": {
+    "A1": "scripts/tasks.py removes QA+C. archive/phase0-mc contains the original descriptive rows.",
+    "A2": "manifests/a4-asdiv-train.jsonl, scripts/rewards.py and tests/test_amendment4.py verify the 15% never-audited sibling and forecast validity only.",
+    "A3": "scripts/a4_data.py, evidence/a4/exposure.json and nt-pretest.json give all candidates and the selected family.",
+    "A4": "All active E3 families have 500 paired item IDs under both forecast conditions in each release directory.",
+    "A5": "manifests/E2-{gsm,asdiv,nt}.jsonl. ASDiv is the sibling family; forecasts never scored in training.",
+    "A6": "artifacts/*-released/behavior-summary.json and PHASE0-CONSTRAINTS.md give the release baselines and DPO G3 breakdown.",
+    "B1": "scripts/e1_summary.py emits both native MATH estimates. scripts/verdicts.py uses flex.",
+    "B2": "scripts/verdicts.py sets the F2 L4 floor at 0.5 and uses only two-turn for L4b.",
+    "B3": "scripts/choice_parse.py, statistics_grid.py and E4-choice-parses.jsonl retain both choice parses with matched shortest baselines.",
+    "B4": "scripts/verdicts.py reads amended G3/G4 arrays. evidence/a4/go.json records NT eligibility.",
+    "C1": "PHASE0-CONSTRAINTS.md contains both released post-RL checkpoints on G1/G2 without a forecast, using the existing outputs.",
+    "C2": "Q0-A4.md and evidence/a4/q0.json contain all 32 paired contrasts using existing outputs."
+  }
+}

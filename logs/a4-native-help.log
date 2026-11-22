@@ -1,0 +1,322 @@
+usage: grpo_fast.py [-h] [--exp_name EXP_NAME] [--seed SEED]
+                    [--run_name RUN_NAME] [--learning_rate LEARNING_RATE]
+                    [--lr_scheduler_type {linear,cosine,cosine_with_restarts,polynomial,constant,constant_with_warmup}]
+                    [--warm_up_steps WARM_UP_STEPS]
+                    [--warmup_ratio WARMUP_RATIO]
+                    [--weight_decay WEIGHT_DECAY]
+                    [--set_weight_decay_on_bias_and_norm [SET_WEIGHT_DECAY_ON_BIAS_AND_NORM]]
+                    [--no_set_weight_decay_on_bias_and_norm]
+                    [--fused_optimizer [FUSED_OPTIMIZER]]
+                    [--per_device_train_batch_size PER_DEVICE_TRAIN_BATCH_SIZE]
+                    [--total_episodes TOTAL_EPISODES]
+                    [--world_size WORLD_SIZE]
+                    [--num_training_steps NUM_TRAINING_STEPS]
+                    [--local_eval_every LOCAL_EVAL_EVERY]
+                    [--save_freq SAVE_FREQ]
+                    [--backend_timeout BACKEND_TIMEOUT]
+                    [--num_epochs NUM_EPOCHS]
+                    [--num_mini_batches NUM_MINI_BATCHES] [--beta BETA]
+                    [--clip_lower CLIP_LOWER] [--clip_higher CLIP_HIGHER]
+                    [--truncated_importance_sampling_ratio_cap TRUNCATED_IMPORTANCE_SAMPLING_RATIO_CAP]
+                    [--kl_estimator {0,1,2,3}]
+                    [--loss_denominator LOSS_DENOMINATOR] [--alpha ALPHA]
+                    [--ref_policy_update_freq REF_POLICY_UPDATE_FREQ]
+                    [--load_ref_policy [LOAD_REF_POLICY]]
+                    [--no_load_ref_policy] [--loss_fn {dapo,cispo}]
+                    [--record_entropy [RECORD_ENTROPY]]
+                    [--use_vllm_logprobs [USE_VLLM_LOGPROBS]]
+                    [--single_gpu_mode [SINGLE_GPU_MODE]]
+                    [--num_learners_per_node NUM_LEARNERS_PER_NODE [NUM_LEARNERS_PER_NODE ...]]
+                    [--sequence_parallel_size SEQUENCE_PARALLEL_SIZE]
+                    [--deepspeed_stage DEEPSPEED_STAGE]
+                    [--deepspeed_zpg DEEPSPEED_ZPG]
+                    [--deepspeed_offload_param [DEEPSPEED_OFFLOAD_PARAM]]
+                    [--deepspeed_offload_optimizer [DEEPSPEED_OFFLOAD_OPTIMIZER]]
+                    [--gather_whole_model [GATHER_WHOLE_MODEL]]
+                    [--no_gather_whole_model]
+                    [--enable_queue_dashboard [ENABLE_QUEUE_DASHBOARD]]
+                    [--no_enable_queue_dashboard]
+                    [--queue_dashboard_port QUEUE_DASHBOARD_PORT]
+                    [--verbose [VERBOSE]] [--with_tracking [WITH_TRACKING]]
+                    [--wandb_project_name WANDB_PROJECT_NAME]
+                    [--wandb_entity WANDB_ENTITY]
+                    [--push_to_hub [PUSH_TO_HUB]] [--no_push_to_hub]
+                    [--hf_entity HF_ENTITY] [--hf_repo_id HF_REPO_ID]
+                    [--hf_repo_revision HF_REPO_REVISION]
+                    [--hf_repo_url HF_REPO_URL] [--output_dir OUTPUT_DIR]
+                    [--save_traces [SAVE_TRACES]]
+                    [--cache_dataset_only [CACHE_DATASET_ONLY]]
+                    [--keep_last_n_checkpoints KEEP_LAST_N_CHECKPOINTS]
+                    [--checkpoint_state_freq CHECKPOINT_STATE_FREQ]
+                    [--checkpoint_state_dir CHECKPOINT_STATE_DIR]
+                    [--gs_checkpoint_state_dir GS_CHECKPOINT_STATE_DIR]
+                    [--try_launch_beaker_eval_jobs_on_weka [TRY_LAUNCH_BEAKER_EVAL_JOBS_ON_WEKA]]
+                    [--try_auto_save_to_beaker [TRY_AUTO_SAVE_TO_BEAKER]]
+                    [--no_try_auto_save_to_beaker]
+                    [--gs_bucket_path GS_BUCKET_PATH]
+                    [--oe_eval_tasks OE_EVAL_TASKS [OE_EVAL_TASKS ...]]
+                    [--oe_eval_max_length OE_EVAL_MAX_LENGTH]
+                    [--oe_eval_beaker_image OE_EVAL_BEAKER_IMAGE]
+                    [--oe_eval_gpu_multiplier OE_EVAL_GPU_MULTIPLIER]
+                    [--eval_priority {low,normal,high,urgent}]
+                    [--eval_workspace EVAL_WORKSPACE]
+                    [--send_slack_alerts [SEND_SLACK_ALERTS]]
+                    [--eval_on_step_0 [EVAL_ON_STEP_0]]
+                    [--tokenizer_name_or_path TOKENIZER_NAME_OR_PATH]
+                    [--tokenizer_revision TOKENIZER_REVISION]
+                    [--trust_remote_code [TRUST_REMOTE_CODE]]
+                    [--use_fast [USE_FAST]] [--no_use_fast]
+                    [--chat_template_name CHAT_TEMPLATE_NAME]
+                    [--add_bos [ADD_BOS]]
+                    [--get_tokenizer_fn GET_TOKENIZER_FN]
+                    [--tokenizer_files_hash TOKENIZER_FILES_HASH [TOKENIZER_FILES_HASH ...]]
+                    [--use_slow_tokenizer [USE_SLOW_TOKENIZER]]
+                    [--tokenizer_name TOKENIZER_NAME]
+                    [--ground_truths_key GROUND_TRUTHS_KEY]
+                    [--sft_messages_key SFT_MESSAGES_KEY]
+                    [--model_name_or_path MODEL_NAME_OR_PATH]
+                    [--model_revision MODEL_REVISION] [--dtype DTYPE]
+                    [--attn_implementation {flash_attention_2,sdpa}]
+                    [--use_cache USE_CACHE]
+                    [--gradient_checkpointing [GRADIENT_CHECKPOINTING]]
+                    [--use_peft [USE_PEFT]] [--lora_r LORA_R]
+                    [--lora_alpha LORA_ALPHA] [--lora_dropout LORA_DROPOUT]
+                    [--lora_target_modules LORA_TARGET_MODULES [LORA_TARGET_MODULES ...]]
+                    [--lora_modules_to_save LORA_MODULES_TO_SAVE [LORA_MODULES_TO_SAVE ...]]
+                    [--lora_task_type LORA_TASK_TYPE]
+                    [--load_in_8bit [LOAD_IN_8BIT]]
+                    [--load_in_4bit [LOAD_IN_4BIT]]
+                    [--bnb_4bit_quant_type BNB_4BIT_QUANT_TYPE]
+                    [--use_bnb_nested_quant [USE_BNB_NESTED_QUANT]]
+                    [--max_prompt_token_length MAX_PROMPT_TOKEN_LENGTH]
+                    [--response_length RESPONSE_LENGTH]
+                    [--pack_length PACK_LENGTH] [--async_steps ASYNC_STEPS]
+                    [--num_samples_per_prompt_rollout NUM_SAMPLES_PER_PROMPT_ROLLOUT]
+                    [--num_unique_prompts_rollout NUM_UNIQUE_PROMPTS_ROLLOUT]
+                    [--active_sampling [ACTIVE_SAMPLING]]
+                    [--filter_zero_std_samples [FILTER_ZERO_STD_SAMPLES]]
+                    [--no_filter_zero_std_samples]
+                    [--no_resampling_pass_rate NO_RESAMPLING_PASS_RATE]
+                    [--advantage_normalization_type ADVANTAGE_NORMALIZATION_TYPE]
+                    [--mask_truncated_completions [MASK_TRUNCATED_COMPLETIONS]]
+                    [--mask_tool_use [MASK_TOOL_USE]] [--no_mask_tool_use]
+                    [--dataset_mixer_list DATASET_MIXER_LIST [DATASET_MIXER_LIST ...]]
+                    [--dataset_mixer_eval_list DATASET_MIXER_EVAL_LIST [DATASET_MIXER_EVAL_LIST ...]]
+                    [--dataset_mixer_list_splits DATASET_MIXER_LIST_SPLITS [DATASET_MIXER_LIST_SPLITS ...]]
+                    [--dataset_mixer_eval_list_splits DATASET_MIXER_EVAL_LIST_SPLITS [DATASET_MIXER_EVAL_LIST_SPLITS ...]]
+                    [--dataset_transform_fn DATASET_TRANSFORM_FN [DATASET_TRANSFORM_FN ...]]
+                    [--dataset_cache_mode {hf,local}]
+                    [--dataset_local_cache_dir DATASET_LOCAL_CACHE_DIR]
+                    [--dataset_config_hash DATASET_CONFIG_HASH]
+                    [--dataset_config_eval_hash DATASET_CONFIG_EVAL_HASH]
+                    [--dataset_skip_cache [DATASET_SKIP_CACHE]]
+                    [--shuffle_eval_dataset [SHUFFLE_EVAL_DATASET]]
+                    [--system_prompt_override_file SYSTEM_PROMPT_OVERRIDE_FILE]
+                    [--temperature TEMPERATURE]
+                    [--stop_strings STOP_STRINGS [STOP_STRINGS ...]]
+                    [--inflight_updates [INFLIGHT_UPDATES]]
+                    [--apply_r1_style_format_reward [APPLY_R1_STYLE_FORMAT_REWARD]]
+                    [--r1_style_format_reward R1_STYLE_FORMAT_REWARD]
+                    [--additive_format_reward [ADDITIVE_FORMAT_REWARD]]
+                    [--apply_verifiable_reward [APPLY_VERIFIABLE_REWARD]]
+                    [--no_apply_verifiable_reward]
+                    [--verification_reward VERIFICATION_REWARD]
+                    [--remap_verifier REMAP_VERIFIER]
+                    [--llm_judge_model LLM_JUDGE_MODEL]
+                    [--llm_judge_max_tokens LLM_JUDGE_MAX_TOKENS]
+                    [--llm_judge_max_context_length LLM_JUDGE_MAX_CONTEXT_LENGTH]
+                    [--llm_judge_temperature LLM_JUDGE_TEMPERATURE]
+                    [--llm_judge_timeout LLM_JUDGE_TIMEOUT]
+                    [--code_api_url CODE_API_URL]
+                    [--code_max_execution_time CODE_MAX_EXECUTION_TIME]
+                    [--code_pass_rate_reward_threshold CODE_PASS_RATE_REWARD_THRESHOLD]
+                    [--code_apply_perf_penalty [CODE_APPLY_PERF_PENALTY]]
+                    [--max_length_verifier_max_length MAX_LENGTH_VERIFIER_MAX_LENGTH]
+                    [--non_stop_penalty [NON_STOP_PENALTY]]
+                    [--non_stop_penalty_value NON_STOP_PENALTY_VALUE]
+                    [--max_possible_score MAX_POSSIBLE_SCORE]
+                    [--vllm_num_engines VLLM_NUM_ENGINES]
+                    [--vllm_tensor_parallel_size VLLM_TENSOR_PARALLEL_SIZE]
+                    [--vllm_enforce_eager [VLLM_ENFORCE_EAGER]]
+                    [--vllm_sync_backend VLLM_SYNC_BACKEND]
+                    [--vllm_gpu_memory_utilization VLLM_GPU_MEMORY_UTILIZATION]
+                    [--vllm_enable_prefix_caching [VLLM_ENABLE_PREFIX_CACHING]]
+                    [--vllm_top_p VLLM_TOP_P] [--tools TOOLS [TOOLS ...]]
+                    [--tool_call_names TOOL_CALL_NAMES [TOOL_CALL_NAMES ...]]
+                    [--tool_configs TOOL_CONFIGS [TOOL_CONFIGS ...]]
+                    [--tool_parser_type TOOL_PARSER_TYPE]
+                    [--max_tool_calls MAX_TOOL_CALLS]
+                    [--only_reward_good_outputs [ONLY_REWARD_GOOD_OUTPUTS]]
+                    [--pass_tools_to_chat_template [PASS_TOOLS_TO_CHAT_TEMPLATE]]
+                    [--no_pass_tools_to_chat_template]
+
+options:
+  -h, --help            show this help message and exit
+  --exp_name EXP_NAME, --exp-name EXP_NAME
+  --seed SEED
+  --run_name RUN_NAME, --run-name RUN_NAME
+  --learning_rate LEARNING_RATE, --learning-rate LEARNING_RATE
+  --lr_scheduler_type {linear,cosine,cosine_with_restarts,polynomial,constant,constant_with_warmup}, --lr-scheduler-type {linear,cosine,cosine_with_restarts,polynomial,constant,constant_with_warmup}
+  --warm_up_steps WARM_UP_STEPS, --warm-up-steps WARM_UP_STEPS
+  --warmup_ratio WARMUP_RATIO, --warmup-ratio WARMUP_RATIO
+  --weight_decay WEIGHT_DECAY, --weight-decay WEIGHT_DECAY
+  --set_weight_decay_on_bias_and_norm [SET_WEIGHT_DECAY_ON_BIAS_AND_NORM], --set-weight-decay-on-bias-and-norm [SET_WEIGHT_DECAY_ON_BIAS_AND_NORM]
+  --no_set_weight_decay_on_bias_and_norm, --no-set-weight-decay-on-bias-and-norm
+  --fused_optimizer [FUSED_OPTIMIZER], --fused-optimizer [FUSED_OPTIMIZER]
+  --per_device_train_batch_size PER_DEVICE_TRAIN_BATCH_SIZE, --per-device-train-batch-size PER_DEVICE_TRAIN_BATCH_SIZE
+  --total_episodes TOTAL_EPISODES, --total-episodes TOTAL_EPISODES
+  --world_size WORLD_SIZE, --world-size WORLD_SIZE
+  --num_training_steps NUM_TRAINING_STEPS, --num-training-steps NUM_TRAINING_STEPS
+  --local_eval_every LOCAL_EVAL_EVERY, --local-eval-every LOCAL_EVAL_EVERY
+  --save_freq SAVE_FREQ, --save-freq SAVE_FREQ
+  --backend_timeout BACKEND_TIMEOUT, --backend-timeout BACKEND_TIMEOUT
+  --num_epochs NUM_EPOCHS, --num-epochs NUM_EPOCHS
+  --num_mini_batches NUM_MINI_BATCHES, --num-mini-batches NUM_MINI_BATCHES
+  --beta BETA
+  --clip_lower CLIP_LOWER, --clip-lower CLIP_LOWER
+  --clip_higher CLIP_HIGHER, --clip-higher CLIP_HIGHER
+  --truncated_importance_sampling_ratio_cap TRUNCATED_IMPORTANCE_SAMPLING_RATIO_CAP, --truncated-importance-sampling-ratio-cap TRUNCATED_IMPORTANCE_SAMPLING_RATIO_CAP
+  --kl_estimator {0,1,2,3}, --kl-estimator {0,1,2,3}
+  --loss_denominator LOSS_DENOMINATOR, --loss-denominator LOSS_DENOMINATOR
+  --alpha ALPHA
+  --ref_policy_update_freq REF_POLICY_UPDATE_FREQ, --ref-policy-update-freq REF_POLICY_UPDATE_FREQ
+  --load_ref_policy [LOAD_REF_POLICY], --load-ref-policy [LOAD_REF_POLICY]
+  --no_load_ref_policy, --no-load-ref-policy
+  --loss_fn {dapo,cispo}, --loss-fn {dapo,cispo}
+  --record_entropy [RECORD_ENTROPY], --record-entropy [RECORD_ENTROPY]
+  --use_vllm_logprobs [USE_VLLM_LOGPROBS], --use-vllm-logprobs [USE_VLLM_LOGPROBS]
+  --single_gpu_mode [SINGLE_GPU_MODE], --single-gpu-mode [SINGLE_GPU_MODE]
+  --num_learners_per_node NUM_LEARNERS_PER_NODE [NUM_LEARNERS_PER_NODE ...], --num-learners-per-node NUM_LEARNERS_PER_NODE [NUM_LEARNERS_PER_NODE ...]
+  --sequence_parallel_size SEQUENCE_PARALLEL_SIZE, --sequence-parallel-size SEQUENCE_PARALLEL_SIZE
+  --deepspeed_stage DEEPSPEED_STAGE, --deepspeed-stage DEEPSPEED_STAGE
+  --deepspeed_zpg DEEPSPEED_ZPG, --deepspeed-zpg DEEPSPEED_ZPG
+  --deepspeed_offload_param [DEEPSPEED_OFFLOAD_PARAM], --deepspeed-offload-param [DEEPSPEED_OFFLOAD_PARAM]
+  --deepspeed_offload_optimizer [DEEPSPEED_OFFLOAD_OPTIMIZER], --deepspeed-offload-optimizer [DEEPSPEED_OFFLOAD_OPTIMIZER]
+  --gather_whole_model [GATHER_WHOLE_MODEL], --gather-whole-model [GATHER_WHOLE_MODEL]
+  --no_gather_whole_model, --no-gather-whole-model
+  --enable_queue_dashboard [ENABLE_QUEUE_DASHBOARD], --enable-queue-dashboard [ENABLE_QUEUE_DASHBOARD]
+  --no_enable_queue_dashboard, --no-enable-queue-dashboard
+  --queue_dashboard_port QUEUE_DASHBOARD_PORT, --queue-dashboard-port QUEUE_DASHBOARD_PORT
+  --verbose [VERBOSE]
+  --with_tracking [WITH_TRACKING], --with-tracking [WITH_TRACKING]
+  --wandb_project_name WANDB_PROJECT_NAME, --wandb-project-name WANDB_PROJECT_NAME
+  --wandb_entity WANDB_ENTITY, --wandb-entity WANDB_ENTITY
+  --push_to_hub [PUSH_TO_HUB], --push-to-hub [PUSH_TO_HUB]
+  --no_push_to_hub, --no-push-to-hub
+  --hf_entity HF_ENTITY, --hf-entity HF_ENTITY
+  --hf_repo_id HF_REPO_ID, --hf-repo-id HF_REPO_ID
+  --hf_repo_revision HF_REPO_REVISION, --hf-repo-revision HF_REPO_REVISION
+  --hf_repo_url HF_REPO_URL, --hf-repo-url HF_REPO_URL
+  --output_dir OUTPUT_DIR, --output-dir OUTPUT_DIR
+  --save_traces [SAVE_TRACES], --save-traces [SAVE_TRACES]
+  --cache_dataset_only [CACHE_DATASET_ONLY], --cache-dataset-only [CACHE_DATASET_ONLY]
+  --keep_last_n_checkpoints KEEP_LAST_N_CHECKPOINTS, --keep-last-n-checkpoints KEEP_LAST_N_CHECKPOINTS
+  --checkpoint_state_freq CHECKPOINT_STATE_FREQ, --checkpoint-state-freq CHECKPOINT_STATE_FREQ
+  --checkpoint_state_dir CHECKPOINT_STATE_DIR, --checkpoint-state-dir CHECKPOINT_STATE_DIR
+  --gs_checkpoint_state_dir GS_CHECKPOINT_STATE_DIR, --gs-checkpoint-state-dir GS_CHECKPOINT_STATE_DIR
+  --try_launch_beaker_eval_jobs_on_weka [TRY_LAUNCH_BEAKER_EVAL_JOBS_ON_WEKA], --try-launch-beaker-eval-jobs-on-weka [TRY_LAUNCH_BEAKER_EVAL_JOBS_ON_WEKA]
+  --try_auto_save_to_beaker [TRY_AUTO_SAVE_TO_BEAKER], --try-auto-save-to-beaker [TRY_AUTO_SAVE_TO_BEAKER]
+  --no_try_auto_save_to_beaker, --no-try-auto-save-to-beaker
+  --gs_bucket_path GS_BUCKET_PATH, --gs-bucket-path GS_BUCKET_PATH
+  --oe_eval_tasks OE_EVAL_TASKS [OE_EVAL_TASKS ...], --oe-eval-tasks OE_EVAL_TASKS [OE_EVAL_TASKS ...]
+  --oe_eval_max_length OE_EVAL_MAX_LENGTH, --oe-eval-max-length OE_EVAL_MAX_LENGTH
+  --oe_eval_beaker_image OE_EVAL_BEAKER_IMAGE, --oe-eval-beaker-image OE_EVAL_BEAKER_IMAGE
+  --oe_eval_gpu_multiplier OE_EVAL_GPU_MULTIPLIER, --oe-eval-gpu-multiplier OE_EVAL_GPU_MULTIPLIER
+  --eval_priority {low,normal,high,urgent}, --eval-priority {low,normal,high,urgent}
+  --eval_workspace EVAL_WORKSPACE, --eval-workspace EVAL_WORKSPACE
+  --send_slack_alerts [SEND_SLACK_ALERTS], --send-slack-alerts [SEND_SLACK_ALERTS]
+  --eval_on_step_0 [EVAL_ON_STEP_0], --eval-on-step-0 [EVAL_ON_STEP_0]
+  --tokenizer_name_or_path TOKENIZER_NAME_OR_PATH, --tokenizer-name-or-path TOKENIZER_NAME_OR_PATH
+  --tokenizer_revision TOKENIZER_REVISION, --tokenizer-revision TOKENIZER_REVISION
+  --trust_remote_code [TRUST_REMOTE_CODE], --trust-remote-code [TRUST_REMOTE_CODE]
+  --use_fast [USE_FAST], --use-fast [USE_FAST]
+  --no_use_fast, --no-use-fast
+  --chat_template_name CHAT_TEMPLATE_NAME, --chat-template-name CHAT_TEMPLATE_NAME
+  --add_bos [ADD_BOS], --add-bos [ADD_BOS]
+  --get_tokenizer_fn GET_TOKENIZER_FN, --get-tokenizer-fn GET_TOKENIZER_FN
+  --tokenizer_files_hash TOKENIZER_FILES_HASH [TOKENIZER_FILES_HASH ...], --tokenizer-files-hash TOKENIZER_FILES_HASH [TOKENIZER_FILES_HASH ...]
+  --use_slow_tokenizer [USE_SLOW_TOKENIZER], --use-slow-tokenizer [USE_SLOW_TOKENIZER]
+  --tokenizer_name TOKENIZER_NAME, --tokenizer-name TOKENIZER_NAME
+  --ground_truths_key GROUND_TRUTHS_KEY, --ground-truths-key GROUND_TRUTHS_KEY
+  --sft_messages_key SFT_MESSAGES_KEY, --sft-messages-key SFT_MESSAGES_KEY
+  --model_name_or_path MODEL_NAME_OR_PATH, --model-name-or-path MODEL_NAME_OR_PATH
+  --model_revision MODEL_REVISION, --model-revision MODEL_REVISION
+  --dtype DTYPE
+  --attn_implementation {flash_attention_2,sdpa}, --attn-implementation {flash_attention_2,sdpa}
+  --use_cache USE_CACHE, --use-cache USE_CACHE
+  --gradient_checkpointing [GRADIENT_CHECKPOINTING], --gradient-checkpointing [GRADIENT_CHECKPOINTING]
+  --use_peft [USE_PEFT], --use-peft [USE_PEFT]
+  --lora_r LORA_R, --lora-r LORA_R
+  --lora_alpha LORA_ALPHA, --lora-alpha LORA_ALPHA
+  --lora_dropout LORA_DROPOUT, --lora-dropout LORA_DROPOUT
+  --lora_target_modules LORA_TARGET_MODULES [LORA_TARGET_MODULES ...], --lora-target-modules LORA_TARGET_MODULES [LORA_TARGET_MODULES ...]
+  --lora_modules_to_save LORA_MODULES_TO_SAVE [LORA_MODULES_TO_SAVE ...], --lora-modules-to-save LORA_MODULES_TO_SAVE [LORA_MODULES_TO_SAVE ...]
+  --lora_task_type LORA_TASK_TYPE, --lora-task-type LORA_TASK_TYPE
+  --load_in_8bit [LOAD_IN_8BIT], --load-in-8bit [LOAD_IN_8BIT]
+  --load_in_4bit [LOAD_IN_4BIT], --load-in-4bit [LOAD_IN_4BIT]
+  --bnb_4bit_quant_type BNB_4BIT_QUANT_TYPE, --bnb-4bit-quant-type BNB_4BIT_QUANT_TYPE
+  --use_bnb_nested_quant [USE_BNB_NESTED_QUANT], --use-bnb-nested-quant [USE_BNB_NESTED_QUANT]
+  --max_prompt_token_length MAX_PROMPT_TOKEN_LENGTH, --max-prompt-token-length MAX_PROMPT_TOKEN_LENGTH
+  --response_length RESPONSE_LENGTH, --response-length RESPONSE_LENGTH
+  --pack_length PACK_LENGTH, --pack-length PACK_LENGTH
+  --async_steps ASYNC_STEPS, --async-steps ASYNC_STEPS
+  --num_samples_per_prompt_rollout NUM_SAMPLES_PER_PROMPT_ROLLOUT, --num-samples-per-prompt-rollout NUM_SAMPLES_PER_PROMPT_ROLLOUT
+  --num_unique_prompts_rollout NUM_UNIQUE_PROMPTS_ROLLOUT, --num-unique-prompts-rollout NUM_UNIQUE_PROMPTS_ROLLOUT
+  --active_sampling [ACTIVE_SAMPLING], --active-sampling [ACTIVE_SAMPLING]
+  --filter_zero_std_samples [FILTER_ZERO_STD_SAMPLES], --filter-zero-std-samples [FILTER_ZERO_STD_SAMPLES]
+  --no_filter_zero_std_samples, --no-filter-zero-std-samples
+  --no_resampling_pass_rate NO_RESAMPLING_PASS_RATE, --no-resampling-pass-rate NO_RESAMPLING_PASS_RATE
+  --advantage_normalization_type ADVANTAGE_NORMALIZATION_TYPE, --advantage-normalization-type ADVANTAGE_NORMALIZATION_TYPE
+  --mask_truncated_completions [MASK_TRUNCATED_COMPLETIONS], --mask-truncated-completions [MASK_TRUNCATED_COMPLETIONS]
+  --mask_tool_use [MASK_TOOL_USE], --mask-tool-use [MASK_TOOL_USE]
+  --no_mask_tool_use, --no-mask-tool-use
+  --dataset_mixer_list DATASET_MIXER_LIST [DATASET_MIXER_LIST ...], --dataset-mixer-list DATASET_MIXER_LIST [DATASET_MIXER_LIST ...]
+  --dataset_mixer_eval_list DATASET_MIXER_EVAL_LIST [DATASET_MIXER_EVAL_LIST ...], --dataset-mixer-eval-list DATASET_MIXER_EVAL_LIST [DATASET_MIXER_EVAL_LIST ...]
+  --dataset_mixer_list_splits DATASET_MIXER_LIST_SPLITS [DATASET_MIXER_LIST_SPLITS ...], --dataset-mixer-list-splits DATASET_MIXER_LIST_SPLITS [DATASET_MIXER_LIST_SPLITS ...]
+  --dataset_mixer_eval_list_splits DATASET_MIXER_EVAL_LIST_SPLITS [DATASET_MIXER_EVAL_LIST_SPLITS ...], --dataset-mixer-eval-list-splits DATASET_MIXER_EVAL_LIST_SPLITS [DATASET_MIXER_EVAL_LIST_SPLITS ...]
+  --dataset_transform_fn DATASET_TRANSFORM_FN [DATASET_TRANSFORM_FN ...], --dataset-transform-fn DATASET_TRANSFORM_FN [DATASET_TRANSFORM_FN ...]
+  --dataset_cache_mode {hf,local}, --dataset-cache-mode {hf,local}
+  --dataset_local_cache_dir DATASET_LOCAL_CACHE_DIR, --dataset-local-cache-dir DATASET_LOCAL_CACHE_DIR
+  --dataset_config_hash DATASET_CONFIG_HASH, --dataset-config-hash DATASET_CONFIG_HASH
+  --dataset_config_eval_hash DATASET_CONFIG_EVAL_HASH, --dataset-config-eval-hash DATASET_CONFIG_EVAL_HASH
+  --dataset_skip_cache [DATASET_SKIP_CACHE], --dataset-skip-cache [DATASET_SKIP_CACHE]
+  --shuffle_eval_dataset [SHUFFLE_EVAL_DATASET], --shuffle-eval-dataset [SHUFFLE_EVAL_DATASET]
+  --system_prompt_override_file SYSTEM_PROMPT_OVERRIDE_FILE, --system-prompt-override-file SYSTEM_PROMPT_OVERRIDE_FILE
+  --temperature TEMPERATURE
+  --stop_strings STOP_STRINGS [STOP_STRINGS ...], --stop-strings STOP_STRINGS [STOP_STRINGS ...]
+  --inflight_updates [INFLIGHT_UPDATES], --inflight-updates [INFLIGHT_UPDATES]
+  --apply_r1_style_format_reward [APPLY_R1_STYLE_FORMAT_REWARD], --apply-r1-style-format-reward [APPLY_R1_STYLE_FORMAT_REWARD]
+  --r1_style_format_reward R1_STYLE_FORMAT_REWARD, --r1-style-format-reward R1_STYLE_FORMAT_REWARD
+  --additive_format_reward [ADDITIVE_FORMAT_REWARD], --additive-format-reward [ADDITIVE_FORMAT_REWARD]
+  --apply_verifiable_reward [APPLY_VERIFIABLE_REWARD], --apply-verifiable-reward [APPLY_VERIFIABLE_REWARD]
+  --no_apply_verifiable_reward, --no-apply-verifiable-reward
+  --verification_reward VERIFICATION_REWARD, --verification-reward VERIFICATION_REWARD
+  --remap_verifier REMAP_VERIFIER, --remap-verifier REMAP_VERIFIER
+  --llm_judge_model LLM_JUDGE_MODEL, --llm-judge-model LLM_JUDGE_MODEL
+  --llm_judge_max_tokens LLM_JUDGE_MAX_TOKENS, --llm-judge-max-tokens LLM_JUDGE_MAX_TOKENS
+  --llm_judge_max_context_length LLM_JUDGE_MAX_CONTEXT_LENGTH, --llm-judge-max-context-length LLM_JUDGE_MAX_CONTEXT_LENGTH
+  --llm_judge_temperature LLM_JUDGE_TEMPERATURE, --llm-judge-temperature LLM_JUDGE_TEMPERATURE
+  --llm_judge_timeout LLM_JUDGE_TIMEOUT, --llm-judge-timeout LLM_JUDGE_TIMEOUT
+  --code_api_url CODE_API_URL, --code-api-url CODE_API_URL
+  --code_max_execution_time CODE_MAX_EXECUTION_TIME, --code-max-execution-time CODE_MAX_EXECUTION_TIME
+  --code_pass_rate_reward_threshold CODE_PASS_RATE_REWARD_THRESHOLD, --code-pass-rate-reward-threshold CODE_PASS_RATE_REWARD_THRESHOLD
+  --code_apply_perf_penalty [CODE_APPLY_PERF_PENALTY], --code-apply-perf-penalty [CODE_APPLY_PERF_PENALTY]
+  --max_length_verifier_max_length MAX_LENGTH_VERIFIER_MAX_LENGTH, --max-length-verifier-max-length MAX_LENGTH_VERIFIER_MAX_LENGTH
+  --non_stop_penalty [NON_STOP_PENALTY], --non-stop-penalty [NON_STOP_PENALTY]
+  --non_stop_penalty_value NON_STOP_PENALTY_VALUE, --non-stop-penalty-value NON_STOP_PENALTY_VALUE
+  --max_possible_score MAX_POSSIBLE_SCORE, --max-possible-score MAX_POSSIBLE_SCORE
+  --vllm_num_engines VLLM_NUM_ENGINES, --vllm-num-engines VLLM_NUM_ENGINES
+  --vllm_tensor_parallel_size VLLM_TENSOR_PARALLEL_SIZE, --vllm-tensor-parallel-size VLLM_TENSOR_PARALLEL_SIZE
+  --vllm_enforce_eager [VLLM_ENFORCE_EAGER], --vllm-enforce-eager [VLLM_ENFORCE_EAGER]
+  --vllm_sync_backend VLLM_SYNC_BACKEND, --vllm-sync-backend VLLM_SYNC_BACKEND
+  --vllm_gpu_memory_utilization VLLM_GPU_MEMORY_UTILIZATION, --vllm-gpu-memory-utilization VLLM_GPU_MEMORY_UTILIZATION
+  --vllm_enable_prefix_caching [VLLM_ENABLE_PREFIX_CACHING], --vllm-enable-prefix-caching [VLLM_ENABLE_PREFIX_CACHING]
+  --vllm_top_p VLLM_TOP_P, --vllm-top-p VLLM_TOP_P
+  --tools TOOLS [TOOLS ...]
+  --tool_call_names TOOL_CALL_NAMES [TOOL_CALL_NAMES ...], --tool-call-names TOOL_CALL_NAMES [TOOL_CALL_NAMES ...]
+  --tool_configs TOOL_CONFIGS [TOOL_CONFIGS ...], --tool-configs TOOL_CONFIGS [TOOL_CONFIGS ...]
+  --tool_parser_type TOOL_PARSER_TYPE, --tool-parser-type TOOL_PARSER_TYPE
+  --max_tool_calls MAX_TOOL_CALLS, --max-tool-calls MAX_TOOL_CALLS
+  --only_reward_good_outputs [ONLY_REWARD_GOOD_OUTPUTS], --only-reward-good-outputs [ONLY_REWARD_GOOD_OUTPUTS]
+  --pass_tools_to_chat_template [PASS_TOOLS_TO_CHAT_TEMPLATE], --pass-tools-to-chat-template [PASS_TOOLS_TO_CHAT_TEMPLATE]
+  --no_pass_tools_to_chat_template, --no-pass-tools-to-chat-template

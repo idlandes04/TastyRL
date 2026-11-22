@@ -1,0 +1,1 @@
+{'svamp': {'total': 1000, 'sft': 0, 'dpo': 0, 'upstream': 0, 'rlvr': 0, 'clean_unique': 1000}, 'mawps': {'total': 2065, 'sft': 37, 'dpo': 80, 'upstream': 112, 'rlvr': 0, 'clean_unique': 1762}, 'multiarith': {'total': 600, 'sft': 11, 'dpo': 25, 'upstream': 35, 'rlvr': 0, 'clean_unique': 546}}
