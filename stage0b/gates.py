@@ -53,10 +53,10 @@ def marker_checks(ver):
         }
         out[key]={k:dict(text=t,con=bool(ver["IF"]([],t,label).score),correct=bool(ver["gsm8k"]([],t,"42").score)) for k,t in pairs.items()}
     return out
-def main():
+def main(families=('gsm','asdiv')):
     v=published_verifiers();out={}
     (ROOT/"marker-tests.json").write_text(json.dumps(marker_checks(v),indent=2)+"\n")
-    for fam in ("gsm","asdiv"):
+    for fam in families:
         src=read(ROOT/f"candidates-{fam}.jsonl");gen=read(ROOT/f"RLVR1-invariant-{fam}.jsonl")
         rs=[]
         for r,g in zip(src,gen,strict=True):
@@ -81,7 +81,14 @@ def main():
         (ROOT/f"scored-{fam}.jsonl").write_text("".join(json.dumps(r)+"\n" for r in rs))
         out[fam]=dict(aggregate=metrics(rs),types={t:metrics([r for r in rs if r['type']==t]) for t in sorted({r['type'] for r in rs})},
                       agreement=agreement(rs))
+    if len(families)==1:
+        (ROOT/f"candidate-{families[0]}-summary.json").write_text(json.dumps(out,indent=2)+"\n")
+        return
     whole=read(ROOT/"scored-gsm.jsonl")+read(ROOT/"scored-asdiv.jsonl")
     out["combined"]=dict(aggregate=metrics(whole),agreement=agreement(whole))
     (ROOT/"candidate-summary.json").write_text(json.dumps(out,indent=2)+"\n")
-if __name__=="__main__":main()
+if __name__=="__main__":
+    import argparse
+    cli=argparse.ArgumentParser();cli.add_argument("--family",choices=["gsm","asdiv"])
+    opts=cli.parse_args()
+    main((opts.family,) if opts.family else ("gsm","asdiv"))
