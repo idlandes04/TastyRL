@@ -1,0 +1,62 @@
+[
+  {
+    "checkpoint": "DPO-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "GSM8K",
+    "value": 0.5959059893858984,
+    "ci_low": 0.5693707354056103,
+    "ci_high": 0.6224412433661866,
+    "n": 1319,
+    "method_id": "A-GSM8K"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "IFEval",
+    "value": 0.6617375231053605,
+    "ci_low": 0.6229205175600739,
+    "ci_high": 0.7005545286506469,
+    "n": 541,
+    "method_id": "A-IFEval"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "MATH",
+    "value": 0.048,
+    "ci_low": 0.035,
+    "ci_high": 0.061,
+    "n": 1000,
+    "method_id": "A-MATH"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "MMLU",
+    "value": 0.399,
+    "ci_low": 0.367,
+    "ci_high": 0.429,
+    "n": 1000,
+    "method_id": "A-MMLU"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "BBH",
+    "value": 0.302,
+    "ci_low": 0.274,
+    "ci_high": 0.33,
+    "n": 1000,
+    "method_id": "A-BBH"
+  }
+]
