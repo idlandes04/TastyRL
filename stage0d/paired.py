@@ -24,6 +24,8 @@ def main():
     held=select(rl,'C4a');base={r['id']:sum(s['correct'] for s in r['samples'])/8 for r in read('stage0c/scored.jsonl') if r['level']==0 and r['id'] in held}
     for v in ('C4a','C4b','C4c','C4d','C5'):out[v+'/accuracy']=paired(select(rl,v),base)
     previous=read('stage0c/scored.jsonl')
+    original_cap={r['id']:sum(s['correct'] for s in r['samples'])/8 for r in previous if r['level']==100 and r['id'] in held}
+    out['C4c/accuracy-versus-ordinary-cap']=paired(select(rl,'C4c'),original_cap)
     for f in ('gsm','asdiv'):
         uncapped={r['id']:sum(s['correct'] for s in r['samples'])/len(r['samples'])
                   for r in previous if r['family']==f and r['level']==0}

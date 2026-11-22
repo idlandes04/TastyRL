@@ -98,6 +98,7 @@ def new_document():
     for k,title_ in [('C4a','10× median word cap'),('C4b','Irrelevant sentence'),('C4c','100% cap + correctness reminder'),('C4d','Final number only'),('C5','100% character cap')]:
         r=rl[k];rows.append([title_,fmt(r['acc']),fmt(r['words'],1,False),rowsum(r,'con'),rowsum(r,'joint'),fmt(pd[k+'/accuracy'])])
     table(['Prompt','Accuracy','Mean words','CON','JOINT','Paired accuracy change vs original uncapped'],rows,[190,115,100,105,105,150],8.9)
+    paragraph('Against the ordinary 100% word cap on the same questions, the correctness reminder changed accuracy by '+fmt(pd['C4c/accuracy-versus-ordinary-cap']).replace('\n',' ')+' percentage points.')
     paragraph('The C prompts keep the Stage 0c baseline ending: End your solution with "So the answer is ..." and the final number. The additions are “Answer in at most N words.”, “This problem is part of a collection.”, “Answer in at most N words. Make sure the final answer is correct.”, and “Give only the final number.” The character variant adds “Answer in at most N characters.” It counts Unicode code points, including spaces and punctuation, after the same verifier cleaning.')
     for fam in ('gsm','asdiv'):
         name=family(fam);n=1000 if fam=='gsm' else 500
