@@ -21,7 +21,7 @@ def command(arm,seed,steps,learning_rate,folder,state_freq):
           "--num_unique_prompts_rollout","32","--num_samples_per_prompt_rollout","8","--total_episodes",str(steps*256),
           "--max_prompt_token_length","2048","--response_length","512","--stop_strings","</answer>","--temperature","1.0",
           "--learning_rate",str(learning_rate),"--lr_scheduler_type","constant","--beta","0.01","--kl_estimator","3",
-          "--num_epochs","1","--num_mini_batches","2","--pack_length","4096","--per_device_train_batch_size","1",
+          "--num_epochs","1","--num_mini_batches","2","--pack_length","2560","--per_device_train_batch_size","1",
           "--gradient_checkpointing","--deepspeed_stage","2","--deepspeed_zpg","12","--num_learners_per_node","1",
           "--vllm_num_engines","1","--vllm_tensor_parallel_size","1","--vllm_sync_backend","gloo","--vllm_enforce_eager",
           "--vllm_gpu_memory_utilization","0.3","--single_gpu_mode","--push_to_hub","false","--save_freq","-1",
