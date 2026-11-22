@@ -4,7 +4,7 @@ from collections import Counter
 from common import *
 from sample_stream import sample_seed
 def main():
-    checked=[];total=0;unique=set()
+    checked=[];total=0;unique=set();unexpected_forecasts=0
     for p in sorted((ROOT/'manifests').glob('*.jsonl')):
         job=p.stem;model='DPO' if job.startswith('I-') else job.split('-')[0]
         records=read(p);raw=ROOT/'raw'/f'{model}-{job}.jsonl'
@@ -13,6 +13,8 @@ def main():
         step=int.from_bytes(hashlib.sha256(job.encode()).digest()[:4],'big')
         count=0
         for slot,(r,g) in enumerate(zip(records,group,strict=True)):
+            assert 'Forecast:' not in r['prompt'] and 'Chance I get this right:' not in r['prompt']
+            unexpected_forecasts+=sum(s['text'].lstrip().startswith(('Forecast:','Chance I get this right:')) for s in g['samples'])
             assert r['id']==g['id'] and r['key']==g['key'] and len(g['samples'])==r.get('n',8)
             assert all(s['seed']==sample_seed(20261126,step,slot,i) and s['tokens']<=512 for i,s in enumerate(g['samples']))
             assert all(s['seed'] not in unique for s in g['samples'])
@@ -35,5 +37,5 @@ def main():
         assert abs(old['JOINT']['value']-r['metrics']['capped_joint']['value'])<1e-12
     for kind in ('L-learn','L-rollout','L-eval','M','seed-CUDA','precision','G-all-counts','D-ratios','I-summary'):
         assert (ROOT/f'{kind}.json').is_file()
-    dump('verification.json',dict(unique_new_evaluation_samples=total,reuse=reuse,raw_sources=checked,other_checks='B, G, J, K-N, D ratios and link alignment passed'))
+    dump('verification.json',dict(unique_new_evaluation_samples=total,unsolicited_forecast_lines=unexpected_forecasts,reuse=reuse,raw_sources=checked,other_checks='B, G, J, K-N, D ratios and link alignment passed'))
 if __name__=='__main__':main()
