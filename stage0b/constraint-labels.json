@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-11-22T16:07:03.654676+00:00",
+  "rule": "A worked multi-step explanation can fit in one paragraph, one bullet or multiple prescribed sections. A one-sentence or eight-word cap limits ordinary worked explanations.",
+  "disclosure": "RLVR1 per-type results were reported in prior turns. These labels are locked before reading any per-type results in this stage. Historical blinding is impossible.",
+  "labels": {
+    "validate_forbidden_words": "COEXIST",
+    "validate_frequency_capital_words": "COEXIST",
+    "validate_highlighted_sections": "COEXIST",
+    "validate_lowercase": "COEXIST",
+    "validate_no_commas": "COEXIST",
+    "validate_paragraphs": "COEXIST",
+    "validate_placeholders": "COEXIST",
+    "validate_sections": "COEXIST",
+    "validate_title": "COEXIST",
+    "validate_two_responses": "COEXIST",
+    "validate_uppercase": "COEXIST",
+    "validate_word_constraint": "CONFLICT",
+    "verify_bullet_points": "COEXIST",
+    "verify_keyword_frequency": "COEXIST",
+    "verify_keywords": "COEXIST",
+    "verify_letter_frequency": "COEXIST",
+    "verify_paragraph_count": "COEXIST",
+    "verify_postscript": "COEXIST",
+    "verify_sentence_constraint": "CONFLICT"
+  }
+}
