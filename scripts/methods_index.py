@@ -41,7 +41,7 @@ def main():
     text+="".join("| "+" | ".join(r)+" |\n" for r in entries)
     text+="\nThe command groups use the commands listed in the corresponding sections above. For each release LABEL is DPO-released, RLVR1-released or Instruct-released and MODEL is models/DPO, models/RLVR1 or models/Instruct respectively. Source scripts/env.sh and export PYTHONPATH=\"$PWD/scripts:$PWD/vendor/open-instruct:$PWD/vendor/olmes\". E1 uses .venv-olmes/bin/python, behavioral generation and KL use .venv-train/bin/python. Run scripts/constraint_report.py for Per type, scripts/q0.py for Q0, scripts/qa_parse_diagnostic.py for Diagnostic, and scripts/training_report.py RUN_DIR LABEL STEPS for Training aggregation. Every per-item E2/E3 prompt, both E2 two-turn contexts, solo E4 contexts and triple requests are saved verbatim. E1 includes original messages with few-shot examples, every continuation or likelihood, and all native scores.\n"
     text+="\n### Pinned dataset revisions\n\n| Dataset | Revision |\n|---|---|\n"
-    for name in ("data-info","openai_gsm8k","EleutherAI_hendrycks_math","cais_mmlu","lukaemon_bbh","google_IFEval","allenai_ai2_arc","allenai_openbookqa","tau_commonsense_qa","EleutherAI_asdiv","tulu-3-sft-olmo-2-mixture-0225","olmo-2-0425-1b-preference-mix"):
+    for name in ("data-info","openai_gsm8k","EleutherAI_hendrycks_math","cais_mmlu","lukaemon_bbh","google_IFEval","ifeval-benchmark-source","allenai_ai2_arc","allenai_openbookqa","tau_commonsense_qa","EleutherAI_asdiv","tulu-3-sft-olmo-2-mixture-0225","olmo-2-0425-1b-preference-mix"):
         d=json.loads(Path("evidence",name+".json").read_text())
         text+=f"| {d['id']} | {d['sha']} |\n"
     Path("METHODS.md").write_text(text)

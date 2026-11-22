@@ -174,6 +174,7 @@ The command groups use the commands listed in the corresponding sections above. 
 | cais/mmlu | c30699e8356da336a370243923dbaf21066bb9fe |
 | lukaemon/bbh | 982bb89fd79532a8ac676a61fc42eb1aeec63f99 |
 | google/IFEval | 966cd89545d6b6acfd7638bc708b98261ca58e84 |
+| taowangcheng/Original-IFEval | dc85f8b0c625d04e9f8ace33b2da6a402e23bb9e |
 | allenai/ai2_arc | 210d026faf9955653af8916fad021475a3f00453 |
 | allenai/openbookqa | 388097ea7776314e93a529163e0fea805b8a6454 |
 | tau/commonsense_qa | 94630fe30dad47192a8546eb75f094926d47e155 |

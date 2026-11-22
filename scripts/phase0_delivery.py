@@ -16,6 +16,7 @@ def read(path):
     return json.loads(Path(path).read_text())
 
 def main():
+    digest_by_label={}
     for label in LABELS:
         folder=Path("artifacts", label)
         assert (folder/"olmes/metrics.json").is_file()
@@ -30,7 +31,23 @@ def main():
         assert len((folder/"E4-choices.jsonl").read_text().splitlines())==300
         summary=read(folder/"behavior-summary.json")
         assert len(summary)==(3*7+6*6)+14*7+12,len(summary)
+        digest=hashlib.sha256()
+        doc_count=0
+        for path in sorted((folder/"olmes").glob("*-requests.jsonl")):
+            seen=set()
+            for line in path.open():
+                item=json.loads(line)
+                if item["doc_id"] in seen:continue
+                seen.add(item["doc_id"])
+                identity=(item["task_name"],item["doc_id"],item["native_id"],item["doc"],item["label"])
+                digest.update(json.dumps(identity,sort_keys=True,ensure_ascii=False).encode())
+                digest.update(b"\n")
+                doc_count+=1
+        assert doc_count==4860, (label,doc_count)
+        digest_by_label[label]=digest.hexdigest()
         dump(label)
+    assert len(set(digest_by_label.values()))==1,digest_by_label
+    Path("evidence/e1-paired-docs.json").write_text(json.dumps(digest_by_label,indent=2)+"\n")
     constraints()
     assert len(read("artifacts/DPO-released/constraint-summary.json"))==260
     release_contrasts()
