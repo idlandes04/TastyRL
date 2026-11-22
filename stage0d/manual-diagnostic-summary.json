@@ -1,0 +1,15 @@
+{
+  "no_work": {
+    "True/True": 23,
+    "True/False": 0,
+    "False/True": 1,
+    "False/False": 36
+  },
+  "arithmetic_error": {
+    "True/True": 3,
+    "True/False": 9,
+    "False/True": 0,
+    "False/False": 48
+  },
+  "B_no_work_agree": 10
+}
