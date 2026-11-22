@@ -232,7 +232,7 @@ def wording():
     page('H  /  Old and clean wording, side by side','Original constraints were attached to a task with its own answer convention. Clean prompts use the question, the common final-number request, and the text shown at right. Five random compliant-but-wrong responses per requested type follow in Appendix G.')
     table(['Constraint','Original instruction','Clean instruction'],[[short(r['type']),r['old'],r['new']] for r in get('wording.json')],[155,306,331],9.0)
 def raw_examples():
-    def append_example(r,i):
+    def append_example(r,i,prefix=()):
         annotation=f"{r['source']} · {r['id']} · sample {r['sample']} · gold {r['gold']}" if 'source' in r else f"{family(r['family'])} · {r['id']} · sample {r['sample']} · cap {r['cap']} words · gold {r['gold']}"
         h=Paragraph(text(f'{i}.  {annotation}'),ps('exh',9.4,'SansB',teal))
         q=Paragraph(text(r['question']),ps('ques',9.7,'SansB',navy))
@@ -242,8 +242,8 @@ def raw_examples():
             parts.append(Paragraph(text(line) if line else ' ',ps('raw',9.3,'Mono',ink,12)))
         parts.append(Spacer(1,12))
         # Keep short examples together; a longer raw answer may break across a page.
-        if len(r['text'])<950:story.append(KeepTogether(parts))
-        else:story.extend([KeepTogether(parts[:5]),*parts[5:]])
+        if len(r['text'])<950:story.append(KeepTogether([*prefix,*parts]))
+        else:story.extend([KeepTogether([*prefix,*parts[:5]]),*parts[5:]])
     page('Appendix B  /  Ten random responses at the 100% cap','Uniform draw from all 12,000 capped samples at that level, seed 20261126. Sample indices are zero-based. The full original UTF-8 text is also embedded as a JSON attachment to preserve whitespace exactly.')
     for i,r in enumerate(get('B-examples.json'),1):append_example(r,i)
     rows=get('G-examples.json')
@@ -252,8 +252,10 @@ def raw_examples():
         if j==0:
             page(label,'Five randomly selected responses per type satisfied the constraint and received an incorrect native answer score. The draw uses the original G1/G2 responses and eight-sample candidate archives, seed 20261126. Full responses include incomplete tags and truncated endings.')
         else:
-            story.extend([CondPageBreak(198),Spacer(1,9),Paragraph(text(label),title),Spacer(1,9)])
-        for i,r in enumerate([a for a in rows if a['type']==k],1):append_example(r,i)
+            story.append(CondPageBreak(190))
+        for i,r in enumerate([a for a in rows if a['type']==k],1):
+            prefix=[Spacer(1,9),Paragraph(text(label),title),Spacer(1,9)] if j and i==1 else []
+            append_example(r,i,prefix)
 def decorate(c,doc):
     w,h=844,650
     c.setFillColor(teal);c.setFont('SansB',8.5);c.drawString(26,h-22,'TASTE RL   /   EXPERIMENT 1b   /   STAGE 0d')
