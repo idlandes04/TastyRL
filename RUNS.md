@@ -46,3 +46,5 @@ C-s1 first native resume launch failed argument validation in 17.03 s before loa
 C-s1, 990 steps, LR 2e-06, full-weight native resume. Run directory runs/C-s1.
 
 C-s1 resume at B=330 verified all saved master-weight, optimizer-state and scheduler fingerprints before further updates. Verification receipt in runs/C-s1/resume-verified-330.json. Both B checkpoint evaluations and original result grids are retained in archive/budget-B, with FA-s1 per-item files in artifacts/FA-s1 until its scheduled resume.
+
+2026-11-22T15:48:47.316570+00:00 — CPU endpoint diagnostic on the hash-verified DPO and C-s1 step-330 weights. 53,833,816 of 1,484,916,736 scalar values differed, below the 20% pause threshold. Per-tensor counts and magnitude sums are in evidence/C-s1-step330-weight-diagnostic.json. The controller alone was suspended while waiting for its C-s1 trainer child. That child continues through its next scheduled checkpoint (final model at step 990, native save interval 991). No subsequent evaluation or training is authorized pending further instruction.
