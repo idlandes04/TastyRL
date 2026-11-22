@@ -141,6 +141,10 @@ def new_document():
             drop=pd[f"E-{k}/clean-RLVR1-drop"]
             rows.append([short(k),fmt(r['con']),fmt(r['acc']),fmt(ref),fmt(drop)])
         table(['Admitted type','CON (%)','Constrained accuracy (%)','Reference accuracy (%)','Reference − constrained (points)'],rows,[154,125,155,155,180])
+        capital=next((r for r in e if r['case']=='E-validate_frequency_capital_words'),None)
+        if capital:
+            counts=next(r for r in get('G-all-counts.json') if r['source']=='0d clean confirm' and r['type']=='validate_frequency_capital_words')
+            paragraph(f'With at most one all-capital word, RLVR1 complied on {point(capital["con"])} of responses and answered correctly on {point(capital["acc"])}. The output contained neither a digit nor a recognized English number word on {counts["no_number"]:,} of {counts["n"]:,} responses. Appendix G and the source-specific failure table preserve the separate original and clean conditions.')
         paragraph('The lowercase row reuses the clean screening draws. For the other five types J screened the original wording on a distinct assignment of questions. These estimates use the clean wording printed in Appendix H and the common 500-question set. The comparisons also differ in precision from the archived screen.')
     gates=get('I-summary.json');old=json.loads(Path('stage0b/candidate-summary.json').read_text())
     for fam in ('gsm','asdiv'):
