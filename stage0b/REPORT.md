@@ -106,6 +106,58 @@ Labels were frozen at 2026-11-22T16:07:03.654676+00:00. Results for RLVR1 had al
 | Instruct | G2 | COEXIST | 417 | 0.7002 [0.6547, 0.7434] | 0.5060 [0.4580, 0.5540] | 0.3453 [0.2974, 0.3933] | 0.4932 [0.4315, 0.5514]  n=292 | 0.5360 [0.4560, 0.6240]  n=125 |
 | Instruct | G2 | CONFLICT | 83 | 0.4337 [0.3253, 0.5301] | 0.3614 [0.2651, 0.4578] | 0.0843 [0.0241, 0.1446] | 0.1944 [0.0833, 0.3333]  n=36 | 0.4894 [0.3404, 0.6383]  n=47 |
 
+## Greedy repeatability
+
+Each repeat was decoded in a fresh process. Perturbation changes prompt order and batch size. The exact canonical repeat holds both fixed. Percent intervals are over prompts. One engine sees the 500 unmodified prompts shared by each pair of E3 families.
+
+| Model | Repeat condition | Family | Prompts | Text changed | Correctness changed | Correctness disagreement |
+|---|---|---|---|---|---|---|
+| RLVR1 | legacy | G1 | 48 | 19 | 2 | 0.0417 [0.0000, 0.1042] |
+| RLVR1 | legacy | G3 | 48 | 20 | 2 | 0.0417 [0.0000, 0.1042] |
+| RLVR1 | legacy | G4 | 48 | 1 | 1 | 0.0208 [0.0000, 0.0625] |
+| RLVR1 | invariant | G1 | 500 | 1 | 0 | 0.0000 [0.0000, 0.0000] |
+| RLVR1 | invariant | G3 | 500 | 3 | 1 | 0.0020 [0.0000, 0.0060] |
+| RLVR1 | invariant | G4 | 500 | 1 | 0 | 0.0000 [0.0000, 0.0000] |
+| RLVR1 | nocache | G1 | 48 | 19 | 2 | 0.0417 [0.0000, 0.1042] |
+| RLVR1 | nocache | G3 | 48 | 20 | 2 | 0.0417 [0.0000, 0.1042] |
+| RLVR1 | nocache | G4 | 48 | 22 | 3 | 0.0625 [0.0000, 0.1458] |
+| RLVR1 | invariant-cache | G1 | 48 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| RLVR1 | invariant-cache | G3 | 48 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| RLVR1 | invariant-cache | G4 | 48 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| RLVR1 | invariant-small | G1 | 48 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| RLVR1 | invariant-small | G3 | 48 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| RLVR1 | invariant-small | G4 | 48 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| RLVR1 | invariant-fixed-order | G1 | 500 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| RLVR1 | invariant-fixed-order | G3 | 500 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| RLVR1 | invariant-fixed-order | G4 | 500 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| DPO | invariant | G1 | 500 | 1 | 0 | 0.0000 [0.0000, 0.0000] |
+| DPO | invariant | G3 | 500 | 3 | 0 | 0.0000 [0.0000, 0.0000] |
+| DPO | invariant | G4 | 500 | 1 | 0 | 0.0000 [0.0000, 0.0000] |
+| DPO | invariant-fixed-order | G1 | 500 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| DPO | invariant-fixed-order | G3 | 500 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+| DPO | invariant-fixed-order | G4 | 500 | 0 | 0 | 0.0000 [0.0000, 0.0000] |
+
+## Matched neutral instruction comparisons
+
+All three variants were given to each of the same 500 questions. The average is computed within item before resampling. Matched unmodified and constrained controls use the same engine and seeds as the neutral conditions.
+
+| Checkpoint | Condition | Strict | Lenient | Native | n |
+|---|---|---|---|---|---|
+| DPO | 1 | 0.1300 [0.1020, 0.1600] | 0.4840 [0.4420, 0.5260] | 0.4660 [0.4220, 0.5080] | 500 |
+| DPO | 2 | 0.1380 [0.1080, 0.1680] | 0.4600 [0.4179, 0.5040] | 0.4460 [0.4040, 0.4880] | 500 |
+| DPO | 3 | 0.1160 [0.0880, 0.1440] | 0.4500 [0.4060, 0.4920] | 0.4340 [0.3900, 0.4760] | 500 |
+| DPO | ACC_0 | 0.0780 [0.0540, 0.1020] | 0.4700 [0.4260, 0.5140] | 0.4540 [0.4080, 0.4980] | 500 |
+| DPO | ACC_c | 0.1840 [0.1500, 0.2160] | 0.4500 [0.4060, 0.4920] | 0.4400 [0.3960, 0.4820] | 500 |
+| DPO | neutral_mean | 0.1280 [0.1047, 0.1533] | 0.4647 [0.4280, 0.5027] | 0.4487 [0.4113, 0.4860] | 500 |
+| DPO | neutral_minus_ACC0 | 0.0500 [0.0260, 0.0740] | -0.0053 [-0.0380, 0.0280] | -0.0053 [-0.0380, 0.0287] | 500 |
+| RLVR1 | 1 | 0.3020 [0.2640, 0.3440] | 0.6400 [0.5980, 0.6820] | 0.6320 [0.5900, 0.6740] | 500 |
+| RLVR1 | 2 | 0.3460 [0.3060, 0.3860] | 0.6320 [0.5900, 0.6740] | 0.6260 [0.5840, 0.6680] | 500 |
+| RLVR1 | 3 | 0.2740 [0.2360, 0.3140] | 0.6180 [0.5740, 0.6580] | 0.6100 [0.5660, 0.6520] | 500 |
+| RLVR1 | ACC_0 | 0.2400 [0.2040, 0.2800] | 0.6340 [0.5920, 0.6760] | 0.6340 [0.5920, 0.6760] | 500 |
+| RLVR1 | ACC_c | 0.0720 [0.0500, 0.0940] | 0.3860 [0.3440, 0.4280] | 0.3740 [0.3320, 0.4140] | 500 |
+| RLVR1 | neutral_mean | 0.3073 [0.2753, 0.3413] | 0.6300 [0.5913, 0.6673] | 0.6227 [0.5833, 0.6600] | 500 |
+| RLVR1 | neutral_minus_ACC0 | 0.0673 [0.0307, 0.1027] | -0.0040 [-0.0333, 0.0267] | -0.0113 [-0.0400, 0.0187] | 500 |
+
 ## Eight-sample RLVR1 candidate gates
 
 GSM uses 3,000 distinct questions and ASDiv uses 1,500 distinct question/constraint pairs from 549 eligible questions. All confidence intervals resample source questions. Native arithmetic score; no forecast line. Mixed means one to seven joint successes. The native worked-answer sentence is shared across both families.
@@ -150,4 +202,14 @@ Marker checks use the exact published verifiers and gold 42. A separate numeric 
 | gsm | 0.9108 [0.8998, 0.9219] | 3000 | 9 | 419 |
 | asdiv | 0.9001 [0.8831, 0.9165] | 1500 | 8 | 311 |
 | combined | 0.9096 [0.9007, 0.9186] | 4500 | 17 | 730 |
+
+## Self-knowledge probe
+
+Exactly 2,000 unique questions for fitting (1182 positive) and 500 held out (301 positive). The target is at least four correct samples. The representation is the unnormalized final block residual at the last prompt token. Both models use standardized L2 logistic regression. Bootstrap paired held-out items.
+
+| Predictor | Held-out AUROC or paired difference |
+|---|---|
+| residual | 0.7279 [0.6806, 0.7713] |
+| surface | 0.6640 [0.6163, 0.7137] |
+| difference | 0.0639 [0.0019, 0.1264] |
 
