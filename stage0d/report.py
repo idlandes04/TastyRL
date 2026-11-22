@@ -1,5 +1,5 @@
 """Render the Stage 0d review packet solely from saved numerical results and verbatim examples."""
-import io,json,hashlib
+import io,json,hashlib,subprocess
 from pathlib import Path
 from xml.sax.saxutils import escape
 from reportlab.pdfgen.canvas import Canvas
@@ -158,6 +158,18 @@ def new_document():
     paragraph('Stage 0c provided all B samples and matched C4 controls. For the old RLVR1 gate see stage0b/scored-gsm.jsonl and scored-asdiv.jsonl. Where a DPO cap, a confirmation condition or an unconstrained reference matches an existing prompt and sampling condition, the link points back to its original draws. The DPO gate in I accounts separately for 4,500 new prompt groups.')
     paragraph('The step in K–N measures numerical feasibility at the reported geometry. The admission contrasts are pilot measurements. The failure categories are overlapping textual indicators. In particular, an arithmetic error can be invisible to the equation detector. The sampled 60-response audit measures this limitation.')
     table(['Stored artifact','Scope'],[['stage0d/verification.json','Verified record counts and SHA-256 digests for every new evaluation output'],['stage0d/B-examples.json and G-examples.json','Original Unicode responses, including leading and trailing whitespace'],['stage0d/G-all-scored.jsonl and G-audit.json','Per-response category flags, explicit false equalities and the manual audit'],['stage0d/L-*.json, M.json, precision.json, seed-*.json','Hardware, numerical precision, optimizer fidelity and RNG evidence']],[290,502])
+    page('Source revisions and limits','These are repository and model revisions used for the measurements and for rendering this review packet.')
+    revision=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+    vendor=subprocess.check_output(['git','-C','vendor/open-instruct','rev-parse','HEAD'],text=True).strip()
+    record=[['TastyRL at rendering',revision],['Open Instruct trainer and verifiers',vendor]]
+    for name in ('DPO','RLVR1'):
+        model=json.loads(Path(f'evidence/{name}-info.json').read_text())
+        record.append([model['id'],model['sha']])
+    table(['Source','Git revision'],record,[295,497])
+    heading('Anomalies and measurement limits')
+    paragraph('The 100% word cap is derived from a model’s sampled median response length. Merely asking for a final number still produced an average of '+fmt(rl['C4d']['words'],1,False).split('\n')[0]+' words on the common 500 GSM8K questions. Word counts measure the visible output. They cannot describe private reasoning.')
+    paragraph('The original candidate gate used BF16, while its Stage 0c/0d uncapped reference used FP32. Both use the same source questions. The two clean case rows match precision, and both checkpoints in the original eight-sample comparison match precision.')
+    paragraph('Screening and the 500-question measurements share some questions. Results apply to the listed checkpoint releases, wording, draws and arithmetic sets. The discarded optimizer step measures feasibility and update fidelity. Scientific learning effects and generalization to a new task require a training experiment.')
 def technical():
     l=get('L-learn.json');ro=get('L-rollout.json');ev=get('L-eval.json');m=get('M.json');n=get('seed-check.json');cu=get('seed-CUDA.json')
     page('K–L  /  Numerical precision and all-FP32 feasibility','The serialized RLVR1 checkpoint contains 1,484,916,736 BF16 scalars. Every scalar survived conversion through BF16 exactly. Loading as FP32 preserves those starting values while allowing smaller subsequent changes.')
