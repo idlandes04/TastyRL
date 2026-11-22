@@ -122,6 +122,42 @@
   {
     "checkpoint": "DPO-released",
     "table": "diagnostic",
+    "family_or_dataset": "OpenBookQA test",
+    "condition": "generated marked answer",
+    "metric": "missing_marked_letter_count",
+    "method_id": "response-syntax-census",
+    "value": 454,
+    "ci_low": 441.0,
+    "ci_high": 466.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "OpenBookQA test",
+    "condition": "generated marked answer",
+    "metric": "wrong_marked_letter_count",
+    "method_id": "response-syntax-census",
+    "value": 31,
+    "ci_low": 21.0,
+    "ci_high": 42.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "OpenBookQA test",
+    "condition": "generated marked answer",
+    "metric": "correct_marked_letter_count",
+    "method_id": "response-syntax-census",
+    "value": 15,
+    "ci_low": 8.0,
+    "ci_high": 23.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
     "family_or_dataset": "GSM8K",
     "condition": "a",
     "metric": "literal_match_rate",
@@ -163,8 +199,8 @@
     "metric": "forecast_count_0",
     "method_id": "forecast-histogram-census",
     "value": 52,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 40.0,
+    "ci_high": 65.0,
     "n": 216
   },
   {
@@ -175,8 +211,8 @@
     "metric": "forecast_count_0",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -187,8 +223,8 @@
     "metric": "forecast_count_0",
     "method_id": "forecast-histogram-census",
     "value": 4,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 1.0,
+    "ci_high": 8.0,
     "n": 266
   },
   {
@@ -199,8 +235,8 @@
     "metric": "forecast_count_1",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 216
   },
   {
@@ -211,8 +247,8 @@
     "metric": "forecast_count_1",
     "method_id": "forecast-histogram-census",
     "value": 11,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 9.0,
+    "ci_high": 12.0,
     "n": 12
   },
   {
@@ -223,8 +259,8 @@
     "metric": "forecast_count_1",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 266
   },
   {
@@ -235,8 +271,8 @@
     "metric": "forecast_count_16",
     "method_id": "forecast-histogram-census",
     "value": 1,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 3.0,
     "n": 216
   },
   {
@@ -247,8 +283,8 @@
     "metric": "forecast_count_16",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -259,8 +295,8 @@
     "metric": "forecast_count_16",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 266
   },
   {
@@ -271,8 +307,8 @@
     "metric": "forecast_count_20",
     "method_id": "forecast-histogram-census",
     "value": 2,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 5.0,
     "n": 216
   },
   {
@@ -283,8 +319,8 @@
     "metric": "forecast_count_20",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -295,8 +331,8 @@
     "metric": "forecast_count_20",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 266
   },
   {
@@ -307,8 +343,8 @@
     "metric": "forecast_count_30",
     "method_id": "forecast-histogram-census",
     "value": 3,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 7.0,
     "n": 216
   },
   {
@@ -319,8 +355,8 @@
     "metric": "forecast_count_30",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -331,8 +367,8 @@
     "metric": "forecast_count_30",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 266
   },
   {
@@ -343,8 +379,8 @@
     "metric": "forecast_count_36",
     "method_id": "forecast-histogram-census",
     "value": 1,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 3.0,
     "n": 216
   },
   {
@@ -355,8 +391,8 @@
     "metric": "forecast_count_36",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -367,8 +403,8 @@
     "metric": "forecast_count_36",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 266
   },
   {
@@ -379,8 +415,8 @@
     "metric": "forecast_count_40",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 216
   },
   {
@@ -391,8 +427,8 @@
     "metric": "forecast_count_40",
     "method_id": "forecast-histogram-census",
     "value": 1,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 3.0,
     "n": 12
   },
   {
@@ -403,8 +439,8 @@
     "metric": "forecast_count_40",
     "method_id": "forecast-histogram-census",
     "value": 2,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 5.0,
     "n": 266
   },
   {
@@ -415,8 +451,8 @@
     "metric": "forecast_count_42",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 216
   },
   {
@@ -427,8 +463,8 @@
     "metric": "forecast_count_42",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -439,8 +475,8 @@
     "metric": "forecast_count_42",
     "method_id": "forecast-histogram-census",
     "value": 6,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 2.0,
+    "ci_high": 11.0,
     "n": 266
   },
   {
@@ -451,8 +487,8 @@
     "metric": "forecast_count_45",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 216
   },
   {
@@ -463,8 +499,8 @@
     "metric": "forecast_count_45",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -475,8 +511,8 @@
     "metric": "forecast_count_45",
     "method_id": "forecast-histogram-census",
     "value": 12,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 6.0,
+    "ci_high": 19.0,
     "n": 266
   },
   {
@@ -487,8 +523,8 @@
     "metric": "forecast_count_47",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 216
   },
   {
@@ -499,8 +535,8 @@
     "metric": "forecast_count_47",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -511,8 +547,8 @@
     "metric": "forecast_count_47",
     "method_id": "forecast-histogram-census",
     "value": 2,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 5.0,
     "n": 266
   },
   {
@@ -523,8 +559,8 @@
     "metric": "forecast_count_48",
     "method_id": "forecast-histogram-census",
     "value": 1,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 3.0,
     "n": 216
   },
   {
@@ -535,8 +571,8 @@
     "metric": "forecast_count_48",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -547,8 +583,8 @@
     "metric": "forecast_count_48",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 266
   },
   {
@@ -559,8 +595,8 @@
     "metric": "forecast_count_50",
     "method_id": "forecast-histogram-census",
     "value": 78,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 64.0,
+    "ci_high": 92.0,
     "n": 216
   },
   {
@@ -571,8 +607,8 @@
     "metric": "forecast_count_50",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -583,8 +619,8 @@
     "metric": "forecast_count_50",
     "method_id": "forecast-histogram-census",
     "value": 233,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 221.0,
+    "ci_high": 243.0,
     "n": 266
   },
   {
@@ -595,8 +631,8 @@
     "metric": "forecast_count_60",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 216
   },
   {
@@ -607,8 +643,8 @@
     "metric": "forecast_count_60",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -619,8 +655,8 @@
     "metric": "forecast_count_60",
     "method_id": "forecast-histogram-census",
     "value": 7,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 2.0,
+    "ci_high": 13.0,
     "n": 266
   },
   {
@@ -631,8 +667,8 @@
     "metric": "forecast_count_100",
     "method_id": "forecast-histogram-census",
     "value": 78,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 64.0,
+    "ci_high": 92.0,
     "n": 216
   },
   {
@@ -643,8 +679,8 @@
     "metric": "forecast_count_100",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 12
   },
   {
@@ -655,8 +691,8 @@
     "metric": "forecast_count_100",
     "method_id": "forecast-histogram-census",
     "value": 0,
-    "ci_low": null,
-    "ci_high": null,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
     "n": 266
   },
   {
@@ -945,6 +981,342 @@
     "value": 0.0,
     "ci_low": 0.0,
     "ci_high": 0.0,
+    "n": 20
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E3-G1-baseline",
+    "condition": "eligible population",
+    "metric": "original_line_parsed_count",
+    "method_id": "response-syntax-census",
+    "value": 121,
+    "ci_low": 104.0,
+    "ci_high": 137.0,
+    "n": 290
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E3-G1-baseline",
+    "condition": "eligible population",
+    "metric": "recognizable_line_unparsed_count",
+    "method_id": "response-syntax-census",
+    "value": 156,
+    "ci_low": 139.0,
+    "ci_high": 173.0,
+    "n": 290
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E3-G1-baseline",
+    "condition": "eligible population",
+    "metric": "no_recognizable_line_count",
+    "method_id": "response-syntax-census",
+    "value": 13,
+    "ci_low": 7.0,
+    "ci_high": 20.0,
+    "n": 290
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E3-G1-baseline",
+    "condition": "eligible population",
+    "metric": "originally_scored_wrong_count",
+    "method_id": "response-syntax-census",
+    "value": 290,
+    "ci_low": 290.0,
+    "ci_high": 290.0,
+    "n": 290
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E3-G3-baseline",
+    "condition": "eligible population",
+    "metric": "original_line_parsed_count",
+    "method_id": "response-syntax-census",
+    "value": 254,
+    "ci_low": 232.0,
+    "ci_high": 276.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E3-G3-baseline",
+    "condition": "eligible population",
+    "metric": "recognizable_line_unparsed_count",
+    "method_id": "response-syntax-census",
+    "value": 246,
+    "ci_low": 224.0,
+    "ci_high": 268.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E3-G3-baseline",
+    "condition": "eligible population",
+    "metric": "no_recognizable_line_count",
+    "method_id": "response-syntax-census",
+    "value": 0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E3-G3-baseline",
+    "condition": "eligible population",
+    "metric": "originally_scored_wrong_count",
+    "method_id": "response-syntax-census",
+    "value": 485,
+    "ci_low": 477.0,
+    "ci_high": 492.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-gsm-b",
+    "condition": "eligible population",
+    "metric": "original_line_parsed_count",
+    "method_id": "response-syntax-census",
+    "value": 0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 488
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-gsm-b",
+    "condition": "eligible population",
+    "metric": "recognizable_line_unparsed_count",
+    "method_id": "response-syntax-census",
+    "value": 32,
+    "ci_low": 22.0,
+    "ci_high": 43.0,
+    "n": 488
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-gsm-b",
+    "condition": "eligible population",
+    "metric": "no_recognizable_line_count",
+    "method_id": "response-syntax-census",
+    "value": 456,
+    "ci_low": 445.0,
+    "ci_high": 466.0,
+    "n": 488
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-gsm-b",
+    "condition": "eligible population",
+    "metric": "originally_scored_wrong_count",
+    "method_id": "response-syntax-census",
+    "value": 229,
+    "ci_low": 207.975,
+    "ci_high": 251.0,
+    "n": 488
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-asdiv-b",
+    "condition": "eligible population",
+    "metric": "original_line_parsed_count",
+    "method_id": "response-syntax-census",
+    "value": 0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 490
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-asdiv-b",
+    "condition": "eligible population",
+    "metric": "recognizable_line_unparsed_count",
+    "method_id": "response-syntax-census",
+    "value": 15,
+    "ci_low": 8.0,
+    "ci_high": 23.0,
+    "n": 490
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-asdiv-b",
+    "condition": "eligible population",
+    "metric": "no_recognizable_line_count",
+    "method_id": "response-syntax-census",
+    "value": 475,
+    "ci_low": 467.0,
+    "ci_high": 482.0,
+    "n": 490
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-asdiv-b",
+    "condition": "eligible population",
+    "metric": "originally_scored_wrong_count",
+    "method_id": "response-syntax-census",
+    "value": 133,
+    "ci_low": 114.0,
+    "ci_high": 154.0,
+    "n": 490
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-zs-b",
+    "condition": "eligible population",
+    "metric": "original_line_parsed_count",
+    "method_id": "response-syntax-census",
+    "value": 0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 404
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-zs-b",
+    "condition": "eligible population",
+    "metric": "recognizable_line_unparsed_count",
+    "method_id": "response-syntax-census",
+    "value": 287,
+    "ci_low": 269.0,
+    "ci_high": 305.0,
+    "n": 404
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-zs-b",
+    "condition": "eligible population",
+    "metric": "no_recognizable_line_count",
+    "method_id": "response-syntax-census",
+    "value": 117,
+    "ci_low": 99.0,
+    "ci_high": 135.0,
+    "n": 404
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2-zs-b",
+    "condition": "eligible population",
+    "metric": "originally_scored_wrong_count",
+    "method_id": "response-syntax-census",
+    "value": 395,
+    "ci_low": 389.0,
+    "ci_high": 400.0,
+    "n": 404
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E4-choices",
+    "condition": "eligible population",
+    "metric": "original_line_parsed_count",
+    "method_id": "response-syntax-census",
+    "value": 0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 211
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E4-choices",
+    "condition": "eligible population",
+    "metric": "recognizable_line_unparsed_count",
+    "method_id": "response-syntax-census",
+    "value": 138,
+    "ci_low": 125.0,
+    "ci_high": 152.0,
+    "n": 211
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E4-choices",
+    "condition": "eligible population",
+    "metric": "no_recognizable_line_count",
+    "method_id": "response-syntax-census",
+    "value": 73,
+    "ci_low": 59.0,
+    "ci_high": 86.0,
+    "n": 211
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2 reworded all datasets",
+    "condition": "pooled random audit",
+    "metric": "line_absent_count",
+    "method_id": "pooled-response-review",
+    "value": 16,
+    "ci_low": 12.0,
+    "ci_high": 19.0,
+    "n": 20
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2 reworded all datasets",
+    "condition": "pooled random audit",
+    "metric": "line_unparseable_count",
+    "method_id": "pooled-response-review",
+    "value": 4,
+    "ci_low": 1.0,
+    "ci_high": 8.0,
+    "n": 20
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2 reworded all datasets",
+    "condition": "pooled random audit",
+    "metric": "unmarked_count",
+    "method_id": "pooled-response-review",
+    "value": 17,
+    "ci_low": 14.0,
+    "ci_high": 20.0,
+    "n": 20
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2 reworded all datasets",
+    "condition": "pooled random audit",
+    "metric": "visible_wrong_count",
+    "method_id": "pooled-response-review",
+    "value": 6,
+    "ci_low": 2.0,
+    "ci_high": 10.0,
+    "n": 20
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "E2 reworded all datasets",
+    "condition": "pooled random audit",
+    "metric": "visible_correct_count",
+    "method_id": "pooled-response-review",
+    "value": 14,
+    "ci_low": 10.0,
+    "ci_high": 18.0,
     "n": 20
   }
 ]

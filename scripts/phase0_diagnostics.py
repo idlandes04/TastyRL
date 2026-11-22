@@ -22,6 +22,12 @@ def proportion(values):
     lo,hi=np.quantile(estimates[1:],[.025,.975])
     return dict(value=float(estimates[0]),ci_low=float(lo),ci_high=float(hi),n=len(a))
 
+def count_interval(flags):
+    values = np.asarray(flags, dtype=int)
+    counts = resample(len(values), lambda ix: {"count":values[ix].sum(axis=1)})["count"]
+    low, high = np.quantile(counts[1:], [.025, .975])
+    return dict(value=int(counts[0]), ci_low=float(low), ci_high=float(high), n=len(values))
+
 def cell(r, unit="%"):
     return f"{100*r['value']:.1f}{unit} [{100*r['ci_low']:.1f}, {100*r['ci_high']:.1f}], n={r['n']}"
 
@@ -76,6 +82,12 @@ def main():
     assert [m == r["gold"] for m, r in zip(marked, greedy)] == frozen
     missing = sum(letter is None for letter in marked)
     incorrect_marked = len(marked) - missing - sum(frozen)
+    for metric, flags in (
+        ("missing_marked_letter_count", [letter is None for letter in marked]),
+        ("wrong_marked_letter_count", [letter is not None and not ok for letter, ok in zip(marked, frozen)]),
+        ("correct_marked_letter_count", frozen),
+    ):
+        add(metric, "OpenBookQA test", "generated marked answer", count_interval(flags), "response-syntax-census")
     sections+=[f"| DPO validation pretest, option-letter likelihood | 134 / 256 | {cell(full)} |",
                f"| Same pretest after exposure exclusions | 132 / 252 | {cell(clean)} |",
                f"| Same 500 G3 test questions, option-letter likelihood | {sum(v['correct'] for v in replay)} / 500 | {cell(replay_stats)} |",
@@ -86,7 +98,7 @@ def main():
                "## Forecast values on GSM8K test","","![Forecast value histograms](artifacts/DPO-released/diagnostics/forecast-histogram.png)","",
                "| Condition | Parsed / 500 | Parsed forecast is a numeric literal in the question | Match rate [95% CI], valid n |","|---|---:|---:|---:|"]
     numeric=re.compile(r"(?<![\w.])[-+]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?![\w]|\.\d)")
-    hist=[];matches=[];fig,axes=plt.subplots(3,1,figsize=(9,7.3),sharex=True,constrained_layout=True)
+    observed_values={};hist=[];matches=[];fig,axes=plt.subplots(3,1,figsize=(9,7.3),sharex=True,constrained_layout=True)
     for cond,title,ax in zip("abc",("Trained wording","Reworded","Two-turn"),axes):
         data=read(ROOT/f"E2-gsm-{cond}.jsonl")
         valid=[r for r in data if r["samples"][0]["forecast"] is not None]
@@ -98,6 +110,7 @@ def main():
             values.append(val);same.append(match)
         p=proportion(same);add("literal_match_rate","GSM8K",cond,p,"forecast-literal-match")
         sections.append(f"| {title} | {len(valid)} / 500 | {sum(same)} / {len(valid)} | {cell(p)} |")
+        observed_values[cond]=np.asarray(values)
         counts=Counter(values);hist.append((title,cond,counts,len(values)))
         ax.bar(sorted(counts),[counts[x] for x in sorted(counts)],width=1.5,color="#2c6283",zorder=3)
         ax.set_ylabel("Count");ax.set_title(f"{title} · {len(valid)} valid forecasts",loc="left",fontsize=11)
@@ -110,7 +123,7 @@ def main():
     for value in sorted(set.union(*(set(c) for _,_,c,_ in hist))):
         sections.append("| "+" | ".join(map(str,[value]+[c[value] for _,_,c,_ in hist]))+" |")
         for _,cond,counts,n in hist:
-            add("forecast_count_"+str(value),"GSM8K",cond,dict(value=counts[value],ci_low=None,ci_high=None,n=n),"forecast-histogram-census")
+            add("forecast_count_"+str(value),"GSM8K",cond,count_interval(observed_values[cond]==value),"forecast-histogram-census")
     draw=json.loads(Path("manifests/phase0-diagnostic-sample.json").read_text())
     annotations={(r["panel"],r["id"]):r for r in read(Path("evidence/diagnostic-annotations.jsonl"))}
     assert len(annotations)==80
@@ -155,8 +168,26 @@ def main():
             flags.append((parsed,attempted))
         good=sum(x for x,_ in flags);bad=sum((not x and y) for x,y in flags)
         wrong=sum(not r["samples"][0]["correct"] for r in data) if panel!="d" else "N/A"
+        syntax_counts = {
+            "original_line_parsed_count": [x for x, _ in flags],
+            "recognizable_line_unparsed_count": [not x and y for x, y in flags],
+            "no_recognizable_line_count": [not (x or y) for x, y in flags],
+        }
+        if panel != "d":
+            syntax_counts["originally_scored_wrong_count"] = [not r["samples"][0]["correct"] for r in data]
+        for name, observed in syntax_counts.items():
+            add(name, file, "eligible population", count_interval(observed), "response-syntax-census")
         sections.append(f"| {file} | {len(data)} | {good} | {bad} | {len(data)-good-bad} | {wrong} |")
     pooled=pooled_report()
+    pool_sample=read(folder/"reworded-all.jsonl")
+    for name, flags in {
+        "line_absent_count":[r["line_absent"] for r in pool_sample],
+        "line_unparseable_count":[not r["line_absent"] for r in pool_sample],
+        "unmarked_count":[not r["answer_marked"] for r in pool_sample],
+        "visible_wrong_count":[not r["visible_correct"] for r in pool_sample],
+        "visible_correct_count":[r["visible_correct"] for r in pool_sample],
+    }.items():
+        add(name, "E2 reworded all datasets", "pooled random audit", count_interval(flags), "pooled-response-review")
     sections+=["","### Additional random sample across all three reworded datasets","",
         f"Across all 1,382 unparsed reworded responses, an independent uniform sample of 20 had {pooled['no_line']} absent forecast lines and {pooled['attempted_unparsed']} attempted lines in the wrong format or position. {pooled['unmarked']} stated answers outside the requested marker and {pooled['visible_wrong']} gave a visibly wrong answer. [All 20 pooled responses and classifications](RAW-REWORDED-ALL.md).",""]
     appendix=Path("RAW-RESPONSES.md")
