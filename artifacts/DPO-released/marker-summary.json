@@ -142,5 +142,101 @@
     "ci_high": 0.29,
     "n": 500,
     "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G6",
+    "condition": "forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.014,
+    "ci_low": 0.004,
+    "ci_high": 0.024,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G6",
+    "condition": "forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.052,
+    "ci_low": 0.034,
+    "ci_high": 0.072,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G6",
+    "condition": "no_forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.014,
+    "ci_low": 0.004,
+    "ci_high": 0.026,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G6",
+    "condition": "no_forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.042,
+    "ci_low": 0.026,
+    "ci_high": 0.062,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G7",
+    "condition": "forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G7",
+    "condition": "forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G7",
+    "condition": "no_forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.006,
+    "ci_low": 0.0,
+    "ci_high": 0.014,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G7",
+    "condition": "no_forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
   }
 ]

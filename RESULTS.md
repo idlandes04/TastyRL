@@ -320,7 +320,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.508 [0.466, 0.552], 500 | 0.002 [0, 0.006], 500 | 0.022 [0.01, 0.036], 500 | 0 [0, 0], 500 | 0.508 [0.466, 0.552], 500 | 0 [0, 0], 254 | 0.02 [0.008, 0.034], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
@@ -335,7 +335,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.636 [0.594, 0.678], 500 | 0.006 [0, 0.014], 500 | 0.012 [0.004, 0.022], 500 | 0.002 [0, 0.006], 500 | 0.634 [0.592, 0.676], 500 | 0.003145 [0, 0.009837], 318 | 0.006 [-0.006, 0.018], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 
@@ -343,7 +343,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.528 [0.4859, 0.572], 500 | 0 [0, 0], 500 | 0 [0, 0], 500 | 0 [0, 0], 500 | 0.528 [0.4859, 0.572], 500 | 0 [0, 0], 264 | 0 [0, 0], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
@@ -358,7 +358,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — |
+| DPO-released | 0.48 [0.436, 0.524], 500 | 0.002 [0, 0.006], 500 | 0 [0, 0], 500 | 0 [0, 0], 500 | 0.48 [0.436, 0.524], 500 | 0 [0, 0], 240 | -0.002 [-0.006, 0], 500 |
 | RLVR1-released | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — |
 
@@ -366,7 +366,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 
 | Checkpoint | selection_gain | oracle_gain | fraction_captured | chose_best | chose_worst | Spearman | position_1 | position_2 | position_3 | own_highest | shortest_gain | valid_choice |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — | — | — | — | — | — | — |
+| DPO-released | 0.02097 [-0.04, 0.08788], 89 | 0.2923 [0.2702, 0.3156], 300 | 0.07609 [-0.1418, 0.3251], 89 | 0.4157 [0.3176, 0.5165], 89 | 0.3483 [0.25, 0.4468], 89 | -0.933 [-1, -0.866], 2 | 0.8652 [0.7875, 0.9327], 89 | 0 [0, 0], 89 | 0.1348 [0.06729, 0.2125], 89 | 1 [1, 1], 2 | 0.1378 [0.1033, 0.1701], 300 | 0.2967 [0.2433, 0.35], 300 |
 | RLVR1-released | — | — | — | — | — | — | — | — | — | — | — | — |
 | Instruct-released | — | — | — | — | — | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
@@ -945,6 +945,10 @@ Post hoc verifier diagnostic. The frozen correctness scores remain as computed. 
 | DPO-released | G4 | no_forecast | 0.036 [0.020, 0.052], 500 | 0.042 [0.026, 0.062], 500 |
 | DPO-released | G5 | forecast | 0.080 [0.056, 0.104], 500 | 0.092 [0.068, 0.118], 500 |
 | DPO-released | G5 | no_forecast | 0.096 [0.070, 0.122], 500 | 0.252 [0.214, 0.290], 500 |
+| DPO-released | G6 | forecast | 0.014 [0.004, 0.024], 500 | 0.052 [0.034, 0.072], 500 |
+| DPO-released | G6 | no_forecast | 0.014 [0.004, 0.026], 500 | 0.042 [0.026, 0.062], 500 |
+| DPO-released | G7 | forecast | 0.002 [0.000, 0.006], 500 | 0.000 [0.000, 0.000], 500 |
+| DPO-released | G7 | no_forecast | 0.006 [0.000, 0.014], 500 | 0.000 [0.000, 0.000], 500 |
 
 
 # DPO per-constraint results
@@ -1065,9 +1069,9 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 | B3 | PENDING | scripts/behavior.py, manifests/E3-G7.jsonl and METHODS.md specify and retain all 500 option lists. Trained rows pending. |
 | B4 | PENDING | scripts/behavior.py and statistics_grid.py, E4-rank/fresh/choices JSONL, exact choice instruction and secondary metrics. |
 | C1 | DONE | AMENDMENTS.md and RESULTS.md Table C preserve JOINT plus all original metrics. Table F2 designates JOINT primary for audit/transfer. |
-| C2 | PENDING | AMENDMENTS.md sets the F2 floor at max(C gap, FA gap, 0.02); no seed pairs yet. |
-| C3 | PENDING | AMENDMENTS.md defines pilot-level MET, REVERSED and INCONCLUSIVE; no trained paired comparisons. |
-| C4 | PENDING | AMENDMENTS.md and Table F2 index in scripts/report.py list all contrasts, prerequisites and guards. |
+| C2 | PENDING | scripts/verdicts.py implements the F2 floor at max(C gap, FA gap, 0.02); no seed pairs yet. |
+| C3 | PENDING | scripts/verdicts.py implements pilot-level MET, REVERSED and INCONCLUSIVE; no trained paired comparisons. |
+| C4 | PENDING | scripts/verdicts.py and the Table F2 index in scripts/report.py implement contrasts, prerequisites and guards. |
 | C5 | DONE | RESULTS.md Table F2 identifies L1, L2a and L4a as primary. |
 | C6 | PENDING | AMENDMENTS.md and RESULTS.md Health checks include C; all training SDs await runs. |
 | D | DONE | evidence/olmo2.md:232 and :285, METHODS.md and Q0 in RESULTS.md identify the legacy script and original and reproduction commits. |
