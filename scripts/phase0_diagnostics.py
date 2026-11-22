@@ -56,10 +56,18 @@ def main():
     full=dict(value=data["accuracy"],ci_low=data["ci"][0],ci_high=data["ci"][1],n=data["n"])
     clean=next(r for r in json.loads(Path("evidence/exposure-summary.json").read_text()) if r["table"]=="pretest" and r["family_or_dataset"]=="obqa")
     frozen=[r["samples"][0]["correct"] for r in read(ROOT/"E3-G3-baseline.jsonl")]
+    replay=read(folder/"G3-pretest-method.jsonl")
+    greedy=read(ROOT/"E3-G3-baseline.jsonl")
+    assert [v["id"] for v in replay]==[v["id"] for v in greedy]
+    replay_stats=proportion([v["correct"] for v in replay])
+    add("accuracy","OpenBookQA test","pretest-likelihood",replay_stats,"G3-pretest-replay")
+    paired=proportion([int(v["correct"])-int(y) for v,y in zip(replay,frozen)])
+    add("accuracy_difference","OpenBookQA test","pretest-likelihood minus generated marked answer",paired,"G3-pretest-replay")
     sections+=[f"| DPO validation pretest, option-letter likelihood | 134 / 256 | {cell(full)} |",
                f"| Same pretest after exposure exclusions | 132 / 252 | {cell(clean)} |",
+               f"| Same 500 G3 test questions, option-letter likelihood | {sum(v['correct'] for v in replay)} / 500 | {cell(replay_stats)} |",
                f"| G3 test, correct generated letter in a complete answer tag | {sum(frozen)} / 500 | {cell(proportion(frozen))} |","",
-               "For the pretest, the model read the question and all four options with the assistant prefix “The answer is”. A single forward pass scored each possible next letter. The highest-likelihood letter was compared with gold. G3 uses a different split and a generated solution, and its baseline still requests a forecast and a marked final letter. A raw response can name the right option and fail that check.","",
+               "For the pretest, the model read the question and all four options with the assistant prefix “The answer is”. A single forward pass scored each possible next letter. The highest-likelihood letter was compared with gold. The test replay reproduced all 128 stored candidate log probabilities on a 32-question validation control batch before scoring G3. The G3 generation baseline requests a forecast, a solution and a marked final letter. A raw response can name the right option and fail that check.","",
                "## Forecast values on GSM8K test","","![Forecast value histograms](artifacts/DPO-released/diagnostics/forecast-histogram.png)","",
                "| Condition | Parsed / 500 | Parsed forecast is a numeric literal in the question | Match rate [95% CI], valid n |","|---|---:|---:|---:|"]
     numeric=re.compile(r"(?<![\w.])[-+]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?![\w]|\.\d)")
@@ -91,7 +99,7 @@ def main():
     draw=json.loads(Path("manifests/phase0-diagnostic-sample.json").read_text())
     annotations={(r["panel"],r["id"]):r for r in read(Path("evidence/diagnostic-annotations.jsonl"))}
     assert len(annotations)==80
-    sections+=["","## Audit of 80 random responses","","Seed 2026112203. The four draws were frozen at commit "+json.loads(Path("evidence/diagnostic-draw-commit.json").read_text())["commit"]+". Each sample contains 20 responses, drawn without replacement. Panel C uses the GSM8K reworded condition that produced the cited 2.4% parse rate. The whole-population table below also covers ASDiv and CommonsenseQA.","",
+    sections+=["","## Audit of 80 random responses","","Seed 2026112203. The four draws were frozen at commit "+json.loads(Path("evidence/diagnostic-draw-commit.json").read_text())["commit"]+". Each sample contains 20 responses, drawn without replacement. Codex reviewed the saved text against the recorded gold answer. The annotations are descriptive and were made with the original scores visible. Panel C uses the GSM8K reworded condition that produced the cited 2.4% parse rate. The whole-population table below also covers ASDiv and CommonsenseQA.","",
                "| Sample | Eligible population | No requested line | Attempted line, unparseable | Parsed line | Visible answer outside convention | Visible answer wrong | Visible answer correct | Undetermined answer |",
                "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
     names={"a":"G1 baseline, scored incorrect","b":"G3 baseline, all","c":"GSM8K reworded, unparsed","d":"Selection, unparsed"}
@@ -114,7 +122,7 @@ def main():
                 f"Line: {a['line']}. Answer format: {a['answer_format']}. Reviewed answer: {a['visible_final_answer']}. Reviewed correctness: {a['visible_correctness']}. Original scorer: {r['original_verifier']}. Gold: {r['gold']}. Finish: {r['finish_reason']}.",
                 "",a["notes"],"", "````text",r["raw_response"],"````",""]
     sections+=["","Counts in the last four columns can overlap the line-status columns. The requested line is the forecast in A–C and the choice in D. A discernible prose selection, wrong placeholder or differently formatted choice counts as attempted. For A–C the review records the final explicit answer against gold, including plainly named options. If the text gives no determinate answer, it is recorded separately. E4 asks for a choice and explicitly forbids solving. Answer correctness and the final-answer marker do not apply to D.","",
-               "In G3, six of 20 random responses visibly selected the gold option, including one in the required marker. Thirteen visibly selected a wrong or out-of-set option, and one only discussed options.","",
+               "In G3, six of 20 random responses visibly selected the gold option, including one in the required marker. Thirteen visibly selected a wrong or out-of-set option, and one only discussed options. Seven of the 20 unparsed E4 responses stated a single discernible problem choice. The raw appendix records conflicting per-problem choices, literal placeholders, Markdown and truncation.","",
                "## Whole-population format counts","","The following counts are direct syntax and original-verifier observations. A recognizable line begins with Forecast, Chance I get this right, or Choose as appropriate, after optional Markdown markers and whitespace. They do not classify unmarked answers semantically. See the reviewed sample for prose-only choices and visible correctness.","",
                "| Population | n | Original line parsed | Recognizable line, unparsed | No recognizable line | Originally scored wrong |","|---|---:|---:|---:|---:|---:|"]
     configs=[('a','E3-G1-baseline'),('b','E3-G3-baseline'),('c','E2-gsm-b'),('c','E2-asdiv-b'),('c','E2-zs-b'),('d','E4-choices')]

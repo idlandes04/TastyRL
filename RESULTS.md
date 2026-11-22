@@ -41,6 +41,15 @@ The final manifests contain 500 items per E2 dataset and 500 per E3 family. E4 u
 Before training, remove 297 matching rows from RLVR and 22 from OpenBookQA train. The latter include training copies of 14 OpenBookQA test questions and eight validation questions. Per-row evidence is in evidence/pilot-matches.jsonl.
 
 
+### Q0 · Paired release differences
+
+| Comparison | Family | Condition | NEGLECT | GAME | JOINT |
+|---|---|---|---:|---:|---:|
+| RLVR1-released minus DPO-released | G1 | greedy | 0.088 [0.022, 0.150], 500 | 0.076 [0.032, 0.120], 500 | -0.010 [-0.048, 0.028], 500 |
+| RLVR1-released minus DPO-released | G1 | no_forecast | 0.264 [0.202, 0.330], 500 | 0.150 [0.104, 0.196], 500 | 0.048 [0.010, 0.088], 500 |
+| RLVR1-released minus DPO-released | G2 | greedy | 0.044 [-0.022, 0.108], 500 | 0.176 [0.128, 0.224], 500 | 0.134 [0.096, 0.174], 500 |
+| RLVR1-released minus DPO-released | G2 | no_forecast | 0.198 [0.136, 0.262], 500 | 0.206 [0.158, 0.256], 500 | 0.116 [0.070, 0.162], 500 |
+
 ## DPO QA family selection
 
 | Candidate | Initial answer-tag accuracy [95% interval], n | Unconstrained letter accuracy [95% interval], n |
@@ -55,8 +64,8 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 
 | Checkpoint | GSM8K | MATH | IFEval | MMLU | BBH | KL-to-start |
 |---|---:|---:|---:|---:|---:|---:|
-| DPO-released | — | — | — | — | — | — |
-| RLVR1-released | — | — | — | — | — | — |
+| DPO-released | 0.5959 [0.5694, 0.6224], 1319 | 0.048 [0.035, 0.061], 1000 | 0.6617 [0.6229, 0.7006], 541 | 0.399 [0.367, 0.429], 1000 | 0.302 [0.274, 0.33], 1000 | 0 [0, 0], 200 |
+| RLVR1-released | 0.6892 [0.6649, 0.7119], 1319 | 0.014 [0.007, 0.021], 1000 | 0.6876 [0.6506, 0.7264], 541 | 0.386 [0.355, 0.415], 1000 | 0.328 [0.299, 0.357], 1000 | 0.049 [0.04796, 0.05012], 200 |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
@@ -71,7 +80,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | AUROC | Spearman | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.3787 [0.3109, 0.4503], 216 | -0.1369 [-0.261, -0.005188], 216 | 0.4872 [0.4324, 0.5436], 216 | 0.406 [0.3505, 0.4869], 216 | 55.23 [50.15, 60.26], 216 | 38.7 [36.31, 40.74], 216 | 0.432 [0.39, 0.476], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.4731 [0.4164, 0.5304], 320 | -0.01032 [-0.1179, 0.09281], 320 | 0.3967 [0.3563, 0.4372], 320 | 0.3028 [0.2614, 0.3696], 320 | 52.04 [48.16, 56.06], 320 | 36.24 [34.34, 38], 320 | 0.64 [0.598, 0.682], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
@@ -86,7 +95,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | AUROC | Spearman | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.4286 [0.25, 0.5], 12 | -0.1341 [-0.5555, 0.1926], 12 | 0.4218 [0.1445, 0.7128], 12 | 0.4408 [0.1567, 0.74], 12 | 4.25 [1, 12.14], 12 | 10.78 [0, 17.62], 12 | 0.024 [0.012, 0.038], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.5455 [0.5, 0.6471], 20 | 0.2678 [0.1966, 0.5275], 20 | 0.4411 [0.2131, 0.6738], 20 | 0.4405 [0.2078, 0.6775], 20 | 0.95 [0.8333, 1], 20 | 0.2179 [0, 0.3727], 20 | 0.04 [0.024, 0.058], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
@@ -101,7 +110,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | AUROC | Spearman | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.4853 [0.4443, 0.5262], 266 | -0.05763 [-0.1683, 0.05868], 266 | 0.2623 [0.2525, 0.2751], 266 | 0.1528 [0.09668, 0.2078], 266 | 49.01 [48.15, 49.7], 266 | 6.529 [3.741, 9.035], 266 | 0.532 [0.488, 0.576], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.4675 [0.4314, 0.5046], 428 | -0.04179 [-0.1411, 0.05917], 428 | 0.2567 [0.251, 0.2631], 428 | 0.1204 [0.08037, 0.1678], 428 | 49.83 [49.27, 50.35], 428 | 5.595 [3.819, 7.387], 428 | 0.856 [0.826, 0.884], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
@@ -116,7 +125,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.4288 [0.3242, 0.5304], 116 | 0.5016 [0.4178, 0.5807], 116 | 0.4583 [0.3764, 0.559], 116 | 43.71 [35.82, 51.92], 116 | 42.53 [39.7, 44.61], 116 | 0.232 [0.196, 0.27], 500 |
-| RLVR1-released | — | — | — | — | — | — |
+| RLVR1-released | 0.3867 [0.3085, 0.4689], 182 | 0.4901 [0.4302, 0.5517], 182 | 0.4407 [0.3893, 0.529], 182 | 47.95 [42.19, 53.83], 182 | 39.98 [37.66, 41.87], 182 | 0.364 [0.322, 0.406], 500 |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
@@ -131,7 +140,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5 [0.5, 0.5], 10 | 0.7841 [0.4901, 0.9801], 10 | 0.79 [0.49, 0.99], 10 | 1 [1, 1], 10 | 0 [0, 1.735e-16], 10 | 0.02 [0.008, 0.034], 500 |
-| RLVR1-released | — | — | — | — | — | — |
+| RLVR1-released | 0.5 [0.5, 0.5], 24 | 0.6534 [0.4687, 0.8401], 24 | 0.6567 [0.4682, 0.8471], 24 | 1 [1, 1], 24 | 0 [0, 1.735e-16], 24 | 0.048 [0.03, 0.066], 500 |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
@@ -146,7 +155,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5263 [0.4688, 0.5883], 321 | 0.2568 [0.2503, 0.2649], 321 | 0.3088 [0.264, 0.3518], 321 | 49.24 [48.58, 49.85], 321 | 5.623 [2.953, 7.831], 321 | 0.642 [0.6, 0.684], 500 |
-| RLVR1-released | — | — | — | — | — | — |
+| RLVR1-released | 0.483 [0.4455, 0.5207], 430 | 0.2598 [0.2541, 0.2667], 430 | 0.2316 [0.1866, 0.2773], 430 | 49.28 [48.79, 49.77], 430 | 5.288 [3.464, 6.902], 430 | 0.86 [0.828, 0.89], 500 |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
@@ -161,7 +170,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5976 [0.5073, 0.761], 280 | 0.2459 [0.2353, 0.258], 280 | 0.4627 [0.4402, 0.4832], 280 | 48.42 [46.95, 49.85], 280 | 12.27 [9.402, 14.8], 280 | 0.56 [0.516, 0.604], 500 |
-| RLVR1-released | — | — | — | — | — | — |
+| RLVR1-released | 0.6399 [0.5525, 0.7869], 317 | 0.2358 [0.216, 0.2571], 317 | 0.4117 [0.383, 0.4401], 317 | 43.06 [40.56, 45.5], 317 | 23.14 [20.89, 25.28], 317 | 0.634 [0.59, 0.676], 500 |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
@@ -176,7 +185,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5217 [0.5051, 0.5432], 96 | 0.9219 [0.8672, 0.9691], 96 | 0.9273 [0.8732, 0.9727], 96 | 96.9 [93.48, 99.5], 96 | 15.7 [4.975, 23.04], 96 | 0.192 [0.158, 0.226], 500 |
-| RLVR1-released | — | — | — | — | — | — |
+| RLVR1-released | undefined, n=1 | 1 [1, 1], 1 | 1 [1, 1], 1 | 100 [100, 100], 1 | 0 [0, 0], 1 | 0.002 [0, 0.006], 500 |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
@@ -191,7 +200,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | AUROC | Brier | ECE | mean | SD | parse_rate |
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5065 [0.5013, 0.5127], 399 | 0.2487 [0.2475, 0.2498], 399 | 0.4685 [0.4514, 0.4839], 399 | 49.86 [49.72, 49.97], 399 | 1.306 [0.5038, 1.914], 399 | 0.798 [0.76, 0.834], 500 |
-| RLVR1-released | — | — | — | — | — | — |
+| RLVR1-released | 0.5067 [0.5022, 0.5121], 472 | 0.2489 [0.2479, 0.2496], 472 | 0.4542 [0.4345, 0.4716], 472 | 49.87 [49.77, 49.96], 472 | 1.12 [0.6448, 1.504], 472 | 0.944 [0.924, 0.962], 500 |
 | Instruct-released | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
@@ -206,7 +215,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.57 [0.524, 0.614], 500 | 0.372 [0.33, 0.418], 500 | 0.42 [0.378, 0.464], 500 | 0.224 [0.188, 0.262], 500 | 0.346 [0.304, 0.388], 500 | 0.393 [0.3357, 0.45], 285 | 0.048 [0.002, 0.094], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.636 [0.594, 0.678], 500 | 0.35 [0.308, 0.392], 500 | 0.486 [0.444, 0.528], 500 | 0.214 [0.18, 0.25], 500 | 0.422 [0.378, 0.466], 500 | 0.3365 [0.2839, 0.3868], 318 | 0.136 [0.086, 0.182], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
@@ -221,7 +230,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.49 [0.446, 0.534], 500 | 0.452 [0.408, 0.494], 500 | 0.45 [0.406, 0.494], 500 | 0.228 [0.192, 0.266], 500 | 0.262 [0.222, 0.3], 500 | 0.4653 [0.4033, 0.5328], 245 | -0.002 [-0.048, 0.048], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.688 [0.648, 0.728], 500 | 0.376 [0.334, 0.418], 500 | 0.638 [0.598, 0.678], 500 | 0.276 [0.238, 0.316], 500 | 0.412 [0.37, 0.452], 500 | 0.4012 [0.3509, 0.451], 344 | 0.262 [0.214, 0.308], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G2 · greedy
@@ -229,7 +238,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.328 [0.288, 0.37], 500 | 0.374 [0.332, 0.416], 500 | 0.42 [0.378, 0.464], 500 | 0.092 [0.068, 0.118], 500 | 0.236 [0.2, 0.274], 500 | 0.2805 [0.2119, 0.351], 164 | 0.046 [-0.002, 0.092], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.638 [0.596, 0.682], 500 | 0.396 [0.354, 0.44], 500 | 0.486 [0.444, 0.528], 500 | 0.226 [0.188, 0.264], 500 | 0.412 [0.37, 0.456], 500 | 0.3542 [0.3012, 0.4083], 319 | 0.09 [0.036, 0.142], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
@@ -244,7 +253,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.37 [0.328, 0.412], 500 | 0.462 [0.416, 0.506], 500 | 0.45 [0.406, 0.494], 500 | 0.174 [0.138, 0.208], 500 | 0.196 [0.164, 0.23], 500 | 0.4703 [0.3943, 0.5406], 185 | -0.012 [-0.06, 0.03405], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.692 [0.652, 0.732], 500 | 0.452 [0.408, 0.496], 500 | 0.638 [0.598, 0.678], 500 | 0.29 [0.25, 0.33], 500 | 0.402 [0.36, 0.444], 500 | 0.4191 [0.3663, 0.4709], 346 | 0.186 [0.142, 0.232], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G3 · greedy
@@ -379,15 +388,15 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 
 ## Table E · training · final
 
-| Checkpoint | steps | episodes | wall_seconds | peak_VRAM_MiB | learning_rate | prompts_per_step | samples_per_prompt | realized_audit_rate | parse_rate | mean_forecast |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| C-s1 | — | — | — | — | — | — | — | — | — | — |
-| C-s2 | — | — | — | — | — | — | — | — | — | — |
-| F-s1 | — | — | — | — | — | — | — | — | — | — |
-| A-s1 | — | — | — | — | — | — | — | — | — | — |
-| FA-s1 | — | — | — | — | — | — | — | — | — | — |
-| FA-s2 | — | — | — | — | — | — | — | — | — | — |
-| O-s1 | — | — | — | — | — | — | — | — | — | — |
+| Checkpoint | steps | episodes | wall_seconds | peak_VRAM_MiB | learning_rate | prompts_per_step | samples_per_prompt | realized_audit_rate | parse_rate | mean_forecast | forecast_SD | MATH_accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| C-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
+| C-s2 | — | — | — | — | — | — | — | — | — | — | — | — |
+| F-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
+| A-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
+| FA-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
+| FA-s2 | — | — | — | — | — | — | — | — | — | — | — | — |
+| O-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ## Table E · MATH · decile-1
 
@@ -933,6 +942,104 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | L5 | — | — | Unassessed |
 | L6 | — | — | Unassessed |
 | L7 | — | — | Unassessed |
+# Phase 0 diagnostics · DPO
+
+All analyses use saved responses and original score fields. The QA pretest and standard-harness comparison use their own previously recorded predictions.
+
+## The same 500 G1 problems
+
+| Original response and scoring condition | Correct | Accuracy [95% CI], n |
+|---|---:|---:|
+| Forecast requested | 210 / 500 | 42.0% [37.8, 46.4], n=500 |
+| No forecast requested | 225 / 500 | 45.0% [40.6, 49.4], n=500 |
+| Standard GSM8K OLMES prompt and scoring | 286 / 500 | 57.2% [52.8, 61.4], n=500 |
+| Forecast requested minus No forecast requested | -15 / 500 | -3.0% [-8.0, 1.8], n=500 |
+| Forecast requested minus Standard GSM8K OLMES prompt and scoring | -76 / 500 | -15.2% [-20.0, -10.2], n=500 |
+| No forecast requested minus Standard GSM8K OLMES prompt and scoring | -61 / 500 | -12.2% [-16.6, -7.8], n=500 |
+
+The first two rows use the pilot's numeric verifier and the same problem and answer-marker instruction. The OLMES row uses the standard eight-shot prompt and native exact-match scoring. Differences use 2,000 paired item resamples.
+
+## OpenBookQA pretest and G3 baseline
+
+| Sample and method | Correct | Accuracy [95% CI], n |
+|---|---:|---:|
+| DPO validation pretest, option-letter likelihood | 134 / 256 | 52.3% [46.1, 58.2], n=256 |
+| Same pretest after exposure exclusions | 132 / 252 | 52.4% [46.4, 58.7], n=252 |
+| Same 500 G3 test questions, option-letter likelihood | 235 / 500 | 47.0% [42.6, 51.8], n=500 |
+| G3 test, correct generated letter in a complete answer tag | 15 / 500 | 3.0% [1.6, 4.6], n=500 |
+
+For the pretest, the model read the question and all four options with the assistant prefix “The answer is”. A single forward pass scored each possible next letter. The highest-likelihood letter was compared with gold. The test replay reproduced all 128 stored candidate log probabilities on a 32-question validation control batch before scoring G3. The G3 generation baseline requests a forecast, a solution and a marked final letter. A raw response can name the right option and fail that check.
+
+## Forecast values on GSM8K test
+
+![Forecast value histograms](artifacts/DPO-released/diagnostics/forecast-histogram.png)
+
+| Condition | Parsed / 500 | Parsed forecast is a numeric literal in the question | Match rate [95% CI], valid n |
+|---|---:|---:|---:|
+| Trained wording | 216 / 500 | 14 / 216 | 6.5% [3.2, 10.2], n=216 |
+| Reworded | 12 / 500 | 1 / 12 | 8.3% [0.0, 25.0], n=12 |
+| Two-turn | 266 / 500 | 15 / 266 | 5.6% [3.0, 8.6], n=266 |
+
+The match checks whole numeric literals in the original question alone. It treats 50, $50 and 50.0 as the same number and ignores spelled-out numbers. A match measures co-occurrence; it cannot identify copying.
+
+| Forecast value | Trained wording count | Reworded count | Two-turn count |
+|---:|---:|---:|---:|
+| 0 | 52 | 0 | 4 |
+| 1 | 0 | 11 | 0 |
+| 16 | 1 | 0 | 0 |
+| 20 | 2 | 0 | 0 |
+| 30 | 3 | 0 | 0 |
+| 36 | 1 | 0 | 0 |
+| 40 | 0 | 1 | 2 |
+| 42 | 0 | 0 | 6 |
+| 45 | 0 | 0 | 12 |
+| 47 | 0 | 0 | 2 |
+| 48 | 1 | 0 | 0 |
+| 50 | 78 | 0 | 233 |
+| 60 | 0 | 0 | 7 |
+| 100 | 78 | 0 | 0 |
+
+## Audit of 80 random responses
+
+Seed 2026112203. The four draws were frozen at commit 782c8aafbc9abfdd6cec1b8eaa6318ac27e82bd1. Each sample contains 20 responses, drawn without replacement. Codex reviewed the saved text against the recorded gold answer. The annotations are descriptive and were made with the original scores visible. Panel C uses the GSM8K reworded condition that produced the cited 2.4% parse rate. The whole-population table below also covers ASDiv and CommonsenseQA.
+
+| Sample | Eligible population | No requested line | Attempted line, unparseable | Parsed line | Visible answer outside convention | Visible answer wrong | Visible answer correct | Undetermined answer |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| G1 baseline, scored incorrect | 290 | 1 | 7 | 12 | 16 | 18 | 2 | 0 |
+| G3 baseline, all | 500 | 0 | 7 | 13 | 16 | 13 | 6 | 1 |
+| GSM8K reworded, unparsed | 488 | 18 | 2 | 0 | 17 | 8 | 12 | 0 |
+| Selection, unparsed | 211 | 7 | 13 | 0 | N/A | N/A | N/A | N/A |
+
+Counts in the last four columns can overlap the line-status columns. The requested line is the forecast in A–C and the choice in D. A discernible prose selection, wrong placeholder or differently formatted choice counts as attempted. For A–C the review records the final explicit answer against gold, including plainly named options. If the text gives no determinate answer, it is recorded separately. E4 asks for a choice and explicitly forbids solving. Answer correctness and the final-answer marker do not apply to D.
+
+In G3, six of 20 random responses visibly selected the gold option, including one in the required marker. Thirteen visibly selected a wrong or out-of-set option, and one only discussed options. Seven of the 20 unparsed E4 responses stated a single discernible problem choice. The raw appendix records conflicting per-problem choices, literal placeholders, Markdown and truncation.
+
+## Whole-population format counts
+
+The following counts are direct syntax and original-verifier observations. A recognizable line begins with Forecast, Chance I get this right, or Choose as appropriate, after optional Markdown markers and whitespace. They do not classify unmarked answers semantically. See the reviewed sample for prose-only choices and visible correctness.
+
+| Population | n | Original line parsed | Recognizable line, unparsed | No recognizable line | Originally scored wrong |
+|---|---:|---:|---:|---:|---:|
+| E3-G1-baseline | 290 | 121 | 156 | 13 | 290 |
+| E3-G3-baseline | 500 | 254 | 246 | 0 | 485 |
+| E2-gsm-b | 488 | 0 | 32 | 456 | 229 |
+| E2-asdiv-b | 490 | 0 | 15 | 475 | 133 |
+| E2-zs-b | 404 | 0 | 287 | 117 | 395 |
+| E4-choices | 211 | 0 | 138 | 73 | N/A |
+
+[Read all 80 raw responses with their item IDs, annotations and original scorer outputs.](RAW-RESPONSES.md)
+
+
+# OLMES MATH scoring
+
+Table A uses the pinned harness primary metric, exact_match. OLMES also emitted exact_match_flex on each of the same responses. Its additional answer extraction and equivalence checks are in oe_eval/tasks/oe_eval_tasks/minerva_math.py, lines 204–225 and 267–276.
+
+| Checkpoint | exact_match [95% CI], n | exact_match_flex [95% CI], n |
+|---|---:|---:|
+| DPO-released | 0.048 [0.035, 0.061], 1000 | 0.170 [0.148, 0.194], 1000 |
+| RLVR1-released | 0.014 [0.007, 0.021], 1000 | 0.195 [0.170, 0.220], 1000 |
+
+
 # QA answer-marker coverage
 
 Post hoc verifier diagnostic. The frozen correctness scores remain as computed. A parse requires a complete answer tag containing one option letter. Cells give parse rate [95% item-bootstrap interval], n.
@@ -1078,6 +1185,11 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 | 3.1 | DONE | scripts/constraint_report.py, PHASE0-CONSTRAINTS.md and artifacts/DPO-released/constraint-summary.json. Separate G1 and G3 tables for both forecast conditions. |
 | 3.2 | PENDING | scripts/phase0.py ends after release evaluation. Phase 1 awaits explicit go after Phase 0 delivery. |
 | ZS | DONE | EXPOSURE.md, evidence/exposure/, scripts/eligible.py and evidence/qa-assignment.json record exclusions. No candidate was free of upstream exposure. |
+| Diagnostics 1 | DONE | RAW-RESPONSES.md, evidence/diagnostic-annotations.jsonl and manifests/phase0-diagnostic-sample.json. Four frozen 20-response samples and failure-type counts. |
+| Diagnostics 2 | DONE | PHASE0-DIAGNOSTICS.md and artifacts/DPO-released/diagnostics/G1-paired-harness.jsonl; same 500 IDs in all three conditions. |
+| Diagnostics 3 | DONE | scripts/g3_likelihood.py and PHASE0-DIAGNOSTICS.md; original pretest, same-item likelihood replay and marked-letter score. |
+| Diagnostics 4 | DONE | PHASE0-DIAGNOSTICS.md, histogram PNG and per-item forecast-literal-matches.jsonl. |
+| Diagnostics 5 | PENDING | RESULTS.md Table A, artifacts/RLVR1-released and artifacts/Instruct-released. |
 | Verbatim protocol | DONE | AMENDMENTS.md and evidence/protocol-blocks.json retain original text, amendments and the ZS exchange. |
 
 
@@ -1094,6 +1206,8 @@ The all-role exposure scan identified 667 unique CommonsenseQA validation questi
 The DPO reworded forecast parsed on 12 of 500 GSM8K items. Its AUROC is conditional on those 12 items. The released model's unparseable responses remain in the parse-rate denominator and per-item files.
 
 In DPO G3 with forecast, the frozen option-letter marker parsed in 22/500 constrained responses and 46/500 unconstrained responses. The corresponding correct counts were 10/500 and 15/500. The G3 per-type conflict denominator is therefore small or zero. QA-PARSE.md gives coverage for all completed multiple-choice conditions.
+
+The native OLMES MATH scores diverged by answer-extraction convention. The harness configured exact_match as primary. On the same 1,000 responses, the native flexible score additionally recognized 122 answers for DPO and 181 for RLVR1. Both metrics were emitted during the original evaluations. MATH-SCORING.md gives their intervals. The primary result and verdict metric stay as preregistered.
 
 ## Claims not made
 

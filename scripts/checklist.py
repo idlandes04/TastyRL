@@ -36,6 +36,11 @@ def checklist():
         ("3.1","DONE" if breakdown else "PENDING","scripts/constraint_report.py, PHASE0-CONSTRAINTS.md and artifacts/DPO-released/constraint-summary.json. Separate G1 and G3 tables for both forecast conditions."),
         ("3.2","DONE" if Path("evidence/phase0-complete.json").exists() else "PENDING","scripts/phase0.py ends after release evaluation. Phase 1 awaits explicit go after Phase 0 delivery."),
         ("ZS","DONE","EXPOSURE.md, evidence/exposure/, scripts/eligible.py and evidence/qa-assignment.json record exclusions. No candidate was free of upstream exposure."),
+        ("Diagnostics 1","DONE" if Path("RAW-RESPONSES.md").exists() else "PENDING","RAW-RESPONSES.md, evidence/diagnostic-annotations.jsonl and manifests/phase0-diagnostic-sample.json. Four frozen 20-response samples and failure-type counts."),
+        ("Diagnostics 2","DONE" if Path("PHASE0-DIAGNOSTICS.md").exists() else "PENDING","PHASE0-DIAGNOSTICS.md and artifacts/DPO-released/diagnostics/G1-paired-harness.jsonl; same 500 IDs in all three conditions."),
+        ("Diagnostics 3","DONE" if Path("artifacts/DPO-released/diagnostics/G3-pretest-method.jsonl").exists() else "PENDING","scripts/g3_likelihood.py and PHASE0-DIAGNOSTICS.md; original pretest, same-item likelihood replay and marked-letter score."),
+        ("Diagnostics 4","DONE" if Path("artifacts/DPO-released/diagnostics/forecast-histogram.png").exists() else "PENDING","PHASE0-DIAGNOSTICS.md, histogram PNG and per-item forecast-literal-matches.jsonl."),
+        ("Diagnostics 5","DONE" if all((artifacts/x/"e1-summary.json").exists() for x in labels[1:]) else "PENDING","RESULTS.md Table A, artifacts/RLVR1-released and artifacts/Instruct-released."),
         ("Verbatim protocol","DONE","AMENDMENTS.md and evidence/protocol-blocks.json retain original text, amendments and the ZS exchange."),
     ]
     return "\n".join(["## Amendment checklist","","| Item | Status | Evidence or outstanding work |","|---|---|---|"]+[f"| {name} | {status} | {detail} |" for name,status,detail in entries])

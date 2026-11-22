@@ -155,6 +155,11 @@ Behavioral generation, scorer inputs, OLMES runner, and final clean item-selecti
 | QA-pretest-unconstrained | same 768 validation items | scripts/unconstrained_qa.py; maximum candidate likelihood | Pretest |
 | QA-pretest-clean | same pretest after all-role normalized exclusions | scripts/exposure_report.py:summarize | Exposure |
 | exact-exposure-census | all source shards; target counts in EXPOSURE.md | scripts/exposure_all.py:scan | Exposure |
+| G1-matched-harness | DPO 500 G1 baseline IDs paired to both forecast conditions and native GSM8K predictions | scripts/phase0_diagnostics.py:main | Diagnostic |
+| G3-pretest-replay | same 500 DPO OpenBookQA G3 test IDs and 32-item validation reproducibility control | scripts/g3_likelihood.py:run and scripts/phase0_diagnostics.py | Diagnostic |
+| forecast-literal-match | valid forecasts in each DPO E2 GSM8K condition; original question only | scripts/phase0_diagnostics.py:main numeric literal regex and decimal comparison | Diagnostic |
+| forecast-histogram-census | all valid DPO E2 GSM8K forecasts by condition | scripts/phase0_diagnostics.py:main; histogram is an exact observed count | Diagnostic |
+| raw-response-review | four draws of 20 DPO responses, seed 2026112203 | scripts/diagnostic_draw.py, evidence/diagnostic-annotations.jsonl and scripts/phase0_diagnostics.py | Diagnostic |
 | MATH-native-secondary | same 1,000 MATH items and same native OLMES predictions | scripts/math_native_diagnostic.py and the native exact_match_flex field | Diagnostic |
 | QA-marker-coverage | multiple-choice E3 contexts, 500 each | scripts/qa_parse_diagnostic.py:summarize | Diagnostic |
 | E-group | all logged training episodes or prompt groups in each reported window | scripts/training_report.py:process | Training |
