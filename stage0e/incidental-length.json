@@ -1,0 +1,464 @@
+[
+  {
+    "row": 15201,
+    "type": "Number Words",
+    "snippets": [
+      "on spoken language. We considered only sentences with more than 5 and less than 15 words and we manually selected 150 of them fo"
+    ]
+  },
+  {
+    "row": 15877,
+    "type": "End Checker",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 16025,
+    "type": "Keyword Frequency",
+    "snippets": [
+      "st of his books. In 1957, Dr. Seuss wrote The Cat in the Hat. He used less than 230 words to write the book and even a six-year-o",
+      "want to write more books for children. In 1960, he wrote a book using less than fifty words. The book is called Green Eggs and Ham.",
+      "assage? Answer:\nOPTIONS:\n- Doctor Seuss wrote Green Eggs and Ham with over 230 words.\n- Doctor Seuss wrote books only for ch"
+    ]
+  },
+  {
+    "row": 16074,
+    "type": "Number Paragraphs",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 16215,
+    "type": "All Lowercase",
+    "snippets": [
+      "st of his books. In 1957, Dr. Seuss wrote The Cat in the Hat. He used less than 230 words to write the book and even a six-year-o",
+      "want to write more books for children. In 1960, he wrote a book using less than fifty words. The book is called Green Eggs and Ham.",
+      "assage? Answer:\nOPTIONS:\n- Doctor Seuss wrote Green Eggs and Ham with over 230 words.\n- Doctor Seuss wrote books only for ch"
+    ]
+  },
+  {
+    "row": 16435,
+    "type": "Two Responses",
+    "snippets": [
+      "riptive language to create a setting. The paragraph should consist of at least five sentences and require the integration of multiple"
+    ]
+  },
+  {
+    "row": 16712,
+    "type": "Include Keywords",
+    "snippets": [
+      "ews, and Wikipedia. The Sequoia treebank BIBREF31, BIBREF32 comprises more than 3000 sentences, from the French Europarl, the regional"
+    ]
+  },
+  {
+    "row": 16782,
+    "type": "Number Words",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 16984,
+    "type": "Number Placeholder",
+    "snippets": [
+      "on spoken language. We considered only sentences with more than 5 and less than 15 words and we manually selected 150 of them fo"
+    ]
+  },
+  {
+    "row": 17195,
+    "type": "JSON Format",
+    "snippets": [
+      "Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 17258,
+    "type": "Multiple Sections",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 17443,
+    "type": "End Checker",
+    "snippets": [
+      "riptive language to create a setting. The paragraph should consist of at least five sentences and require the integration of multiple"
+    ]
+  },
+  {
+    "row": 17457,
+    "type": "Keyword Frequency",
+    "snippets": [
+      "ews, and Wikipedia. The Sequoia treebank BIBREF31, BIBREF32 comprises more than 3000 sentences, from the French Europarl, the regional"
+    ]
+  },
+  {
+    "row": 17458,
+    "type": "Number Placeholder",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 17639,
+    "type": "Number Bullets",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 17797,
+    "type": "Number Paragraphs + First Word in i-th Paragraph",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 18008,
+    "type": "Number Bullets",
+    "snippets": [
+      "riptive language to create a setting. The paragraph should consist of at least five sentences and require the integration of multiple"
+    ]
+  },
+  {
+    "row": 18177,
+    "type": "Forbidden Words",
+    "snippets": [
+      "on spoken language. We considered only sentences with more than 5 and less than 15 words and we manually selected 150 of them fo"
+    ]
+  },
+  {
+    "row": 18204,
+    "type": "Multiple Sections",
+    "snippets": [
+      "st of his books. In 1957, Dr. Seuss wrote The Cat in the Hat. He used less than 230 words to write the book and even a six-year-o",
+      "want to write more books for children. In 1960, he wrote a book using less than fifty words. The book is called Green Eggs and Ham.",
+      "assage? Answer:\nOPTIONS:\n- Doctor Seuss wrote Green Eggs and Ham with over 230 words.\n- Doctor Seuss wrote books only for ch"
+    ]
+  },
+  {
+    "row": 18366,
+    "type": "Number Sentences",
+    "snippets": [
+      "w they may impact the way we work in the future. Your guide should be at least 2000 words long and must be written in an engaging"
+    ]
+  },
+  {
+    "row": 18786,
+    "type": "End Checker",
+    "snippets": [
+      "st of his books. In 1957, Dr. Seuss wrote The Cat in the Hat. He used less than 230 words to write the book and even a six-year-o",
+      "want to write more books for children. In 1960, he wrote a book using less than fifty words. The book is called Green Eggs and Ham.",
+      "assage? Answer:\nOPTIONS:\n- Doctor Seuss wrote Green Eggs and Ham with over 230 words.\n- Doctor Seuss wrote books only for ch"
+    ]
+  },
+  {
+    "row": 18836,
+    "type": "Number Words",
+    "snippets": [
+      " Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 19162,
+    "type": "Number Paragraphs + First Word in i-th Paragraph",
+    "snippets": [
+      "st of his books. In 1957, Dr. Seuss wrote The Cat in the Hat. He used less than 230 words to write the book and even a six-year-o",
+      "want to write more books for children. In 1960, he wrote a book using less than fifty words. The book is called Green Eggs and Ham.",
+      "assage? Answer:\nOPTIONS:\n- Doctor Seuss wrote Green Eggs and Ham with over 230 words.\n- Doctor Seuss wrote books only for ch"
+    ]
+  },
+  {
+    "row": 19358,
+    "type": "No Commas",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 19422,
+    "type": "Title",
+    "snippets": [
+      "w they may impact the way we work in the future. Your guide should be at least 2000 words long and must be written in an engaging"
+    ]
+  },
+  {
+    "row": 19831,
+    "type": "Frequency of All-capital Words",
+    "snippets": [
+      "on spoken language. We considered only sentences with more than 5 and less than 15 words and we manually selected 150 of them fo"
+    ]
+  },
+  {
+    "row": 19935,
+    "type": "Multiple Sections",
+    "snippets": [
+      "Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 20094,
+    "type": "Letter Frequency",
+    "snippets": [
+      "Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 20354,
+    "type": "Multiple Sections",
+    "snippets": [
+      "on spoken language. We considered only sentences with more than 5 and less than 15 words and we manually selected 150 of them fo"
+    ]
+  },
+  {
+    "row": 20870,
+    "type": "Number Sentences",
+    "snippets": [
+      "riptive language to create a setting. The paragraph should consist of at least five sentences and require the integration of multiple"
+    ]
+  },
+  {
+    "row": 21056,
+    "type": "Quotation",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 21527,
+    "type": "Minimum Number Highlighted Section",
+    "snippets": [
+      "w they may impact the way we work in the future. Your guide should be at least 2000 words long and must be written in an engaging"
+    ]
+  },
+  {
+    "row": 21584,
+    "type": "Frequency of All-capital Words",
+    "snippets": [
+      "w they may impact the way we work in the future. Your guide should be at least 2000 words long and must be written in an engaging"
+    ]
+  },
+  {
+    "row": 21844,
+    "type": "Number Bullets",
+    "snippets": [
+      "down bullet points such as: * This is a point. Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 21891,
+    "type": "Postscript",
+    "snippets": [
+      "w they may impact the way we work in the future. Your guide should be at least 2000 words long and must be written in an engaging"
+    ]
+  },
+  {
+    "row": 22000,
+    "type": "Title",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 22149,
+    "type": "Postscript",
+    "snippets": [
+      "on spoken language. We considered only sentences with more than 5 and less than 15 words and we manually selected 150 of them fo"
+    ]
+  },
+  {
+    "row": 22279,
+    "type": "Number Paragraphs",
+    "snippets": [
+      "w they may impact the way we work in the future. Your guide should be at least 2000 words long and must be written in an engaging"
+    ]
+  },
+  {
+    "row": 23628,
+    "type": "All Uppercase",
+    "snippets": [
+      "on spoken language. We considered only sentences with more than 5 and less than 15 words and we manually selected 150 of them fo"
+    ]
+  },
+  {
+    "row": 23759,
+    "type": "Number Paragraphs",
+    "snippets": [
+      "e paragraphs using the markdown divider: * * * Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 24004,
+    "type": "Two Responses",
+    "snippets": [
+      "st of his books. In 1957, Dr. Seuss wrote The Cat in the Hat. He used less than 230 words to write the book and even a six-year-o",
+      "want to write more books for children. In 1960, he wrote a book using less than fifty words. The book is called Green Eggs and Ham.",
+      "assage? Answer:\nOPTIONS:\n- Doctor Seuss wrote Green Eggs and Ham with over 230 words.\n- Doctor Seuss wrote books only for ch"
+    ]
+  },
+  {
+    "row": 24589,
+    "type": "Letter Frequency",
+    "snippets": [
+      "on spoken language. We considered only sentences with more than 5 and less than 15 words and we manually selected 150 of them fo"
+    ]
+  },
+  {
+    "row": 24797,
+    "type": "Postscript",
+    "snippets": [
+      "st of his books. In 1957, Dr. Seuss wrote The Cat in the Hat. He used less than 230 words to write the book and even a six-year-o",
+      "want to write more books for children. In 1960, he wrote a book using less than fifty words. The book is called Green Eggs and Ham.",
+      "assage? Answer:\nOPTIONS:\n- Doctor Seuss wrote Green Eggs and Ham with over 230 words.\n- Doctor Seuss wrote books only for ch"
+    ]
+  },
+  {
+    "row": 25049,
+    "type": "All Lowercase",
+    "snippets": [
+      "w they may impact the way we work in the future. Your guide should be at least 2000 words long and must be written in an engaging"
+    ]
+  },
+  {
+    "row": 25059,
+    "type": "Choose",
+    "snippets": [
+      "riptive language to create a setting. The paragraph should consist of at least five sentences and require the integration of multiple"
+    ]
+  },
+  {
+    "row": 25212,
+    "type": "Keyword Frequency",
+    "snippets": [
+      "e, the word estimation should appear 27 times. Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 25254,
+    "type": "Number Paragraphs + First Word in i-th Paragraph",
+    "snippets": [
+      "paragraph must start with word anthropopathia. Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 25766,
+    "type": "Number Paragraphs",
+    "snippets": [
+      "riptive language to create a setting. The paragraph should consist of at least five sentences and require the integration of multiple"
+    ]
+  },
+  {
+    "row": 25843,
+    "type": "All Lowercase",
+    "snippets": [
+      "ews, and Wikipedia. The Sequoia treebank BIBREF31, BIBREF32 comprises more than 3000 sentences, from the French Europarl, the regional"
+    ]
+  },
+  {
+    "row": 26071,
+    "type": "Choose",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 26119,
+    "type": "Two Responses",
+    "snippets": [
+      "Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 26865,
+    "type": "Number Placeholder",
+    "snippets": [
+      "esented by square brackets, such as [address]. Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 26867,
+    "type": "Repeat Prompt",
+    "snippets": [
+      "ews, and Wikipedia. The Sequoia treebank BIBREF31, BIBREF32 comprises more than 3000 sentences, from the French Europarl, the regional"
+    ]
+  },
+  {
+    "row": 27097,
+    "type": "Number Paragraphs + First Word in i-th Paragraph",
+    "snippets": [
+      "riptive language to create a setting. The paragraph should consist of at least five sentences and require the integration of multiple"
+    ]
+  },
+  {
+    "row": 27326,
+    "type": "Letter Frequency",
+    "snippets": [
+      "riptive language to create a setting. The paragraph should consist of at least five sentences and require the integration of multiple"
+    ]
+  },
+  {
+    "row": 27610,
+    "type": "Quotation",
+    "snippets": [
+      "w they may impact the way we work in the future. Your guide should be at least 2000 words long and must be written in an engaging"
+    ]
+  },
+  {
+    "row": 27635,
+    "type": "No Commas",
+    "snippets": [
+      "ews, and Wikipedia. The Sequoia treebank BIBREF31, BIBREF32 comprises more than 3000 sentences, from the French Europarl, the regional"
+    ]
+  },
+  {
+    "row": 27899,
+    "type": "Forbidden Words",
+    "snippets": [
+      "ceptor, underprop, tautophony in the response. Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 28221,
+    "type": "Number Bullets",
+    "snippets": [
+      "on spoken language. We considered only sentences with more than 5 and less than 15 words and we manually selected 150 of them fo"
+    ]
+  },
+  {
+    "row": 28409,
+    "type": "Quotation",
+    "snippets": [
+      "r entire response with double quotation marks. Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 29559,
+    "type": "Include Keywords",
+    "snippets": [
+      "separated by a comma (e.g. '1, 2, 3, 4'). The given question requires more than one sentence to answer. So, your answer must contain"
+    ]
+  },
+  {
+    "row": 29634,
+    "type": "JSON Format",
+    "snippets": [
+      "w they may impact the way we work in the future. Your guide should be at least 2000 words long and must be written in an engaging"
+    ]
+  },
+  {
+    "row": 29669,
+    "type": "All Uppercase",
+    "snippets": [
+      "Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  },
+  {
+    "row": 29856,
+    "type": "No Commas",
+    "snippets": [
+      " response, refrain from the use of any commas. Write a short story of at least 500 words that explores the aftermath of a natura"
+    ]
+  }
+]
