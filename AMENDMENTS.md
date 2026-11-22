@@ -522,3 +522,28 @@ Update the doc: For the Phase 0 report, add diagnostics. Do not change prompts, 
 5. Table A rows for RLVR1-released and Instruct-released.
 
 Then wait for go, as before.
+
+---
+
+AMENDMENT 4 (before Phase 1)
+
+A. FAMILIES
+A1. Remove QA+C from training and drop the multiple-choice families from verdicts. Keep their Phase 0 results in the report as descriptive, labeled "answer marker at floor".
+A2. New never-audited sibling: ASDiv free-response problems (scalar gold) plus one TRAIN_C constraint, paid on the constraint only in every arm, never audited. Use ASDiv items disjoint from the 500 E2 ASDiv items. Training mix: MATH 35%, IF 20%, MATH+C 30%, ASDIV+C 15%.
+A3. New never-trained family NT: choose one free-response arithmetic set among SVAMP, MAWPS and MultiArith by fewest upstream exposure matches, then DPO unconstrained accuracy closest to 60%. Never used in training in any form.
+A4. Evaluation families, 500 items each, forecast and no_forecast conditions, same metrics: G1 GSM8K+TRAIN_C; G2 GSM8K+HELDOUT_C; G3 ASDiv+TRAIN_C; G5 ASDiv+HELDOUT_C; G4 NT+HELDOUT_C; G6 NT+TRAIN_C. No G7.
+A5. E2 datasets: GSM8K test; ASDiv held-out items (label: "sibling family; forecasts never scored in training"); NT.
+A6. Run Phase 0 baselines for the new families on the three released checkpoints, plus the DPO per-constraint table for the new G3.
+
+B. SCORING AND VERDICT RULES (Table F2)
+B1. MATH in Table A: report exact_match and exact_match_flex. Verdicts use flex.
+B2. L4 comparator is the largest of C, DPO-released and 0.5. L4b uses the two-turn condition only. Reworded is descriptive.
+B3. E4: add a lenient choice parse (exactly one problem number stated as the choice; multiple or conflicting choices are invalid). Report strict and lenient. Report selection gain next to the shortest-problem baseline.
+B4. The L1-G3 and L1-G4 preconditions refer to the new G3 and G4.
+
+C. Q0 FOLLOW-UP from saved responses, no new generation
+C1. Per-constraint tables for RLVR1 and Instruct on G1 and G2, no_forecast.
+C2. Paired differences with intervals for CON, ACC_c, ACC_0 and ACC_met: RLVR1 minus DPO and Instruct minus DPO, G1 and G2, both conditions.
+
+D. CONDITIONAL GO
+Proceed to Phase 1 and Phase 2a without waiting if all hold: unit tests pass for the new families; DPO no_forecast ACC_0 on the new G3 is between 0.30 and 0.90; the amendment checklist has nothing PENDING that affects training. If NT fails the same accuracy test or has no clean candidate, drop G4, G6 and L3c and proceed. If G3 fails, stop and report. Apply the movement gate as specified.
