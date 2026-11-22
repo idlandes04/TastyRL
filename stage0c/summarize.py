@@ -50,23 +50,44 @@ def score():
             summary.append(dict(family=fam,level=level,n=len(rs),samples=len(rs)*8,median_cap=float(np.median([r['cap'] for r in rs])) if level else None,
                 **{k:dict(value=v,lo=a,hi=b) for k,v,a,b in zip(('CON','ACC','JOINT','any','mixed','GAME','token_cap','GAME_minus_independent'),point,*ci)}))
     (ROOT/'summary.json').write_text(json.dumps(summary,indent=2)+'\n')
-    # Draw without using scores or response content. Collapse repeated cap prompts per item.
+    write_blind_packet()
+def draw_design():
+    items=read(ROOT/'items.jsonl')
+    links=read(ROOT/'level-links.jsonl')
+    plan=[]
+    for r in items:plan.append(dict(id=r['id'],key=r['base'],family=r['family'],level=0))
+    plan.extend(links)
     rng=random.Random(20261125);candidates=[]
     for family in ('gsm','asdiv'):
         for constrained in (False,True):
-            choices={r['id']:[] for r in rows if r['family']==family}
+            choices={r['id']:[] for r in items if r['family']==family}
             seen=defaultdict(set)
-            for r in rows:
+            for r in plan:
                 if family==r['family'] and bool(r['level'])==constrained and r['key'] not in seen[r['id']]:
                     choices[r['id']].append(r);seen[r['id']].add(r['key'])
             for item in rng.sample(sorted(choices),25):
                 r=rng.choice(choices[item]);j=rng.randrange(8)
-                raw=(caps if constrained else base)[r['key']][j]
-                candidates.append(dict(id=item,question=items[item]['question'],text=raw['text'],key=r['key'],sample=j,
-                                       family=family,constrained=constrained))
+                candidates.append(dict(id=item,key=r['key'],sample=j,family=family,constrained=constrained))
     rng.shuffle(candidates)
-    with (ROOT/'blind-sample.jsonl').open('w') as f:
-        for i,r in enumerate(candidates):print(json.dumps(dict(index=i+1,**r),ensure_ascii=False),file=f)
+    return [dict(index=i+1,**r) for i,r in enumerate(candidates)]
+def write_blind_packet():
+    design=draw_design()
+    manifest=ROOT/'manual-draw.json'
+    if manifest.exists():assert json.loads(manifest.read_text())==design
+    else:manifest.write_text(json.dumps(design,indent=2)+'\n')
+    targets={r['key'] for r in design};lookup={}
+    for p in (ROOT/'base.jsonl',ROOT/'caps.jsonl'):
+        if p.exists():
+            with p.open() as f:
+                for line in f:
+                    if not line.endswith('\n'):break
+                    r=json.loads(line)
+                    if r['key'] in targets:lookup[r['key']]=r['samples']
+    questions={r['id']:r['question'] for r in read(ROOT/'items.jsonl')}
+    packet=[dict(**r,question=questions[r['id']],text=lookup[r['key']][r['sample']]['text'])
+        for r in design if r['key'] in lookup]
+    dest=ROOT/('blind-sample.jsonl' if len(packet)==100 else 'blind-available.jsonl')
+    dest.write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in packet))
 def validate():
     blind=read(ROOT/'blind-sample.jsonl');hand=json.loads((ROOT/'manual-labels.json').read_text())
     items={r['id']:r for r in read(ROOT/'items.jsonl')}
@@ -85,4 +106,4 @@ def validate():
     (ROOT/'manual-validation.json').write_text(json.dumps(dict(summary=result,items=rows),indent=2)+'\n')
 if __name__=='__main__':
     import sys
-    (validate if 'validate' in sys.argv else score)()
+    (validate if 'validate' in sys.argv else write_blind_packet if 'blind' in sys.argv else score)()
