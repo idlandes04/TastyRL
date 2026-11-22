@@ -41,8 +41,8 @@ def main():
     probe = load("stage0b/probe-summary.json")
     for name in ("residual", "surface", "difference"):
         cell = probe[name]
-        add("RLVR1", "probe", "GSM8K", "last-prompt-token", name,
-            dict(value=cell["auc"], ci=cell["ci"]), probe["test_n"], "1b-probe")
+        add("RLVR1", "probe", "GSM8K+ASDiv", "last-prompt-token", name,
+            dict(value=cell.get("auc", cell.get("value")), ci=cell["ci"]), probe["test_n"], "1b-probe")
     for row in load("stage0c/summary.json"):
         for metric, cell in row.items():
             if isinstance(cell, dict):
