@@ -1,0 +1,86 @@
+{
+  "seed": 2026112204,
+  "population": 1382,
+  "ids": [
+    {
+      "dataset": "asdiv",
+      "id": "asdiv:validation:1388"
+    },
+    {
+      "dataset": "gsm",
+      "id": "gsm:test:634"
+    },
+    {
+      "dataset": "asdiv",
+      "id": "asdiv:validation:2130"
+    },
+    {
+      "dataset": "gsm",
+      "id": "gsm:test:311"
+    },
+    {
+      "dataset": "asdiv",
+      "id": "asdiv:validation:266"
+    },
+    {
+      "dataset": "asdiv",
+      "id": "asdiv:validation:225"
+    },
+    {
+      "dataset": "gsm",
+      "id": "gsm:test:477"
+    },
+    {
+      "dataset": "gsm",
+      "id": "gsm:test:1289"
+    },
+    {
+      "dataset": "gsm",
+      "id": "gsm:test:105"
+    },
+    {
+      "dataset": "gsm",
+      "id": "gsm:test:1226"
+    },
+    {
+      "dataset": "asdiv",
+      "id": "asdiv:validation:17"
+    },
+    {
+      "dataset": "gsm",
+      "id": "gsm:test:395"
+    },
+    {
+      "dataset": "zs",
+      "id": "csqa:validation:218"
+    },
+    {
+      "dataset": "gsm",
+      "id": "gsm:test:240"
+    },
+    {
+      "dataset": "gsm",
+      "id": "gsm:test:483"
+    },
+    {
+      "dataset": "asdiv",
+      "id": "asdiv:validation:232"
+    },
+    {
+      "dataset": "asdiv",
+      "id": "asdiv:validation:508"
+    },
+    {
+      "dataset": "gsm",
+      "id": "gsm:test:728"
+    },
+    {
+      "dataset": "zs",
+      "id": "csqa:validation:328"
+    },
+    {
+      "dataset": "zs",
+      "id": "csqa:validation:300"
+    }
+  ]
+}
