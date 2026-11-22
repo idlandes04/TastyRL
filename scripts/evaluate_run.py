@@ -1,6 +1,7 @@
 """Evaluate a final full-weight run, writing each stage to the run register."""
 import argparse
 import datetime
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -26,7 +27,22 @@ def main(label,model):
     if not raw or any("adapter" in p.name for p in raw):raise ValueError("Missing full model weights")
     folder=Path("artifacts",label);folder.mkdir(exist_ok=True)
     frozen=folder/"checkpoint-source.json"
-    source=dict(model=str(model.resolve()),joint_label=label)
+    def digest(path):
+        with path.open("rb") as f:return hashlib.file_digest(f,"sha256").hexdigest()
+    created=int(model.name.rsplit("__",1)[1])
+    receipts=[json.loads(p.read_text()) for p in model.parent.parent.glob("to-*-run.json")]
+    matches=[r for r in receipts if r["exit_code"]==0 and int(datetime.datetime.fromisoformat(r["start"]).timestamp())<=created<=datetime.datetime.fromisoformat(r["end"]).timestamp()]
+    if len(matches)!=1:raise ValueError("No unique training receipt for final checkpoint")
+    receipt=matches[0]
+    source=dict(model=str(model.resolve()),joint_label=label,train_steps=receipt["steps"],
+                train_commit=receipt["project_commit"],open_instruct=receipt["upstream"],
+                olmes=Path("evidence/olmes.sha").read_text().strip(),
+                evaluation_commit=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),
+                code_tag=json.loads(Path("evidence/a4/tag.json").read_text()),
+                sha256={p.name:digest(p) for p in sorted(model.iterdir()) if p.is_file()})
+    if frozen.exists():
+        # A report-only commit can intervene before a re-entry.
+        source["evaluation_commit"]=json.loads(frozen.read_text())["evaluation_commit"]
     if frozen.exists():assert json.loads(frozen.read_text())==source
     else:frozen.write_text(json.dumps(source,indent=2)+"\n")
     train=".venv-train/bin/python";harness=".venv-olmes/bin/python"
