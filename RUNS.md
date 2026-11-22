@@ -39,3 +39,6 @@ Control training reward passed the pre-evaluation stability check. Retained the 
 FA-s1, 330 steps, LR 2e-06, full-weight DPO start. Run directory runs/FA-s1.
 
 FA-s1, 330 steps completed in 11166.7 seconds, whole-device peak 26554 MiB.
+
+C-s1, 990 steps, LR 2e-06, full-weight native resume. Run directory runs/C-s1.
+C-s1 first native resume launch failed argument validation in 17.03 s before loading weights or generating episodes. Preserved the receipt, device trace and log in runs/C-s1/resume-attempt-01. Retried the same B state with a positive checkpoint interval beyond the final step.

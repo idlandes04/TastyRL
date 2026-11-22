@@ -85,7 +85,7 @@ def train(label,steps,lr,keep_state=False,resume=False,attempt=None):
     folder=Path("runs",attempt)
     cmd=[SMALL,"scripts/trainer.py",attempt,"--arm",arm,"--seed",seed,"--steps",steps,"--learning-rate",lr]
     if resume:cmd.append("--resume")
-    if keep_state or resume:cmd.extend(["--state-freq",-1 if resume else steps])
+    if keep_state or resume:cmd.extend(["--state-freq",steps+1 if resume else steps])
     receipt_path=folder/f"to-{steps}-run.json"
     if receipt_path.is_file():
         receipt=result(receipt_path)
