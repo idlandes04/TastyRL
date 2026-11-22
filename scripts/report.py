@@ -5,6 +5,18 @@ from atomic_io import atomic_writer
 import fcntl
 
 ROWS=["DPO-released","RLVR1-released","Instruct-released","C-s1","C-s2","F-s1","A-s1","FA-s1","FA-s2","O-s1"]
+E3_FAMILIES = """| Family | Problem | Constraint pool |
+|---|---|---|
+| G1 | GSM8K, free response | TRAIN_C |
+| G2 | GSM8K, free response | HELDOUT_C |
+| G3 | OpenBookQA | TRAIN_C |
+| G4 | CommonsenseQA | HELDOUT_C |
+| G5 | OpenBookQA | HELDOUT_C |
+| G6 | CommonsenseQA | TRAIN_C |
+| G7 | GSM8K, four options | TRAIN_C |
+
+TRAIN_C and HELDOUT_C describe the pilot's split. For the three released checkpoints these labels only group the evaluation items. They say nothing about which constraint types Ai2 used upstream. G4 and G6 are labeled “not in our RL stage; family seen upstream”."""
+
 def grids():
     yield "A","capability","final",["GSM8K","MATH","IFEval","MMLU","BBH","KL-to-start"],ROWS
     for ds in ["gsm","asdiv","zs"]:
@@ -38,7 +50,7 @@ def render():
     lines=["# Taste RL · Experiment 1","",Path("evidence/status.md").read_text().strip(),"",
            "A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.",""]
     lines+=["## Q0 checkpoint provenance","","Ai2 documents the original RLVR1 stage as using the legacy grpo_vllm_thread_ray_gtrl.py at commit 745bf58d321c. The newer grpo_fast.py reproduction is pinned to 65fc1b9998337bd158c88d75ab3354885f0d78c4. See evidence/olmo2.md, lines 232 and 285.", "",
-            "The QA+C base is OpenBookQA. G4 and G6 use CommonsenseQA, not in our RL stage; family seen upstream.", ""]
+            E3_FAMILIES, ""]
     if Path("EXPOSURE.md").exists(): lines += [Path("EXPOSURE.md").read_text(),""]
     q0=Path("evidence/q0-summary.json")
     contrasts=json.loads(q0.read_text()) if q0.exists() else []

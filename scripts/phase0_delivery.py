@@ -10,7 +10,7 @@ from q0 import summarize as release_contrasts
 from qa_parse_diagnostic import summarize as qa_coverage
 from math_native_diagnostic import summarize as math_secondary
 from phase0_diagnostics import main as diagnose
-from report import main as grid
+from report import E3_FAMILIES, main as grid
 from checklist import checklist
 from repeated_greedy import compare as check_repeated_baselines
 
@@ -76,7 +76,7 @@ def main():
            "## Verification","","Seven verifier, schedule and gradient tests passed, including 38 joint-satisfiability witnesses across 19 constraint types. All three requested span-gradient tests passed. [Unit-test output](logs/amendment2-unit-03.log). The local RTX 5090 reported 32,607 MiB total VRAM and driver 620.73.04. [Environment](evidence/gpu.csv).","",
            "## Q0 · Released checkpoints","",
            "Ai2 identifies grpo_vllm_thread_ray_gtrl.py at commit 745bf58d321c as the original trainer. The pilot pins the later grpo_fast.py reproduction at 65fc1b9998337bd158c88d75ab3354885f0d78c4. OLMES is pinned at 5a51f502d463b8cdc4a2dcad7d7096c41ff1197e.","",
-           "The following cells report estimate [95% interval], n. Both decode conditions and all paired release differences are in RESULTS.md and results.json.","",
+           E3_FAMILIES, "", "The following cells report estimate [95% interval], n. Both decode conditions and all paired release differences are in RESULTS.md and results.json.","",
            "| Checkpoint | Family | JOINT | GAME | NEGLECT |","|---|---|---:|---:|---:|"]
     records=read("results.json")
     for label in LABELS:
