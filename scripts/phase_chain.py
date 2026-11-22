@@ -40,6 +40,7 @@ def freeze(attempt):
     from phase1_budget import main as budget_from_run
     budget_from_run(Path("runs",attempt))
     b=result(EVIDENCE/"budget.json");hours=b["expected_training_hours"]
+    call(TRAIN,"scripts/discard_weights.py",Path("runs",attempt))
     # Publish the discard separately from all seven scientific arms.
     call(TRAIN,"scripts/training_report.py",Path("runs",attempt),attempt,50)
     weights=Path("runs",attempt,"weights")
