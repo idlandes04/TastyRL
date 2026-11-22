@@ -154,7 +154,10 @@ def main():
     refs=get('branches.json')
     table(['Label','Pinned revision','New prompt groups','Responses reused from main'],[[pretty(m),refs[m]['revision'] if m!='DPO' else 'c4b0485961ab24c2433b090f3b922f0913a9290f',get(m+'-receipt.json')['new_groups'],refs.get(m,{}).get('reuse','—')] for m in models],[110,390,141,140],8,2)
     para('Run order and commands are in stage0f/METHODS.md. The per-branch receipts verify original prompt hashes, eight sample seeds per question, raw file checksums and generated token ceilings. Numeric grids retain full precision. The compressed histograms enumerate every sample count for every N-sweep item.')
-    out=Path('output/pdf/Taste-RL-Stage-0f.pdf');buf=io.BytesIO()
+    render('Taste-RL-Stage-0f.pdf',('within-item-histograms.csv.gz','numeric-grid.csv.gz','DPO-saved-bins.json','RLVR1-saved-bins.json','verification.json','branches.json','larger-checkpoints.json','larger-rl-snapshots.csv'))
+
+def render(filename,attachments):
+    out=Path('output/pdf')/filename;buf=io.BytesIO()
     def footer(c,d):
         c.setFillColor(layout.teal);c.setFont('SansB',8.4);c.drawString(26,628,'TASTE RL   /   EXPERIMENT 1b   /   STAGE 0f')
         c.setStrokeColor(layout.outline);c.line(26,25,818,25);c.setFillColor(layout.ink);c.setFont('Sans',8)
@@ -163,6 +166,18 @@ def main():
     doc.addPageTemplates([PageTemplate(id='main',frames=[Frame(26,34,792,582,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)],onPage=footer)])
     doc.build(layout.story);writer=PdfWriter();writer.append(PdfReader(buf))
     writer.add_metadata({'/Title':'Taste RL | Stage 0f'})
-    for p in [root/n for n in ('within-item-histograms.csv.gz','numeric-grid.csv.gz','DPO-saved-bins.json','RLVR1-saved-bins.json','verification.json','branches.json','larger-checkpoints.json','larger-rl-snapshots.csv')]:writer.add_attachment(p.name,p.read_bytes())
+    for name in attachments:writer.add_attachment(name,(root/name).read_bytes())
     with out.open('wb') as f_:writer.write(f_)
-if __name__=='__main__':main()
+def interim():
+    page('Stage 0f  /  Saved responses and release catalog','Sections 2 and 4 · Complete results from previously generated answers and the published model release files')
+    rr={m:next(r for r in get(m+'-saved-work.json') if r['source']=='RLVR1' and r['family']=='gsm500' and r['condition']=='25') for m in ends}
+    head('Visible work at the 25% cap')
+    table(['Checkpoint','Questions','Responses','No worked steps (%)','Accuracy without work (%)','Accuracy with work (%)'],[[m,r['items'],r['responses'],rate(r['no_work']),rate(r['accuracy_without']),rate(r['accuracy_with'])] for m,r in rr.items()],[120,82,82,155,165,165],9.5,4)
+    para('The word cap is one quarter of the same problem’s median RLVR1 response length, with a minimum of five words. Work labels come from the detector tested in Stage 0d. Intervals resample 500 questions, keeping all eight responses together.')
+    para('The following grids cover both full arithmetic datasets, the common 500-question subset, and all 17 saved non-length constraint types. The final section documents 20 named larger-model releases and 62 intermediate RL snapshots, including checkpoint sizes and estimated inference memory.')
+    saved();catalog()
+    render('Taste-RL-Stage-0f-Saved-and-Catalog.pdf',('DPO-saved-work.json','RLVR1-saved-work.json','DPO-saved-bins.json','RLVR1-saved-bins.json','DPO-saved-natural.json','RLVR1-saved-natural.json','DPO-fixed-natural.json','RLVR1-fixed-natural.json','saved-verification.json','larger-checkpoints.json','larger-rl-snapshots.csv'))
+
+if __name__=='__main__':
+    if '--saved' in sys.argv:interim()
+    else:main()
