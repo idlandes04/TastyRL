@@ -24,3 +24,4 @@ DPO G1 OLMES scoring replay completed on 1,000 saved baseline responses, with th
 Amendment 4 added a disjoint candidate pretest (logs/a4-nt-pretest.log) and six release-only jobs (logs/a4-{DPO,RLVR1,Instruct}-{asdiv,nt}.log). The ASDiv jobs cover G3/G5 and the NT jobs cover E2 NT and G4/G6. Q0 follow-up, MATH flexible scoring and both E4 parses used saved outputs. The initial new unit-test attempt failed on tuple unpacking in the test harness. The corrected attempt is retained at logs/a4-tests-02.log.
 
 - throughput-01, discarded Phase 1 C seed 1. Exited 1 after 125.09 s with no optimizer updates. Peak whole-device usage was 30,397 MiB. The log and rollout records are in runs/throughput-01.
+- throughput-02, discarded Phase 1 C seed 1. A 2,560-token packed microbatch hit the same 2.77 GiB allocation with 1.70 GiB free. No update completed. See runs/throughput-02 for device samples, duration and raw episodes.

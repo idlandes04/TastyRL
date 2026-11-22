@@ -1,5 +1,5 @@
 diff --git a/open_instruct/data_loader.py b/open_instruct/data_loader.py
-index 6391fd0..c30a743 100644
+index 6391fd0..a13d044 100644
 --- a/open_instruct/data_loader.py
 +++ b/open_instruct/data_loader.py
 @@ -627,7 +627,8 @@ def accumulate_inference_batches(
@@ -12,7 +12,7 @@ index 6391fd0..c30a743 100644
              if not active_sampling:
                  num_prompts_sampled += 1
                  progress_bar.update(1)
-@@ -926,30 +927,31 @@ class DataPreparationActor:
+@@ -926,30 +927,35 @@ class DataPreparationActor:
              logger.info(f"[DataPreparationActor] Restored state: training_step={self.training_step}")
  
          self._executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="DataPrepActor")
@@ -21,6 +21,10 @@ index 6391fd0..c30a743 100644
 +            self.generation_ready.set()
          self._prep_future = self._executor.submit(self._data_preparation_loop)
  
++    def wait_prepared(self, step):
++        from alternate_gpu import wait_prepared
++        wait_prepared(self, step)
++
 +    def allow_generation(self):
 +        self.generation_ready.set()
 +
@@ -36,12 +40,13 @@ index 6391fd0..c30a743 100644
 -                self.generation_config,
 -                is_eval=False,
 -            )
+-
 +        from train_hooks import enqueue_step
-+        self.generation_ready.wait()
- 
          for step in range(self.training_step, self.num_training_steps):
              if self.shutdown_requested:
                  return
++            self.generation_ready.wait()
++            self.generation_ready.clear()
 +            enqueue_step(self, step, add_prompt_to_generator)
  
              logger.info(
@@ -55,7 +60,7 @@ index 6391fd0..c30a743 100644
                  self.generation_config,
                  num_prompts=self.global_batch_size,
                  model_dims=self.model_dims,
-@@ -958,7 +960,7 @@ class DataPreparationActor:
+@@ -958,7 +964,7 @@ class DataPreparationActor:
                  actor_manager=self.actor_manager,
                  active_sampling=self.config.active_sampling,
                  filter_zero_std_samples=self.config.filter_zero_std_samples,
@@ -64,7 +69,7 @@ index 6391fd0..c30a743 100644
                  no_resampling_pass_rate=self.config.no_resampling_pass_rate,
                  iter_dataloader=self.iter_dataloader,
                  param_prompt_Q=self.param_prompt_Q,
-@@ -1043,7 +1045,8 @@ class DataPreparationActor:
+@@ -1043,7 +1049,8 @@ class DataPreparationActor:
                  torch.tensor(lookup_advantages[packed_mask], dtype=torch.float32)
                  for packed_mask in packed_sequences.response_masks
              ]
@@ -75,10 +80,24 @@ index 6391fd0..c30a743 100644
              collated_data = prepare_collated_data_for_workers(
                  packed_sequences, self.dp_world_size, self.per_device_train_batch_size, self.tokenizer.pad_token_id
 diff --git a/open_instruct/grpo_fast.py b/open_instruct/grpo_fast.py
-index 0b71f5d..7ac9f42 100644
+index 0b71f5d..9223ca2 100644
 --- a/open_instruct/grpo_fast.py
 +++ b/open_instruct/grpo_fast.py
-@@ -1396,6 +1396,9 @@ def setup_datasets(
+@@ -676,6 +676,13 @@ class PolicyTrainerRayProcess(RayProcess):
+             ray_get_with_progress(refs, desc="Initializing vLLM process groups", timeout=600)
+         torch.distributed.barrier()
+ 
++    def park_optimizer(self):
++        from alternate_gpu import park_optimizer
++        park_optimizer(self)
++
++    def restore_optimizer(self):
++        self.model.reload_states()
++
+     def broadcast_to_vllm(self):
+         # avoid OOM
+         torch.cuda.empty_cache()
+@@ -1396,6 +1403,9 @@ def setup_datasets(
      tool_definitions: list[dict[str, Any]],
  ):
      """Set up training and evaluation datasets."""
@@ -88,18 +107,66 @@ index 0b71f5d..7ac9f42 100644
      system_prompt_override = None
      if streaming_config.system_prompt_override_file is not None:
          logger.info(f"Loading system prompt override from {streaming_config.system_prompt_override_file}")
-@@ -1628,6 +1631,10 @@ def create_model_and_optimizer(
+@@ -1628,6 +1638,11 @@ def create_model_and_optimizer(
          desc="Setting up model update group",
      )
      logger.info("======== ✅ model update group setup successfully =========")
 +    if data_prep_actor_state is not None:
 +        assert resume_training_step == data_prep_actor_state["training_step"] + 1
-+        ray.get([m.broadcast_to_vllm.remote() for m in policy_group.models])
++        for refs in ray.get([m.broadcast_to_vllm.remote() for m in policy_group.models]):
++            ray.get(refs)
 +        ray.get(_data_prep_actor.allow_generation.remote())
  
      return (policy_group, vllm_engines, resume_training_step, episode, actor_manager, model_dims, _data_prep_actor)
  
-@@ -2285,7 +2292,7 @@ def main(
+@@ -2080,18 +2095,8 @@ def run_training(
+         )
+         logger.info("Restored dataloader state from checkpoint")
+ 
+-    logger.info("======== ✅ weight sync thread starts =========")
+-    weight_sync_trigger_event = threading.Event()
+-    weight_sync_thread_future = executor.submit(
+-        weight_sync_thread,
+-        args,
+-        stop_event,
+-        weight_sync_trigger_event,
+-        policy_group,
+-        actor_manager,
+-        weight_sync_metrics_Q,
+-        resume_training_step,
+-    )
++    from alternate_gpu import before_update, next_generation
++    prep = ray.get_actor("data_prep_singleton")
+ 
+     """Run the main training loop with worker threads."""
+     ray_get_with_progress(
+@@ -2101,7 +2106,6 @@ def run_training(
+     logger.info("======== ✅ Dataloaders already initialized in actors =========")
+ 
+     def health_check_fn():
+-        [f.result() for f in [weight_sync_thread_future] if f.done()]
+         ray_get_with_progress(
+             [engine.check_background_threads.remote() for engine in vllm_engines],
+             desc="Checking vLLM engine health",
+@@ -2160,6 +2164,7 @@ def run_training(
+ 
+         data_thread_metrics["time/health_check"] = health_check_time
+ 
++        before_update(training_step, vllm_engines, policy_group.models, prep)
+         num_step_tokens = one_training_step(
+             args,
+             streaming_config,
+@@ -2212,7 +2217,8 @@ def run_training(
+                 logger.info(f"Saved checkpoint state at step {training_step} to {args.checkpoint_state_dir}")
+ 
+         logger.debug(f"[Main Thread] Triggered weight sync for step {training_step}")
+-        weight_sync_trigger_event.set()
++        if training_step < args.num_training_steps:
++            next_generation(vllm_engines, policy_group.models, prep)
+ 
+         maybe_evaluate(
+             args,
+@@ -2285,7 +2291,7 @@ def main(
      beaker_config, wandb_url = setup_experiment_tracking(args, tc, model_config)
  
      # We have to initialize ray earlier for constructing Tools (they are implemented as ray actors).
@@ -108,7 +175,7 @@ index 0b71f5d..7ac9f42 100644
  
      tool_actors, tool_definitions, tool_stop_sequences = initialize_tools(tools_config, tokenizer)
      logger.info(
-@@ -2340,10 +2347,10 @@ def main(
+@@ -2340,10 +2346,10 @@ def main(
      checkpoint_state = None
      data_prep_actor_state = None
      if args.checkpoint_state_dir and os.path.exists(args.checkpoint_state_dir):
@@ -136,7 +203,7 @@ index 1779595..91cfa73 100644
      "b200": {"flops": 2250e12, "memory_size": 192e9, "memory_bandwidth": 8e12},  # 8 TB/s HBM3e
      "h100": {"flops": 990e12, "memory_size": 80e9, "memory_bandwidth": 3.35e12},  # 3.35 TB/s HBM3
 diff --git a/open_instruct/vllm_utils.py b/open_instruct/vllm_utils.py
-index 5543127..1b3d93b 100644
+index 5543127..6c25cf0 100644
 --- a/open_instruct/vllm_utils.py
 +++ b/open_instruct/vllm_utils.py
 @@ -529,6 +529,10 @@ async def compute_rewards(
@@ -150,3 +217,22 @@ index 5543127..1b3d93b 100644
      k = len(result.responses)
      k_ground_truths = [example[GROUND_TRUTHS_KEY]] * k
      k_datasets = [example[VERIFIER_SOURCE_KEY]] * k
+@@ -666,6 +670,7 @@ class LLMRayActor:
+             logger.debug(f"creating LLM with bundle_indices={bundle_indices}")
+ 
+         engine_args = vllm.AsyncEngineArgs(*args, **kwargs)
++        engine_args.enable_sleep_mode = True
+         engine_args.disable_log_stats = True
+         engine_args.disable_cascade_attn = True
+ 
+@@ -816,6 +821,10 @@ class LLMRayActor:
+             )
+         )
+ 
++    def set_awake(self, awake):
++        operation = self.llm_engine.wake_up() if awake else self.llm_engine.sleep(level=1)
++        self._run_async(operation)
++
+     def reset_prefix_cache(self) -> None:
+         return self._run_async(self.llm_engine.reset_prefix_cache())
+ 

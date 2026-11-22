@@ -40,4 +40,6 @@ patch(loader,[(orig[start:end],'        from train_hooks import enqueue_step\n  
 # The pinned logger rejects unknown device names even when MFU is unrequested.
 # Mark theoretical utilization unavailable; never publish an invented peak value.
 patch('open_instruct/utils.py',[('GPU_SPECS = {\n','GPU_SPECS = {\n    "rtx 5090": {"flops": float("nan"), "memory_size": 32 * 2**30, "memory_bandwidth": float("nan")},\n')])
+from patch_alternation import install
+install(base)
 Path('patches/open-instruct.patch').write_bytes(subprocess.check_output(['git','-C',str(base),'diff','--','open_instruct']))

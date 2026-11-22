@@ -1,1 +1,1 @@
-Amendment 4 release evaluations complete. Conditional go passed. The 50-step throughput measurement has not yet been recorded.
+Amendment 4 Phase 0 complete. Phase 1 attempts 01 and 02 failed in the first backward pass with 1.70 GiB free for a 2.77 GiB gradient partition. The episode budget and all trained rows are unmeasured. The next discard alternates generation and learning on the GPU.
