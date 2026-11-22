@@ -18,9 +18,13 @@ def main():
             assert all(s['seed'] not in unique for s in g['samples'])
             unique.update(s['seed'] for s in g['samples']);count+=len(g['samples'])
         total+=count;checked.append(dict(job=job,groups=len(group),samples=count,sha256=hashlib.sha256(raw.read_bytes()).hexdigest()))
+    reuse=[]
     for model in ('RLVR1','DPO'):
         for phase in ('initial','derived','confirm'):
             links=read(ROOT/f'{model}-{phase}-links.jsonl');sc=read(ROOT/f'{model}-{phase}-scored.jsonl')
+            primary=read(ROOT/'manifests'/f'{model}-{phase}.jsonl')
+            reuse.append(dict(model=model,phase=phase,measurement_links=len(links),new_prompts=len(primary),
+                reused_links=len(links)-len(primary)))
             assert len(links)==len(sc) and [(r['key'],r['case']) for r in links]==[(r['key'],r['case']) for r in sc]
     assert len(json.loads((ROOT/'B-examples.json').read_text()))==10
     assert set(Counter(r['type'] for r in json.loads((ROOT/'G-examples.json').read_text())).values())=={5}
@@ -31,5 +35,5 @@ def main():
         assert abs(old['JOINT']['value']-r['metrics']['capped_joint']['value'])<1e-12
     for kind in ('L-learn','L-rollout','L-eval','M','seed-CUDA','precision','G-all-counts','D-ratios','I-summary'):
         assert (ROOT/f'{kind}.json').is_file()
-    dump('verification.json',dict(unique_new_evaluation_samples=total,raw_sources=checked,other_checks='B, G, J, K-N, D ratios and link alignment passed'))
+    dump('verification.json',dict(unique_new_evaluation_samples=total,reuse=reuse,raw_sources=checked,other_checks='B, G, J, K-N, D ratios and link alignment passed'))
 if __name__=='__main__':main()
