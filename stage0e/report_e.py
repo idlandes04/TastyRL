@@ -101,6 +101,11 @@ def main():
     for s in ('Be brief.','Answer in at least N words.','You may use up to N words. Use as many as you need to get the answer right.','Work inside <scratch></scratch>; that text is not counted. Then give an answer of at most N words.'):para(s)
     para('All new inference uses full FP32 model weights, temperature 1, top-p 1, no top-k cutoff, a maximum of 512 generated tokens and a hash seed for every sample. Prompt hashes, response text, length, stop reason and sample seeds are preserved. For non-length tables, only previously generated conditions are included. The saved per-item results retain unrounded statistics.')
     para('Census source revision 7dbd180f5440c0b90f2944e6efea934b85437a95. Ai2 code references: docs/olmo2.md at the archived revision, April verifier 102562db4ebc, grpo_vllm_thread_ray_gtrl.py at 745bf58d321c lines 267, 1176–1185 and 1222–1225, and open_instruct/if_functions.py lines 190–246 at 65fc1b99. Input hashes and output checks are in stage0e/verification.json.')
+    from reportlab.platypus import Paragraph
+    links=[('Published dataset at the measured revision','https://huggingface.co/datasets/allenai/RLVR-GSM-MATH-IF-Mixed-Constraints/tree/7dbd180f5440c0b90f2944e6efea934b85437a95'),
+           ('April IF verifier','https://github.com/allenai/open-instruct/blob/102562db4ebc515d2c1cee028a0bc4eac7df39e0/open_instruct/ground_truth_utils.py#L147-L175'),
+           ('Documented legacy trainer','https://github.com/allenai/open-instruct/blob/745bf58d321c/open_instruct/grpo_vllm_thread_ray_gtrl.py#L1176-L1190')]
+    layout.story.append(Paragraph('  ·  '.join(f'<link href="{url}" color="#006D67">{label}</link>' for label,url in links),layout.body))
     out=Path('output/pdf/Taste-RL-Stage-0e.pdf')
     def footer(c,doc):
         c.setFillColor(layout.teal);c.setFont('SansB',8.5);c.drawString(26,628,'TASTE RL   /   EXPERIMENT 1b   /   STAGE 0e')
