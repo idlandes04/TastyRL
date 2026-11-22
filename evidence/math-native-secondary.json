@@ -22,5 +22,17 @@
     "ci_high": 0.22,
     "n": 1000,
     "method_id": "MATH-native-secondary"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "table": "diagnostic",
+    "family_or_dataset": "MATH",
+    "condition": "native-secondary",
+    "metric": "exact_match_flex",
+    "value": 0.227,
+    "ci_low": 0.20097500000000001,
+    "ci_high": 0.253,
+    "n": 1000,
+    "method_id": "MATH-native-secondary"
   }
 ]
