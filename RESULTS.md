@@ -1,6 +1,6 @@
 # Taste RL · Experiment 1
 
-Amendment 4 Phase 0 complete. Throughput-05 completed 10 of 50 discard steps with 2,560 unique rollout records through that step. It uses alternating generation and learning, BF16 masters and 8-bit AdamW after four failed discards. B and treatment verdicts await the complete discard.
+Phase 1 complete. 33.51 s/step, B=330 steps and 84480 episodes per run. Estimated training time 3.07 hours per B. Phase ETAs in evidence/a4/eta.json.
 
 A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.
 
@@ -30,6 +30,7 @@ TRAIN_C and HELDOUT_C describe the pilot's split. For the three released checkpo
 | throughput-02 | d5c9c89673 | 1 | 114.1 | 30391 | 384 |
 | throughput-03 | a11dbdc989 | 1 | 114.1 | 30373 | 256 |
 | throughput-04 | 091cf05df5 | 1 | 116.1 | 29267 | 256 |
+| throughput-05 | 724bcafd76 | 0 | 1675.7 | 26558 | 12800 |
 
 [Attempt register and failure causes](RUNS.md). Whole-device peaks use one-second sampling.
 
@@ -1179,7 +1180,7 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 | Item | Status | Evidence or outstanding work |
 |---|---|---|
 | 1.1 | PENDING | Pre-2a tag is due after the discarded throughput measurement. |
-| 1.2 | PENDING | scripts/train_hooks.py records every rollout. Actual run coverage awaits Phase 1. |
+| 1.2 | DONE | Complete discard validated by scripts/phase1_budget.py. Each later row is validated before publication by scripts/training_report.py. |
 | 1.3 | PENDING | scripts/training_report.py computes identical-reward fractions, filter/keep/resample counts by decile and family. No trained groups. |
 | 1.4 | DONE | evidence/advantage-lines.txt and METHODS.md give upstream normalization, filter and active-sampling settings. Amendment 2 changes credit and filter granularity. |
 | 1.5 | NOT APPLICABLE | Original MC G5/G6 are descriptive under Amendment 4. Historical rows are in archive/phase0-mc. |

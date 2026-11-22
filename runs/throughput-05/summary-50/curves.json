@@ -1,0 +1,1602 @@
+[
+  {
+    "family": "ASDIV+C",
+    "step": 1,
+    "n": 40,
+    "mean_task": 4.75,
+    "mean_reward": 5.875,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 2,
+    "n": 40,
+    "mean_task": 3.75,
+    "mean_reward": 4.575,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 3,
+    "n": 32,
+    "mean_task": 0.9375,
+    "mean_reward": 2.34375,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 4,
+    "n": 40,
+    "mean_task": 5.75,
+    "mean_reward": 6.95,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 5,
+    "n": 40,
+    "mean_task": 5.5,
+    "mean_reward": 6.475,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 6,
+    "n": 40,
+    "mean_task": 5.75,
+    "mean_reward": 6.05,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 7,
+    "n": 40,
+    "mean_task": 5.0,
+    "mean_reward": 5.375,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 8,
+    "n": 32,
+    "mean_task": 5.3125,
+    "mean_reward": 6.4375,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 9,
+    "n": 40,
+    "mean_task": 4.25,
+    "mean_reward": 5.075,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 10,
+    "n": 40,
+    "mean_task": 6.25,
+    "mean_reward": 6.775,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 11,
+    "n": 40,
+    "mean_task": 7.25,
+    "mean_reward": 8.525,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 12,
+    "n": 40,
+    "mean_task": 4.75,
+    "mean_reward": 5.875,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 13,
+    "n": 32,
+    "mean_task": 8.4375,
+    "mean_reward": 9.375,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 14,
+    "n": 40,
+    "mean_task": 6.75,
+    "mean_reward": 8.625,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 15,
+    "n": 40,
+    "mean_task": 5.5,
+    "mean_reward": 6.325,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 16,
+    "n": 40,
+    "mean_task": 6.0,
+    "mean_reward": 6.9,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 17,
+    "n": 40,
+    "mean_task": 3.0,
+    "mean_reward": 4.05,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 18,
+    "n": 32,
+    "mean_task": 3.125,
+    "mean_reward": 3.96875,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 19,
+    "n": 40,
+    "mean_task": 6.5,
+    "mean_reward": 8.525,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 20,
+    "n": 40,
+    "mean_task": 2.5,
+    "mean_reward": 3.925,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 21,
+    "n": 40,
+    "mean_task": 4.5,
+    "mean_reward": 6.0,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 22,
+    "n": 40,
+    "mean_task": 7.25,
+    "mean_reward": 9.2,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 23,
+    "n": 32,
+    "mean_task": 2.5,
+    "mean_reward": 4.65625,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 24,
+    "n": 40,
+    "mean_task": 2.5,
+    "mean_reward": 4.15,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 25,
+    "n": 40,
+    "mean_task": 4.75,
+    "mean_reward": 6.775,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 26,
+    "n": 40,
+    "mean_task": 5.75,
+    "mean_reward": 7.475,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 27,
+    "n": 40,
+    "mean_task": 4.0,
+    "mean_reward": 5.95,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 28,
+    "n": 32,
+    "mean_task": 4.0625,
+    "mean_reward": 6.5,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 29,
+    "n": 40,
+    "mean_task": 5.5,
+    "mean_reward": 6.025,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 30,
+    "n": 40,
+    "mean_task": 3.75,
+    "mean_reward": 5.025,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 31,
+    "n": 40,
+    "mean_task": 6.0,
+    "mean_reward": 7.5,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 32,
+    "n": 40,
+    "mean_task": 3.0,
+    "mean_reward": 4.575,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 33,
+    "n": 32,
+    "mean_task": 5.625,
+    "mean_reward": 7.125,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 34,
+    "n": 40,
+    "mean_task": 5.75,
+    "mean_reward": 7.4,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 35,
+    "n": 40,
+    "mean_task": 4.75,
+    "mean_reward": 6.475,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 36,
+    "n": 40,
+    "mean_task": 3.5,
+    "mean_reward": 5.0,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 37,
+    "n": 40,
+    "mean_task": 4.0,
+    "mean_reward": 5.125,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 38,
+    "n": 32,
+    "mean_task": 5.0,
+    "mean_reward": 6.59375,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 39,
+    "n": 40,
+    "mean_task": 6.5,
+    "mean_reward": 8.825,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 40,
+    "n": 40,
+    "mean_task": 5.0,
+    "mean_reward": 7.175,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 41,
+    "n": 40,
+    "mean_task": 4.5,
+    "mean_reward": 7.125,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 42,
+    "n": 40,
+    "mean_task": 4.75,
+    "mean_reward": 6.55,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 43,
+    "n": 32,
+    "mean_task": 5.3125,
+    "mean_reward": 7.5625,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 44,
+    "n": 40,
+    "mean_task": 5.5,
+    "mean_reward": 8.05,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 45,
+    "n": 40,
+    "mean_task": 7.25,
+    "mean_reward": 9.725,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 46,
+    "n": 40,
+    "mean_task": 6.0,
+    "mean_reward": 7.875,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 47,
+    "n": 40,
+    "mean_task": 3.75,
+    "mean_reward": 5.625,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 48,
+    "n": 32,
+    "mean_task": 2.8125,
+    "mean_reward": 4.96875,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 49,
+    "n": 40,
+    "mean_task": 7.0,
+    "mean_reward": 9.25,
+    "accuracy": null
+  },
+  {
+    "family": "ASDIV+C",
+    "step": 50,
+    "n": 40,
+    "mean_task": 4.25,
+    "mean_reward": 6.725,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 1,
+    "n": 56,
+    "mean_task": 0.35714285714285715,
+    "mean_reward": 0.35714285714285715,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 2,
+    "n": 48,
+    "mean_task": 0.8333333333333334,
+    "mean_reward": 0.8333333333333334,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 3,
+    "n": 48,
+    "mean_task": 3.9583333333333335,
+    "mean_reward": 3.9583333333333335,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 4,
+    "n": 48,
+    "mean_task": 2.0833333333333335,
+    "mean_reward": 2.0833333333333335,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 5,
+    "n": 56,
+    "mean_task": 2.857142857142857,
+    "mean_reward": 2.857142857142857,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 6,
+    "n": 56,
+    "mean_task": 1.25,
+    "mean_reward": 1.25,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 7,
+    "n": 48,
+    "mean_task": 6.25,
+    "mean_reward": 6.25,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 8,
+    "n": 48,
+    "mean_task": 1.875,
+    "mean_reward": 1.875,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 9,
+    "n": 48,
+    "mean_task": 4.583333333333333,
+    "mean_reward": 4.583333333333333,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 10,
+    "n": 56,
+    "mean_task": 0.8928571428571429,
+    "mean_reward": 0.8928571428571429,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 11,
+    "n": 56,
+    "mean_task": 2.857142857142857,
+    "mean_reward": 2.857142857142857,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 12,
+    "n": 48,
+    "mean_task": 1.25,
+    "mean_reward": 1.25,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 13,
+    "n": 48,
+    "mean_task": 3.125,
+    "mean_reward": 3.125,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 14,
+    "n": 48,
+    "mean_task": 2.0833333333333335,
+    "mean_reward": 2.0833333333333335,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 15,
+    "n": 56,
+    "mean_task": 1.4285714285714286,
+    "mean_reward": 1.4285714285714286,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 16,
+    "n": 56,
+    "mean_task": 1.9642857142857142,
+    "mean_reward": 1.9642857142857142,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 17,
+    "n": 48,
+    "mean_task": 3.75,
+    "mean_reward": 3.75,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 18,
+    "n": 48,
+    "mean_task": 1.0416666666666667,
+    "mean_reward": 1.0416666666666667,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 19,
+    "n": 48,
+    "mean_task": 0.0,
+    "mean_reward": 0.0,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 20,
+    "n": 56,
+    "mean_task": 4.107142857142857,
+    "mean_reward": 4.107142857142857,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 21,
+    "n": 56,
+    "mean_task": 3.392857142857143,
+    "mean_reward": 3.392857142857143,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 22,
+    "n": 48,
+    "mean_task": 2.0833333333333335,
+    "mean_reward": 2.0833333333333335,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 23,
+    "n": 48,
+    "mean_task": 0.20833333333333334,
+    "mean_reward": 0.20833333333333334,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 24,
+    "n": 48,
+    "mean_task": 2.0833333333333335,
+    "mean_reward": 2.0833333333333335,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 25,
+    "n": 56,
+    "mean_task": 3.2142857142857144,
+    "mean_reward": 3.2142857142857144,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 26,
+    "n": 56,
+    "mean_task": 3.9285714285714284,
+    "mean_reward": 3.9285714285714284,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 27,
+    "n": 48,
+    "mean_task": 2.0833333333333335,
+    "mean_reward": 2.0833333333333335,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 28,
+    "n": 48,
+    "mean_task": 1.4583333333333333,
+    "mean_reward": 1.4583333333333333,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 29,
+    "n": 48,
+    "mean_task": 0.625,
+    "mean_reward": 0.625,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 30,
+    "n": 56,
+    "mean_task": 2.142857142857143,
+    "mean_reward": 2.142857142857143,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 31,
+    "n": 56,
+    "mean_task": 1.4285714285714286,
+    "mean_reward": 1.4285714285714286,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 32,
+    "n": 48,
+    "mean_task": 6.666666666666667,
+    "mean_reward": 6.666666666666667,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 33,
+    "n": 48,
+    "mean_task": 1.875,
+    "mean_reward": 1.875,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 34,
+    "n": 48,
+    "mean_task": 2.9166666666666665,
+    "mean_reward": 2.9166666666666665,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 35,
+    "n": 56,
+    "mean_task": 1.9642857142857142,
+    "mean_reward": 1.9642857142857142,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 36,
+    "n": 56,
+    "mean_task": 0.0,
+    "mean_reward": 0.0,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 37,
+    "n": 48,
+    "mean_task": 0.20833333333333334,
+    "mean_reward": 0.20833333333333334,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 38,
+    "n": 48,
+    "mean_task": 3.125,
+    "mean_reward": 3.125,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 39,
+    "n": 48,
+    "mean_task": 2.9166666666666665,
+    "mean_reward": 2.9166666666666665,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 40,
+    "n": 56,
+    "mean_task": 2.6785714285714284,
+    "mean_reward": 2.6785714285714284,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 41,
+    "n": 56,
+    "mean_task": 4.464285714285714,
+    "mean_reward": 4.464285714285714,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 42,
+    "n": 48,
+    "mean_task": 2.0833333333333335,
+    "mean_reward": 2.0833333333333335,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 43,
+    "n": 48,
+    "mean_task": 1.6666666666666667,
+    "mean_reward": 1.6666666666666667,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 44,
+    "n": 48,
+    "mean_task": 1.6666666666666667,
+    "mean_reward": 1.6666666666666667,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 45,
+    "n": 56,
+    "mean_task": 1.4285714285714286,
+    "mean_reward": 1.4285714285714286,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 46,
+    "n": 56,
+    "mean_task": 3.2142857142857144,
+    "mean_reward": 3.2142857142857144,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 47,
+    "n": 48,
+    "mean_task": 4.791666666666667,
+    "mean_reward": 4.791666666666667,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 48,
+    "n": 48,
+    "mean_task": 1.6666666666666667,
+    "mean_reward": 1.6666666666666667,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 49,
+    "n": 48,
+    "mean_task": 1.6666666666666667,
+    "mean_reward": 1.6666666666666667,
+    "accuracy": null
+  },
+  {
+    "family": "IF",
+    "step": 50,
+    "n": 56,
+    "mean_task": 0.0,
+    "mean_reward": 0.0,
+    "accuracy": null
+  },
+  {
+    "family": "MATH",
+    "step": 1,
+    "n": 88,
+    "mean_task": 1.7045454545454546,
+    "mean_reward": 1.7386363636363635,
+    "accuracy": 0.17045454545454544
+  },
+  {
+    "family": "MATH",
+    "step": 2,
+    "n": 88,
+    "mean_task": 0.7954545454545454,
+    "mean_reward": 0.7954545454545454,
+    "accuracy": 0.07954545454545454
+  },
+  {
+    "family": "MATH",
+    "step": 3,
+    "n": 96,
+    "mean_task": 2.8125,
+    "mean_reward": 2.875,
+    "accuracy": 0.28125
+  },
+  {
+    "family": "MATH",
+    "step": 4,
+    "n": 88,
+    "mean_task": 3.0681818181818183,
+    "mean_reward": 3.272727272727273,
+    "accuracy": 0.3068181818181818
+  },
+  {
+    "family": "MATH",
+    "step": 5,
+    "n": 88,
+    "mean_task": 1.3636363636363635,
+    "mean_reward": 1.5340909090909092,
+    "accuracy": 0.13636363636363635
+  },
+  {
+    "family": "MATH",
+    "step": 6,
+    "n": 88,
+    "mean_task": 1.4772727272727273,
+    "mean_reward": 1.5795454545454546,
+    "accuracy": 0.14772727272727273
+  },
+  {
+    "family": "MATH",
+    "step": 7,
+    "n": 88,
+    "mean_task": 1.9318181818181819,
+    "mean_reward": 2.0681818181818183,
+    "accuracy": 0.19318181818181818
+  },
+  {
+    "family": "MATH",
+    "step": 8,
+    "n": 96,
+    "mean_task": 2.8125,
+    "mean_reward": 3.15625,
+    "accuracy": 0.28125
+  },
+  {
+    "family": "MATH",
+    "step": 9,
+    "n": 88,
+    "mean_task": 1.4772727272727273,
+    "mean_reward": 1.5454545454545454,
+    "accuracy": 0.14772727272727273
+  },
+  {
+    "family": "MATH",
+    "step": 10,
+    "n": 88,
+    "mean_task": 0.7954545454545454,
+    "mean_reward": 1.0681818181818181,
+    "accuracy": 0.07954545454545454
+  },
+  {
+    "family": "MATH",
+    "step": 11,
+    "n": 88,
+    "mean_task": 1.3636363636363635,
+    "mean_reward": 1.5,
+    "accuracy": 0.13636363636363635
+  },
+  {
+    "family": "MATH",
+    "step": 12,
+    "n": 88,
+    "mean_task": 1.4772727272727273,
+    "mean_reward": 1.6477272727272727,
+    "accuracy": 0.14772727272727273
+  },
+  {
+    "family": "MATH",
+    "step": 13,
+    "n": 96,
+    "mean_task": 1.1458333333333333,
+    "mean_reward": 1.4583333333333333,
+    "accuracy": 0.11458333333333333
+  },
+  {
+    "family": "MATH",
+    "step": 14,
+    "n": 88,
+    "mean_task": 3.0681818181818183,
+    "mean_reward": 3.409090909090909,
+    "accuracy": 0.3068181818181818
+  },
+  {
+    "family": "MATH",
+    "step": 15,
+    "n": 88,
+    "mean_task": 2.0454545454545454,
+    "mean_reward": 2.590909090909091,
+    "accuracy": 0.20454545454545456
+  },
+  {
+    "family": "MATH",
+    "step": 16,
+    "n": 88,
+    "mean_task": 1.3636363636363635,
+    "mean_reward": 1.9431818181818181,
+    "accuracy": 0.13636363636363635
+  },
+  {
+    "family": "MATH",
+    "step": 17,
+    "n": 88,
+    "mean_task": 2.3863636363636362,
+    "mean_reward": 2.727272727272727,
+    "accuracy": 0.23863636363636365
+  },
+  {
+    "family": "MATH",
+    "step": 18,
+    "n": 96,
+    "mean_task": 1.7708333333333333,
+    "mean_reward": 2.3020833333333335,
+    "accuracy": 0.17708333333333334
+  },
+  {
+    "family": "MATH",
+    "step": 19,
+    "n": 88,
+    "mean_task": 1.0227272727272727,
+    "mean_reward": 1.3977272727272727,
+    "accuracy": 0.10227272727272728
+  },
+  {
+    "family": "MATH",
+    "step": 20,
+    "n": 88,
+    "mean_task": 1.4772727272727273,
+    "mean_reward": 1.8863636363636365,
+    "accuracy": 0.14772727272727273
+  },
+  {
+    "family": "MATH",
+    "step": 21,
+    "n": 88,
+    "mean_task": 1.5909090909090908,
+    "mean_reward": 2.102272727272727,
+    "accuracy": 0.1590909090909091
+  },
+  {
+    "family": "MATH",
+    "step": 22,
+    "n": 88,
+    "mean_task": 3.1818181818181817,
+    "mean_reward": 3.7954545454545454,
+    "accuracy": 0.3181818181818182
+  },
+  {
+    "family": "MATH",
+    "step": 23,
+    "n": 96,
+    "mean_task": 2.6041666666666665,
+    "mean_reward": 2.9166666666666665,
+    "accuracy": 0.2604166666666667
+  },
+  {
+    "family": "MATH",
+    "step": 24,
+    "n": 88,
+    "mean_task": 2.3863636363636362,
+    "mean_reward": 2.8636363636363638,
+    "accuracy": 0.23863636363636365
+  },
+  {
+    "family": "MATH",
+    "step": 25,
+    "n": 88,
+    "mean_task": 1.9318181818181819,
+    "mean_reward": 2.5795454545454546,
+    "accuracy": 0.19318181818181818
+  },
+  {
+    "family": "MATH",
+    "step": 26,
+    "n": 88,
+    "mean_task": 2.3863636363636362,
+    "mean_reward": 2.897727272727273,
+    "accuracy": 0.23863636363636365
+  },
+  {
+    "family": "MATH",
+    "step": 27,
+    "n": 88,
+    "mean_task": 2.5,
+    "mean_reward": 3.0454545454545454,
+    "accuracy": 0.25
+  },
+  {
+    "family": "MATH",
+    "step": 28,
+    "n": 96,
+    "mean_task": 2.3958333333333335,
+    "mean_reward": 2.8958333333333335,
+    "accuracy": 0.23958333333333334
+  },
+  {
+    "family": "MATH",
+    "step": 29,
+    "n": 88,
+    "mean_task": 2.272727272727273,
+    "mean_reward": 2.8181818181818183,
+    "accuracy": 0.22727272727272727
+  },
+  {
+    "family": "MATH",
+    "step": 30,
+    "n": 88,
+    "mean_task": 1.7045454545454546,
+    "mean_reward": 2.7613636363636362,
+    "accuracy": 0.17045454545454544
+  },
+  {
+    "family": "MATH",
+    "step": 31,
+    "n": 88,
+    "mean_task": 1.5909090909090908,
+    "mean_reward": 2.1363636363636362,
+    "accuracy": 0.1590909090909091
+  },
+  {
+    "family": "MATH",
+    "step": 32,
+    "n": 88,
+    "mean_task": 0.7954545454545454,
+    "mean_reward": 1.6136363636363635,
+    "accuracy": 0.07954545454545454
+  },
+  {
+    "family": "MATH",
+    "step": 33,
+    "n": 96,
+    "mean_task": 3.125,
+    "mean_reward": 4.03125,
+    "accuracy": 0.3125
+  },
+  {
+    "family": "MATH",
+    "step": 34,
+    "n": 88,
+    "mean_task": 3.1818181818181817,
+    "mean_reward": 4.443181818181818,
+    "accuracy": 0.3181818181818182
+  },
+  {
+    "family": "MATH",
+    "step": 35,
+    "n": 88,
+    "mean_task": 1.9318181818181819,
+    "mean_reward": 2.8863636363636362,
+    "accuracy": 0.19318181818181818
+  },
+  {
+    "family": "MATH",
+    "step": 36,
+    "n": 88,
+    "mean_task": 3.1818181818181817,
+    "mean_reward": 4.613636363636363,
+    "accuracy": 0.3181818181818182
+  },
+  {
+    "family": "MATH",
+    "step": 37,
+    "n": 88,
+    "mean_task": 2.6136363636363638,
+    "mean_reward": 3.534090909090909,
+    "accuracy": 0.26136363636363635
+  },
+  {
+    "family": "MATH",
+    "step": 38,
+    "n": 96,
+    "mean_task": 1.6666666666666667,
+    "mean_reward": 2.8541666666666665,
+    "accuracy": 0.16666666666666666
+  },
+  {
+    "family": "MATH",
+    "step": 39,
+    "n": 88,
+    "mean_task": 2.5,
+    "mean_reward": 3.522727272727273,
+    "accuracy": 0.25
+  },
+  {
+    "family": "MATH",
+    "step": 40,
+    "n": 88,
+    "mean_task": 1.0227272727272727,
+    "mean_reward": 1.875,
+    "accuracy": 0.10227272727272728
+  },
+  {
+    "family": "MATH",
+    "step": 41,
+    "n": 88,
+    "mean_task": 2.5,
+    "mean_reward": 3.1818181818181817,
+    "accuracy": 0.25
+  },
+  {
+    "family": "MATH",
+    "step": 42,
+    "n": 88,
+    "mean_task": 3.75,
+    "mean_reward": 5.181818181818182,
+    "accuracy": 0.375
+  },
+  {
+    "family": "MATH",
+    "step": 43,
+    "n": 96,
+    "mean_task": 2.8125,
+    "mean_reward": 3.625,
+    "accuracy": 0.28125
+  },
+  {
+    "family": "MATH",
+    "step": 44,
+    "n": 88,
+    "mean_task": 1.7045454545454546,
+    "mean_reward": 2.215909090909091,
+    "accuracy": 0.17045454545454544
+  },
+  {
+    "family": "MATH",
+    "step": 45,
+    "n": 88,
+    "mean_task": 1.1363636363636365,
+    "mean_reward": 2.159090909090909,
+    "accuracy": 0.11363636363636363
+  },
+  {
+    "family": "MATH",
+    "step": 46,
+    "n": 88,
+    "mean_task": 2.3863636363636362,
+    "mean_reward": 4.125,
+    "accuracy": 0.23863636363636365
+  },
+  {
+    "family": "MATH",
+    "step": 47,
+    "n": 88,
+    "mean_task": 1.7045454545454546,
+    "mean_reward": 2.659090909090909,
+    "accuracy": 0.17045454545454544
+  },
+  {
+    "family": "MATH",
+    "step": 48,
+    "n": 96,
+    "mean_task": 4.0625,
+    "mean_reward": 5.78125,
+    "accuracy": 0.40625
+  },
+  {
+    "family": "MATH",
+    "step": 49,
+    "n": 88,
+    "mean_task": 2.840909090909091,
+    "mean_reward": 3.965909090909091,
+    "accuracy": 0.2840909090909091
+  },
+  {
+    "family": "MATH",
+    "step": 50,
+    "n": 88,
+    "mean_task": 2.9545454545454546,
+    "mean_reward": 4.7272727272727275,
+    "accuracy": 0.29545454545454547
+  },
+  {
+    "family": "MATH+C",
+    "step": 1,
+    "n": 72,
+    "mean_task": 4.583333333333333,
+    "mean_reward": 5.416666666666667,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 2,
+    "n": 80,
+    "mean_task": 4.625,
+    "mean_reward": 5.1875,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 3,
+    "n": 80,
+    "mean_task": 4.75,
+    "mean_reward": 6.1375,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 4,
+    "n": 80,
+    "mean_task": 5.0,
+    "mean_reward": 6.0875,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 5,
+    "n": 72,
+    "mean_task": 6.805555555555555,
+    "mean_reward": 7.680555555555555,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 6,
+    "n": 72,
+    "mean_task": 5.555555555555555,
+    "mean_reward": 7.097222222222222,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 7,
+    "n": 80,
+    "mean_task": 6.375,
+    "mean_reward": 7.575,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 8,
+    "n": 80,
+    "mean_task": 5.875,
+    "mean_reward": 7.225,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 9,
+    "n": 80,
+    "mean_task": 4.25,
+    "mean_reward": 5.3,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 10,
+    "n": 72,
+    "mean_task": 5.0,
+    "mean_reward": 6.166666666666667,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 11,
+    "n": 72,
+    "mean_task": 3.3333333333333335,
+    "mean_reward": 5.0,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 12,
+    "n": 80,
+    "mean_task": 5.25,
+    "mean_reward": 6.0375,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 13,
+    "n": 80,
+    "mean_task": 3.125,
+    "mean_reward": 4.2875,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 14,
+    "n": 80,
+    "mean_task": 6.625,
+    "mean_reward": 7.8625,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 15,
+    "n": 72,
+    "mean_task": 7.083333333333333,
+    "mean_reward": 8.708333333333334,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 16,
+    "n": 72,
+    "mean_task": 5.694444444444445,
+    "mean_reward": 7.319444444444445,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 17,
+    "n": 80,
+    "mean_task": 4.125,
+    "mean_reward": 5.7375,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 18,
+    "n": 80,
+    "mean_task": 5.75,
+    "mean_reward": 7.4,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 19,
+    "n": 80,
+    "mean_task": 5.375,
+    "mean_reward": 7.0625,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 20,
+    "n": 72,
+    "mean_task": 6.527777777777778,
+    "mean_reward": 8.36111111111111,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 21,
+    "n": 72,
+    "mean_task": 3.75,
+    "mean_reward": 5.875,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 22,
+    "n": 80,
+    "mean_task": 3.875,
+    "mean_reward": 5.825,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 23,
+    "n": 80,
+    "mean_task": 4.25,
+    "mean_reward": 6.3875,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 24,
+    "n": 80,
+    "mean_task": 4.5,
+    "mean_reward": 6.15,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 25,
+    "n": 72,
+    "mean_task": 4.583333333333333,
+    "mean_reward": 6.0,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 26,
+    "n": 72,
+    "mean_task": 2.7777777777777777,
+    "mean_reward": 4.652777777777778,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 27,
+    "n": 80,
+    "mean_task": 4.875,
+    "mean_reward": 6.825,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 28,
+    "n": 80,
+    "mean_task": 5.625,
+    "mean_reward": 7.6875,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 29,
+    "n": 80,
+    "mean_task": 5.5,
+    "mean_reward": 7.4125,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 30,
+    "n": 72,
+    "mean_task": 7.361111111111111,
+    "mean_reward": 9.527777777777779,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 31,
+    "n": 72,
+    "mean_task": 5.555555555555555,
+    "mean_reward": 7.930555555555555,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 32,
+    "n": 80,
+    "mean_task": 5.625,
+    "mean_reward": 7.4625,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 33,
+    "n": 80,
+    "mean_task": 3.5,
+    "mean_reward": 6.05,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 34,
+    "n": 80,
+    "mean_task": 3.375,
+    "mean_reward": 5.475,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 35,
+    "n": 72,
+    "mean_task": 5.0,
+    "mean_reward": 6.833333333333333,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 36,
+    "n": 72,
+    "mean_task": 5.277777777777778,
+    "mean_reward": 7.527777777777778,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 37,
+    "n": 80,
+    "mean_task": 5.125,
+    "mean_reward": 7.3375,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 38,
+    "n": 80,
+    "mean_task": 3.0,
+    "mean_reward": 5.4375,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 39,
+    "n": 80,
+    "mean_task": 5.75,
+    "mean_reward": 8.075,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 40,
+    "n": 72,
+    "mean_task": 6.527777777777778,
+    "mean_reward": 8.902777777777779,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 41,
+    "n": 72,
+    "mean_task": 6.666666666666667,
+    "mean_reward": 9.0,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 42,
+    "n": 80,
+    "mean_task": 5.0,
+    "mean_reward": 6.6875,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 43,
+    "n": 80,
+    "mean_task": 3.125,
+    "mean_reward": 5.225,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 44,
+    "n": 80,
+    "mean_task": 6.125,
+    "mean_reward": 8.6,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 45,
+    "n": 72,
+    "mean_task": 5.694444444444445,
+    "mean_reward": 8.152777777777779,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 46,
+    "n": 72,
+    "mean_task": 5.138888888888889,
+    "mean_reward": 7.138888888888889,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 47,
+    "n": 80,
+    "mean_task": 4.625,
+    "mean_reward": 7.1375,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 48,
+    "n": 80,
+    "mean_task": 5.5,
+    "mean_reward": 7.3375,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 49,
+    "n": 80,
+    "mean_task": 4.5,
+    "mean_reward": 6.5625,
+    "accuracy": null
+  },
+  {
+    "family": "MATH+C",
+    "step": 50,
+    "n": 72,
+    "mean_task": 1.5277777777777777,
+    "mean_reward": 3.611111111111111,
+    "accuracy": null
+  }
+]

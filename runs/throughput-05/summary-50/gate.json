@@ -1,0 +1,21 @@
+{
+  "levels": {
+    "IF constraint_rate": {
+      "first": 0.19921875,
+      "last": 0.22265625,
+      "change": 0.0234375
+    },
+    "MATH+C constraint_rate": {
+      "first": 0.5130208333333334,
+      "last": 0.4296875,
+      "change": -0.08333333333333337
+    },
+    "MATH+C accuracy": {
+      "first": 0.3697916666666667,
+      "last": 0.4479166666666667,
+      "change": 0.078125
+    }
+  },
+  "threshold": 0.05,
+  "passes": true
+}

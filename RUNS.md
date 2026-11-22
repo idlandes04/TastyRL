@@ -27,3 +27,5 @@ Amendment 4 added a disjoint candidate pretest (logs/a4-nt-pretest.log) and six 
 - throughput-02, discarded Phase 1 C seed 1. A 2,560-token packed microbatch hit the same 2.77 GiB allocation with 1.70 GiB free. No update completed. See runs/throughput-02 for device samples, duration and raw episodes.
 - throughput-03, discarded C seed 1. Serialized the generator and learner. All 256 rollouts of the first step were saved. Backward completed, then the first FP32 AdamW moment allocation exceeded device memory. Zero optimizer updates, 114.12 s, peak 30,373 MiB.
 - throughput-04, discarded C seed 1. Native BF16 masters, gradients and moments reached the AdamW denominator, where a 2.77 GiB temporary allocation failed. Zero optimizer updates, 116.09 s, peak 29,267 MiB. No reward-based restart.
+
+Discarded throughput-05: 50 completed steps, 12,800 episodes, 1675.7 seconds. No weights from it are used by any arm.

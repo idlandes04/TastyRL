@@ -1,0 +1,10 @@
+{
+  "estimated_hours": {
+    "2a": 7.344294090938672,
+    "2b_pass": 18.36073522734668,
+    "2b_fail": 23.305029318285353,
+    "3": 1.0
+  },
+  "estimated_eval_hours_per_checkpoint": 0.6,
+  "training_hours_per_B": 3.072147045469336
+}

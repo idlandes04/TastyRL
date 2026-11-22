@@ -1,1 +1,1 @@
-Amendment 4 Phase 0 complete. Throughput-05 completed 10 of 50 discard steps with 2,560 unique rollout records through that step. It uses alternating generation and learning, BF16 masters and 8-bit AdamW after four failed discards. B and treatment verdicts await the complete discard.
+Phase 1 complete. 33.51 s/step, B=330 steps and 84480 episodes per run. Estimated training time 3.07 hours per B. Phase ETAs in evidence/a4/eta.json.
