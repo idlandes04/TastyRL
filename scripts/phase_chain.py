@@ -40,6 +40,20 @@ def freeze(attempt):
     from phase1_budget import main as budget_from_run
     budget_from_run(Path("runs",attempt))
     b=result(EVIDENCE/"budget.json");hours=b["expected_training_hours"]
+    # Publish the discard separately from all seven scientific arms.
+    call(TRAIN,"scripts/training_report.py",Path("runs",attempt),attempt,50)
+    weights=Path("runs",attempt,"weights")
+    if not attempt.startswith("throughput-") or weights.is_symlink():
+        raise ValueError("Unexpected discard directory")
+    if weights.is_dir():
+        import hashlib
+        hashes={}
+        for item in weights.rglob("*"):
+            if item.is_file():
+                with item.open("rb") as stream:
+                    hashes[str(item.relative_to(weights))]=hashlib.file_digest(stream,"sha256").hexdigest()
+        json_write(weights.parent/"discarded-weights-sha256.json",hashes)
+        shutil.rmtree(weights)
     # Original release evaluations provide a planning anchor. Amended behavioral
     # tasks differ, so wall times for the upcoming evaluations are estimates.
     eval_hours=.6

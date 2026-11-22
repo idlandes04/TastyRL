@@ -59,7 +59,9 @@ def render():
         lines+=["## Discarded throughput attempts","","| Attempt | Commit | Exit code | Elapsed seconds | Peak device MiB | Saved rollouts |","|---|---|---:|---:|---:|---:|"]
         for path in attempts:
             meta=json.loads(path.read_text());rollouts=path.parent/"online.jsonl"
-            with rollouts.open() as f: n=sum(1 for _ in f)
+            n=0
+            if rollouts.exists():
+                with rollouts.open() as f: n=sum(1 for _ in f)
             lines.append(f"| {meta['label']} | {meta['project_commit'][:10]} | {meta['exit_code']} | {meta['wall_seconds']:.1f} | {meta['peak_device_MiB']} | {n} |")
         lines+=["","[Attempt register and failure causes](RUNS.md). Whole-device peaks use one-second sampling.",""]
     if Path("evidence/a4/tag.json").exists():

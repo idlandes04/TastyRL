@@ -1,0 +1,4 @@
+Pruning cache at: .local/cache/uv
+Removed 141899 files (22.5GiB)
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1p2  928G  898G   28G  98% /home
