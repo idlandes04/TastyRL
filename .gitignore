@@ -1,0 +1,6 @@
+.venv*/
+.local/
+data/
+models/
+vendor/
+__pycache__/
