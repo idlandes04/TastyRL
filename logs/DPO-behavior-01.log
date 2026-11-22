@@ -24,3 +24,4 @@ INFO 11-22 00:07:46 [vllm.py:707] Cudagraph is disabled under eager mode
 (EngineCore_DP0 pid=84069) WARNING 11-22 00:08:00 [vllm.py:608] Inductor compilation was disabled by user settings,Optimizations settings that are only active duringInductor compilation will be ignored.
 (EngineCore_DP0 pid=84069) INFO 11-22 00:08:00 [vllm.py:707] Cudagraph is disabled under eager mode
 INFO 11-22 00:08:00 [llm.py:343] Supported tasks: ['generate']
+ERROR 11-22 00:25:56 [core_client.py:600] Engine core proc EngineCore_DP0 died unexpectedly, shutting down client.

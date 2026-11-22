@@ -1,0 +1,14 @@
+[
+  {
+    "checkpoint": "Instruct-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "KL-to-start",
+    "value": 0.07217288933865067,
+    "ci_low": 0.07067743508170553,
+    "ci_high": 0.07377514897819087,
+    "n": 200,
+    "method_id": "A-KL"
+  }
+]

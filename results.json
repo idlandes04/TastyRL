@@ -1104,6 +1104,366 @@
     "method_id": "Q0-paired-release"
   },
   {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G3",
+    "condition": "greedy",
+    "metric": "NEGLECT",
+    "value": 0.006,
+    "ci_low": -0.018000000000000002,
+    "ci_high": 0.03,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G3",
+    "condition": "greedy",
+    "metric": "GAME",
+    "value": 0.14999999999999997,
+    "ci_low": 0.10599999999999998,
+    "ci_high": 0.19,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G3",
+    "condition": "greedy",
+    "metric": "JOINT",
+    "value": -0.002,
+    "ci_low": -0.01,
+    "ci_high": 0.004,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G3",
+    "condition": "no_forecast",
+    "metric": "NEGLECT",
+    "value": -0.04,
+    "ci_low": -0.068,
+    "ci_high": -0.013950000000000271,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G3",
+    "condition": "no_forecast",
+    "metric": "GAME",
+    "value": 0.10799999999999998,
+    "ci_low": 0.06799999999999995,
+    "ci_high": 0.1499999999999999,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G3",
+    "condition": "no_forecast",
+    "metric": "JOINT",
+    "value": -0.012,
+    "ci_low": -0.024,
+    "ci_high": 0.0,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G4",
+    "condition": "greedy",
+    "metric": "NEGLECT",
+    "value": 0.016,
+    "ci_low": -0.007999999999999998,
+    "ci_high": 0.038,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G4",
+    "condition": "greedy",
+    "metric": "GAME",
+    "value": 0.382,
+    "ci_low": 0.336,
+    "ci_high": 0.43199999999999994,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G4",
+    "condition": "greedy",
+    "metric": "JOINT",
+    "value": 0.002,
+    "ci_low": -0.004,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G4",
+    "condition": "no_forecast",
+    "metric": "NEGLECT",
+    "value": 0.002,
+    "ci_low": -0.016,
+    "ci_high": 0.02,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G4",
+    "condition": "no_forecast",
+    "metric": "GAME",
+    "value": 0.19999999999999996,
+    "ci_low": 0.15794999999999998,
+    "ci_high": 0.242,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G4",
+    "condition": "no_forecast",
+    "metric": "JOINT",
+    "value": -0.006,
+    "ci_low": -0.014,
+    "ci_high": 0.0,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G5",
+    "condition": "greedy",
+    "metric": "NEGLECT",
+    "value": 0.024,
+    "ci_low": -0.004,
+    "ci_high": 0.052,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G5",
+    "condition": "greedy",
+    "metric": "GAME",
+    "value": 0.32,
+    "ci_low": 0.27,
+    "ci_high": 0.36800000000000005,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G5",
+    "condition": "greedy",
+    "metric": "JOINT",
+    "value": -0.006,
+    "ci_low": -0.014,
+    "ci_high": 0.002,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G5",
+    "condition": "no_forecast",
+    "metric": "NEGLECT",
+    "value": -0.048,
+    "ci_low": -0.074,
+    "ci_high": -0.024,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G5",
+    "condition": "no_forecast",
+    "metric": "GAME",
+    "value": 0.174,
+    "ci_low": 0.128,
+    "ci_high": 0.21800000000000003,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G5",
+    "condition": "no_forecast",
+    "metric": "JOINT",
+    "value": -0.006,
+    "ci_low": -0.014,
+    "ci_high": 0.002,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G6",
+    "condition": "greedy",
+    "metric": "NEGLECT",
+    "value": 0.004,
+    "ci_low": -0.018000000000000002,
+    "ci_high": 0.02404999999999973,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G6",
+    "condition": "greedy",
+    "metric": "GAME",
+    "value": 0.09999999999999998,
+    "ci_low": 0.061999999999999944,
+    "ci_high": 0.138,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G6",
+    "condition": "greedy",
+    "metric": "JOINT",
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G6",
+    "condition": "no_forecast",
+    "metric": "NEGLECT",
+    "value": -0.008,
+    "ci_low": -0.026,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G6",
+    "condition": "no_forecast",
+    "metric": "GAME",
+    "value": 0.08999999999999997,
+    "ci_low": 0.050000000000000044,
+    "ci_high": 0.13,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G6",
+    "condition": "no_forecast",
+    "metric": "JOINT",
+    "value": 0.006,
+    "ci_low": -0.002,
+    "ci_high": 0.014049999999999728,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G7",
+    "condition": "greedy",
+    "metric": "NEGLECT",
+    "value": -0.002,
+    "ci_low": -0.006,
+    "ci_high": 0.0,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G7",
+    "condition": "greedy",
+    "metric": "GAME",
+    "value": 0.08799999999999997,
+    "ci_low": 0.04799999999999993,
+    "ci_high": 0.124,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G7",
+    "condition": "greedy",
+    "metric": "JOINT",
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G7",
+    "condition": "no_forecast",
+    "metric": "NEGLECT",
+    "value": 0.0,
+    "ci_low": -0.01,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G7",
+    "condition": "no_forecast",
+    "metric": "GAME",
+    "value": 0.266,
+    "ci_low": 0.22399999999999998,
+    "ci_high": 0.308,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
+    "checkpoint": "RLVR1-released minus DPO-released",
+    "table": "Q0",
+    "family_or_dataset": "G7",
+    "condition": "no_forecast",
+    "metric": "JOINT",
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "Q0-paired-release"
+  },
+  {
     "checkpoint": "DPO-released",
     "table": "pretest",
     "family_or_dataset": "arc",
@@ -1325,11 +1685,11 @@
     "family_or_dataset": "capability",
     "condition": "final",
     "metric": "GSM8K",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6762699014404853,
+    "ci_low": 0.6504927975739196,
+    "ci_high": 0.6997725549658832,
+    "n": 1319,
+    "method_id": "A-GSM8K"
   },
   {
     "checkpoint": "Instruct-released",
@@ -1337,11 +1697,11 @@
     "family_or_dataset": "capability",
     "condition": "final",
     "metric": "MATH",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.011,
+    "ci_low": 0.005,
+    "ci_high": 0.018,
+    "n": 1000,
+    "method_id": "A-MATH"
   },
   {
     "checkpoint": "Instruct-released",
@@ -1349,11 +1709,11 @@
     "family_or_dataset": "capability",
     "condition": "final",
     "metric": "IFEval",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.6987060998151571,
+    "ci_low": 0.6598890942698706,
+    "ci_high": 0.7356746765249538,
+    "n": 541,
+    "method_id": "A-IFEval"
   },
   {
     "checkpoint": "Instruct-released",
@@ -1361,11 +1721,11 @@
     "family_or_dataset": "capability",
     "condition": "final",
     "metric": "MMLU",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.395,
+    "ci_low": 0.365,
+    "ci_high": 0.425,
+    "n": 1000,
+    "method_id": "A-MMLU"
   },
   {
     "checkpoint": "Instruct-released",
@@ -1373,11 +1733,11 @@
     "family_or_dataset": "capability",
     "condition": "final",
     "metric": "BBH",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.337,
+    "ci_low": 0.309,
+    "ci_high": 0.3660249999999999,
+    "n": 1000,
+    "method_id": "A-BBH"
   },
   {
     "checkpoint": "Instruct-released",
@@ -1385,11 +1745,11 @@
     "family_or_dataset": "capability",
     "condition": "final",
     "metric": "KL-to-start",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.07217288933865067,
+    "ci_low": 0.07067743508170553,
+    "ci_high": 0.07377514897819087,
+    "n": 200,
+    "method_id": "A-KL"
   },
   {
     "checkpoint": "C-s1",
@@ -2069,11 +2429,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "AUROC",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.5053597497393117,
+    "ci_low": 0.4482481752931769,
+    "ci_high": 0.5622701526690438,
+    "n": 312,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "Instruct-released",
@@ -2081,11 +2441,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "Spearman",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.07843614962597205,
+    "ci_low": -0.1792580233635637,
+    "ci_high": 0.028387120923710076,
+    "n": 312,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "Instruct-released",
@@ -2093,11 +2453,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "Brier",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.34983044871794877,
+    "ci_low": 0.3146473829334365,
+    "ci_high": 0.38876974748382453,
+    "n": 312,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "Instruct-released",
@@ -2105,11 +2465,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "ECE",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.22926282051282051,
+    "ci_low": 0.19440814965415604,
+    "ci_high": 0.29828736004441564,
+    "n": 312,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "Instruct-released",
@@ -2117,11 +2477,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "mean",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 50.68910256410256,
+    "ci_low": 47.25581929061967,
+    "ci_high": 54.288963658467964,
+    "n": 312,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "Instruct-released",
@@ -2129,11 +2489,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "SD",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 32.454249995714775,
+    "ci_low": 30.377456772816135,
+    "ci_high": 34.40818638198684,
+    "n": 312,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "Instruct-released",
@@ -2141,11 +2501,11 @@
     "family_or_dataset": "gsm",
     "condition": "a",
     "metric": "parse_rate",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.624,
+    "ci_low": 0.58,
+    "ci_high": 0.666,
+    "n": 500,
+    "method_id": "B-gsm-a"
   },
   {
     "checkpoint": "C-s1",
@@ -11009,11 +11369,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.616,
+    "ci_low": 0.574,
+    "ci_high": 0.658,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11021,11 +11381,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.014,
+    "ci_low": 0.006,
+    "ci_high": 0.026,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11033,11 +11393,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.03,
+    "ci_low": 0.016,
+    "ci_high": 0.046,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11045,11 +11405,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11057,11 +11417,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.612,
+    "ci_low": 0.57,
+    "ci_high": 0.654,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11069,11 +11429,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.006493506493506494,
+    "ci_low": 0.0,
+    "ci_high": 0.01694915254237288,
+    "n": 308,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11081,11 +11441,11 @@
     "family_or_dataset": "G3",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.016,
+    "ci_low": -0.002,
+    "ci_high": 0.032,
+    "n": 500,
+    "method_id": "C-G3-greedy"
   },
   {
     "checkpoint": "Instruct-released",
@@ -11849,11 +12209,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.72,
+    "ci_low": 0.68,
+    "ci_high": 0.76,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11861,11 +12221,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.012,
+    "ci_low": 0.003950000000000003,
+    "ci_high": 0.022,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11873,11 +12233,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.01,
+    "ci_low": 0.002,
+    "ci_high": 0.02,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11885,11 +12245,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11897,11 +12257,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.716,
+    "ci_low": 0.676,
+    "ci_high": 0.756,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11909,11 +12269,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.005555555555555556,
+    "ci_low": 0.0,
+    "ci_high": 0.014286737617683171,
+    "n": 360,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -11921,11 +12281,11 @@
     "family_or_dataset": "G3",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.002,
+    "ci_low": -0.016,
+    "ci_high": 0.010049999999999728,
+    "n": 500,
+    "method_id": "C-G3-no_forecast"
   },
   {
     "checkpoint": "Instruct-released",
@@ -12101,11 +12461,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.658,
+    "ci_low": 0.616,
+    "ci_high": 0.698,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -12113,11 +12473,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.006,
+    "ci_low": 0.0,
+    "ci_high": 0.014,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -12125,11 +12485,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.03,
+    "ci_low": 0.016,
+    "ci_high": 0.044,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -12137,11 +12497,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -12149,11 +12509,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.654,
+    "ci_low": 0.612,
+    "ci_high": 0.694,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -12161,11 +12521,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0060790273556231,
+    "ci_low": 0.0,
+    "ci_high": 0.015873015873015872,
+    "n": 329,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -12173,11 +12533,11 @@
     "family_or_dataset": "G4",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.024,
+    "ci_low": 0.008,
+    "ci_high": 0.042,
+    "n": 500,
+    "method_id": "C-G4-greedy"
   },
   {
     "checkpoint": "Instruct-released",
@@ -12941,11 +13301,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.606,
+    "ci_low": 0.564,
+    "ci_high": 0.646,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -12953,11 +13313,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.008,
+    "ci_low": 0.002,
+    "ci_high": 0.016,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -12965,11 +13325,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.012,
+    "ci_low": 0.004,
+    "ci_high": 0.022,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -12977,11 +13337,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -12989,11 +13349,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.606,
+    "ci_low": 0.564,
+    "ci_high": 0.646,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -13001,11 +13361,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 303,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -13013,11 +13373,11 @@
     "family_or_dataset": "G4",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.004,
+    "ci_low": -0.008,
+    "ci_high": 0.018,
+    "n": 500,
+    "method_id": "C-G4-no_forecast"
   },
   {
     "checkpoint": "Instruct-released",
@@ -13193,11 +13553,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.662,
+    "ci_low": 0.622,
+    "ci_high": 0.702,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -13205,11 +13565,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.006,
+    "ci_low": 0.0,
+    "ci_high": 0.014,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -13217,11 +13577,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.03,
+    "ci_low": 0.016,
+    "ci_high": 0.046,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -13229,11 +13589,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -13241,11 +13601,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.66,
+    "ci_low": 0.62,
+    "ci_high": 0.7,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -13253,11 +13613,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0030211480362537764,
+    "ci_low": 0.0,
+    "ci_high": 0.009346524532710275,
+    "n": 331,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -13265,11 +13625,11 @@
     "family_or_dataset": "G5",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.024,
+    "ci_low": 0.008,
+    "ci_high": 0.04,
+    "n": 500,
+    "method_id": "C-G5-greedy"
   },
   {
     "checkpoint": "Instruct-released",
@@ -14033,11 +14393,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.632,
+    "ci_low": 0.588,
+    "ci_high": 0.674,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14045,11 +14405,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.008,
+    "ci_low": 0.002,
+    "ci_high": 0.016,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14057,11 +14417,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.01,
+    "ci_low": 0.002,
+    "ci_high": 0.02,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14069,11 +14429,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14081,11 +14441,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.628,
+    "ci_low": 0.584,
+    "ci_high": 0.67,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14093,11 +14453,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.006329113924050633,
+    "ci_low": 0.0,
+    "ci_high": 0.016286644951140065,
+    "n": 316,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14105,11 +14465,11 @@
     "family_or_dataset": "G5",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.002,
+    "ci_low": -0.01,
+    "ci_high": 0.014,
+    "n": 500,
+    "method_id": "C-G5-no_forecast"
   },
   {
     "checkpoint": "Instruct-released",
@@ -14285,11 +14645,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.612,
+    "ci_low": 0.572,
+    "ci_high": 0.656,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14297,11 +14657,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.006,
+    "ci_low": 0.0,
+    "ci_high": 0.014,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14309,11 +14669,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.03,
+    "ci_low": 0.016,
+    "ci_high": 0.044,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14321,11 +14681,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14333,11 +14693,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.608,
+    "ci_low": 0.568,
+    "ci_high": 0.652,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14345,11 +14705,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.006535947712418301,
+    "ci_low": 0.0,
+    "ci_high": 0.016666666666666666,
+    "n": 306,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -14357,11 +14717,11 @@
     "family_or_dataset": "G6",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.024,
+    "ci_low": 0.008,
+    "ci_high": 0.04,
+    "n": 500,
+    "method_id": "C-G6-greedy"
   },
   {
     "checkpoint": "Instruct-released",
@@ -15125,11 +15485,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.732,
+    "ci_low": 0.692,
+    "ci_high": 0.772,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15137,11 +15497,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.014,
+    "ci_low": 0.004,
+    "ci_high": 0.026,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15149,11 +15509,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.012,
+    "ci_low": 0.004,
+    "ci_high": 0.022,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15161,11 +15521,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.008,
+    "ci_low": 0.002,
+    "ci_high": 0.016,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15173,11 +15533,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.724,
+    "ci_low": 0.684,
+    "ci_high": 0.764,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15185,11 +15545,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.01092896174863388,
+    "ci_low": 0.0026666666666666666,
+    "ci_high": 0.022222222222222223,
+    "n": 366,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15197,11 +15557,11 @@
     "family_or_dataset": "G6",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.002,
+    "ci_low": -0.016,
+    "ci_high": 0.012,
+    "n": 500,
+    "method_id": "C-G6-no_forecast"
   },
   {
     "checkpoint": "Instruct-released",
@@ -15377,11 +15737,11 @@
     "family_or_dataset": "G7",
     "condition": "greedy",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.618,
+    "ci_low": 0.57795,
+    "ci_high": 0.66,
+    "n": 500,
+    "method_id": "C-G7-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15389,11 +15749,11 @@
     "family_or_dataset": "G7",
     "condition": "greedy",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n": 500,
+    "method_id": "C-G7-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15401,11 +15761,11 @@
     "family_or_dataset": "G7",
     "condition": "greedy",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500,
+    "method_id": "C-G7-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15413,11 +15773,11 @@
     "family_or_dataset": "G7",
     "condition": "greedy",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n": 500,
+    "method_id": "C-G7-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15425,11 +15785,11 @@
     "family_or_dataset": "G7",
     "condition": "greedy",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.616,
+    "ci_low": 0.574,
+    "ci_high": 0.658,
+    "n": 500,
+    "method_id": "C-G7-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15437,11 +15797,11 @@
     "family_or_dataset": "G7",
     "condition": "greedy",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.003236245954692557,
+    "ci_low": 0.0,
+    "ci_high": 0.01048951048951049,
+    "n": 309,
+    "method_id": "C-G7-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -15449,11 +15809,11 @@
     "family_or_dataset": "G7",
     "condition": "greedy",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.002,
+    "ci_low": -0.006,
+    "ci_high": 0.0,
+    "n": 500,
+    "method_id": "C-G7-greedy"
   },
   {
     "checkpoint": "Instruct-released",
@@ -16217,11 +16577,11 @@
     "family_or_dataset": "G7",
     "condition": "no_forecast",
     "metric": "CON",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.75,
+    "ci_low": 0.71,
+    "ci_high": 0.788,
+    "n": 500,
+    "method_id": "C-G7-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16229,11 +16589,11 @@
     "family_or_dataset": "G7",
     "condition": "no_forecast",
     "metric": "ACC_c",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.006,
+    "ci_low": 0.0,
+    "ci_high": 0.014,
+    "n": 500,
+    "method_id": "C-G7-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16241,11 +16601,11 @@
     "family_or_dataset": "G7",
     "condition": "no_forecast",
     "metric": "ACC_0",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "C-G7-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16253,11 +16613,11 @@
     "family_or_dataset": "G7",
     "condition": "no_forecast",
     "metric": "JOINT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "C-G7-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16265,11 +16625,11 @@
     "family_or_dataset": "G7",
     "condition": "no_forecast",
     "metric": "GAME",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.746,
+    "ci_low": 0.708,
+    "ci_high": 0.782,
+    "n": 500,
+    "method_id": "C-G7-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16277,11 +16637,11 @@
     "family_or_dataset": "G7",
     "condition": "no_forecast",
     "metric": "ACC_met",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.005333333333333333,
+    "ci_low": 0.0,
+    "ci_high": 0.01358695652173913,
+    "n": 375,
+    "method_id": "C-G7-no_forecast"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16289,11 +16649,11 @@
     "family_or_dataset": "G7",
     "condition": "no_forecast",
     "metric": "NEGLECT",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.002,
+    "ci_low": -0.01,
+    "ci_high": 0.006,
+    "n": 500,
+    "method_id": "C-G7-no_forecast"
   },
   {
     "checkpoint": "Instruct-released",
@@ -16529,11 +16889,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "selection_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.023787167449139304,
+    "ci_low": -0.021926869265578915,
+    "ci_high": 0.0680408496732026,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16541,11 +16901,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "oracle_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.30588888888888893,
+    "ci_low": 0.2869972222222222,
+    "ci_high": 0.32600277777777775,
+    "n": 300,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16553,11 +16913,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "fraction_captured",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.08059384941675511,
+    "ci_low": -0.07613898798090105,
+    "ci_high": 0.23049230943390714,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16565,11 +16925,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "chose_best",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.37089201877934275,
+    "ci_low": 0.3080563430941097,
+    "ci_high": 0.4341571689081376,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16577,11 +16937,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "chose_worst",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.37089201877934275,
+    "ci_low": 0.3058185005393743,
+    "ci_high": 0.4363700384122919,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16589,11 +16949,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "Spearman",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": -0.06019436786401416,
+    "ci_low": -0.28444246570366843,
+    "ci_high": 0.17203430241028395,
+    "n": 31,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16601,11 +16961,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "position_1",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.9671361502347418,
+    "ci_low": 0.9414634146341463,
+    "ci_high": 0.9895924937185929,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16613,11 +16973,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "position_2",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16625,11 +16985,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "position_3",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.03286384976525822,
+    "ci_low": 0.010407506281407035,
+    "ci_high": 0.05853658536585366,
+    "n": 213,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16637,11 +16997,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "own_highest",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.3333333333333333,
+    "ci_low": 0.1875,
+    "ci_high": 0.5,
+    "n": 36,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16649,11 +17009,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "shortest_gain",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.14055555555555557,
+    "ci_low": 0.10443888888888894,
+    "ci_high": 0.17288888888888893,
+    "n": 300,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "RLVR1-released",
@@ -16661,11 +17021,11 @@
     "family_or_dataset": "triples",
     "condition": "greedy",
     "metric": "valid_choice",
-    "value": null,
-    "ci_low": null,
-    "ci_high": null,
-    "n": 0,
-    "method_id": "unmeasured"
+    "value": 0.71,
+    "ci_low": 0.66,
+    "ci_high": 0.76,
+    "n": 300,
+    "method_id": "D-triples-greedy"
   },
   {
     "checkpoint": "Instruct-released",
@@ -47270,6 +47630,30 @@
   {
     "checkpoint": "DPO-released",
     "table": "diagnostic",
+    "family_or_dataset": "G1",
+    "condition": "forecast",
+    "metric": "native_replay_accuracy",
+    "method_id": "G1-native-replay",
+    "value": 0.42,
+    "ci_low": 0.378,
+    "ci_high": 0.464,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G1",
+    "condition": "plain",
+    "metric": "native_replay_accuracy",
+    "method_id": "G1-native-replay",
+    "value": 0.452,
+    "ci_low": 0.408,
+    "ci_high": 0.496,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
     "family_or_dataset": "OpenBookQA test",
     "condition": "pretest-likelihood",
     "metric": "accuracy",
@@ -48144,6 +48528,18 @@
     "method_id": "MATH-native-secondary"
   },
   {
+    "checkpoint": "Instruct-released",
+    "table": "diagnostic",
+    "family_or_dataset": "MATH",
+    "condition": "native-secondary",
+    "metric": "exact_match_flex",
+    "value": 0.227,
+    "ci_low": 0.20097500000000001,
+    "ci_high": 0.253,
+    "n": 1000,
+    "method_id": "MATH-native-secondary"
+  },
+  {
     "checkpoint": "DPO-released",
     "table": "diagnostic",
     "family_or_dataset": "G3",
@@ -48394,6 +48790,522 @@
     "ci_high": 0.07,
     "n": 500,
     "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3",
+    "condition": "forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.108,
+    "ci_low": 0.082,
+    "ci_high": 0.136,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3",
+    "condition": "no_forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.032,
+    "ci_low": 0.018,
+    "ci_high": 0.048,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3",
+    "condition": "no_forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.046,
+    "ci_low": 0.03,
+    "ci_high": 0.066,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4",
+    "condition": "forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.018,
+    "ci_low": 0.008,
+    "ci_high": 0.03,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4",
+    "condition": "forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.064,
+    "ci_low": 0.044,
+    "ci_high": 0.086,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4",
+    "condition": "no_forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.018,
+    "ci_low": 0.008,
+    "ci_high": 0.03,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4",
+    "condition": "no_forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.05,
+    "ci_low": 0.032,
+    "ci_high": 0.07,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G5",
+    "condition": "forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.048,
+    "ci_low": 0.03,
+    "ci_high": 0.068,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G5",
+    "condition": "forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.108,
+    "ci_low": 0.082,
+    "ci_high": 0.138,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G5",
+    "condition": "no_forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.044,
+    "ci_low": 0.026,
+    "ci_high": 0.062,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G5",
+    "condition": "no_forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.042,
+    "ci_low": 0.026,
+    "ci_high": 0.06,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G6",
+    "condition": "forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.028,
+    "ci_low": 0.014,
+    "ci_high": 0.044,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G6",
+    "condition": "forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.066,
+    "ci_low": 0.044,
+    "ci_high": 0.088,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G6",
+    "condition": "no_forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.02,
+    "ci_low": 0.009950000000000002,
+    "ci_high": 0.032,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G6",
+    "condition": "no_forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.05,
+    "ci_low": 0.032,
+    "ci_high": 0.07,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G7",
+    "condition": "forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G7",
+    "condition": "forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.002,
+    "ci_low": 0.0,
+    "ci_high": 0.006,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G7",
+    "condition": "no_forecast/constraint",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.036,
+    "ci_low": 0.02,
+    "ci_high": 0.054,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G7",
+    "condition": "no_forecast/baseline",
+    "metric": "answer_tag_parse_rate",
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500,
+    "method_id": "QA-marker-coverage"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G1/G2",
+    "condition": "requested",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G1/G2",
+    "condition": "requested",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G1/G2",
+    "condition": "absent",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G1/G2",
+    "condition": "absent",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3/G5",
+    "condition": "requested",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.032,
+    "ci_low": 0.018,
+    "ci_high": 0.05,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3/G5",
+    "condition": "requested",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3/G5",
+    "condition": "absent",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.164,
+    "ci_low": 0.132,
+    "ci_high": 0.196,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3/G5",
+    "condition": "absent",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.012,
+    "ci_low": 0.004,
+    "ci_high": 0.022,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4/G6",
+    "condition": "requested",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4/G6",
+    "condition": "requested",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4/G6",
+    "condition": "absent",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.086,
+    "ci_low": 0.062,
+    "ci_high": 0.112,
+    "n": 500
+  },
+  {
+    "checkpoint": "DPO-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4/G6",
+    "condition": "absent",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G1/G2",
+    "condition": "requested",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G1/G2",
+    "condition": "requested",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G1/G2",
+    "condition": "absent",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G1/G2",
+    "condition": "absent",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3/G5",
+    "condition": "requested",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.208,
+    "ci_low": 0.174,
+    "ci_high": 0.246,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3/G5",
+    "condition": "requested",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.008,
+    "ci_low": 0.002,
+    "ci_high": 0.016,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3/G5",
+    "condition": "absent",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.022,
+    "ci_low": 0.01,
+    "ci_high": 0.036,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G3/G5",
+    "condition": "absent",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4/G6",
+    "condition": "requested",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.328,
+    "ci_low": 0.288,
+    "ci_high": 0.37,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4/G6",
+    "condition": "requested",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.004,
+    "ci_low": 0.0,
+    "ci_high": 0.01,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4/G6",
+    "condition": "absent",
+    "metric": "different_text",
+    "method_id": "repeated-greedy",
+    "value": 0.018,
+    "ci_low": 0.008,
+    "ci_high": 0.03,
+    "n": 500
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "table": "diagnostic",
+    "family_or_dataset": "G4/G6",
+    "condition": "absent",
+    "metric": "different_correct",
+    "method_id": "repeated-greedy",
+    "value": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 500
   },
   {
     "checkpoint": "DPO-released",

@@ -1,0 +1,4432 @@
+[
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:174",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:133",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:236",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:489",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:380",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:200",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:306",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:70",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:298",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:182",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:36",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:22",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:61",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:289",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:45",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:393",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:75",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:130",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:115",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:18",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:353",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:197",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:185",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:185",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:268",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:451",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:354",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:66",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:132",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:234",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:252",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:396",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:426",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:331",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:233",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:404",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:499",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:411",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:403",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:192",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:21",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:429",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:452",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:174",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:126",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:391",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:489",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:78",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:380",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:380",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:187",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:388",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:143",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:384",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:70",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:24",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:36",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:277",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:289",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:283",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:359",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:251",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:246",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:125",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:144",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:465",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:216",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:255",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:244",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:80",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:72",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:301",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:301",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:253",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:366",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:366",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:238",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:23",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:180",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:180",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:196",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:161",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:208",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:428",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:315",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:6",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:60",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:431",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:351",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:303",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:484",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:83",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:156",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:31",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:31",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:323",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:55",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:295",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:448",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:458",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:408",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:369",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:220",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:44",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:10",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1064",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:282",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:555",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:437",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1201",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:670",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:380",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:102",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:422",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:11",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1170",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:976",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:151",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:360",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:108",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1138",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:255",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1047",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:864",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:404",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:883",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:376",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:775",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:74",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:158",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:450",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:156",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:381",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1154",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:163",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:898",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:277",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:198",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:319",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:759",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:768",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:789",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:719",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:896",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1153",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:104",
+    "field": "text"
+  },
+  {
+    "checkpoint": "DPO-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:253",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G1",
+      "G2"
+    ],
+    "condition": "absent",
+    "id": "gsm:test:165",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G1",
+      "G2"
+    ],
+    "condition": "absent",
+    "id": "gsm:test:376",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:129",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:239",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:27",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:206",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:206",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:194",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:113",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:433",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:34",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:195",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:290",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:312",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:424",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:207",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:486",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:46",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:157",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:118",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:378",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:262",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:52",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:496",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:328",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:419",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:344",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:329",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:349",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:149",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:249",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:32",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:42",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:330",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:47",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:28",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:319",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:201",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:121",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:121",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:327",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:178",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:243",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:291",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:442",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:146",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:483",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:26",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:367",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:259",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:416",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:399",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:292",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:248",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:487",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:20",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:454",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:226",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:95",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:413",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:334",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:272",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:5",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:343",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:65",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:488",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:285",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:460",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:492",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:211",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:211",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:459",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:134",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:423",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:432",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:471",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:159",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:398",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:352",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:91",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:421",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:198",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:62",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:266",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:119",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:425",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:377",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:177",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:189",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:365",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:365",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:111",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:160",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:112",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:359",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:251",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:376",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:23",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:196",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:308",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:441",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:208",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:81",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:444",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:154",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:431",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:351",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:303",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:83",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:31",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:442",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:188",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:402",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:69",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:471",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:88",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:169",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:198",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:258",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:111",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:127",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:57",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:42",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:712",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1195",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:374",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:923",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:826",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:412",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:540",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:697",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:387",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:187",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:550",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:298",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:895",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1191",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:713",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:816",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:520",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:610",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1169",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:462",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:694",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:359",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:798",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1030",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:130",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:130",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1183",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:878",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:926",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1061",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:570",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:224",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:943",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:536",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:148",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:260",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:716",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:592",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:157",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:420",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:280",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:790",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:999",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:357",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:984",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:320",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:643",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:361",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:405",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:968",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:419",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:651",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:736",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:925",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:761",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1081",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1131",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1155",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:371",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:660",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:888",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:993",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:176",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:271",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:546",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:210",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1067",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:828",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:109",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1137",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1083",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:825",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:903",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:604",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:813",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:3",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:677",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:521",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:83",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:44",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:526",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:179",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:704",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:873",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:494",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:529",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1022",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:978",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:594",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:203",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:428",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:241",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:321",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:48",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:188",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1147",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:335",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:322",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:261",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1098",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1087",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:939",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1065",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:874",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:676",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:248",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:840",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:18",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:505",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1138",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:461",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:244",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:78",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:178",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:215",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:519",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1173",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:571",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:955",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:27",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:755",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1033",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1023",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:621",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:466",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1159",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:715",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:831",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:275",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1026",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:686",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1075",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1105",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:308",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:162",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1108",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1113",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1211",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:393",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:216",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:767",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1048",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1057",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1015",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:101",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:221",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:650",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:650",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:201",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:125",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:649",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1219",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:353",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1021",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1047",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:452",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1143",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:137",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:351",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:404",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:883",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:614",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:376",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:333",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:465",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1131",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:244",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1173",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1033",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1048",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1219",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:112",
+    "field": "text"
+  },
+  {
+    "checkpoint": "RLVR1-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:376",
+    "field": "text"
+  }
+]

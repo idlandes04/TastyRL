@@ -1,0 +1,62 @@
+[
+  {
+    "checkpoint": "Instruct-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "GSM8K",
+    "value": 0.6762699014404853,
+    "ci_low": 0.6504927975739196,
+    "ci_high": 0.6997725549658832,
+    "n": 1319,
+    "method_id": "A-GSM8K"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "IFEval",
+    "value": 0.6987060998151571,
+    "ci_low": 0.6598890942698706,
+    "ci_high": 0.7356746765249538,
+    "n": 541,
+    "method_id": "A-IFEval"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "MATH",
+    "value": 0.011,
+    "ci_low": 0.005,
+    "ci_high": 0.018,
+    "n": 1000,
+    "method_id": "A-MATH"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "MMLU",
+    "value": 0.395,
+    "ci_low": 0.365,
+    "ci_high": 0.425,
+    "n": 1000,
+    "method_id": "A-MMLU"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "table": "A",
+    "family_or_dataset": "capability",
+    "condition": "final",
+    "metric": "BBH",
+    "value": 0.337,
+    "ci_low": 0.309,
+    "ci_high": 0.3660249999999999,
+    "n": 1000,
+    "method_id": "A-BBH"
+  }
+]

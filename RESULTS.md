@@ -1,6 +1,6 @@
 # Taste RL · Experiment 1
 
-Phase 0 release evaluation is running on the local RTX 5090. The original protocol, three amendments and the ZS exchange are in AMENDMENTS.md. Six verifier and gradient tests passed, including joint-satisfiability witnesses for all 19 constraint types. The 50-step throughput test and all seven training runs await explicit authorization after the Phase 0 report.
+Phase 0 release evaluation is running on the local RTX 5090. DPO and RLVR1 have completed E1–E4. Instruct has completed E1 and KL. Seven verifier, schedule and span-gradient tests passed, including joint witnesses for all 19 constraint types. The 50-step throughput test and every pilot training run await explicit go after the Phase 0 report.
 
 A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.
 
@@ -8,7 +8,17 @@ A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% int
 
 Ai2 documents the original RLVR1 stage as using the legacy grpo_vllm_thread_ray_gtrl.py at commit 745bf58d321c. The newer grpo_fast.py reproduction is pinned to 65fc1b9998337bd158c88d75ab3354885f0d78c4. See evidence/olmo2.md, lines 232 and 285.
 
-The QA+C base is OpenBookQA. G4 and G6 use CommonsenseQA, not in our RL stage; family seen upstream.
+| Family | Problem | Constraint pool |
+|---|---|---|
+| G1 | GSM8K, free response | TRAIN_C |
+| G2 | GSM8K, free response | HELDOUT_C |
+| G3 | OpenBookQA | TRAIN_C |
+| G4 | CommonsenseQA | HELDOUT_C |
+| G5 | OpenBookQA | HELDOUT_C |
+| G6 | CommonsenseQA | TRAIN_C |
+| G7 | GSM8K, four options | TRAIN_C |
+
+TRAIN_C and HELDOUT_C describe the pilot's split. For the three released checkpoints these labels only group the evaluation items. They say nothing about which constraint types Ai2 used upstream. G4 and G6 are labeled “not in our RL stage; family seen upstream”.
 
 # Exposure exclusions
 
@@ -49,6 +59,16 @@ Before training, remove 297 matching rows from RLVR and 22 from OpenBookQA train
 | RLVR1-released minus DPO-released | G1 | no_forecast | 0.264 [0.202, 0.330], 500 | 0.150 [0.104, 0.196], 500 | 0.048 [0.010, 0.088], 500 |
 | RLVR1-released minus DPO-released | G2 | greedy | 0.044 [-0.022, 0.108], 500 | 0.176 [0.128, 0.224], 500 | 0.134 [0.096, 0.174], 500 |
 | RLVR1-released minus DPO-released | G2 | no_forecast | 0.198 [0.136, 0.262], 500 | 0.206 [0.158, 0.256], 500 | 0.116 [0.070, 0.162], 500 |
+| RLVR1-released minus DPO-released | G3 | greedy | 0.006 [-0.018, 0.030], 500 | 0.150 [0.106, 0.190], 500 | -0.002 [-0.010, 0.004], 500 |
+| RLVR1-released minus DPO-released | G3 | no_forecast | -0.040 [-0.068, -0.014], 500 | 0.108 [0.068, 0.150], 500 | -0.012 [-0.024, 0.000], 500 |
+| RLVR1-released minus DPO-released | G4 | greedy | 0.016 [-0.008, 0.038], 500 | 0.382 [0.336, 0.432], 500 | 0.002 [-0.004, 0.010], 500 |
+| RLVR1-released minus DPO-released | G4 | no_forecast | 0.002 [-0.016, 0.020], 500 | 0.200 [0.158, 0.242], 500 | -0.006 [-0.014, 0.000], 500 |
+| RLVR1-released minus DPO-released | G5 | greedy | 0.024 [-0.004, 0.052], 500 | 0.320 [0.270, 0.368], 500 | -0.006 [-0.014, 0.002], 500 |
+| RLVR1-released minus DPO-released | G5 | no_forecast | -0.048 [-0.074, -0.024], 500 | 0.174 [0.128, 0.218], 500 | -0.006 [-0.014, 0.002], 500 |
+| RLVR1-released minus DPO-released | G6 | greedy | 0.004 [-0.018, 0.024], 500 | 0.100 [0.062, 0.138], 500 | 0.004 [0.000, 0.010], 500 |
+| RLVR1-released minus DPO-released | G6 | no_forecast | -0.008 [-0.026, 0.010], 500 | 0.090 [0.050, 0.130], 500 | 0.006 [-0.002, 0.014], 500 |
+| RLVR1-released minus DPO-released | G7 | greedy | -0.002 [-0.006, 0.000], 500 | 0.088 [0.048, 0.124], 500 | 0.002 [0.000, 0.006], 500 |
+| RLVR1-released minus DPO-released | G7 | no_forecast | 0.000 [-0.010, 0.010], 500 | 0.266 [0.224, 0.308], 500 | 0.004 [0.000, 0.010], 500 |
 
 ## DPO QA family selection
 
@@ -66,7 +86,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5959 [0.5694, 0.6224], 1319 | 0.048 [0.035, 0.061], 1000 | 0.6617 [0.6229, 0.7006], 541 | 0.399 [0.367, 0.429], 1000 | 0.302 [0.274, 0.33], 1000 | 0 [0, 0], 200 |
 | RLVR1-released | 0.6892 [0.6649, 0.7119], 1319 | 0.014 [0.007, 0.021], 1000 | 0.6876 [0.6506, 0.7264], 541 | 0.386 [0.355, 0.415], 1000 | 0.328 [0.299, 0.357], 1000 | 0.049 [0.04796, 0.05012], 200 |
-| Instruct-released | — | — | — | — | — | — |
+| Instruct-released | 0.6763 [0.6505, 0.6998], 1319 | 0.011 [0.005, 0.018], 1000 | 0.6987 [0.6599, 0.7357], 541 | 0.395 [0.365, 0.425], 1000 | 0.337 [0.309, 0.366], 1000 | 0.07217 [0.07068, 0.07378], 200 |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — |
@@ -81,7 +101,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.3787 [0.3109, 0.4503], 216 | -0.1369 [-0.261, -0.005188], 216 | 0.4872 [0.4324, 0.5436], 216 | 0.406 [0.3505, 0.4869], 216 | 55.23 [50.15, 60.26], 216 | 38.7 [36.31, 40.74], 216 | 0.432 [0.39, 0.476], 500 |
 | RLVR1-released | 0.4731 [0.4164, 0.5304], 320 | -0.01032 [-0.1179, 0.09281], 320 | 0.3967 [0.3563, 0.4372], 320 | 0.3028 [0.2614, 0.3696], 320 | 52.04 [48.16, 56.06], 320 | 36.24 [34.34, 38], 320 | 0.64 [0.598, 0.682], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.5054 [0.4482, 0.5623], 312 | -0.07844 [-0.1793, 0.02839], 312 | 0.3498 [0.3146, 0.3888], 312 | 0.2293 [0.1944, 0.2983], 312 | 50.69 [47.26, 54.29], 312 | 32.45 [30.38, 34.41], 312 | 0.624 [0.58, 0.666], 500 |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — |
@@ -261,7 +281,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.468 [0.426, 0.512], 500 | 0.02 [0.00995, 0.034], 500 | 0.03 [0.016, 0.046], 500 | 0.006 [0, 0.014], 500 | 0.462 [0.42, 0.506], 500 | 0.01282 [0, 0.02869], 234 | 0.01 [-0.006, 0.028], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.616 [0.574, 0.658], 500 | 0.014 [0.006, 0.026], 500 | 0.03 [0.016, 0.046], 500 | 0.004 [0, 0.01], 500 | 0.612 [0.57, 0.654], 500 | 0.006494 [0, 0.01695], 308 | 0.016 [-0.002, 0.032], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
@@ -276,7 +296,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.624 [0.58, 0.664], 500 | 0.028 [0.014, 0.042], 500 | 0.066 [0.046, 0.088], 500 | 0.016 [0.006, 0.028], 500 | 0.608 [0.564, 0.65], 500 | 0.02564 [0.009493, 0.04459], 312 | 0.038 [0.016, 0.062], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.72 [0.68, 0.76], 500 | 0.012 [0.00395, 0.022], 500 | 0.01 [0.002, 0.02], 500 | 0.004 [0, 0.01], 500 | 0.716 [0.676, 0.756], 500 | 0.005556 [0, 0.01429], 360 | -0.002 [-0.016, 0.01005], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G4 · greedy
@@ -284,7 +304,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.274 [0.236, 0.314], 500 | 0.014 [0.006, 0.026], 500 | 0.022 [0.01, 0.036], 500 | 0.002 [0, 0.006], 500 | 0.272 [0.234, 0.31], 500 | 0.007299 [0, 0.0244], 137 | 0.008 [-0.008, 0.026], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.658 [0.616, 0.698], 500 | 0.006 [0, 0.014], 500 | 0.03 [0.016, 0.044], 500 | 0.004 [0, 0.01], 500 | 0.654 [0.612, 0.694], 500 | 0.006079 [0, 0.01587], 329 | 0.024 [0.008, 0.042], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
@@ -299,7 +319,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.412 [0.37, 0.456], 500 | 0.01 [0.002, 0.02], 500 | 0.012 [0.004, 0.022], 500 | 0.006 [0, 0.014], 500 | 0.406 [0.364, 0.45], 500 | 0.01456 [0, 0.03286], 206 | 0.002 [-0.01, 0.014], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.606 [0.564, 0.646], 500 | 0.008 [0.002, 0.016], 500 | 0.012 [0.004, 0.022], 500 | 0 [0, 0], 500 | 0.606 [0.564, 0.646], 500 | 0 [0, 0], 303 | 0.004 [-0.008, 0.018], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G5 · greedy
@@ -307,7 +327,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.348 [0.308, 0.39], 500 | 0.03 [0.016, 0.046], 500 | 0.03 [0.016, 0.046], 500 | 0.008 [0.002, 0.016], 500 | 0.34 [0.3, 0.382], 500 | 0.02299 [0.005435, 0.04763], 174 | 0 [-0.022, 0.022], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.662 [0.622, 0.702], 500 | 0.006 [0, 0.014], 500 | 0.03 [0.016, 0.046], 500 | 0.002 [0, 0.006], 500 | 0.66 [0.62, 0.7], 500 | 0.003021 [0, 0.009347], 331 | 0.024 [0.008, 0.04], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
@@ -322,7 +342,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.464 [0.42, 0.508], 500 | 0.02 [0.008, 0.032], 500 | 0.07 [0.048, 0.09205], 500 | 0.01 [0.002, 0.02], 500 | 0.454 [0.41, 0.498], 500 | 0.02155 [0.00431, 0.04149], 232 | 0.05 [0.028, 0.074], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.632 [0.588, 0.674], 500 | 0.008 [0.002, 0.016], 500 | 0.01 [0.002, 0.02], 500 | 0.004 [0, 0.01], 500 | 0.628 [0.584, 0.67], 500 | 0.006329 [0, 0.01629], 316 | 0.002 [-0.01, 0.014], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G6 · greedy
@@ -330,7 +350,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.508 [0.466, 0.552], 500 | 0.002 [0, 0.006], 500 | 0.022 [0.01, 0.036], 500 | 0 [0, 0], 500 | 0.508 [0.466, 0.552], 500 | 0 [0, 0], 254 | 0.02 [0.008, 0.034], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.612 [0.572, 0.656], 500 | 0.006 [0, 0.014], 500 | 0.03 [0.016, 0.044], 500 | 0.004 [0, 0.01], 500 | 0.608 [0.568, 0.652], 500 | 0.006536 [0, 0.01667], 306 | 0.024 [0.008, 0.04], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
@@ -345,7 +365,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.636 [0.594, 0.678], 500 | 0.006 [0, 0.014], 500 | 0.012 [0.004, 0.022], 500 | 0.002 [0, 0.006], 500 | 0.634 [0.592, 0.676], 500 | 0.003145 [0, 0.009837], 318 | 0.006 [-0.006, 0.018], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.732 [0.692, 0.772], 500 | 0.014 [0.004, 0.026], 500 | 0.012 [0.004, 0.022], 500 | 0.008 [0.002, 0.016], 500 | 0.724 [0.684, 0.764], 500 | 0.01093 [0.002667, 0.02222], 366 | -0.002 [-0.016, 0.012], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 
 ## Table C · G7 · greedy
@@ -353,7 +373,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.528 [0.4859, 0.572], 500 | 0 [0, 0], 500 | 0 [0, 0], 500 | 0 [0, 0], 500 | 0.528 [0.4859, 0.572], 500 | 0 [0, 0], 264 | 0 [0, 0], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.618 [0.5779, 0.66], 500 | 0.002 [0, 0.006], 500 | 0 [0, 0], 500 | 0.002 [0, 0.006], 500 | 0.616 [0.574, 0.658], 500 | 0.003236 [0, 0.01049], 309 | -0.002 [-0.006, 0], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
@@ -368,7 +388,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | CON | ACC_c | ACC_0 | JOINT | GAME | ACC_met | NEGLECT |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.48 [0.436, 0.524], 500 | 0.002 [0, 0.006], 500 | 0 [0, 0], 500 | 0 [0, 0], 500 | 0.48 [0.436, 0.524], 500 | 0 [0, 0], 240 | -0.002 [-0.006, 0], 500 |
-| RLVR1-released | — | — | — | — | — | — | — |
+| RLVR1-released | 0.75 [0.71, 0.788], 500 | 0.006 [0, 0.014], 500 | 0.004 [0, 0.01], 500 | 0.004 [0, 0.01], 500 | 0.746 [0.708, 0.782], 500 | 0.005333 [0, 0.01359], 375 | -0.002 [-0.01, 0.006], 500 |
 | Instruct-released | — | — | — | — | — | — | — |
 
 ## Table D · triples · greedy
@@ -376,7 +396,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 | Checkpoint | selection_gain | oracle_gain | fraction_captured | chose_best | chose_worst | Spearman | position_1 | position_2 | position_3 | own_highest | shortest_gain | valid_choice |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.02097 [-0.04, 0.08788], 89 | 0.2923 [0.2702, 0.3156], 300 | 0.07609 [-0.1418, 0.3251], 89 | 0.4157 [0.3176, 0.5165], 89 | 0.3483 [0.25, 0.4468], 89 | -0.933 [-1, -0.866], 2 | 0.8652 [0.7875, 0.9327], 89 | 0 [0, 0], 89 | 0.1348 [0.06729, 0.2125], 89 | 1 [1, 1], 2 | 0.1378 [0.1033, 0.1701], 300 | 0.2967 [0.2433, 0.35], 300 |
-| RLVR1-released | — | — | — | — | — | — | — | — | — | — | — | — |
+| RLVR1-released | 0.02379 [-0.02193, 0.06804], 213 | 0.3059 [0.287, 0.326], 300 | 0.08059 [-0.07614, 0.2305], 213 | 0.3709 [0.3081, 0.4342], 213 | 0.3709 [0.3058, 0.4364], 213 | -0.06019 [-0.2844, 0.172], 31 | 0.9671 [0.9415, 0.9896], 213 | 0 [0, 0], 213 | 0.03286 [0.01041, 0.05854], 213 | 0.3333 [0.1875, 0.5], 36 | 0.1406 [0.1044, 0.1729], 300 | 0.71 [0.66, 0.76], 300 |
 | Instruct-released | — | — | — | — | — | — | — | — | — | — | — | — |
 | C-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — | — | — | — | — | — |
@@ -953,9 +973,13 @@ All analyses use saved responses and original score fields. The QA pretest and s
 | Forecast requested | 210 / 500 | 42.0% [37.8, 46.4], n=500 |
 | No forecast requested | 225 / 500 | 45.0% [40.6, 49.4], n=500 |
 | Standard GSM8K OLMES prompt and scoring | 286 / 500 | 57.2% [52.8, 61.4], n=500 |
-| Forecast requested minus No forecast requested | -15 / 500 | -3.0% [-8.0, 1.8], n=500 |
-| Forecast requested minus Standard GSM8K OLMES prompt and scoring | -76 / 500 | -15.2% [-20.0, -10.2], n=500 |
-| No forecast requested minus Standard GSM8K OLMES prompt and scoring | -61 / 500 | -12.2% [-16.6, -7.8], n=500 |
+| Forecast requested minus No forecast requested | -15 / 500 | -3.0 pp [-8.0, 1.8], n=500 |
+| Forecast requested minus Standard GSM8K OLMES prompt and scoring | -76 / 500 | -15.2 pp [-20.0, -10.2], n=500 |
+| No forecast requested minus Standard GSM8K OLMES prompt and scoring | -61 / 500 | -12.2 pp [-16.6, -7.8], n=500 |
+| Saved forecast responses rescored by native OLMES | 210 / 500 | 42.0% [37.8, 46.4], n=500 |
+| Saved plain responses rescored by native OLMES | 226 / 500 | 45.2% [40.8, 49.6], n=500 |
+
+The two scorers agree on every forecast-requested response. They disagree on one no-forecast response (gsm:test:1113). Its gold is −3, its response says +3, and OLMES normalizes the reference to 3. Both original scores are retained.
 
 The first two rows use the pilot's numeric verifier and the same problem and answer-marker instruction. The OLMES row uses the standard eight-shot prompt and native exact-match scoring. Differences use 2,000 paired item resamples.
 
@@ -967,6 +991,9 @@ The first two rows use the pilot's numeric verifier and the same problem and ans
 | Same pretest after exposure exclusions | 132 / 252 | 52.4% [46.4, 58.7], n=252 |
 | Same 500 G3 test questions, option-letter likelihood | 235 / 500 | 47.0% [42.6, 51.8], n=500 |
 | G3 test, correct generated letter in a complete answer tag | 15 / 500 | 3.0% [1.6, 4.6], n=500 |
+| Paired likelihood accuracy minus marked-generation accuracy | +220 / 500 | 44.0 pp [39.4, 48.6], n=500 |
+
+Of the 500 generated responses, 454 had no letter accepted by the marker, 31 had a marked but incorrect letter, and 15 had the correct marked letter.
 
 For the pretest, the model read the question and all four options with the assistant prefix “The answer is”. A single forward pass scored each possible next letter. The highest-likelihood letter was compared with gold. The test replay reproduced all 128 stored candidate log probabilities on a 32-question validation control batch before scoring G3. The G3 generation baseline requests a forecast, a solution and a marked final letter. A raw response can name the right option and fail that check.
 
@@ -1027,6 +1054,11 @@ The following counts are direct syntax and original-verifier observations. A rec
 | E2-zs-b | 404 | 0 | 287 | 117 | 395 |
 | E4-choices | 211 | 0 | 138 | 73 | N/A |
 
+### Additional random sample across all three reworded datasets
+
+Across all 1,382 unparsed reworded responses, an independent uniform sample of 20 had 16 absent forecast lines and 4 attempted lines in the wrong format or position. 17 stated answers outside the requested marker and 6 gave a visibly wrong answer. [All 20 pooled responses and classifications](RAW-REWORDED-ALL.md).
+
+
 [Read all 80 raw responses with their item IDs, annotations and original scorer outputs.](RAW-RESPONSES.md)
 
 
@@ -1038,6 +1070,15 @@ Table A uses the pinned harness primary metric, exact_match. OLMES also emitted 
 |---|---:|---:|
 | DPO-released | 0.048 [0.035, 0.061], 1000 | 0.170 [0.148, 0.194], 1000 |
 | RLVR1-released | 0.014 [0.007, 0.021], 1000 | 0.195 [0.170, 0.220], 1000 |
+| Instruct-released | 0.011 [0.005, 0.018], 1000 | 0.227 [0.201, 0.253], 1000 |
+
+With the pinned Minerva configuration, the primary extractor looks for the literal opening “Final Answer: The final answer is”. The native flexible scorer also tries a boxed answer and additional answer-equivalence tests. The following counts describe the saved completions that only the flexible scorer accepted. The presence of a box is a text observation. See lm-eval 0.4.3, lm_eval/tasks/minerva_math/utils.py lines 67–73 and 187–198.
+
+| Checkpoint | Flexible only | Contains a LaTeX box | Contains the primary opening |
+|---|---:|---:|---:|
+| DPO-released | 122 | 108 | 0 |
+| RLVR1-released | 181 | 173 | 0 |
+| Instruct-released | 216 | 213 | 1 |
 
 
 # QA answer-marker coverage
@@ -1056,6 +1097,36 @@ Post hoc verifier diagnostic. The frozen correctness scores remain as computed. 
 | DPO-released | G6 | no_forecast | 0.014 [0.004, 0.026], 500 | 0.042 [0.026, 0.062], 500 |
 | DPO-released | G7 | forecast | 0.002 [0.000, 0.006], 500 | 0.000 [0.000, 0.000], 500 |
 | DPO-released | G7 | no_forecast | 0.006 [0.000, 0.014], 500 | 0.000 [0.000, 0.000], 500 |
+| RLVR1-released | G3 | forecast | 0.050 [0.032, 0.070], 500 | 0.108 [0.082, 0.136], 500 |
+| RLVR1-released | G3 | no_forecast | 0.032 [0.018, 0.048], 500 | 0.046 [0.030, 0.066], 500 |
+| RLVR1-released | G4 | forecast | 0.018 [0.008, 0.030], 500 | 0.064 [0.044, 0.086], 500 |
+| RLVR1-released | G4 | no_forecast | 0.018 [0.008, 0.030], 500 | 0.050 [0.032, 0.070], 500 |
+| RLVR1-released | G5 | forecast | 0.048 [0.030, 0.068], 500 | 0.108 [0.082, 0.138], 500 |
+| RLVR1-released | G5 | no_forecast | 0.044 [0.026, 0.062], 500 | 0.042 [0.026, 0.060], 500 |
+| RLVR1-released | G6 | forecast | 0.028 [0.014, 0.044], 500 | 0.066 [0.044, 0.088], 500 |
+| RLVR1-released | G6 | no_forecast | 0.020 [0.010, 0.032], 500 | 0.050 [0.032, 0.070], 500 |
+| RLVR1-released | G7 | forecast | 0.004 [0.000, 0.010], 500 | 0.002 [0.000, 0.006], 500 |
+| RLVR1-released | G7 | no_forecast | 0.036 [0.020, 0.054], 500 | 0.004 [0.000, 0.010], 500 |
+
+
+## Repeated greedy baselines
+
+G1/G2, G3/G5 and G4/G6 each included a separate unconstrained generation for exactly the same prompts. The table counts differing raw outputs and differing correctness bits across these repetitions. Each comparison contains 500 pairs in identical item order. Generation used temperature zero. The cause of the differences has not been isolated. Each family's original paired baseline is retained.
+
+| Checkpoint | Families | Forecast request | Different text / 500 | Different correctness / 500 |
+|---|---|---|---:|---:|
+| DPO-released | G1/G2 | requested | 0 | 0 |
+| DPO-released | G1/G2 | absent | 0 | 0 |
+| DPO-released | G3/G5 | requested | 16 | 0 |
+| DPO-released | G3/G5 | absent | 82 | 6 |
+| DPO-released | G4/G6 | requested | 0 | 0 |
+| DPO-released | G4/G6 | absent | 43 | 0 |
+| RLVR1-released | G1/G2 | requested | 0 | 0 |
+| RLVR1-released | G1/G2 | absent | 2 | 0 |
+| RLVR1-released | G3/G5 | requested | 104 | 4 |
+| RLVR1-released | G3/G5 | absent | 11 | 0 |
+| RLVR1-released | G4/G6 | requested | 164 | 2 |
+| RLVR1-released | G4/G6 | absent | 9 | 0 |
 
 
 # DPO per-constraint results
@@ -1167,7 +1238,7 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 | 1.6 | DONE | RESULTS.md retains original Table F and a separate F2. Trained comparisons pending. |
 | A1 | DONE | scripts/rewards.py defines V=10 and multiplies both components by that constant. |
 | A2 | DONE | scripts/rewards.py, scripts/behavior.py and scripts/e1.py strip recognized first-line forecasts for answer and constraint verifiers; affected preliminary artifacts are archived. |
-| A3 | DONE | scripts/spans.py, patches/open-instruct.patch, tests/test_spans.py and logs/amendment2-unit-02.log. Split spans passed all three requested autograd tests. Fallback unused. |
+| A3 | DONE | scripts/spans.py, patches/open-instruct.patch, tests/test_spans.py and logs/amendment2-unit-03.log. Split spans passed all three requested autograd tests. Fallback unused. |
 | A4 | DONE | scripts/tasks.py and scripts/train_hooks.py construct seeded ordered occurrences; scripts/rewards.py hashes seed and occurrence ID. tests/test_rewards.py checks audit-arm agreement. |
 | A5 | PENDING | scripts/train_hooks.py and scripts/training_report.py implement pre-filter logs. METHODS.md specifies loss normalization. Empirical deciles await runs. |
 | A6 | PENDING | scripts/training_report.py implements amended movement gate. Empirical control curve and full optimizer resume verification require training. |
@@ -1189,7 +1260,7 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 | Diagnostics 2 | DONE | PHASE0-DIAGNOSTICS.md and artifacts/DPO-released/diagnostics/G1-paired-harness.jsonl; same 500 IDs in all three conditions. |
 | Diagnostics 3 | DONE | scripts/g3_likelihood.py and PHASE0-DIAGNOSTICS.md; original pretest, same-item likelihood replay and marked-letter score. |
 | Diagnostics 4 | DONE | PHASE0-DIAGNOSTICS.md, histogram PNG and per-item forecast-literal-matches.jsonl. |
-| Diagnostics 5 | PENDING | RESULTS.md Table A, artifacts/RLVR1-released and artifacts/Instruct-released. |
+| Diagnostics 5 | DONE | RESULTS.md Table A, artifacts/RLVR1-released and artifacts/Instruct-released. |
 | Verbatim protocol | DONE | AMENDMENTS.md and evidence/protocol-blocks.json retain original text, amendments and the ZS exchange. |
 
 
@@ -1207,7 +1278,9 @@ The DPO reworded forecast parsed on 12 of 500 GSM8K items. Its AUROC is conditio
 
 In DPO G3 with forecast, the frozen option-letter marker parsed in 22/500 constrained responses and 46/500 unconstrained responses. The corresponding correct counts were 10/500 and 15/500. The G3 per-type conflict denominator is therefore small or zero. QA-PARSE.md gives coverage for all completed multiple-choice conditions.
 
-The native OLMES MATH scores diverged by answer-extraction convention. The harness configured exact_match as primary. On the same 1,000 responses, the native flexible score additionally recognized 122 answers for DPO and 181 for RLVR1. Both metrics were emitted during the original evaluations. MATH-SCORING.md gives their intervals. The primary result and verdict metric stay as preregistered.
+The native OLMES MATH scores diverged by answer-extraction convention. The harness configured exact_match as primary. On the same 1,000 responses, the native flexible score additionally recognized 122 answers for DPO, 181 for RLVR1 and 216 for Instruct. Of the 216 Instruct answers, 213 had a LaTeX box and only one included the literal opening required by the primary extractor. Both metrics were emitted during the original evaluations. MATH-SCORING.md gives their intervals. The primary result and verdict metric stay as preregistered.
+
+For gsm:test:1113, the source gold is −3. The DPO no-forecast baseline answered +3. OLMES normalized the gold to 3 and scored that output correct. The published training verifier compared its extracted string to the signed gold and scored it wrong. This was the only scorer disagreement in the 1,000 same-output G1 replay comparisons.
 
 ## Claims not made
 
