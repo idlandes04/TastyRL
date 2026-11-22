@@ -146,8 +146,8 @@ def technical():
     l=get('L-learn.json');ro=get('L-rollout.json');ev=get('L-eval.json');m=get('M.json');n=get('seed-check.json');cu=get('seed-CUDA.json')
     page('K–L  /  Numerical precision and all-FP32 feasibility','The serialized RLVR1 checkpoint contains 1,484,916,736 BF16 scalars. Every scalar survived conversion through BF16 exactly. Loading as FP32 preserves those starting values while allowing smaller subsequent changes.')
     table(['Configuration','Rollout weights','Learner forward / backward','Evaluation weights'],[
-        ['Original Experiment 1','BF16','BF16 model; historical BF16 master configuration','BF16 behavioral vLLM'],
-        ['Stage 0 / 0b diagnostics','BF16','BF16 working model; FP32 masters and gradient accumulation','BF16'],
+        ['Original Experiment 1','BF16','BF16 forward and parameter gradients; BF16 master configuration','BF16 behavioral vLLM'],
+        ['Stage 0 / 0b diagnostics','BF16','BF16 forward and working parameter gradients; FP32 accumulation and master weights','BF16'],
         ['Stage 0c and 0d','FP32 for new cap/clean prompts; BF16 for the paired original gate','Engineering trial below','FP32 for new cap/clean prompts; BF16 for I'],
     ],[150,205,225,212])
     paragraph('Source lines for the historical numerical settings: vendor/open-instruct/open_instruct/vllm_utils.py, L1115; grpo_fast.py, L435–464; stage0b/numerics.py, L21, L40 and L91; stage0b/inference.py, L82; stage0c/sweep.py, L62–67. Kernel-level reductions can use higher precision than stored weights or gradients.')
