@@ -38,9 +38,16 @@ def result(path):
 
 def freeze(attempt):
     from phase1_budget import main as budget_from_run
+    if (EVIDENCE/"tag.json").exists():
+        frozen=result(EVIDENCE/"tag.json")
+        commit=subprocess.check_output(["git","rev-parse",TAG+"^{}"],text=True).strip()
+        b=result(EVIDENCE/"budget.json")
+        assert frozen=={"tag":TAG,"commit":commit} and b["throughput_attempt"]==attempt
+        return b
     budget_from_run(Path("runs",attempt))
     b=result(EVIDENCE/"budget.json");hours=b["expected_training_hours"]
-    call(TRAIN,"scripts/discard_weights.py",Path("runs",attempt))
+    if not (Path("runs",attempt)/"full-weight-check.json").exists():
+        call(TRAIN,"scripts/discard_weights.py",Path("runs",attempt))
     # Publish the discard separately from all seven scientific arms.
     call(TRAIN,"scripts/training_report.py",Path("runs",attempt),attempt,50)
     weights=Path("runs",attempt,"weights")
@@ -79,8 +86,17 @@ def train(label,steps,lr,keep_state=False,resume=False,attempt=None):
     cmd=[SMALL,"scripts/trainer.py",attempt,"--arm",arm,"--seed",seed,"--steps",steps,"--learning-rate",lr]
     if resume:cmd.append("--resume")
     if keep_state or resume:cmd.extend(["--state-freq",-1 if resume else steps])
-    record(f"{label}, {steps} steps, LR {lr:g}, full-weight {'native resume' if resume else 'DPO start'}. Run directory {folder}.")
-    call(*cmd)
+    receipt_path=folder/f"to-{steps}-run.json"
+    if receipt_path.is_file():
+        receipt=result(receipt_path)
+        if receipt["exit_code"] or (receipt["arm"],receipt["seed"],receipt["learning_rate"])!=(arm,int(seed),lr):
+            raise RuntimeError(f"Cannot reuse {receipt_path}")
+        configs=sorted((folder/"weights").glob("*/config.json"),key=lambda p:p.stat().st_mtime_ns)
+        if (folder/f"summary-{steps}"/"training-summary.json").is_file():
+            return configs[-1].parent,folder/f"summary-{steps}"
+    else:
+        record(f"{label}, {steps} steps, LR {lr:g}, full-weight {'native resume' if resume else 'DPO start'}. Run directory {folder}.")
+        call(*cmd)
     call(TRAIN,"scripts/training_report.py",folder,label,steps)
     receipt=result(folder/f"to-{steps}-run.json")
     record(f"{label}, {steps} steps completed in {receipt['wall_seconds']:.1f} seconds, whole-device peak {receipt['peak_device_MiB']} MiB.")
@@ -90,13 +106,21 @@ def train(label,steps,lr,keep_state=False,resume=False,attempt=None):
     return configs[-1].parent,folder/f"summary-{steps}"
 
 def evaluate(label,model):
-    call(SMALL,"scripts/evaluate_run.py",label,model)
     root=Path("artifacts",label)
+    marker=root/"evaluation-complete.json"
+    if marker.is_file():
+        assert result(marker)["model"]==str(model.resolve())
+        return
+    call(SMALL,"scripts/evaluate_run.py",label,model)
     assert len(result(root/"e1-summary.json"))==6 and (root/"behavior-bootstrap.npz").is_file()
+    json_write(marker,dict(model=str(model.resolve())))
     publish(f"{label} final evaluation complete. Tables A through E updated.")
 
 def run(attempt):
     b=freeze(attempt)
+    if (EVIDENCE/"movement-gate.json").exists():
+        gate=result(EVIDENCE/"movement-gate.json")
+        return remainder(b["steps"],gate["learning_rate"],gate["control_attempt"],gate)
     protocol("2a")
     steps=b["steps"];lr=2e-6;control_attempt="C-s1"
     model,summary=train("C-s1",steps,lr,keep_state=True)
@@ -111,8 +135,8 @@ def run(attempt):
     if collapse(summary):
         record("C-s1 triggered the one permitted learning-rate restart on its training reward alone. Both final deciles were below half the initial mean or the curve was nonfinite.")
         control_attempt="C-s1-restart";lr/=2
-        archive=Path("archive/stability-restart");archive.mkdir(parents=True)
-        shutil.move("artifacts/C-s1",archive/"C-s1")
+        archive=Path("archive/stability-restart");archive.mkdir(parents=True,exist_ok=True)
+        if not (archive/"C-s1").exists():shutil.move("artifacts/C-s1",archive/"C-s1")
         model,summary=train("C-s1",steps,lr,keep_state=True,attempt=control_attempt)
     else:
         record("Control training reward passed the pre-evaluation stability check. Retained the predeclared learning rate.")
@@ -120,20 +144,23 @@ def run(attempt):
     fa_model,_=train("FA-s1",steps,lr,keep_state=True)
     evaluate("FA-s1",fa_model)
     gate=result(summary/"gate.json")
-    json_write(EVIDENCE/"movement-gate.json",dict(**gate,steps=steps,control_attempt=control_attempt))
+    json_write(EVIDENCE/"movement-gate.json",dict(**gate,steps=steps,control_attempt=control_attempt,learning_rate=lr))
     text=", ".join(f"{k} {v['change']:+.4f}" for k,v in gate["levels"].items())
     publish(f"Movement gate {'passed' if gate['passes'] else 'failed'} at B={steps}. C-s1 prefilter changes: {text}.")
+    remainder(steps,lr,control_attempt,gate)
+
+def remainder(steps,lr,control_attempt,gate):
     protocol("2b")
     if gate["passes"]:
         for label in ("C-s2","F-s1","A-s1","FA-s2","O-s1"):
             model,_=train(label,steps,lr)
             evaluate(label,model)
     else:
-        archive=Path("archive/budget-B");archive.mkdir(parents=True)
+        archive=Path("archive/budget-B");archive.mkdir(parents=True,exist_ok=True)
         for filename in ("RESULTS.md","results.json"):
-            shutil.copy2(filename,archive/filename)
+            if not (archive/filename).exists():shutil.copy2(filename,archive/filename)
         for label,attempt in (("C-s1",control_attempt),("FA-s1","FA-s1")):
-            shutil.move(Path("artifacts",label),archive/label)
+            if not (archive/label).exists():shutil.move(Path("artifacts",label),archive/label)
             model,_=train(label,3*steps,lr,resume=True,attempt=attempt)
             evaluate(label,model)
         model,_=train("C-s2",3*steps,lr)
