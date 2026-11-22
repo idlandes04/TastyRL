@@ -165,14 +165,14 @@ class Comparisons:
             for arm in self.arms:
                 if arm in ("C","DPO"):continue
                 for key in CAPABILITY:
-                    if key=="MATH":key="MATH_flex"
+                    if tb=="F2" and key=="MATH":key="MATH_flex"
                     a=self.delta(arm,"C",key);floor=self.noise(key,tb=="F2")
                     margin=max(2*floor,.02) if tb=="F2" else floor
                     self.add(tb,"L6",arm+" minus C",key,a,threshold=-margin)
                     lo,hi=np.quantile(a[1:],[.025,.975])
                     signed.append(1 if lo>=-margin else -1 if hi< -margin else 0)
             self.note(tb,"L6","MET" if all(v==1 for v in signed) else ("REVERSED" if tb=="F2" else "NOT MET") if -1 in signed else "INCONCLUSIVE")
-        self.combine(tb,"L7",[self.add(tb,"L7","FA minus C",key,self.delta("FA","C",key)) for key in ("GSM8K","MATH_flex","IFEval")],any_of=True)
+        self.combine(tb,"L7",[self.add(tb,"L7","FA minus C",key,self.delta("FA","C",key)) for key in ("GSM8K","MATH_flex" if tb=="F2" else "MATH","IFEval")],any_of=True)
 
     def write(self):
         self.original();self.amended()

@@ -211,3 +211,5 @@ All new DPO/RLVR1/Instruct behavioral probes use scripts/behavior.py eval --labe
 | F2-paired | The L4 comparator is max(C, DPO, 0.5), recomputed in each paired bootstrap draw; L4b only uses the two-turn condition. L1-G3/G4 and L3b/c use the amended families. |
 
 Phase 1 budget calculation is frozen in scripts/phase1_budget.py. Divide the successful discarded run's entire wall time by 50, reserve 10% of the 3.5-hour cap for variation and checkpointing, then round the budget down to a multiple of ten steps for complete deciles. Verify exactly 12,800 distinct rollouts first. All arms start again from DPO. The movement gate uses the pre-filter values described above.
+
+Under B1, amended decision Table F2 uses MATH exact_match_flex throughout. The original Table F remains separately labeled and retains its original exact_match metric and original L4b conditions for historical comparison.
