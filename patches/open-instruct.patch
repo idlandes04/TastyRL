@@ -1,8 +1,16 @@
 diff --git a/open_instruct/data_loader.py b/open_instruct/data_loader.py
-index 6391fd0..a13d044 100644
+index 6391fd0..164939c 100644
 --- a/open_instruct/data_loader.py
 +++ b/open_instruct/data_loader.py
-@@ -627,7 +627,8 @@ def accumulate_inference_batches(
+@@ -516,6 +516,7 @@ def add_prompt_to_generator(
+             generation_config=generation_config,
+             index=index,
+             prompt_id=f"{epoch_number}_{index}",
++            sample_stream=example.get("_taste_stream"),
+             is_eval=is_eval,
+         )
+     )
+@@ -627,7 +628,8 @@ def accumulate_inference_batches(
                  f"[Data Preparation Thread] Prompt solved at {percent_solved}, will be excluded from resampling, total no resampled: {total_no_resampled}"
              )
  
@@ -12,7 +20,7 @@ index 6391fd0..a13d044 100644
              if not active_sampling:
                  num_prompts_sampled += 1
                  progress_bar.update(1)
-@@ -926,30 +927,35 @@ class DataPreparationActor:
+@@ -926,30 +928,35 @@ class DataPreparationActor:
              logger.info(f"[DataPreparationActor] Restored state: training_step={self.training_step}")
  
          self._executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="DataPrepActor")
@@ -60,7 +68,7 @@ index 6391fd0..a13d044 100644
                  self.generation_config,
                  num_prompts=self.global_batch_size,
                  model_dims=self.model_dims,
-@@ -958,7 +964,7 @@ class DataPreparationActor:
+@@ -958,7 +965,7 @@ class DataPreparationActor:
                  actor_manager=self.actor_manager,
                  active_sampling=self.config.active_sampling,
                  filter_zero_std_samples=self.config.filter_zero_std_samples,
@@ -69,7 +77,7 @@ index 6391fd0..a13d044 100644
                  no_resampling_pass_rate=self.config.no_resampling_pass_rate,
                  iter_dataloader=self.iter_dataloader,
                  param_prompt_Q=self.param_prompt_Q,
-@@ -1043,7 +1049,8 @@ class DataPreparationActor:
+@@ -1043,7 +1050,8 @@ class DataPreparationActor:
                  torch.tensor(lookup_advantages[packed_mask], dtype=torch.float32)
                  for packed_mask in packed_sequences.response_masks
              ]
@@ -79,6 +87,18 @@ index 6391fd0..a13d044 100644
  
              collated_data = prepare_collated_data_for_workers(
                  packed_sequences, self.dp_world_size, self.per_device_train_batch_size, self.tokenizer.pad_token_id
+diff --git a/open_instruct/data_types.py b/open_instruct/data_types.py
+index b6f6584..f246a46 100644
+--- a/open_instruct/data_types.py
++++ b/open_instruct/data_types.py
+@@ -74,6 +74,7 @@ class PromptRequest:
+     index: int
+     prompt_id: str
+     is_eval: bool = False
++    sample_stream: tuple[int,int,int] | None = None
+ 
+ 
+ @dataclass
 diff --git a/open_instruct/grpo_fast.py b/open_instruct/grpo_fast.py
 index 0b71f5d..550e499 100644
 --- a/open_instruct/grpo_fast.py
@@ -250,10 +270,20 @@ index 1779595..91cfa73 100644
      "b200": {"flops": 2250e12, "memory_size": 192e9, "memory_bandwidth": 8e12},  # 8 TB/s HBM3e
      "h100": {"flops": 990e12, "memory_size": 80e9, "memory_bandwidth": 3.35e12},  # 3.35 TB/s HBM3
 diff --git a/open_instruct/vllm_utils.py b/open_instruct/vllm_utils.py
-index 5543127..6c25cf0 100644
+index 5543127..964333a 100644
 --- a/open_instruct/vllm_utils.py
 +++ b/open_instruct/vllm_utils.py
-@@ -529,6 +529,10 @@ async def compute_rewards(
+@@ -466,6 +466,9 @@ def add_request(actor: "LLMRayActor", request: PromptRequest) -> None:
+ 
+     for j in range(request.generation_config.n):
+         seed = request.generation_config.seed + j if request.generation_config.seed is not None else None
++        if request.sample_stream is not None:
++            from sample_stream import sample_seed
++            seed = sample_seed(*request.sample_stream, j)
+         sub_sampling_params = dataclasses.replace(sampling_params, seed=seed)
+         sub_request_id = f"{request_id}_{j}"
+         actor.active_tasks[sub_request_id] = asyncio.run_coroutine_threadsafe(
+@@ -529,6 +532,10 @@ async def compute_rewards(
      example = dataset[index_map[result.index]]
      decoded_responses = actor.llm_engine.tokenizer.batch_decode(result.responses, skip_special_tokens=True)
  
@@ -264,7 +294,7 @@ index 5543127..6c25cf0 100644
      k = len(result.responses)
      k_ground_truths = [example[GROUND_TRUTHS_KEY]] * k
      k_datasets = [example[VERIFIER_SOURCE_KEY]] * k
-@@ -666,6 +670,7 @@ class LLMRayActor:
+@@ -666,6 +673,7 @@ class LLMRayActor:
              logger.debug(f"creating LLM with bundle_indices={bundle_indices}")
  
          engine_args = vllm.AsyncEngineArgs(*args, **kwargs)
@@ -272,7 +302,7 @@ index 5543127..6c25cf0 100644
          engine_args.disable_log_stats = True
          engine_args.disable_cascade_attn = True
  
-@@ -816,6 +821,10 @@ class LLMRayActor:
+@@ -816,6 +824,10 @@ class LLMRayActor:
              )
          )
  

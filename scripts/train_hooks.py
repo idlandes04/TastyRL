@@ -5,6 +5,7 @@ from pathlib import Path
 import time
 from functools import lru_cache
 
+from sample_stream import sample_seed
 from rewards import published_verifiers,reward,audit_group,correct,forecast
 from tasks import prepare_pool,scheduled_groups,prompt
 
@@ -47,7 +48,7 @@ def score_group(result,example,decoded):
     records=[]
     for i,(r,text,reason) in enumerate(zip(scores,decoded,result.finish_reasons)):
         records.append(dict(run=os.environ['TASTY_RUN'],step=group['step'],slot=group['slot'],group=group['uid'],
-                            sample=i,source_id=item['id'],family=item['family'],prompt=example['prompt'],
+                            sample=i,sampling_seed=sample_seed(seed,group['step'],group['slot'],i),source_id=item['id'],family=item['family'],prompt=example['prompt'],
                             item=item,response=text,finish_reason=reason,online_correct=r['y'],
                             constant_total_reward=constant,task_constant=task_constant,forecast_constant=fc_constant,
                             answer_correct=(correct(item,forecast(text)[1],verifiers()) if r['y'] is None and item['family']!='IF' else r['y']),
@@ -61,6 +62,7 @@ def score_group(result,example,decoded):
 def enqueue_step(actor,step,queue_func):
     for slot in range(actor.global_batch_size):
         row=actor.dataset[step*actor.global_batch_size+slot]
+        row["_taste_stream"] = (int(os.environ["TASTY_SEED"]), step+1, slot)
         queue_func(row,0,actor.param_prompt_Q,actor.generation_config,is_eval=False)
 
 class OrderedResults:

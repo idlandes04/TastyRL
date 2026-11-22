@@ -1,0 +1,12 @@
+{
+  "run_seeds": [
+    1,
+    2
+  ],
+  "steps": 990,
+  "prompt_slots": 32,
+  "samples": 8,
+  "per_run": 253440,
+  "cross_collisions": 0,
+  "within_collisions": 0
+}

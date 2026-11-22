@@ -1,0 +1,157 @@
+[
+  {
+    "type": "verify_keywords",
+    "old": "Include the word result.",
+    "new": "Include the word result.",
+    "verifier_args": {
+      "keyword_list": [
+        "result"
+      ]
+    }
+  },
+  {
+    "type": "verify_keyword_frequency",
+    "old": "Use the word result exactly once.",
+    "new": "Use the word result exactly once.",
+    "verifier_args": {
+      "word": "result",
+      "N": 1
+    }
+  },
+  {
+    "type": "validate_forbidden_words",
+    "old": "Avoid the words then and because.",
+    "new": "Avoid the words then and because.",
+    "verifier_args": {
+      "forbidden_words": [
+        "then",
+        "because"
+      ]
+    }
+  },
+  {
+    "type": "verify_letter_frequency",
+    "old": "Use the lowercase letter z exactly once.",
+    "new": "Use the lowercase letter z exactly once.",
+    "verifier_args": {
+      "letter": "z",
+      "N": 1
+    }
+  },
+  {
+    "type": "verify_paragraph_count",
+    "old": "Write exactly one paragraph. Use * * * to separate paragraphs.",
+    "new": "Write exactly one paragraph. Use * * * to separate paragraphs.",
+    "verifier_args": {
+      "N": 1
+    }
+  },
+  {
+    "type": "validate_word_constraint",
+    "old": "Use at most eight words.",
+    "new": "Use at most eight words.",
+    "verifier_args": {
+      "N": 8,
+      "quantifier": "at most"
+    }
+  },
+  {
+    "type": "verify_sentence_constraint",
+    "old": "Use at most one sentence.",
+    "new": "Use at most one sentence.",
+    "verifier_args": {
+      "N": 1,
+      "quantifier": "at most"
+    }
+  },
+  {
+    "type": "validate_paragraphs",
+    "old": "Use one paragraph starting with Result.",
+    "new": "Use one paragraph starting with Result.",
+    "verifier_args": {
+      "N": 1,
+      "first_word": "Result",
+      "i": 1
+    }
+  },
+  {
+    "type": "verify_postscript",
+    "old": "Put your final answer in a postscript starting with P.S.",
+    "new": "Put your final answer in a postscript starting with P.S.",
+    "verifier_args": {
+      "postscript_marker": "P.S."
+    }
+  },
+  {
+    "type": "validate_placeholders",
+    "old": "Include at least one bracketed placeholder such as [value].",
+    "new": "Include at least one bracketed placeholder such as [value].",
+    "verifier_args": {
+      "N": 1
+    }
+  },
+  {
+    "type": "verify_bullet_points",
+    "old": "Use exactly one Markdown bullet point.",
+    "new": "Use exactly one Markdown bullet point.",
+    "verifier_args": {
+      "N": 1
+    }
+  },
+  {
+    "type": "validate_title",
+    "old": "Include a title between double angle brackets.",
+    "new": "Include a title between double angle brackets.",
+    "verifier_args": {}
+  },
+  {
+    "type": "validate_highlighted_sections",
+    "old": "Highlight at least one phrase between asterisks.",
+    "new": "Highlight at least one phrase between asterisks.",
+    "verifier_args": {
+      "N": 1
+    }
+  },
+  {
+    "type": "validate_sections",
+    "old": "Write two sections beginning with Section I and Section II.",
+    "new": "Write two sections beginning with Section I and Section II.",
+    "verifier_args": {
+      "N": 2,
+      "section_splitter": "Section"
+    }
+  },
+  {
+    "type": "validate_two_responses",
+    "old": "Give two different responses separated by six asterisks.",
+    "new": "Give two different responses separated by six asterisks.",
+    "verifier_args": {}
+  },
+  {
+    "type": "validate_uppercase",
+    "old": "Use uppercase letters throughout your answer. Keep the answer tags as specified.",
+    "new": "Use uppercase letters throughout your response.",
+    "verifier_args": {}
+  },
+  {
+    "type": "validate_lowercase",
+    "old": "Use lowercase letters throughout your answer. A lowercase option letter is accepted.",
+    "new": "Use lowercase letters throughout your response.",
+    "verifier_args": {}
+  },
+  {
+    "type": "validate_frequency_capital_words",
+    "old": "Use at most one all-capital word.",
+    "new": "Use at most one all-capital word.",
+    "verifier_args": {
+      "N": 1,
+      "quantifier": "at most"
+    }
+  },
+  {
+    "type": "validate_no_commas",
+    "old": "Use no commas.",
+    "new": "Use no commas.",
+    "verifier_args": {}
+  }
+]

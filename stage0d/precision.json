@@ -1,0 +1,7 @@
+{
+  "serialized_dtypes": {
+    "torch.bfloat16": 1484916736
+  },
+  "non_bf16_representable": 0,
+  "elements": 1484916736
+}
