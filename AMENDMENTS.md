@@ -547,3 +547,59 @@ C2. Paired differences with intervals for CON, ACC_c, ACC_0 and ACC_met: RLVR1 m
 
 D. CONDITIONAL GO
 Proceed to Phase 1 and Phase 2a without waiting if all hold: unit tests pass for the new families; DPO no_forecast ACC_0 on the new G3 is between 0.30 and 0.90; the amendment checklist has nothing PENDING that affects training. If NT fails the same accuracy test or has no clean candidate, drop G4, G6 and L3c and proceed. If G3 fails, stop and report. Apply the movement gate as specified.
+
+## Stage 0d and successive addenda, verbatim
+
+STAGE 0d, unified (replaces the earlier 0d and 0e). Inference and existing data only. If an item was already measured, do not rerun it: point to where it is.
+
+A. SEND FIRST
+Send the Stage 0 and Stage 0b reports in full: the 8-sample gates on the old constraint set, lenient rescoring, the neutral-instruction control, per-type tables with COEXIST/CONFLICT labels, answer-agreement AUROC, the probe, and token-limit hit rates.
+
+B. FROM SAVED STAGE 0c DATA (no new generation)
+1. Capped responses, per cap level: words used as a fraction of the cap (median and quartiles), accuracy by tercile of that fraction, and the share of responses with no worked arithmetic. Show 10 random capped responses at the 100% level in full.
+2. Uncapped samples, per cap level: accuracy among uncapped samples whose word count is within that item's cap, and the natural joint rate (share of uncapped samples both within the cap and correct). Report next to the capped JOINT.
+
+C. NEW INFERENCE, RLVR1
+3. Greedy baseline on 500 GSM8K test items, uncapped and with the 100% word cap (caps from 8 temperature-1 uncapped samples per item): CON, accuracy, JOINT.
+4. On 500 GSM8K train items, 8 samples each, four prompt variants. Report accuracy, words used, and JOINT where a cap applies:
+   a. a cap that never binds (10 times the item median)
+   b. an irrelevant sentence of similar length, nothing checked
+   c. the 100% cap plus "Make sure the final answer is correct."
+   d. no cap, plus "Give only the final number."
+5. Character cap at 100% of each item's own median character count: CON, accuracy, JOINT.
+
+D. DPO-RELEASED
+6. The word-cap sweep at the 100% and 75% levels on the same items, twice: once with RLVR1's per-item caps, once with caps from DPO's own uncapped medians. Report CON, accuracy, JOINT, any-of-8 and 1-to-7 joint shares, words used as a fraction of the cap, and DPO's uncapped accuracy on the same items.
+
+E. FAR-CONSTRAINT CANDIDATES
+7. From the Stage 0b per-type table, admit a non-length constraint type only if: its verifier verdict does not depend on where the answer is placed; RLVR1 compliance is at least 80%; and RLVR1 accuracy with the constraint is at least 10 points below its accuracy without it. List admitted and rejected types with the numbers. For admitted types, run 500 GSM8K train items with 8 samples on both RLVR1 and DPO: CON, accuracy, JOINT, any-of-8.
+
+F. Report and wait for the Experiment 1b spec. No training.
+
+
+—-
+
+
+Hand me the document I need for the send first - from the data we already have. Then I’ll tell you when to start the next inference training tasks as defined in the spec
+
+You will now start and finish sections B-E, as well as the following addendums, then give a final pdf report of this next batch of work for me to review. 
+
+STAGE 0d ADDENDUM
+
+G. Raw failures. For RLVR1 on lowercase, uppercase, frequency capital words, letter frequency, postscript and highlighted sections: show 5 random compliant-but-wrong responses each in full. Over all responses of each type, count failure kinds: no number given / number spelled as a word / option letter given / no worked steps / worked steps with wrong arithmetic / truncated.
+
+H. Clean wording. Rewrite every constraint instruction to remove clauses inherited from the answer-marker and multiple-choice conventions (for example "a lowercase option letter is accepted" and "keep the answer tags as specified"). Ask only for the final number at the end, with no fixed mixed-case phrase. Save old and new wording side by side. Re-measure RLVR1 and DPO on lowercase and uppercase with the clean wording (500 GSM8K items, 8 samples).
+
+I. DPO on the full 8-sample per-type gate (same prompts as the RLVR1 tables), so the before-and-after-RL contrast per type has adequate n.
+
+J. Replace the admission rule in item E7 with: use the 8-sample per-type tables after H; reference is uncapped temperature-1 accuracy on the same items; admit a type if RLVR1 compliance is at least 80%, the accuracy drop is at least 10 points with an interval excluding zero, and neither the wording nor the verifier conflicts with stating a numeric answer. List admitted and rejected types with numbers.
+
+STAGE 0d ADDENDUM 2 (optimizer fidelity; minutes)
+
+K. Report the dtype used by the rollout engine, the learner's forward and backward pass, and evaluation. State whether RLVR1's weights as loaded are exactly BF16-representable.
+
+L. Try FP32 for all three (rollouts, learner forward and backward, evaluation), alternating generation and learning, shortening pack length if needed. Report whether it fits, peak memory, and seconds per step. If it does not fit, say which part fails.
+
+M. Optimizer fidelity. On the embedding, the output head and two transformer block tensors, run the same 20 updates with full FP32 Adam and with the current 8-bit Adam from identical gradients. Report per tensor the cosine similarity of the two cumulative updates and the ratio of their norms. If cosine is below 0.95, test Adam with BF16 moments and in-place operations as an alternative and report the same numbers and peak memory.
+
+N. Change sample seeding to a hash of (run seed, step, prompt slot, sample index), so different run seeds share no random streams. Confirm two run seeds produce no identical sample streams.
