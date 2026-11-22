@@ -34,6 +34,15 @@ def main():
             reuse.append(dict(model=model,phase=phase,measurement_links=len(links),new_prompts=len(primary),
                 reused_links=len(links)-len(primary)))
             assert len(links)==len(sc) and [(r['key'],r['case']) for r in links]==[(r['key'],r['case']) for r in sc]
+    bdraw=json.loads((ROOT/'B-examples.json').read_text())
+    cap_samples={r['key']:r['samples'] for r in read('stage0c/caps.jsonl')}
+    assert all(r['level']==100 and r['text']==cap_samples[r['key']][r['sample']]['text'] for r in bdraw)
+    raw_g=read(ROOT/'G-scored.jsonl')
+    gkey=lambda r:(r['type'],r['source'],r['id'],r['sample'])
+    index={gkey(r):r for r in raw_g}
+    assert len(index)==len(raw_g)
+    gdraw=json.loads((ROOT/'G-examples.json').read_text())
+    assert all(r['con'] and not r['correct'] and r==index[gkey(r)] for r in gdraw)
     assert len(json.loads((ROOT/'B-examples.json').read_text()))==10
     assert set(Counter(r['type'] for r in json.loads((ROOT/'G-examples.json').read_text())).values())=={5}
     assert len(json.loads((ROOT/'wording.json').read_text()))==len(json.loads((ROOT/'admission.json').read_text()))==19
