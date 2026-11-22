@@ -13,7 +13,7 @@ alltext=' '.join(p.extract_text() for p in pdf.pages)
 for h in ('B1  /','B2  /','Greedy test','DPO word-cap sweep','Clean lowercase','Admission of far','Admitted types','Pooled original gate','Numerical precision','Optimizer fidelity','Raw failure counts','Old and clean wording','Ten random responses'):
     assert h in alltext or ' '.join(h.split()) in ' '.join(alltext.split()),h
 bbox=subprocess.check_output(['pdftotext','-bbox',str(path),'-'])
-root=ET.fromstring(bbox);pages=list(root.iter('{*}page')) if False else root.findall('.//{*}page')
+root=ET.fromstring(bbox);pages=root.findall('.//{*}page')
 checks=[]
 for page in pages:
     w,h=float(page.get('width')),float(page.get('height'))
