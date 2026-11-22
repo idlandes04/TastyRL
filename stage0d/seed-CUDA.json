@@ -1,0 +1,5 @@
+{
+  "per_run": 256,
+  "floats_per_stream": 8,
+  "identical_stream_prefixes": 0
+}
