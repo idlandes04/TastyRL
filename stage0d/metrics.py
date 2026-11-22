@@ -108,8 +108,11 @@ def admission():
         con,acc,base=m.mean(0)
         reasons=[]
         if not compatible:reasons.append('numeric-ending witness failed')
-        if con<.8:reasons.append('compliance below 80%')
-        if drop.mean()<.1:reasons.append('drop below 10 points')
+        sample_count=8*len(rows)
+        con_hits=int(round(8*m[:,0].sum()))
+        loss_hits=int(round(8*drop.sum()))
+        if 5*con_hits<4*sample_count:reasons.append('compliance below 80%')
+        if 10*loss_hits<sample_count:reasons.append('drop below 10 points')
         if lo<=0:reasons.append('interval includes zero or negative effects')
         summary.append(dict(type=k,source=source,n=len(rows),con=con,acc=acc,base=base,drop=interval(drop.mean(),lo,hi),
             length_type=k in ('validate_word_constraint','verify_sentence_constraint'),compatible=bool(compatible),witness=text,admitted=not reasons,reasons=reasons))
