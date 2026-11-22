@@ -64,6 +64,21 @@ def new_document():
     heading('Reading the grids')
     paragraph('CON is the fraction of responses that pass the format check. Accuracy uses the published GSM8K last-number verifier. JOINT requires both. Any of 8 and 1–7 of 8 are fractions of prompt groups. Tables give percentages and 95% percentile intervals over 2,000 item-bootstrap draws. Differences are percentage points. Words, counts, times, memory and cosine similarities use the units in their headers.')
     paragraph(f"This batch scored {ver['unique_new_evaluation_samples']:,} new evaluation responses, in addition to the archived responses and separately logged engineering diagnostics. Each new temperature-1 prompt has eight independently seeded responses. Greedy prompts have one. The earlier full Stage 0 and 0b report remains in output/pdf/Taste-RL-Stage-0-and-0b.pdf.")
+    page('The same questions before and after RL','DPO and RLVR1 each answered the original 1,000 GSM8K and 500 ASDiv questions eight times per condition. The capped prompts use identical per-item word limits derived from RLVR1. All scores on this page use FP32 inference. Independent draws are paired by question for the intervals.')
+    old_sweep=json.loads(Path('stage0c/summary.json').read_text())
+    new_sweep=read_summary('DPO','derived')
+    for fam in ('gsm','asdiv'):
+        heading(family(fam)+' · DPO minus RLVR1, percentage points')
+        baseline=next(r for r in d if r['case']=='D-baseline' and r['family']==fam)
+        rows=[]
+        for level in (0,100,75):
+            previous=next(r for r in old_sweep if r['family']==fam and r['level']==level)
+            current=next(r for r in new_sweep if r['family']==fam and r['case']==f'D-RLVR1-{level}') if level else baseline
+            measures=[('Accuracy','acc','ACC')]+([('JOINT','joint','JOINT')] if level else [])
+            for label,metric,historical in measures:
+                comparison=pd[f"D/common-{fam}/{level or 'uncapped'}/{metric}"]
+                rows.append([str(level)+'% cap' if level else 'Uncapped',label,fmt(current[metric]),fmt(previous[historical]),fmt(comparison)])
+        table(['Condition','Metric','DPO (%)','RLVR1 (%)','DPO − RLVR1 (points)'],rows,[130,105,175,175,207])
     page('B1  /  How much of each word cap was used?','Saved RLVR1 FP32 Stage 0c samples. Each GSM8K row has 1,000 questions and 8,000 responses. Each ASDiv row has 500 questions and 4,000 responses. Caps are fractions of each item’s own median uncapped length, floored to a whole word with a minimum of five.')
     bsum=[r for r in get('B-summary.json') if r['family']!='all']
     table(['Dataset','Cap','Use Q1 (%)','Use median (%)','Use Q3 (%)','Accuracy low tercile','Accuracy middle','Accuracy high','No worked arithmetic'],[[family(r['family']),str(r['level'])+'%',*[fmt(r['metrics'][k]) for k in ('q25','median','q75','acc_low','acc_mid','acc_high','no_work')]] for r in bsum],[75,43,83,86,83,90,90,90,95],8.6)

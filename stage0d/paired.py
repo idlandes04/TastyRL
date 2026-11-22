@@ -25,6 +25,9 @@ def main():
     for v in ('C4a','C4b','C4c','C4d','C5'):out[v+'/accuracy']=paired(select(rl,v),base)
     previous=read('stage0c/scored.jsonl')
     for f in ('gsm','asdiv'):
+        uncapped={r['id']:sum(s['correct'] for s in r['samples'])/len(r['samples'])
+                  for r in previous if r['family']==f and r['level']==0}
+        out[f'D/common-{f}/uncapped/acc']=paired(select(dpo,'D-baseline','acc',f),uncapped)
         for l in (100,75):
             for m in ('acc','joint'):
                 old={r['id']:np.mean([s['correct'] and (m=='acc' or s['con']) for s in r['samples']])
