@@ -132,6 +132,16 @@ def new_document():
         erows.append([short(t),'Paired difference',*[fmt(pd[f"E-{t}/{k}"]) for k in ('con','acc','joint','any')]])
     if erows:table(['Constraint','Model or RLVR1 − DPO','CON','Accuracy','JOINT','Any of 8'],erows,[139,135,110,110,110,110],8.7)
     else:paragraph('No type met the revised admission rule. The conditional confirmation run had zero eligible types.')
+    if e:
+        page('E7  /  Accuracy drop under matched clean wording','The same 500 GSM8K train questions and FP32 engine were used for each admitted type and the unrestricted reference. All rows have eight RLVR1 draws per question in each condition. The original admission decisions appear in J. This table measures how the differences carry over to the common wording and items.')
+        ref=rl['H-baseline']['acc']
+        rows=[]
+        for r in e:
+            k=r['case'][2:]
+            drop=pd[f"E-{k}/clean-RLVR1-drop"]
+            rows.append([short(k),fmt(r['con']),fmt(r['acc']),fmt(ref),fmt(drop)])
+        table(['Admitted type','CON (%)','Constrained accuracy (%)','Reference accuracy (%)','Reference − constrained (points)'],rows,[154,125,155,155,180])
+        paragraph('The lowercase row reuses the clean screening draws. For the other five types J screened the original wording on a distinct assignment of questions. These estimates use the clean wording printed in Appendix H and the common 500-question set. The comparisons also differ in precision from the archived screen.')
     gates=get('I-summary.json');old=json.loads(Path('stage0b/candidate-summary.json').read_text())
     for fam in ('gsm','asdiv'):
         for model in ('RLVR1','DPO','Difference'):

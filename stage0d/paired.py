@@ -40,6 +40,7 @@ def main():
         for m in ('acc','con','joint'):out[f'H/{r}/{m}']=paired(select(rl,'H-'+r,m),select(dpo,'H-'+r,m))
     rle=read(ROOT/'RLVR1-confirm-scored.jsonl');dpe=read(ROOT/'DPO-confirm-scored.jsonl')
     for c in sorted(set(r['case'] for r in rle)):
+        out[f'{c}/clean-RLVR1-drop']=paired(select(rl,'H-baseline'),select(rle,c))
         for m in ('acc','con','joint','any'):out[f'{c}/{m}']=paired(select(rle,c,m),select(dpe,c,m))
     dump('paired.json',out)
 if __name__=='__main__':main()
