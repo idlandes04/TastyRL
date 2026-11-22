@@ -126,6 +126,9 @@ def new_document():
             if model!='Difference':h+=['Token limit','Joint count'];w+=[78,58]
             table(h,rows,w,8.0)
             if model!='Difference':paragraph('Zero-joint types: '+(', '.join(short(k) for k,v in gates[fam].items() if k!='all' and (old[fam]['types'][k] if model=='RLVR1' else v['DPO'])['observed_joint_successes']==0) or 'none')+'.')
+    page('I  /  Pooled original gate','Across GSM8K and ASDiv there are 4,500 prompts and 3,549 distinct source questions. Each checkpoint generated 36,000 responses. The pooled estimate weights each prompt equally; intervals resample the source questions.')
+    pooled=get('I-pooled.json')
+    table(['Checkpoint or paired difference','CON','Accuracy','JOINT','Any of 8','1–7 of 8','Token limit'],[[ck,*[fmt(rec[k]) for k in ('CON','ACC_c','JOINT','any','mixed','cap')]] for ck,rec in [('DPO',pooled['DPO']),('RLVR1',old['combined']['aggregate']),('RLVR1 minus DPO',pooled['delta'])]],[130,105,105,105,105,105,105])
     technical()
     failure_tables()
     wording()
