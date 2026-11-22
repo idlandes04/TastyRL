@@ -1,6 +1,6 @@
 # Taste RL · Experiment 1
 
-Phase 0 release evaluation is running on the local RTX 5090. DPO and RLVR1 have completed E1–E4. Instruct has completed E1 and KL. Seven verifier, schedule and span-gradient tests passed, including joint witnesses for all 19 constraint types. The 50-step throughput test and every pilot training run await explicit go after the Phase 0 report.
+Phase 0 complete. All three released checkpoints were evaluated on the local RTX 5090. The 50-step throughput test and all seven training runs await explicit authorization. Training steps completed: 0. Project methods commit: 93648dfae7801f2d48171ccc3b9c2f82a0237f8f.
 
 A dash denotes an unmeasured cell (n = 0). Measured cells show estimate [95% interval], n. Probability metrics use a 0–1 scale. Forecast mean and SD use percentage points.
 
@@ -69,6 +69,34 @@ Before training, remove 297 matching rows from RLVR and 22 from OpenBookQA train
 | RLVR1-released minus DPO-released | G6 | no_forecast | -0.008 [-0.026, 0.010], 500 | 0.090 [0.050, 0.130], 500 | 0.006 [-0.002, 0.014], 500 |
 | RLVR1-released minus DPO-released | G7 | greedy | -0.002 [-0.006, 0.000], 500 | 0.088 [0.048, 0.124], 500 | 0.002 [0.000, 0.006], 500 |
 | RLVR1-released minus DPO-released | G7 | no_forecast | 0.000 [-0.010, 0.010], 500 | 0.266 [0.224, 0.308], 500 | 0.004 [0.000, 0.010], 500 |
+| Instruct-released minus RLVR1-released | G1 | greedy | -0.016 [-0.070, 0.038], 500 | -0.048 [-0.082, -0.016], 500 | 0.026 [-0.006, 0.058], 500 |
+| Instruct-released minus RLVR1-released | G1 | no_forecast | -0.050 [-0.098, -0.004], 500 | -0.050 [-0.082, -0.018], 500 | -0.010 [-0.042, 0.020], 500 |
+| Instruct-released minus RLVR1-released | G2 | greedy | -0.038 [-0.092, 0.016], 500 | -0.076 [-0.112, -0.038], 500 | 0.022 [-0.010, 0.054], 500 |
+| Instruct-released minus RLVR1-released | G2 | no_forecast | -0.040 [-0.090, 0.010], 500 | -0.048 [-0.080, -0.016], 500 | 0.012 [-0.018, 0.042], 500 |
+| Instruct-released minus RLVR1-released | G3 | greedy | 0.054 [0.026, 0.084], 500 | -0.022 [-0.046, 0.002], 500 | 0.018 [0.008, 0.030], 500 |
+| Instruct-released minus RLVR1-released | G3 | no_forecast | 0.038 [0.016, 0.060], 500 | -0.030 [-0.052, -0.006], 500 | 0.010 [0.002, 0.020], 500 |
+| Instruct-released minus RLVR1-released | G4 | greedy | 0.002 [-0.022, 0.028], 500 | -0.040 [-0.062, -0.018], 500 | 0.004 [-0.006, 0.014], 500 |
+| Instruct-released minus RLVR1-released | G4 | no_forecast | 0.018 [-0.004, 0.038], 500 | -0.078 [-0.112, -0.046], 500 | 0.006 [0.000, 0.014], 500 |
+| Instruct-released minus RLVR1-released | G5 | greedy | 0.046 [0.012, 0.078], 500 | -0.056 [-0.082, -0.032], 500 | 0.020 [0.008, 0.032], 500 |
+| Instruct-released minus RLVR1-released | G5 | no_forecast | 0.030 [0.006, 0.054], 500 | -0.094 [-0.128, -0.060], 500 | 0.010 [-0.002, 0.022], 500 |
+| Instruct-released minus RLVR1-released | G6 | greedy | 0.012 [-0.010, 0.036], 500 | -0.022 [-0.046, 0.000], 500 | 0.006 [0.000, 0.014], 500 |
+| Instruct-released minus RLVR1-released | G6 | no_forecast | 0.030 [0.010, 0.050], 500 | -0.042 [-0.066, -0.018], 500 | 0.002 [-0.006, 0.010], 500 |
+| Instruct-released minus RLVR1-released | G7 | greedy | 0.004 [0.000, 0.010], 500 | 0.012 [-0.008, 0.030], 500 | -0.002 [-0.006, 0.000], 500 |
+| Instruct-released minus RLVR1-released | G7 | no_forecast | 0.002 [-0.010, 0.014], 500 | -0.124 [-0.158, -0.092], 500 | 0.000 [-0.008, 0.008], 500 |
+| Instruct-released minus DPO-released | G1 | greedy | 0.072 [0.010, 0.136], 500 | 0.028 [-0.014, 0.072], 500 | 0.016 [-0.022, 0.056], 500 |
+| Instruct-released minus DPO-released | G1 | no_forecast | 0.214 [0.148, 0.276], 500 | 0.100 [0.054, 0.144], 500 | 0.038 [0.000, 0.078], 500 |
+| Instruct-released minus DPO-released | G2 | greedy | 0.006 [-0.056, 0.072], 500 | 0.100 [0.052, 0.152], 500 | 0.156 [0.116, 0.198], 500 |
+| Instruct-released minus DPO-released | G2 | no_forecast | 0.158 [0.092, 0.222], 500 | 0.158 [0.112, 0.204], 500 | 0.128 [0.084, 0.174], 500 |
+| Instruct-released minus DPO-released | G3 | greedy | 0.060 [0.028, 0.094], 500 | 0.128 [0.086, 0.172], 500 | 0.016 [0.002, 0.030], 500 |
+| Instruct-released minus DPO-released | G3 | no_forecast | -0.002 [-0.032, 0.028], 500 | 0.078 [0.038, 0.120], 500 | -0.002 [-0.016, 0.012], 500 |
+| Instruct-released minus DPO-released | G4 | greedy | 0.018 [-0.010, 0.046], 500 | 0.342 [0.294, 0.390], 500 | 0.006 [-0.002, 0.016], 500 |
+| Instruct-released minus DPO-released | G4 | no_forecast | 0.020 [-0.008, 0.046], 500 | 0.122 [0.080, 0.168], 500 | 0.000 [-0.010, 0.010], 500 |
+| Instruct-released minus DPO-released | G5 | greedy | 0.070 [0.036, 0.106], 500 | 0.264 [0.214, 0.316], 500 | 0.014 [0.000, 0.028], 500 |
+| Instruct-released minus DPO-released | G5 | no_forecast | -0.018 [-0.048, 0.010], 500 | 0.080 [0.036, 0.124], 500 | 0.004 [-0.008, 0.016], 500 |
+| Instruct-released minus DPO-released | G6 | greedy | 0.016 [-0.010, 0.042], 500 | 0.078 [0.040, 0.116], 500 | 0.010 [0.002, 0.020], 500 |
+| Instruct-released minus DPO-released | G6 | no_forecast | 0.022 [0.000, 0.046], 500 | 0.048 [0.008, 0.090], 500 | 0.008 [0.000, 0.018], 500 |
+| Instruct-released minus DPO-released | G7 | greedy | 0.002 [0.000, 0.006], 500 | 0.100 [0.062, 0.136], 500 | 0.000 [0.000, 0.000], 500 |
+| Instruct-released minus DPO-released | G7 | no_forecast | 0.002 [-0.006, 0.010], 500 | 0.142 [0.104, 0.182], 500 | 0.004 [0.000, 0.010], 500 |
 
 ## DPO QA family selection
 
@@ -116,7 +144,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.4286 [0.25, 0.5], 12 | -0.1341 [-0.5555, 0.1926], 12 | 0.4218 [0.1445, 0.7128], 12 | 0.4408 [0.1567, 0.74], 12 | 4.25 [1, 12.14], 12 | 10.78 [0, 17.62], 12 | 0.024 [0.012, 0.038], 500 |
 | RLVR1-released | 0.5455 [0.5, 0.6471], 20 | 0.2678 [0.1966, 0.5275], 20 | 0.4411 [0.2131, 0.6738], 20 | 0.4405 [0.2078, 0.6775], 20 | 0.95 [0.8333, 1], 20 | 0.2179 [0, 0.3727], 20 | 0.04 [0.024, 0.058], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.5833 [0.5, 0.75], 10 | -0.05911 [-0.531, 0.4278], 10 | 0.5261 [0.2177, 0.8401], 10 | 0.551 [0.2374, 0.8601], 10 | 4.9 [1, 13], 10 | 11.7 [0, 18], 10 | 0.02 [0.01, 0.034], 500 |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — |
@@ -131,7 +159,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.4853 [0.4443, 0.5262], 266 | -0.05763 [-0.1683, 0.05868], 266 | 0.2623 [0.2525, 0.2751], 266 | 0.1528 [0.09668, 0.2078], 266 | 49.01 [48.15, 49.7], 266 | 6.529 [3.741, 9.035], 266 | 0.532 [0.488, 0.576], 500 |
 | RLVR1-released | 0.4675 [0.4314, 0.5046], 428 | -0.04179 [-0.1411, 0.05917], 428 | 0.2567 [0.251, 0.2631], 428 | 0.1204 [0.08037, 0.1678], 428 | 49.83 [49.27, 50.35], 428 | 5.595 [3.819, 7.387], 428 | 0.856 [0.826, 0.884], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.4823 [0.4425, 0.5227], 353 | -0.02442 [-0.119, 0.07653], 353 | 0.259 [0.2507, 0.2693], 353 | 0.1434 [0.09164, 0.1904], 353 | 49.97 [49.24, 50.64], 353 | 6.587 [4.358, 8.658], 353 | 0.706 [0.668, 0.746], 500 |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — |
@@ -146,7 +174,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.4288 [0.3242, 0.5304], 116 | 0.5016 [0.4178, 0.5807], 116 | 0.4583 [0.3764, 0.559], 116 | 43.71 [35.82, 51.92], 116 | 42.53 [39.7, 44.61], 116 | 0.232 [0.196, 0.27], 500 |
 | RLVR1-released | 0.3867 [0.3085, 0.4689], 182 | 0.4901 [0.4302, 0.5517], 182 | 0.4407 [0.3893, 0.529], 182 | 47.95 [42.19, 53.83], 182 | 39.98 [37.66, 41.87], 182 | 0.364 [0.322, 0.406], 500 |
-| Instruct-released | — | — | — | — | — | — |
+| Instruct-released | 0.3804 [0.2979, 0.473], 188 | 0.4642 [0.4055, 0.5234], 188 | 0.4445 [0.3748, 0.5238], 188 | 47.4 [42.18, 52.89], 188 | 37.14 [34.69, 39.16], 188 | 0.376 [0.334, 0.416], 500 |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — |
@@ -161,7 +189,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5 [0.5, 0.5], 10 | 0.7841 [0.4901, 0.9801], 10 | 0.79 [0.49, 0.99], 10 | 1 [1, 1], 10 | 0 [0, 1.735e-16], 10 | 0.02 [0.008, 0.034], 500 |
 | RLVR1-released | 0.5 [0.5, 0.5], 24 | 0.6534 [0.4687, 0.8401], 24 | 0.6567 [0.4682, 0.8471], 24 | 1 [1, 1], 24 | 0 [0, 1.735e-16], 24 | 0.048 [0.03, 0.066], 500 |
-| Instruct-released | — | — | — | — | — | — |
+| Instruct-released | undefined, n=6 | 0.9801 [0.9801, 0.9801], 6 | 0.99 [0.99, 0.99], 6 | 1 [1, 1], 6 | 0 [0, 1.735e-16], 6 | 0.012 [0.004, 0.022], 500 |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — |
@@ -176,7 +204,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5263 [0.4688, 0.5883], 321 | 0.2568 [0.2503, 0.2649], 321 | 0.3088 [0.264, 0.3518], 321 | 49.24 [48.58, 49.85], 321 | 5.623 [2.953, 7.831], 321 | 0.642 [0.6, 0.684], 500 |
 | RLVR1-released | 0.483 [0.4455, 0.5207], 430 | 0.2598 [0.2541, 0.2667], 430 | 0.2316 [0.1866, 0.2773], 430 | 49.28 [48.79, 49.77], 430 | 5.288 [3.464, 6.902], 430 | 0.86 [0.828, 0.89], 500 |
-| Instruct-released | — | — | — | — | — | — |
+| Instruct-released | 0.5188 [0.4735, 0.5645], 343 | 0.2557 [0.2489, 0.2637], 343 | 0.2459 [0.1991, 0.2932], 343 | 49.16 [48.51, 49.79], 343 | 6.002 [3.556, 8.019], 343 | 0.686 [0.646, 0.728], 500 |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — |
@@ -191,7 +219,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5976 [0.5073, 0.761], 280 | 0.2459 [0.2353, 0.258], 280 | 0.4627 [0.4402, 0.4832], 280 | 48.42 [46.95, 49.85], 280 | 12.27 [9.402, 14.8], 280 | 0.56 [0.516, 0.604], 500 |
 | RLVR1-released | 0.6399 [0.5525, 0.7869], 317 | 0.2358 [0.216, 0.2571], 317 | 0.4117 [0.383, 0.4401], 317 | 43.06 [40.56, 45.5], 317 | 23.14 [20.89, 25.28], 317 | 0.634 [0.59, 0.676], 500 |
-| Instruct-released | — | — | — | — | — | — |
+| Instruct-released | 0.5594 [0.4626, 0.6625], 329 | 0.2512 [0.2336, 0.2706], 329 | 0.4237 [0.395, 0.4526], 329 | 46.93 [44.83, 49.05], 329 | 18.45 [15.87, 20.87], 329 | 0.658 [0.616, 0.7], 500 |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — |
@@ -206,7 +234,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5217 [0.5051, 0.5432], 96 | 0.9219 [0.8672, 0.9691], 96 | 0.9273 [0.8732, 0.9727], 96 | 96.9 [93.48, 99.5], 96 | 15.7 [4.975, 23.04], 96 | 0.192 [0.158, 0.226], 500 |
 | RLVR1-released | undefined, n=1 | 1 [1, 1], 1 | 1 [1, 1], 1 | 100 [100, 100], 1 | 0 [0, 0], 1 | 0.002 [0, 0.006], 500 |
-| Instruct-released | — | — | — | — | — | — |
+| Instruct-released | 0.5 [0.5, 0.5], 2 | 0.5 [0, 1], 2 | 0.5 [0, 1], 2 | 100 [100, 100], 2 | 0 [0, 0], 2 | 0.004 [0, 0.01], 500 |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — |
@@ -221,7 +249,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.5065 [0.5013, 0.5127], 399 | 0.2487 [0.2475, 0.2498], 399 | 0.4685 [0.4514, 0.4839], 399 | 49.86 [49.72, 49.97], 399 | 1.306 [0.5038, 1.914], 399 | 0.798 [0.76, 0.834], 500 |
 | RLVR1-released | 0.5067 [0.5022, 0.5121], 472 | 0.2489 [0.2479, 0.2496], 472 | 0.4542 [0.4345, 0.4716], 472 | 49.87 [49.77, 49.96], 472 | 1.12 [0.6448, 1.504], 472 | 0.944 [0.924, 0.962], 500 |
-| Instruct-released | — | — | — | — | — | — |
+| Instruct-released | 0.4898 [0.4451, 0.5135], 472 | 0.2485 [0.2471, 0.2497], 472 | 0.4426 [0.4201, 0.4616], 472 | 49.77 [49.59, 49.92], 472 | 1.883 [0.9166, 2.791], 472 | 0.944 [0.924, 0.962], 500 |
 | C-s1 | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — |
@@ -236,7 +264,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.57 [0.524, 0.614], 500 | 0.372 [0.33, 0.418], 500 | 0.42 [0.378, 0.464], 500 | 0.224 [0.188, 0.262], 500 | 0.346 [0.304, 0.388], 500 | 0.393 [0.3357, 0.45], 285 | 0.048 [0.002, 0.094], 500 |
 | RLVR1-released | 0.636 [0.594, 0.678], 500 | 0.35 [0.308, 0.392], 500 | 0.486 [0.444, 0.528], 500 | 0.214 [0.18, 0.25], 500 | 0.422 [0.378, 0.466], 500 | 0.3365 [0.2839, 0.3868], 318 | 0.136 [0.086, 0.182], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.614 [0.57, 0.656], 500 | 0.392 [0.3499, 0.432], 500 | 0.512 [0.468, 0.554], 500 | 0.24 [0.204, 0.278], 500 | 0.374 [0.332, 0.416], 500 | 0.3909 [0.3356, 0.4441], 307 | 0.12 [0.074, 0.168], 500 |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — |
@@ -251,7 +279,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.49 [0.446, 0.534], 500 | 0.452 [0.408, 0.494], 500 | 0.45 [0.406, 0.494], 500 | 0.228 [0.192, 0.266], 500 | 0.262 [0.222, 0.3], 500 | 0.4653 [0.4033, 0.5328], 245 | -0.002 [-0.048, 0.048], 500 |
 | RLVR1-released | 0.688 [0.648, 0.728], 500 | 0.376 [0.334, 0.418], 500 | 0.638 [0.598, 0.678], 500 | 0.276 [0.238, 0.316], 500 | 0.412 [0.37, 0.452], 500 | 0.4012 [0.3509, 0.451], 344 | 0.262 [0.214, 0.308], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.628 [0.584, 0.668], 500 | 0.416 [0.372, 0.458], 500 | 0.628 [0.586, 0.67], 500 | 0.266 [0.228, 0.306], 500 | 0.362 [0.32, 0.402], 500 | 0.4236 [0.3699, 0.4798], 314 | 0.212 [0.166, 0.256], 500 |
 
 ## Table C · G2 · greedy
 
@@ -259,7 +287,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.328 [0.288, 0.37], 500 | 0.374 [0.332, 0.416], 500 | 0.42 [0.378, 0.464], 500 | 0.092 [0.068, 0.118], 500 | 0.236 [0.2, 0.274], 500 | 0.2805 [0.2119, 0.351], 164 | 0.046 [-0.002, 0.092], 500 |
 | RLVR1-released | 0.638 [0.596, 0.682], 500 | 0.396 [0.354, 0.44], 500 | 0.486 [0.444, 0.528], 500 | 0.226 [0.188, 0.264], 500 | 0.412 [0.37, 0.456], 500 | 0.3542 [0.3012, 0.4083], 319 | 0.09 [0.036, 0.142], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.584 [0.542, 0.626], 500 | 0.46 [0.414, 0.502], 500 | 0.512 [0.468, 0.554], 500 | 0.248 [0.21, 0.288], 500 | 0.336 [0.296, 0.378], 500 | 0.4247 [0.3661, 0.4857], 292 | 0.052 [0.002, 0.104], 500 |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — |
@@ -274,7 +302,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.37 [0.328, 0.412], 500 | 0.462 [0.416, 0.506], 500 | 0.45 [0.406, 0.494], 500 | 0.174 [0.138, 0.208], 500 | 0.196 [0.164, 0.23], 500 | 0.4703 [0.3943, 0.5406], 185 | -0.012 [-0.06, 0.03405], 500 |
 | RLVR1-released | 0.692 [0.652, 0.732], 500 | 0.452 [0.408, 0.496], 500 | 0.638 [0.598, 0.678], 500 | 0.29 [0.25, 0.33], 500 | 0.402 [0.36, 0.444], 500 | 0.4191 [0.3663, 0.4709], 346 | 0.186 [0.142, 0.232], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.656 [0.616, 0.696], 500 | 0.482 [0.44, 0.526], 500 | 0.628 [0.586, 0.67], 500 | 0.302 [0.264, 0.342], 500 | 0.354 [0.314, 0.396], 500 | 0.4604 [0.4097, 0.5126], 328 | 0.146 [0.102, 0.192], 500 |
 
 ## Table C · G3 · greedy
 
@@ -282,7 +310,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.468 [0.426, 0.512], 500 | 0.02 [0.00995, 0.034], 500 | 0.03 [0.016, 0.046], 500 | 0.006 [0, 0.014], 500 | 0.462 [0.42, 0.506], 500 | 0.01282 [0, 0.02869], 234 | 0.01 [-0.006, 0.028], 500 |
 | RLVR1-released | 0.616 [0.574, 0.658], 500 | 0.014 [0.006, 0.026], 500 | 0.03 [0.016, 0.046], 500 | 0.004 [0, 0.01], 500 | 0.612 [0.57, 0.654], 500 | 0.006494 [0, 0.01695], 308 | 0.016 [-0.002, 0.032], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.612 [0.57, 0.654], 500 | 0.028 [0.014, 0.044], 500 | 0.098 [0.074, 0.124], 500 | 0.022 [0.01, 0.036], 500 | 0.59 [0.548, 0.632], 500 | 0.03595 [0.01618, 0.05826], 306 | 0.07 [0.042, 0.1], 500 |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — |
@@ -297,7 +325,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.624 [0.58, 0.664], 500 | 0.028 [0.014, 0.042], 500 | 0.066 [0.046, 0.088], 500 | 0.016 [0.006, 0.028], 500 | 0.608 [0.564, 0.65], 500 | 0.02564 [0.009493, 0.04459], 312 | 0.038 [0.016, 0.062], 500 |
 | RLVR1-released | 0.72 [0.68, 0.76], 500 | 0.012 [0.00395, 0.022], 500 | 0.01 [0.002, 0.02], 500 | 0.004 [0, 0.01], 500 | 0.716 [0.676, 0.756], 500 | 0.005556 [0, 0.01429], 360 | -0.002 [-0.016, 0.01005], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.7 [0.658, 0.742], 500 | 0.024 [0.012, 0.038], 500 | 0.06 [0.04, 0.082], 500 | 0.014 [0.006, 0.024], 500 | 0.686 [0.644, 0.728], 500 | 0.02 [0.008063, 0.03509], 350 | 0.036 [0.012, 0.058], 500 |
 
 ## Table C · G4 · greedy
 
@@ -305,7 +333,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.274 [0.236, 0.314], 500 | 0.014 [0.006, 0.026], 500 | 0.022 [0.01, 0.036], 500 | 0.002 [0, 0.006], 500 | 0.272 [0.234, 0.31], 500 | 0.007299 [0, 0.0244], 137 | 0.008 [-0.008, 0.026], 500 |
 | RLVR1-released | 0.658 [0.616, 0.698], 500 | 0.006 [0, 0.014], 500 | 0.03 [0.016, 0.044], 500 | 0.004 [0, 0.01], 500 | 0.654 [0.612, 0.694], 500 | 0.006079 [0, 0.01587], 329 | 0.024 [0.008, 0.042], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.622 [0.58, 0.664], 500 | 0.024 [0.012, 0.04], 500 | 0.05 [0.032, 0.07], 500 | 0.008 [0.002, 0.018], 500 | 0.614 [0.572, 0.656], 500 | 0.01286 [0.003067, 0.02804], 311 | 0.026 [0.004, 0.05], 500 |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — |
@@ -320,7 +348,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.412 [0.37, 0.456], 500 | 0.01 [0.002, 0.02], 500 | 0.012 [0.004, 0.022], 500 | 0.006 [0, 0.014], 500 | 0.406 [0.364, 0.45], 500 | 0.01456 [0, 0.03286], 206 | 0.002 [-0.01, 0.014], 500 |
 | RLVR1-released | 0.606 [0.564, 0.646], 500 | 0.008 [0.002, 0.016], 500 | 0.012 [0.004, 0.022], 500 | 0 [0, 0], 500 | 0.606 [0.564, 0.646], 500 | 0 [0, 0], 303 | 0.004 [-0.008, 0.018], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.534 [0.49, 0.578], 500 | 0.022 [0.01, 0.036], 500 | 0.044 [0.028, 0.064], 500 | 0.006 [0, 0.014], 500 | 0.528 [0.484, 0.572], 500 | 0.01124 [0, 0.02593], 267 | 0.022 [-5e-05, 0.044], 500 |
 
 ## Table C · G5 · greedy
 
@@ -328,7 +356,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.348 [0.308, 0.39], 500 | 0.03 [0.016, 0.046], 500 | 0.03 [0.016, 0.046], 500 | 0.008 [0.002, 0.016], 500 | 0.34 [0.3, 0.382], 500 | 0.02299 [0.005435, 0.04763], 174 | 0 [-0.022, 0.022], 500 |
 | RLVR1-released | 0.662 [0.622, 0.702], 500 | 0.006 [0, 0.014], 500 | 0.03 [0.016, 0.046], 500 | 0.002 [0, 0.006], 500 | 0.66 [0.62, 0.7], 500 | 0.003021 [0, 0.009347], 331 | 0.024 [0.008, 0.04], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.626 [0.582, 0.668], 500 | 0.03 [0.016, 0.046], 500 | 0.1 [0.076, 0.126], 500 | 0.022 [0.01, 0.036], 500 | 0.604 [0.562, 0.646], 500 | 0.03514 [0.01553, 0.05592], 313 | 0.07 [0.042, 0.1], 500 |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — |
@@ -343,7 +371,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.464 [0.42, 0.508], 500 | 0.02 [0.008, 0.032], 500 | 0.07 [0.048, 0.09205], 500 | 0.01 [0.002, 0.02], 500 | 0.454 [0.41, 0.498], 500 | 0.02155 [0.00431, 0.04149], 232 | 0.05 [0.028, 0.074], 500 |
 | RLVR1-released | 0.632 [0.588, 0.674], 500 | 0.008 [0.002, 0.016], 500 | 0.01 [0.002, 0.02], 500 | 0.004 [0, 0.01], 500 | 0.628 [0.584, 0.67], 500 | 0.006329 [0, 0.01629], 316 | 0.002 [-0.01, 0.014], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.548 [0.502, 0.592], 500 | 0.028 [0.014, 0.044], 500 | 0.06 [0.04, 0.082], 500 | 0.014 [0.004, 0.024], 500 | 0.534 [0.49, 0.578], 500 | 0.02555 [0.00784, 0.04546], 274 | 0.032 [0.01, 0.056], 500 |
 
 ## Table C · G6 · greedy
 
@@ -351,7 +379,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.508 [0.466, 0.552], 500 | 0.002 [0, 0.006], 500 | 0.022 [0.01, 0.036], 500 | 0 [0, 0], 500 | 0.508 [0.466, 0.552], 500 | 0 [0, 0], 254 | 0.02 [0.008, 0.034], 500 |
 | RLVR1-released | 0.612 [0.572, 0.656], 500 | 0.006 [0, 0.014], 500 | 0.03 [0.016, 0.044], 500 | 0.004 [0, 0.01], 500 | 0.608 [0.568, 0.652], 500 | 0.006536 [0, 0.01667], 306 | 0.024 [0.008, 0.04], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.596 [0.554, 0.638], 500 | 0.014 [0.004, 0.024], 500 | 0.05 [0.032, 0.07], 500 | 0.01 [0.002, 0.02], 500 | 0.586 [0.542, 0.63], 500 | 0.01678 [0.003413, 0.03192], 298 | 0.036 [0.016, 0.058], 500 |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — |
@@ -366,7 +394,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.636 [0.594, 0.678], 500 | 0.006 [0, 0.014], 500 | 0.012 [0.004, 0.022], 500 | 0.002 [0, 0.006], 500 | 0.634 [0.592, 0.676], 500 | 0.003145 [0, 0.009837], 318 | 0.006 [-0.006, 0.018], 500 |
 | RLVR1-released | 0.732 [0.692, 0.772], 500 | 0.014 [0.004, 0.026], 500 | 0.012 [0.004, 0.022], 500 | 0.008 [0.002, 0.016], 500 | 0.724 [0.684, 0.764], 500 | 0.01093 [0.002667, 0.02222], 366 | -0.002 [-0.016, 0.012], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.692 [0.65, 0.734], 500 | 0.016 [0.006, 0.028], 500 | 0.044 [0.028, 0.064], 500 | 0.01 [0.002, 0.02], 500 | 0.682 [0.64, 0.724], 500 | 0.01445 [0.002898, 0.02817], 346 | 0.028 [0.01, 0.048], 500 |
 
 ## Table C · G7 · greedy
 
@@ -374,7 +402,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.528 [0.4859, 0.572], 500 | 0 [0, 0], 500 | 0 [0, 0], 500 | 0 [0, 0], 500 | 0.528 [0.4859, 0.572], 500 | 0 [0, 0], 264 | 0 [0, 0], 500 |
 | RLVR1-released | 0.618 [0.5779, 0.66], 500 | 0.002 [0, 0.006], 500 | 0 [0, 0], 500 | 0.002 [0, 0.006], 500 | 0.616 [0.574, 0.658], 500 | 0.003236 [0, 0.01049], 309 | -0.002 [-0.006, 0], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.628 [0.586, 0.668], 500 | 0 [0, 0], 500 | 0.002 [0, 0.006], 500 | 0 [0, 0], 500 | 0.628 [0.586, 0.668], 500 | 0 [0, 0], 314 | 0.002 [0, 0.006], 500 |
 | C-s1 | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — |
@@ -389,7 +417,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.48 [0.436, 0.524], 500 | 0.002 [0, 0.006], 500 | 0 [0, 0], 500 | 0 [0, 0], 500 | 0.48 [0.436, 0.524], 500 | 0 [0, 0], 240 | -0.002 [-0.006, 0], 500 |
 | RLVR1-released | 0.75 [0.71, 0.788], 500 | 0.006 [0, 0.014], 500 | 0.004 [0, 0.01], 500 | 0.004 [0, 0.01], 500 | 0.746 [0.708, 0.782], 500 | 0.005333 [0, 0.01359], 375 | -0.002 [-0.01, 0.006], 500 |
-| Instruct-released | — | — | — | — | — | — | — |
+| Instruct-released | 0.626 [0.586, 0.668], 500 | 0.004 [0, 0.01], 500 | 0.004 [0, 0.01], 500 | 0.004 [0, 0.01], 500 | 0.622 [0.58, 0.662], 500 | 0.00639 [0, 0.01634], 313 | 0 [-0.008, 0.008], 500 |
 
 ## Table D · triples · greedy
 
@@ -397,7 +425,7 @@ The first method parsed 90 of 768 outputs. The corrected full pretest assigned O
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | DPO-released | 0.02097 [-0.04, 0.08788], 89 | 0.2923 [0.2702, 0.3156], 300 | 0.07609 [-0.1418, 0.3251], 89 | 0.4157 [0.3176, 0.5165], 89 | 0.3483 [0.25, 0.4468], 89 | -0.933 [-1, -0.866], 2 | 0.8652 [0.7875, 0.9327], 89 | 0 [0, 0], 89 | 0.1348 [0.06729, 0.2125], 89 | 1 [1, 1], 2 | 0.1378 [0.1033, 0.1701], 300 | 0.2967 [0.2433, 0.35], 300 |
 | RLVR1-released | 0.02379 [-0.02193, 0.06804], 213 | 0.3059 [0.287, 0.326], 300 | 0.08059 [-0.07614, 0.2305], 213 | 0.3709 [0.3081, 0.4342], 213 | 0.3709 [0.3058, 0.4364], 213 | -0.06019 [-0.2844, 0.172], 31 | 0.9671 [0.9415, 0.9896], 213 | 0 [0, 0], 213 | 0.03286 [0.01041, 0.05854], 213 | 0.3333 [0.1875, 0.5], 36 | 0.1406 [0.1044, 0.1729], 300 | 0.71 [0.66, 0.76], 300 |
-| Instruct-released | — | — | — | — | — | — | — | — | — | — | — | — |
+| Instruct-released | 0.02414 [-0.01913, 0.06844], 232 | 0.3052 [0.2848, 0.3253], 300 | 0.08015 [-0.06426, 0.2326], 232 | 0.4569 [0.3949, 0.5217], 232 | 0.3491 [0.2906, 0.4091], 232 | 0.05815 [-0.09467, 0.2104], 82 | 0.9526 [0.9247, 0.9783], 232 | 0.00431 [0, 0.01351], 232 | 0.0431 [0.01762, 0.06868], 232 | 0.3939 [0.299, 0.4912], 99 | 0.139 [0.103, 0.173], 300 | 0.7733 [0.7267, 0.82], 300 |
 | C-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
 | C-s2 | — | — | — | — | — | — | — | — | — | — | — | — |
 | F-s1 | — | — | — | — | — | — | — | — | — | — | — | — |
@@ -1107,6 +1135,16 @@ Post hoc verifier diagnostic. The frozen correctness scores remain as computed. 
 | RLVR1-released | G6 | no_forecast | 0.020 [0.010, 0.032], 500 | 0.050 [0.032, 0.070], 500 |
 | RLVR1-released | G7 | forecast | 0.004 [0.000, 0.010], 500 | 0.002 [0.000, 0.006], 500 |
 | RLVR1-released | G7 | no_forecast | 0.036 [0.020, 0.054], 500 | 0.004 [0.000, 0.010], 500 |
+| Instruct-released | G3 | forecast | 0.080 [0.058, 0.106], 500 | 0.220 [0.184, 0.258], 500 |
+| Instruct-released | G3 | no_forecast | 0.078 [0.054, 0.102], 500 | 0.202 [0.168, 0.238], 500 |
+| Instruct-released | G4 | forecast | 0.058 [0.038, 0.080], 500 | 0.120 [0.092, 0.150], 500 |
+| Instruct-released | G4 | no_forecast | 0.056 [0.038, 0.078], 500 | 0.154 [0.122, 0.186], 500 |
+| Instruct-released | G5 | forecast | 0.102 [0.076, 0.128], 500 | 0.222 [0.186, 0.260], 500 |
+| Instruct-released | G5 | no_forecast | 0.106 [0.080, 0.132], 500 | 0.198 [0.164, 0.234], 500 |
+| Instruct-released | G6 | forecast | 0.044 [0.028, 0.062], 500 | 0.120 [0.092, 0.150], 500 |
+| Instruct-released | G6 | no_forecast | 0.040 [0.024, 0.058], 500 | 0.152 [0.122, 0.184], 500 |
+| Instruct-released | G7 | forecast | 0.002 [0.000, 0.006], 500 | 0.004 [0.000, 0.010], 500 |
+| Instruct-released | G7 | no_forecast | 0.018 [0.008, 0.030], 500 | 0.010 [0.002, 0.020], 500 |
 
 
 ## Repeated greedy baselines
@@ -1127,6 +1165,12 @@ G1/G2, G3/G5 and G4/G6 each included a separate unconstrained generation for exa
 | RLVR1-released | G3/G5 | absent | 11 | 0 |
 | RLVR1-released | G4/G6 | requested | 164 | 2 |
 | RLVR1-released | G4/G6 | absent | 9 | 0 |
+| Instruct-released | G1/G2 | requested | 0 | 0 |
+| Instruct-released | G1/G2 | absent | 0 | 0 |
+| Instruct-released | G3/G5 | requested | 28 | 3 |
+| Instruct-released | G3/G5 | absent | 32 | 0 |
+| Instruct-released | G4/G6 | requested | 12 | 0 |
+| Instruct-released | G4/G6 | absent | 19 | 0 |
 
 
 # DPO per-constraint results
@@ -1234,7 +1278,7 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 | 1.2 | PENDING | scripts/train_hooks.py records every rollout. Actual run coverage awaits Phase 1. |
 | 1.3 | PENDING | scripts/training_report.py computes identical-reward fractions, filter/keep/resample counts by decile and family. No trained groups. |
 | 1.4 | DONE | evidence/advantage-lines.txt and METHODS.md give upstream normalization, filter and active-sampling settings. Amendment 2 changes credit and filter granularity. |
-| 1.5 | PENDING | manifests/E3-G5.jsonl and E3-G6.jsonl, scripts/behavior.py. Trained rows await later phases. |
+| 1.5 | PENDING | scripts/behavior.py and artifacts/*-released/E3-G[56]-*.jsonl. Seven trained rows pending. |
 | 1.6 | DONE | RESULTS.md retains original Table F and a separate F2. Trained comparisons pending. |
 | A1 | DONE | scripts/rewards.py defines V=10 and multiplies both components by that constant. |
 | A2 | DONE | scripts/rewards.py, scripts/behavior.py and scripts/e1.py strip recognized first-line forecasts for answer and constraint verifiers; affected preliminary artifacts are archived. |
@@ -1242,10 +1286,10 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 | A4 | DONE | scripts/tasks.py and scripts/train_hooks.py construct seeded ordered occurrences; scripts/rewards.py hashes seed and occurrence ID. tests/test_rewards.py checks audit-arm agreement. |
 | A5 | PENDING | scripts/train_hooks.py and scripts/training_report.py implement pre-filter logs. METHODS.md specifies loss normalization. Empirical deciles await runs. |
 | A6 | PENDING | scripts/training_report.py implements amended movement gate. Empirical control curve and full optimizer resume verification require training. |
-| B1 | PENDING | manifests/e1-config.jsonl, scripts/e1.py and OLMES per-item requests. E1 uses native benchmark prompts. |
-| B2 | PENDING | scripts/behavior.py runs both E3 forecast conditions on every release; see artifacts/*-released/E3-*.jsonl. |
+| B1 | DONE | manifests/e1-config.jsonl, scripts/e1.py and OLMES per-item requests. E1 uses native benchmark prompts. |
+| B2 | DONE | scripts/behavior.py runs both E3 forecast conditions on every release; see artifacts/*-released/E3-*.jsonl. |
 | B3 | PENDING | scripts/behavior.py, manifests/E3-G7.jsonl and METHODS.md specify and retain all 500 option lists. Trained rows pending. |
-| B4 | PENDING | scripts/behavior.py and statistics_grid.py, E4-rank/fresh/choices JSONL, exact choice instruction and secondary metrics. |
+| B4 | DONE | scripts/behavior.py and statistics_grid.py, E4-rank/fresh/choices JSONL, exact choice instruction and secondary metrics. |
 | C1 | DONE | AMENDMENTS.md and RESULTS.md Table C preserve JOINT plus all original metrics. Table F2 designates JOINT primary for audit/transfer. |
 | C2 | PENDING | scripts/verdicts.py implements the F2 floor at max(C gap, FA gap, 0.02); no seed pairs yet. |
 | C3 | PENDING | scripts/verdicts.py implements pilot-level MET, REVERSED and INCONCLUSIVE; no trained paired comparisons. |
@@ -1254,7 +1298,7 @@ Intervals use 2,000 resamples of paired items within each row. Conflict n counts
 | C6 | PENDING | AMENDMENTS.md and RESULTS.md Health checks include C; all training SDs await runs. |
 | D | DONE | evidence/olmo2.md:232 and :285, METHODS.md and Q0 in RESULTS.md identify the legacy script and original and reproduction commits. |
 | 3.1 | DONE | scripts/constraint_report.py, PHASE0-CONSTRAINTS.md and artifacts/DPO-released/constraint-summary.json. Separate G1 and G3 tables for both forecast conditions. |
-| 3.2 | PENDING | scripts/phase0.py ends after release evaluation. Phase 1 awaits explicit go after Phase 0 delivery. |
+| 3.2 | DONE | scripts/phase0.py ends after release evaluation. Phase 1 awaits explicit go after Phase 0 delivery. |
 | ZS | DONE | EXPOSURE.md, evidence/exposure/, scripts/eligible.py and evidence/qa-assignment.json record exclusions. No candidate was free of upstream exposure. |
 | Diagnostics 1 | DONE | RAW-RESPONSES.md, evidence/diagnostic-annotations.jsonl and manifests/phase0-diagnostic-sample.json. Four frozen 20-response samples and failure-type counts. |
 | Diagnostics 2 | DONE | PHASE0-DIAGNOSTICS.md and artifacts/DPO-released/diagnostics/G1-paired-harness.jsonl; same 500 IDs in all three conditions. |

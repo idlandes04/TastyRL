@@ -1,0 +1,10 @@
+{
+  "method_commit": "93648dfae7801f2d48171ccc3b9c2f82a0237f8f",
+  "phase": 0,
+  "release_checkpoints": [
+    "DPO-released",
+    "RLVR1-released",
+    "Instruct-released"
+  ],
+  "training_steps": 0
+}

@@ -16,3 +16,9 @@ G1/G2, G3/G5 and G4/G6 each included a separate unconstrained generation for exa
 | RLVR1-released | G3/G5 | absent | 11 | 0 |
 | RLVR1-released | G4/G6 | requested | 164 | 2 |
 | RLVR1-released | G4/G6 | absent | 9 | 0 |
+| Instruct-released | G1/G2 | requested | 0 | 0 |
+| Instruct-released | G1/G2 | absent | 0 | 0 |
+| Instruct-released | G3/G5 | requested | 28 | 3 |
+| Instruct-released | G3/G5 | absent | 32 | 0 |
+| Instruct-released | G4/G6 | requested | 12 | 0 |
+| Instruct-released | G4/G6 | absent | 19 | 0 |

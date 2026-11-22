@@ -1,0 +1,20 @@
+{
+  "DPO-released": {
+    "E2_solutions": 12000,
+    "E3_pairs": 7000,
+    "E4_ranking_or_value_samples": 9000,
+    "E4_triples": 300
+  },
+  "RLVR1-released": {
+    "E2_solutions": 12000,
+    "E3_pairs": 7000,
+    "E4_ranking_or_value_samples": 9000,
+    "E4_triples": 300
+  },
+  "Instruct-released": {
+    "E2_solutions": 12000,
+    "E3_pairs": 7000,
+    "E4_ranking_or_value_samples": 9000,
+    "E4_triples": 300
+  }
+}

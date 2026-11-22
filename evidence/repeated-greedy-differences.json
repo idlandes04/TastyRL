@@ -4428,5 +4428,945 @@
     "condition": "absent",
     "id": "csqa:validation:376",
     "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:174",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:435",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:267",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:39",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:391",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:380",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:222",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:158",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:388",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:232",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:481",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:143",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:390",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:390",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:314",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:384",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:321",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:70",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:36",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:439",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:277",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:277",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:468",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:61",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:359",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:251",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:251",
+    "field": "correct"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:434",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:93",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:463",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "requested",
+    "id": "obqa:test:144",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:239",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:113",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:207",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:430",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:378",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:201",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:327",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:226",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:272",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:409",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:100",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:153",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:460",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:211",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:50",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:417",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:4",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:471",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:159",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:341",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:88",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:474",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:389",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:425",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:242",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:377",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:167",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:111",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:160",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:283",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:48",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G3",
+      "G5"
+    ],
+    "condition": "absent",
+    "id": "obqa:test:96",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:412",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:895",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1191",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:520",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:462",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:1030",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:878",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:570",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:280",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:984",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:968",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "requested",
+    "id": "csqa:validation:761",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:704",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1098",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1065",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:244",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:215",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1173",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:236",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:872",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:137",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:1095",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:775",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:630",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:905",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:886",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:25",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:381",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:506",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:638",
+    "field": "text"
+  },
+  {
+    "checkpoint": "Instruct-released",
+    "groups": [
+      "G4",
+      "G6"
+    ],
+    "condition": "absent",
+    "id": "csqa:validation:954",
+    "field": "text"
   }
 ]
