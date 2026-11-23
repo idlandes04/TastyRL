@@ -1,0 +1,11 @@
+{
+  "calibration_questions": 100,
+  "temperature": 1,
+  "samples": 8,
+  "observed_generate_seconds": 222.5217169559619,
+  "observed_wall_seconds": 606.6356670639943,
+  "projected_13B_gpu_hours_at_200": 2.9669562260794917,
+  "n": 200,
+  "model": "13B-RLVR1",
+  "method": "Uncapped calibration seconds per question times 200 questions times six conditions times four models. Excludes download, CPU, and initialization. Limited prompts may have different token counts."
+}

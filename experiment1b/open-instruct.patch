@@ -89,7 +89,7 @@ index b6f6584..f246a46 100644
  
  @dataclass
 diff --git a/open_instruct/grpo_fast.py b/open_instruct/grpo_fast.py
-index 0b71f5d..0d09a5e 100644
+index 0b71f5d..b2d4ae1 100644
 --- a/open_instruct/grpo_fast.py
 +++ b/open_instruct/grpo_fast.py
 @@ -432,10 +432,12 @@ class PolicyTrainerRayProcess(RayProcess):
@@ -274,6 +274,15 @@ index 0b71f5d..0d09a5e 100644
  
      return (policy_group, vllm_engines, resume_training_step, episode, actor_manager, model_dims, _data_prep_actor)
  
+@@ -1843,7 +1883,7 @@ def maybe_save_checkpoint(
+     wandb_url: str,
+ ) -> float:
+     save_time = 0
+-    if args.save_freq > 0 and training_step % args.save_freq == 0 and (args.eval_on_step_0 or training_step > 1):
++    if 0 < args.save_freq and training_step < args.num_training_steps and training_step % args.save_freq == 0 and (args.eval_on_step_0 or training_step > 1):
+         with Timer("[Main Thread] 🗡️ Saving model") as timer:
+             checkpoint_dir = f"{args.output_dir}_checkpoints"
+             step_dir = os.path.join(checkpoint_dir, f"step_{training_step}")
 @@ -2080,18 +2120,8 @@ def run_training(
          )
          logger.info("Restored dataloader state from checkpoint")

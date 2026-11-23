@@ -27,7 +27,7 @@ def prompts(label,phase,items):
     out=[]
     if phase=='base':
         return [dict(id=r['id'],gold=r['gold'],case='uncapped',cap=None,prompt=bare(r['question'])) for r in items]
-    ref={'1B':'1B-RLVR1','13B':'13B-RLVR1','32B':'32B-Instruct'}[label.split('-')[0]]
+    ref={'1B':'1B-RLVR1','13B':'13B-RLVR1','32B':'13B-RLVR1'}[label.split('-')[0]]
     raw=load_raw(ref)
     historical={r['id']:r['cap'] for r in read('stage0c/level-links.jsonl') if r['level']==100}
     for r in items:

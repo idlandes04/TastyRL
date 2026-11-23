@@ -235,3 +235,5 @@ From the repository root run `source stage0d/env.sh`, `export PYTHONPATH="$PWD/s
 
 ### 0g-release
 Under stage0d/env.sh with stage0e on PYTHONPATH, run stage0g/infer_g.py MODEL PATH base/0/200 caps/0/200 for 1B-RLVR1 and 1B-DPO in that order, then stage0g/score_g.py gate. stage0g/large.py orchestrates all four 13B immutable releases and the timing rule. Prompt construction, batch shape and sample seeds are in stage0g/infer_g.py. Bitsandbytes quantizes linear weights to NF4; unquantized tensors and matrix computation use BF16. The same settings apply to all release checkpoints in Stage 0g. Stage 0g inference settings are separate from the all-FP32 Experiment 1b pilot.
+
+For 13B, the first 100 RLVR1 questions took 222.521717 s of decoding. Multiplying by 48 gives 2.96696 GPU-hours at 200 questions, below the eight-hour threshold. The 606.6 s wall-clock includes waiting behind another inference job for the GPU lock. Neither the item count nor the precision was chosen from 13B outcome scores.

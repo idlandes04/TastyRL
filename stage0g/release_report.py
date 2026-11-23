@@ -37,7 +37,7 @@ def build():
               [1,1.3,1.5,1.5],9)
         table(["Local uncapped accuracy","Ai2 published GSM8K","Cap reference"],
               [[number(cells["uncapped"]["acc"])+" %",published.get(label,"No checkpoint-specific value in the cited table"),
-                "m uses the RLVR1 uncapped samples for this model size. For 1B, prior-m uses the frozen Stage 0 caps."]],[1,2,3],9)
+                "1B and 13B use their respective RLVR1 reference samples. 32B uses the same fixed 13B-RLVR1 limits as item c. For 1B, prior-m denotes the frozen Stage 0 caps."]],[1,2,3],9)
     doc=BaseDocTemplate(str(out),pagesize=(844,650),title="Taste RL | Stage 0g | Release measurements")
     doc.addPageTemplates([PageTemplate(id="main",frames=[Frame(26,34,792,582,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)],onPage=lambda c,d:footer(c,d,"Release inference"))])
     doc.build(story)
