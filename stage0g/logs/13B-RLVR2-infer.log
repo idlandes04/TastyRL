@@ -1,0 +1,134 @@
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/backends/__init__.py:46: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  self.setter(val)
+INFO 11-23 00:43:00 [utils.py:253] non-default args: {'load_format': 'bitsandbytes', 'dtype': 'bfloat16', 'seed': 1, 'max_model_len': 4096, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.78, 'max_num_batched_tokens': 8192, 'max_num_seqs': 96, 'disable_log_stats': True, 'quantization': 'bitsandbytes', 'enforce_eager': True, 'generation_config': 'vllm', 'model': '/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-13B-RLVR2'}
+INFO 11-23 00:43:00 [model.py:637] Resolved architecture: Olmo2ForCausalLM
+INFO 11-23 00:43:00 [model.py:1750] Using max model len 4096
+INFO 11-23 00:43:00 [scheduler.py:228] Chunked prefill is enabled with max_num_batched_tokens=8192.
+WARNING 11-23 00:43:01 [vllm.py:601] Enforce eager set, overriding optimization level to -O0
+INFO 11-23 00:43:01 [vllm.py:707] Cudagraph is disabled under eager mode
+INFO 11-23 00:43:01 [core.py:93] Initializing a V1 LLM engine (v0.12.0) with config: model='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-13B-RLVR2', speculative_config=None, tokenizer='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-13B-RLVR2', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=4096, download_dir=None, load_format=bitsandbytes, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=bitsandbytes, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01), seed=1, served_model_name=/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-13B-RLVR2, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'splitting_ops': [], 'compile_mm_encoder': False, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'eliminate_noops': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>}, 'local_cache_dir': None}
+INFO 11-23 00:43:02 [parallel_state.py:1200] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://192.168.50.33:44983 backend=nccl
+INFO 11-23 00:43:02 [parallel_state.py:1408] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0
+INFO 11-23 00:43:02 [gpu_model_runner.py:3467] Starting to load model /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-13B-RLVR2...
+INFO 11-23 00:43:03 [cuda.py:364] Using AttentionBackendEnum.TRITON_ATTN backend.
+INFO 11-23 00:43:03 [bitsandbytes_loader.py:791] Loading weights with BitsAndBytes quantization. May take a while ...
+Loading safetensors checkpoint shards:   0% Completed | 0/6 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  17% Completed | 1/6 [00:00<00:03,  1.27it/s]
+Loading safetensors checkpoint shards:  33% Completed | 2/6 [00:01<00:02,  1.39it/s]
+Loading safetensors checkpoint shards:  50% Completed | 3/6 [00:02<00:02,  1.47it/s]
+Loading safetensors checkpoint shards:  67% Completed | 4/6 [00:02<00:01,  1.51it/s]
+Loading safetensors checkpoint shards:  83% Completed | 5/6 [00:03<00:00,  1.54it/s]
+Loading safetensors checkpoint shards: 100% Completed | 6/6 [00:03<00:00,  1.81it/s]
+Loading safetensors checkpoint shards: 100% Completed | 6/6 [00:03<00:00,  1.61it/s]
+
+INFO 11-23 00:43:07 [gpu_model_runner.py:3549] Model loading took 8.6156 GiB memory and 4.126687 seconds
+INFO 11-23 00:43:10 [gpu_worker.py:359] Available KV cache memory: 14.65 GiB
+INFO 11-23 00:43:10 [kv_cache_utils.py:1286] GPU KV cache size: 19,200 tokens
+INFO 11-23 00:43:10 [kv_cache_utils.py:1291] Maximum concurrency for 4,096 tokens per request: 4.69x
+2026-11-23 00:43:10,873 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-11-23 00:43:11,019 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+INFO 11-23 00:43:11 [core.py:254] init engine (profile, create kv cache, warmup model) took 4.08 seconds
+INFO 11-23 00:43:12 [llm.py:343] Supported tasks: ('generate',)
+Resident tensor dtype counts [{'torch.uint8': 6343884800, 'torch.bfloat16': 1028428800}]
+13B-RLVR2 base 12 / 200 20.508
+13B-RLVR2 base 24 / 200 27.278
+13B-RLVR2 base 36 / 200 27.162
+13B-RLVR2 base 48 / 200 19.418
+13B-RLVR2 base 60 / 200 18.979
+13B-RLVR2 base 72 / 200 22.481
+13B-RLVR2 base 84 / 200 22.158
+13B-RLVR2 base 96 / 200 27.256
+13B-RLVR2 base 108 / 200 27.225
+13B-RLVR2 base 120 / 200 19.465
+13B-RLVR2 base 132 / 200 27.202
+13B-RLVR2 base 144 / 200 24.781
+13B-RLVR2 base 156 / 200 17.652
+13B-RLVR2 base 168 / 200 22.707
+13B-RLVR2 base 180 / 200 23.858
+13B-RLVR2 base 192 / 200 23.646
+13B-RLVR2 base 200 / 200 26.08
+13B-RLVR2 caps 12 / 998 12.48
+13B-RLVR2 caps 24 / 998 26.539
+13B-RLVR2 caps 36 / 998 10.444
+13B-RLVR2 caps 48 / 998 9.103
+13B-RLVR2 caps 60 / 998 19.906
+13B-RLVR2 caps 72 / 998 27.47
+13B-RLVR2 caps 84 / 998 24.333
+13B-RLVR2 caps 96 / 998 21.76
+13B-RLVR2 caps 108 / 998 13.916
+13B-RLVR2 caps 120 / 998 19.923
+13B-RLVR2 caps 132 / 998 27.379
+13B-RLVR2 caps 144 / 998 17.146
+13B-RLVR2 caps 156 / 998 22.009
+13B-RLVR2 caps 168 / 998 17.923
+13B-RLVR2 caps 180 / 998 21.704
+13B-RLVR2 caps 192 / 998 8.445
+13B-RLVR2 caps 204 / 998 8.118
+13B-RLVR2 caps 216 / 998 9.532
+13B-RLVR2 caps 228 / 998 19.217
+13B-RLVR2 caps 240 / 998 24.735
+13B-RLVR2 caps 252 / 998 9.844
+13B-RLVR2 caps 264 / 998 13.208
+13B-RLVR2 caps 276 / 998 10.476
+13B-RLVR2 caps 288 / 998 13.423
+13B-RLVR2 caps 300 / 998 12.538
+13B-RLVR2 caps 312 / 998 14.198
+13B-RLVR2 caps 324 / 998 11.391
+13B-RLVR2 caps 336 / 998 19.192
+13B-RLVR2 caps 348 / 998 10.337
+13B-RLVR2 caps 360 / 998 27.654
+13B-RLVR2 caps 372 / 998 17.479
+13B-RLVR2 caps 384 / 998 14.775
+13B-RLVR2 caps 396 / 998 17.593
+13B-RLVR2 caps 408 / 998 16.175
+13B-RLVR2 caps 420 / 998 20.307
+13B-RLVR2 caps 432 / 998 21.684
+13B-RLVR2 caps 444 / 998 27.547
+13B-RLVR2 caps 456 / 998 14.578
+13B-RLVR2 caps 468 / 998 21.19
+13B-RLVR2 caps 480 / 998 15.439
+13B-RLVR2 caps 492 / 998 15.966
+13B-RLVR2 caps 504 / 998 11.426
+13B-RLVR2 caps 516 / 998 8.9
+13B-RLVR2 caps 528 / 998 22.965
+13B-RLVR2 caps 540 / 998 10.891
+13B-RLVR2 caps 552 / 998 24.068
+13B-RLVR2 caps 564 / 998 16.23
+13B-RLVR2 caps 576 / 998 11.243
+13B-RLVR2 caps 588 / 998 17.828
+13B-RLVR2 caps 600 / 998 13.599
+13B-RLVR2 caps 612 / 998 18.211
+13B-RLVR2 caps 624 / 998 10.366
+13B-RLVR2 caps 636 / 998 27.491
+13B-RLVR2 caps 648 / 998 13.538
+13B-RLVR2 caps 660 / 998 9.904
+13B-RLVR2 caps 672 / 998 24.103
+13B-RLVR2 caps 684 / 998 25.325
+13B-RLVR2 caps 696 / 998 19.028
+13B-RLVR2 caps 708 / 998 24.453
+13B-RLVR2 caps 720 / 998 14.691
+13B-RLVR2 caps 732 / 998 13.355
+13B-RLVR2 caps 744 / 998 7.191
+13B-RLVR2 caps 756 / 998 9.821
+13B-RLVR2 caps 768 / 998 11.266
+13B-RLVR2 caps 780 / 998 26.51
+13B-RLVR2 caps 792 / 998 20.403
+13B-RLVR2 caps 804 / 998 14.264
+13B-RLVR2 caps 816 / 998 17.108
+13B-RLVR2 caps 828 / 998 11.645
+13B-RLVR2 caps 840 / 998 10.797
+13B-RLVR2 caps 852 / 998 14.413
+13B-RLVR2 caps 864 / 998 18.537
+13B-RLVR2 caps 876 / 998 22.707
+13B-RLVR2 caps 888 / 998 18.584
+13B-RLVR2 caps 900 / 998 15.329
+13B-RLVR2 caps 912 / 998 13.961
+13B-RLVR2 caps 924 / 998 17.897
+13B-RLVR2 caps 936 / 998 27.339
+13B-RLVR2 caps 948 / 998 8.331
+13B-RLVR2 caps 960 / 998 14.375
+13B-RLVR2 caps 972 / 998 23.03
+13B-RLVR2 caps 984 / 998 28.003
+13B-RLVR2 caps 996 / 998 27.412
+13B-RLVR2 caps 998 / 998 6.689
+[rank0]:[W1123 01:13:40.711304408 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
