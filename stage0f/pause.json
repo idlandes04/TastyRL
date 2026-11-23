@@ -1,0 +1,11 @@
+{
+  "status": "paused by user",
+  "at_utc": "2026-11-23T01:09:24.315933+00:00",
+  "verified_rows": 10,
+  "active_checkpoint": "step_2000",
+  "completed_prompt_groups": 360,
+  "planned_unique_prompt_groups": 1996,
+  "completed_responses": 2880,
+  "batch_size": 12,
+  "gpu_allocation_released": true
+}

@@ -4,15 +4,23 @@
 
 Saved-data analysis is complete. On the shared 500 GSM8K questions, DPO unconstrained accuracy was 60.63% [57.77%, 63.45%] and RLVR1 was 73.80% [71.07%, 76.53%]. At the common 25% median cap, the visible-work detector found no work in 6.93% of DPO responses and 80.18% of RLVR1 responses. Each checkpoint supplied 4,000 samples per condition. [DPO rows](stage0f/DPO-saved-work.json) · [RLVR1 rows](stage0f/RLVR1-saved-work.json).
 
-The metadata census verified 20 named larger-model policy checkpoints, including the six preview releases, and 62 intermediate RL snapshots. The per-size estimated resident memory at BF16 / 8-bit / 4-bit is 17.09 / 11.07 / 8.42 GiB (7B), 30.17 / 18.36 / 13.19 GiB (13B), and 62.54 / 33.50 / 20.76 GiB (32B). [Named models](stage0f/larger-checkpoints.json) · [Intermediate RL checkpoints](stage0f/larger-rl-snapshots.csv). The 1B replay and expanded N sweep are underway.
+The metadata census verified 20 named larger-model policy checkpoints, including the six preview releases, and 62 intermediate RL snapshots. The per-size estimated resident memory at BF16 / 8-bit / 4-bit is 17.09 / 11.07 / 8.42 GiB (7B), 30.17 / 18.36 / 13.19 GiB (13B), and 62.54 / 33.50 / 20.76 GiB (32B). [Named models](stage0f/larger-checkpoints.json) · [Intermediate RL checkpoints](stage0f/larger-rl-snapshots.csv). Compute paused at the user’s request. Ten checkpoint rows are verified. Step 2000 has 360 of 1,996 unique prompt groups saved.
 
 ### Stage 0f measured replay
 
-2/15 completed checkpoint rows. Accuracy (%) [95% question-bootstrap interval]. Each cell covers 500 questions and 4,000 responses.
+10/15 completed checkpoint rows. Accuracy (%) [95% question-bootstrap interval]. Each cell covers 500 questions and 4,000 responses.
 
 | Checkpoint | Uncapped | 100% | 50% | N = 20 |
 |---|---:|---:|---:|---:|
 | step_200 | 65.30 [62.40, 68.13] | 48.93 [45.87, 51.98] | 38.73 [35.65, 41.70] | 33.27 [30.53, 36.20] |
+| step_400 | 64.78 [61.88, 67.60] | 41.48 [38.55, 44.42] | 26.12 [23.77, 28.55] | 18.57 [16.48, 20.73] |
+| step_600 | 66.75 [63.80, 69.78] | 38.62 [35.88, 41.48] | 23.62 [21.40, 25.85] | 17.32 [15.28, 19.40] |
+| step_800 | 68.50 [65.62, 71.38] | 34.10 [31.55, 36.68] | 16.98 [15.17, 18.90] | 10.90 [9.37, 12.53] |
+| step_1000 | 69.95 [67.00, 72.72] | 35.48 [32.77, 38.13] | 15.22 [13.62, 16.93] | 8.40 [7.07, 9.75] |
+| step_1200 | 70.30 [67.27, 73.15] | 33.85 [31.35, 36.38] | 11.95 [10.50, 13.43] | 5.15 [4.20, 6.15] |
+| step_1400 | 71.75 [68.92, 74.55] | 35.33 [32.72, 37.85] | 13.23 [11.75, 14.80] | 6.78 [5.75, 7.90] |
+| step_1600 | 71.28 [68.38, 74.10] | 33.90 [31.25, 36.40] | 15.38 [13.62, 17.20] | 8.35 [7.12, 9.70] |
+| step_1800 | 72.25 [69.27, 75.08] | 43.35 [40.40, 46.23] | 23.90 [21.75, 26.00] | 14.50 [12.80, 16.30] |
 | RLVR1 | 73.80 [71.07, 76.53] | 31.13 [28.70, 33.58] | 11.47 [10.15, 12.88] | 5.80 [4.72, 6.90] |
 
 ## Experiment 1b, Stage 0e
