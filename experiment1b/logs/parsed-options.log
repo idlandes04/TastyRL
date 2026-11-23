@@ -1,0 +1,1 @@
+{'num_epochs': 1, 'num_mini_batches': 2, 'use_vllm_logprobs': False, 'lr_scheduler_type': 'constant', 'warmup_ratio': 0.0, 'warm_up_steps': 0, 'beta': 0.01, 'num_learners_per_node': [1], 'active_sampling': False, 'filter_zero_std_samples': True, 'advantage_normalization_type': 'standard', 'num_samples_per_prompt_rollout': 8, 'num_unique_prompts_rollout': 32}
