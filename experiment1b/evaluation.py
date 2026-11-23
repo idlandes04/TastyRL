@@ -77,7 +77,7 @@ def references(rows):
     return out
 
 
-def run(model_path, output, seed, step, prepare=False):
+def run(model_path, output, seed, step, prepare=False, requested=None):
     import torch
     from vllm import LLM, SamplingParams
     from sweep import inventory
@@ -86,6 +86,9 @@ def run(model_path, output, seed, step, prepare=False):
     torch.backends.cudnn.allow_tf32 = False
     cells, count = scheduled(step)
     cells = (1, 22) if prepare else cells
+    if requested:
+        assert not prepare and set(requested).issubset(cells)
+        cells = tuple(c for c in cells if c in requested)
     refpath = ROOT / "inputs" / "frozen-references.json"
     refs = json.loads(refpath.read_text()) if refpath.exists() else {}
     if prepare:
@@ -221,5 +224,6 @@ if __name__ == "__main__":
     p.add_argument("seed", type=int)
     p.add_argument("step", type=int)
     p.add_argument("--prepare", action="store_true")
+    p.add_argument("--cells", nargs="+", type=int)
     args = p.parse_args()
-    run(args.model, args.output, args.seed, args.step, args.prepare)
+    run(args.model, args.output, args.seed, args.step, args.prepare, args.cells)
