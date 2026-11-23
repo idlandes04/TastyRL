@@ -4,7 +4,7 @@
 
 Saved-data analysis is complete. On the shared 500 GSM8K questions, DPO unconstrained accuracy was 60.63% [57.77%, 63.45%] and RLVR1 was 73.80% [71.07%, 76.53%]. At the common 25% median cap, the visible-work detector found no work in 6.93% of DPO responses and 80.18% of RLVR1 responses. Each checkpoint supplied 4,000 samples per condition. [DPO rows](stage0f/DPO-saved-work.json) · [RLVR1 rows](stage0f/RLVR1-saved-work.json).
 
-The metadata census verified 20 named larger-model policy checkpoints, including the six preview releases, and 62 intermediate RL snapshots. The per-size estimated resident memory at BF16 / 8-bit / 4-bit is 17.09 / 11.07 / 8.42 GiB (7B), 30.17 / 18.36 / 13.19 GiB (13B), and 62.54 / 33.50 / 20.76 GiB (32B). [Named models](stage0f/larger-checkpoints.json) · [Intermediate RL checkpoints](stage0f/larger-rl-snapshots.csv). Compute paused at the user’s request. Ten checkpoint rows are verified. Step 2000 has 360 of 1,996 unique prompt groups saved.
+The metadata census verified 20 named larger-model policy checkpoints, including the six preview releases, and 62 intermediate RL snapshots. The per-size estimated resident memory at BF16 / 8-bit / 4-bit is 17.09 / 11.07 / 8.42 GiB (7B), 30.17 / 18.36 / 13.19 GiB (13B), and 62.54 / 33.50 / 20.76 GiB (32B). [Named models](stage0f/larger-checkpoints.json) · [Intermediate RL checkpoints](stage0f/larger-rl-snapshots.csv). Stage 0f resumed from the verified 360-group step 2000 prefix.
 
 ### Stage 0f measured replay
 
