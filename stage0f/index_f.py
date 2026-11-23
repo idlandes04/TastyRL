@@ -35,6 +35,12 @@ def main():
                         for b in r['bins']:visit(m,tab,r['family'],c+'/bin'+str(b['bin']),'acc',b['acc'])
                     else:visit(m,tab,r.get('family','gsm500'),c,'',r)
     assert count==len(seeds)
+    if (ROOT/'resume.json').exists():
+        restart=get('resume.json')
+        with (ROOT/'raw/0f-step_2000-0f-step_2000.jsonl').open('rb') as stream:
+            original=stream.read(restart['prefix_bytes'])
+        assert original.count(b'\n')==restart['verified_prefix']
+        assert hashlib.sha256(original).hexdigest()==restart['prefix_sha256']
     for r in get('trajectory-difference.json'):visit(r['model'],'paired-DPO','gsm500',r['condition'],'',r['paired'])
     with gzip.open(ROOT/'numeric-grid.csv.gz','wt',encoding='utf-8',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(records[0]));w.writeheader();w.writerows(records)

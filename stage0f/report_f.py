@@ -33,6 +33,7 @@ def replay(sums):
     picture('trajectory.png')
     refs=get('branches.json')
     if refs['step_2600']['weight_sha']==refs['RLVR1']['weight_sha']:para('The published step 2,600 and main weights have the same SHA-256 digest. The provenance table records whether their measurements share draws.')
+    else:para('Step 2,600 and main have different published weight-file hashes. Each row uses draws from its own revision.')
     for cond,label in [('uncapped','Uncapped'),('1x','100% of the fixed median'),('0.5x','50% of the fixed median'),('N20','Fixed 20 words')]:
         page('1  /  '+label,'500 questions · 4,000 sampled answers per checkpoint · words/N is the average of per-response use relative to the cap on that item. Accuracy uses the published last-number rule.')
         diff={r['model']:r['paired'] for r in get('trajectory-difference.json') if r['condition']==cond}
@@ -154,6 +155,8 @@ def main():
     refs=get('branches.json')
     table(['Label','Pinned revision','New prompt groups','Responses reused from main'],[[pretty(m),refs[m]['revision'] if m!='DPO' else 'c4b0485961ab24c2433b090f3b922f0913a9290f',get(m+'-receipt.json')['new_groups'],refs.get(m,{}).get('reuse','—')] for m in models],[110,390,141,140],8,2)
     para('Run order and commands are in stage0f/METHODS.md. The per-branch receipts verify original prompt hashes, eight sample seeds per question, raw file checksums and generated token ceilings. Numeric grids retain full precision. The compressed histograms enumerate every sample count for every N-sweep item.')
+    if (root/'resume.json').exists():
+        para('Step 2,000 paused after 360 complete prompt groups. Inference resumed at the next fixed batch. Final verification compared the retained response bytes with the pre-resume SHA-256 checksum.')
     render('Taste-RL-Stage-0f.pdf',('within-item-histograms.csv.gz','numeric-grid.csv.gz','DPO-saved-bins.json','RLVR1-saved-bins.json','verification.json','branches.json','larger-checkpoints.json','larger-rl-snapshots.csv'))
 
 def render(filename,attachments):
