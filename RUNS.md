@@ -68,3 +68,7 @@ Stage 0f paused by the user at 19:09 CST on November 22. Ten verified checkpoint
 User authorized resuming Stage 0f at 2026-11-23T01:54:07.019147+00:00. Verified 360 saved step 2000 prompt groups and their 2,880 responses at the original batch boundary. The released-branch controller resumes with slot 360.
 
 Stage 0f completed at 2026-11-23T03:27:17.186338+00:00. Fifteen verified checkpoint rows, 332,656 new responses, 3,895 numeric results and 16,000 per-item histograms. The final index revalidated the original 360-group step 2000 prefix against the pause checksum. The PDF has 61 rendered pages and eight embedded artifacts matching their files byte for byte.
+
+## Stage 0g and Experiment 1b
+
+Stage 0g 1B inference completed on the 200 common GSM8K train items at NF4/BF16. Logs are in stage0g/logs/1B-DPO.log and 1B-RLVR1.log. SHA-keyed prompt manifests, raw texts, item scores, bootstrap summaries and the precision comparison are in stage0g/. Stage 0g 13B inference starts with RLVR1 for the four-checkpoint timing decision. The Experiment 1b step-0 reference job uses the released RLVR1 in FP32, records 32 uncapped draws per GSM8K test item and eight per ASDiv item, and freezes the first eight for medians. The two experiments share a local GPU lock.

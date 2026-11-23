@@ -232,3 +232,6 @@ Experiment 1b Stage 0f, all replay, sweep, saved-data, paired-difference and cat
 
 ### 0g-cpu
 From the repository root run `source stage0d/env.sh`, `export PYTHONPATH="$PWD/stage0e:$PYTHONPATH"`, and `python stage0g/cpu.py`. The exact source and join fields are in that script. The verifier is the legacy Ai2 IFEvalVerifierOld at 65fc1b9998337bd158c88d75ab3354885f0d78c4. DPO and RLVR1 saved prompt pairs, extracted using their original identifiers, are scored before any grouping. Each question has equal weight within a source and type. Intervals are the percentile limits of 2,000 item resamples in stage0e/statistics_e.py. Intermediate scores and counts are in stage0g/*-items.jsonl.
+
+### 0g-release
+Under stage0d/env.sh with stage0e on PYTHONPATH, run stage0g/infer_g.py MODEL PATH base/0/200 caps/0/200 for 1B-RLVR1 and 1B-DPO in that order, then stage0g/score_g.py gate. stage0g/large.py orchestrates all four 13B immutable releases and the timing rule. Prompt construction, batch shape and sample seeds are in stage0g/infer_g.py. Bitsandbytes quantizes linear weights to NF4; unquantized tensors and matrix computation use BF16. The same settings apply to all release checkpoints in Stage 0g. Stage 0g inference settings are separate from the all-FP32 Experiment 1b pilot.

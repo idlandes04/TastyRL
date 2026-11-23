@@ -1319,3 +1319,7 @@ The setup checks do not establish any training effect. The Q0 contrasts describe
 ## Stage 0g • saved-response analyses
 
 The [CPU report](output/pdf/Taste-RL-Stage-0g-CPU.pdf) covers four truncations and paired model length and no-work measures for the 19 Stage 0d types across the available sources. Each fixed limit used 500 questions and eight saved DPO draws. At N = 20, 39, 60 the counts with mixed compliance were 152, 363, 216, and the counts with mixed joint success were 53, 251, 305. [Raw item scores](output/pdf/Taste-RL-Stage-0g-CPU-raw.zip).
+
+### Stage 0g • 1B precision check
+
+The eight-draw uncapped accuracy on 200 questions was 0.599375 for 1B DPO and 0.734375 for RLVR1. At the prior per-item median caps it was 0.525625 and 0.307500. At the caps recomputed from NF4 RLVR1 it was 0.557500 and 0.350000. Confidence intervals and every item-level outcome are in stage0g/1B-*-summary.json and stage0g/1B-*-items.jsonl.
