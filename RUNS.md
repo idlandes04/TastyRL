@@ -72,3 +72,7 @@ Stage 0f completed at 2026-11-23T03:27:17.186338+00:00. Fifteen verified checkpo
 ## Stage 0g and Experiment 1b
 
 Stage 0g 1B inference completed on the 200 common GSM8K train items at NF4/BF16. Logs are in stage0g/logs/1B-DPO.log and 1B-RLVR1.log. SHA-keyed prompt manifests, raw texts, item scores, bootstrap summaries and the precision comparison are in stage0g/. Stage 0g 13B inference starts with RLVR1 for the four-checkpoint timing decision. The Experiment 1b step-0 reference job uses the released RLVR1 in FP32, records 32 uncapped draws per GSM8K test item and eight per ASDiv item, and freezes the first eight for medians. The two experiments share a local GPU lock.
+
+## Revised Stage 0h
+
+Stage 0h is inference only. The controller in stage0h/chain.py stages the official 32B DPO, then Instruct, then DPO releases one at a time. Scored uncapped sizing draws remain eligible for reuse in the main study. Each completed phase produces a receipt. Staging and inference logs are under stage0h/logs.
