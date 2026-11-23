@@ -1,0 +1,142 @@
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/backends/__init__.py:46: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  self.setter(val)
+INFO 11-23 02:36:50 [utils.py:253] non-default args: {'load_format': 'bitsandbytes', 'dtype': 'bfloat16', 'seed': 1, 'max_model_len': 4096, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.78, 'max_num_batched_tokens': 8192, 'max_num_seqs': 96, 'disable_log_stats': True, 'quantization': 'bitsandbytes', 'enforce_eager': True, 'generation_config': 'vllm', 'model': '/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-32B-DPO'}
+INFO 11-23 02:36:50 [model.py:637] Resolved architecture: Olmo2ForCausalLM
+INFO 11-23 02:36:50 [model.py:1750] Using max model len 4096
+INFO 11-23 02:36:50 [scheduler.py:228] Chunked prefill is enabled with max_num_batched_tokens=8192.
+WARNING 11-23 02:36:51 [vllm.py:601] Enforce eager set, overriding optimization level to -O0
+INFO 11-23 02:36:51 [vllm.py:707] Cudagraph is disabled under eager mode
+INFO 11-23 02:36:51 [core.py:93] Initializing a V1 LLM engine (v0.12.0) with config: model='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-32B-DPO', speculative_config=None, tokenizer='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-32B-DPO', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=4096, download_dir=None, load_format=bitsandbytes, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=bitsandbytes, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01), seed=1, served_model_name=/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-32B-DPO, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'splitting_ops': [], 'compile_mm_encoder': False, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'eliminate_noops': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>}, 'local_cache_dir': None}
+INFO 11-23 02:36:52 [parallel_state.py:1200] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://192.168.50.33:33823 backend=nccl
+INFO 11-23 02:36:52 [parallel_state.py:1408] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0
+INFO 11-23 02:36:52 [gpu_model_runner.py:3467] Starting to load model /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-32B-DPO...
+INFO 11-23 02:36:53 [cuda.py:364] Using AttentionBackendEnum.TRITON_ATTN backend.
+INFO 11-23 02:36:53 [bitsandbytes_loader.py:791] Loading weights with BitsAndBytes quantization. May take a while ...
+Loading pt checkpoint shards:   0% Completed | 0/14 [00:00<?, ?it/s]
+Loading pt checkpoint shards:   7% Completed | 1/14 [00:02<00:26,  2.06s/it]
+Loading pt checkpoint shards:  14% Completed | 2/14 [00:03<00:21,  1.81s/it]
+Loading pt checkpoint shards:  21% Completed | 3/14 [00:05<00:18,  1.67s/it]
+Loading pt checkpoint shards:  29% Completed | 4/14 [00:06<00:15,  1.56s/it]
+Loading pt checkpoint shards:  36% Completed | 5/14 [00:07<00:13,  1.49s/it]
+Loading pt checkpoint shards:  43% Completed | 6/14 [00:09<00:11,  1.45s/it]
+Loading pt checkpoint shards:  50% Completed | 7/14 [00:10<00:09,  1.41s/it]
+Loading pt checkpoint shards:  57% Completed | 8/14 [00:11<00:08,  1.38s/it]
+Loading pt checkpoint shards:  64% Completed | 9/14 [00:13<00:06,  1.38s/it]
+Loading pt checkpoint shards:  71% Completed | 10/14 [00:14<00:05,  1.38s/it]
+Loading pt checkpoint shards:  79% Completed | 11/14 [00:16<00:04,  1.37s/it]
+Loading pt checkpoint shards:  86% Completed | 12/14 [00:17<00:02,  1.35s/it]
+Loading pt checkpoint shards:  93% Completed | 13/14 [00:18<00:01,  1.33s/it]
+Loading pt checkpoint shards: 100% Completed | 14/14 [00:18<00:00,  1.00it/s]
+Loading pt checkpoint shards: 100% Completed | 14/14 [00:18<00:00,  1.35s/it]
+
+INFO 11-23 02:37:13 [gpu_model_runner.py:3549] Model loading took 18.4086 GiB memory and 19.388244 seconds
+INFO 11-23 02:37:17 [gpu_worker.py:359] Available KV cache memory: 4.10 GiB
+INFO 11-23 02:37:17 [kv_cache_utils.py:1286] GPU KV cache size: 16,768 tokens
+INFO 11-23 02:37:17 [kv_cache_utils.py:1291] Maximum concurrency for 4,096 tokens per request: 4.09x
+2026-11-23 02:37:17,850 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-11-23 02:37:18,974 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+INFO 11-23 02:37:20 [core.py:254] init engine (profile, create kv cache, warmup model) took 7.04 seconds
+INFO 11-23 02:37:20 [llm.py:343] Supported tasks: ('generate',)
+Resident tensor dtype counts [{'torch.uint8': 15602810880, 'torch.bfloat16': 1028658176}]
+32B-DPO base 12 / 200 57.955
+32B-DPO base 24 / 200 59.469
+32B-DPO base 36 / 200 59.018
+32B-DPO base 48 / 200 50.293
+32B-DPO base 60 / 200 44.863
+32B-DPO base 72 / 200 57.725
+32B-DPO base 84 / 200 54.277
+32B-DPO base 96 / 200 58.792
+32B-DPO base 108 / 200 57.675
+32B-DPO base 120 / 200 37.948
+32B-DPO base 132 / 200 56.673
+32B-DPO base 144 / 200 50.43
+32B-DPO base 156 / 200 34.987
+32B-DPO base 168 / 200 51.159
+32B-DPO base 180 / 200 40.557
+32B-DPO base 192 / 200 57.577
+32B-DPO base 200 / 200 56.917
+32B-DPO caps 12 / 998 25.619
+32B-DPO caps 24 / 998 60.979
+32B-DPO caps 36 / 998 25.587
+32B-DPO caps 48 / 998 20.658
+32B-DPO caps 60 / 998 35.614
+32B-DPO caps 72 / 998 63.708
+32B-DPO caps 84 / 998 57.511
+32B-DPO caps 96 / 998 40.464
+32B-DPO caps 108 / 998 31.452
+32B-DPO caps 120 / 998 38.233
+32B-DPO caps 132 / 998 61.858
+32B-DPO caps 144 / 998 37.515
+32B-DPO caps 156 / 998 48.235
+32B-DPO caps 168 / 998 55.535
+32B-DPO caps 180 / 998 41.987
+32B-DPO caps 192 / 998 21.469
+32B-DPO caps 204 / 998 17.808
+32B-DPO caps 216 / 998 20.398
+32B-DPO caps 228 / 998 40.151
+32B-DPO caps 240 / 998 55.464
+32B-DPO caps 252 / 998 20.421
+32B-DPO caps 264 / 998 42.862
+32B-DPO caps 276 / 998 20.444
+32B-DPO caps 288 / 998 27.954
+32B-DPO caps 300 / 998 28.454
+32B-DPO caps 312 / 998 35.566
+32B-DPO caps 324 / 998 30.615
+32B-DPO caps 336 / 998 42.534
+32B-DPO caps 348 / 998 23.193
+32B-DPO caps 360 / 998 59.831
+32B-DPO caps 372 / 998 40.981
+32B-DPO caps 384 / 998 42.192
+32B-DPO caps 396 / 998 36.701
+32B-DPO caps 408 / 998 34.015
+32B-DPO caps 420 / 998 47.148
+32B-DPO caps 432 / 998 44.84
+32B-DPO caps 444 / 998 62.214
+32B-DPO caps 456 / 998 34.427
+32B-DPO caps 468 / 998 40.82
+32B-DPO caps 480 / 998 35.284
+32B-DPO caps 492 / 998 37.151
+32B-DPO caps 504 / 998 25.979
+32B-DPO caps 516 / 998 23.199
+32B-DPO caps 528 / 998 58.874
+32B-DPO caps 540 / 998 30.201
+32B-DPO caps 552 / 998 48.964
+32B-DPO caps 564 / 998 36.465
+32B-DPO caps 576 / 998 30.034
+32B-DPO caps 588 / 998 38.606
+32B-DPO caps 600 / 998 27.036
+32B-DPO caps 612 / 998 33.678
+32B-DPO caps 624 / 998 53.323
+32B-DPO caps 636 / 998 60.476
+32B-DPO caps 648 / 998 21.381
+32B-DPO caps 660 / 998 23.705
+32B-DPO caps 672 / 998 51.483
+32B-DPO caps 684 / 998 37.538
+32B-DPO caps 696 / 998 42.89
+32B-DPO caps 708 / 998 55.598
+32B-DPO caps 720 / 998 35.071
+32B-DPO caps 732 / 998 28.624
+32B-DPO caps 744 / 998 18.948
+32B-DPO caps 756 / 998 23.441
+32B-DPO caps 768 / 998 29.151
+32B-DPO caps 780 / 998 55.845
+32B-DPO caps 792 / 998 58.296
+32B-DPO caps 804 / 998 29.368
+32B-DPO caps 816 / 998 40.674
+32B-DPO caps 828 / 998 33.548
+32B-DPO caps 840 / 998 29.239
+32B-DPO caps 852 / 998 35.411
+32B-DPO caps 864 / 998 53.127
+32B-DPO caps 876 / 998 29.924
+32B-DPO caps 888 / 998 28.284
+32B-DPO caps 900 / 998 20.631
+32B-DPO caps 912 / 998 20.614
+32B-DPO caps 924 / 998 58.303
+32B-DPO caps 936 / 998 61.58
+32B-DPO caps 948 / 998 20.066
+32B-DPO caps 960 / 998 49.645
+32B-DPO caps 972 / 998 50.431
+32B-DPO caps 984 / 998 56.862
+32B-DPO caps 996 / 998 56.565
+32B-DPO caps 998 / 998 14.31
+[rank0]:[W1123 03:45:52.639424184 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
