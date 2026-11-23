@@ -6,6 +6,12 @@ from report_g import ROOT, page, table, number, story, BaseDocTemplate, PageTemp
 
 def build():
     available={p.name.removesuffix("-summary.json"):json.loads(p.read_text()) for p in ROOT.glob("*-summary.json")}
+    partial={}
+    for p in (ROOT/"partial").glob("*-summary.json"):
+        label=p.name.removesuffix("-summary.json")
+        if label not in available:
+            available[label]=json.loads(p.read_text())
+            partial[label]=p.parent
     out=Path("output/pdf/Taste-RL-Stage-0g-Release-results.pdf")
     page("Stage 0g  /  Precision check and release comparison")
     table(["Method","As run"],[
@@ -26,7 +32,7 @@ def build():
     published={"1B-DPO":"59.0%","13B-DPO":"82.3%","13B-Instruct":"87.4%","32B-DPO":"85.7%","32B-Instruct":"87.6%"}
     for label in labels:
         if label not in available:continue
-        page("Release measurements  /  "+label)
+        page("Release measurements  /  "+label+("  /  Uncapped cell" if label in partial else ""))
         cells=available[label]
         table(["Condition","Questions / draws","Accuracy %","CON %","JOINT %","Natural JOINT %","No work %"],
               [[name,f"{r['acc']['n']} / {8*r['acc']['n']}"]+[number(r[k]) if k in r else "—" for k in ("acc","con","joint","natural","no_work")] for name,r in cells.items()],
@@ -44,7 +50,10 @@ def build():
     raw=out.with_name("Taste-RL-Stage-0g-Release-raw.zip")
     with zipfile.ZipFile(raw,"w",zipfile.ZIP_DEFLATED) as z:
         for label in available:
-            for p in [ROOT/(label+"-summary.json"),ROOT/(label+"-items.jsonl"),ROOT/"raw"/(label+".jsonl"),*(ROOT/"manifests").glob(label+"-*.jsonl")]:
+            parent=partial.get(label,ROOT)
+            draws=parent/(label+"-raw.jsonl") if label in partial else ROOT/"raw"/(label+".jsonl")
+            pat=label+"-base-*.jsonl" if label in partial else label+"-*.jsonl"
+            for p in [parent/(label+"-summary.json"),parent/(label+"-items.jsonl"),draws,*(ROOT/"manifests").glob(pat)]:
                 z.write(p)
         for p in [ROOT/"1B-gate.json",ROOT/"13B-budget.json",ROOT/"infer_g.py",ROOT/"score_g.py"]:
             if p.exists():z.write(p)
