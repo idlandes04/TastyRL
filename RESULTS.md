@@ -1323,3 +1323,7 @@ The [CPU report](output/pdf/Taste-RL-Stage-0g-CPU.pdf) covers four truncations a
 ### Stage 0g • 1B precision check
 
 The eight-draw uncapped accuracy on 200 questions was 0.599375 for 1B DPO and 0.734375 for RLVR1. At the prior per-item median caps it was 0.525625 and 0.307500. At the caps recomputed from NF4 RLVR1 it was 0.557500 and 0.350000. Confidence intervals and every item-level outcome are in stage0g/1B-*-summary.json and stage0g/1B-*-items.jsonl.
+
+### Experiment 1b v3.1 • step-zero reference draws
+
+The frozen RLVR1 FP32 reference set contains 300 GSM8K test items (6,047 correct of 9,600 uncapped draws) and 200 Stage 0 ASDiv items (841 of 1,600). The first eight draws define each item's word, character and sentence medians in experiment1b/inputs/frozen-references.json. These are two cells of the step-zero grid.

@@ -1,0 +1,2502 @@
+{
+  "gsm8k/test/789": {
+    "words": 100.0,
+    "characters": 528.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/648": {
+    "words": 67.0,
+    "characters": 333.5,
+    "sentences": 4.5
+  },
+  "gsm8k/test/1060": {
+    "words": 114.5,
+    "characters": 539.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/293": {
+    "words": 160.5,
+    "characters": 742.0,
+    "sentences": 9.5
+  },
+  "gsm8k/test/726": {
+    "words": 168.5,
+    "characters": 833.5,
+    "sentences": 6.5
+  },
+  "gsm8k/test/136": {
+    "words": 56.0,
+    "characters": 278.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/862": {
+    "words": 92.0,
+    "characters": 416.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/694": {
+    "words": 104.5,
+    "characters": 511.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/102": {
+    "words": 121.5,
+    "characters": 620.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/636": {
+    "words": 61.0,
+    "characters": 314.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/1314": {
+    "words": 147.5,
+    "characters": 685.5,
+    "sentences": 10.5
+  },
+  "gsm8k/test/99": {
+    "words": 131.5,
+    "characters": 718.0,
+    "sentences": 4.5
+  },
+  "gsm8k/test/793": {
+    "words": 75.0,
+    "characters": 380.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1290": {
+    "words": 98.0,
+    "characters": 481.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/1085": {
+    "words": 70.0,
+    "characters": 333.0,
+    "sentences": 3.5
+  },
+  "gsm8k/test/1316": {
+    "words": 74.0,
+    "characters": 333.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1152": {
+    "words": 119.0,
+    "characters": 632.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/350": {
+    "words": 102.0,
+    "characters": 511.5,
+    "sentences": 4.5
+  },
+  "gsm8k/test/1064": {
+    "words": 76.0,
+    "characters": 377.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/717": {
+    "words": 64.0,
+    "characters": 291.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/931": {
+    "words": 318.0,
+    "characters": 1261.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/114": {
+    "words": 170.0,
+    "characters": 938.0,
+    "sentences": 9.0
+  },
+  "gsm8k/test/714": {
+    "words": 103.5,
+    "characters": 513.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/924": {
+    "words": 195.0,
+    "characters": 978.0,
+    "sentences": 9.0
+  },
+  "gsm8k/test/128": {
+    "words": 177.0,
+    "characters": 859.0,
+    "sentences": 10.0
+  },
+  "gsm8k/test/21": {
+    "words": 70.5,
+    "characters": 326.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1015": {
+    "words": 86.0,
+    "characters": 414.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/683": {
+    "words": 111.5,
+    "characters": 539.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/1026": {
+    "words": 129.0,
+    "characters": 616.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/209": {
+    "words": 190.5,
+    "characters": 935.0,
+    "sentences": 8.5
+  },
+  "gsm8k/test/908": {
+    "words": 58.0,
+    "characters": 262.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1011": {
+    "words": 144.0,
+    "characters": 706.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/921": {
+    "words": 61.5,
+    "characters": 250.5,
+    "sentences": 4.5
+  },
+  "gsm8k/test/1092": {
+    "words": 134.0,
+    "characters": 745.5,
+    "sentences": 9.0
+  },
+  "gsm8k/test/1275": {
+    "words": 88.0,
+    "characters": 432.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/488": {
+    "words": 42.0,
+    "characters": 210.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/843": {
+    "words": 65.5,
+    "characters": 274.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1262": {
+    "words": 107.5,
+    "characters": 540.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/471": {
+    "words": 81.0,
+    "characters": 396.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/152": {
+    "words": 60.0,
+    "characters": 269.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/909": {
+    "words": 145.5,
+    "characters": 664.0,
+    "sentences": 9.0
+  },
+  "gsm8k/test/740": {
+    "words": 213.0,
+    "characters": 1098.5,
+    "sentences": 10.5
+  },
+  "gsm8k/test/271": {
+    "words": 156.0,
+    "characters": 829.5,
+    "sentences": 9.0
+  },
+  "gsm8k/test/587": {
+    "words": 249.0,
+    "characters": 1180.5,
+    "sentences": 9.0
+  },
+  "gsm8k/test/104": {
+    "words": 69.5,
+    "characters": 333.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/377": {
+    "words": 89.0,
+    "characters": 423.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/947": {
+    "words": 43.0,
+    "characters": 213.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/26": {
+    "words": 86.0,
+    "characters": 399.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/819": {
+    "words": 46.5,
+    "characters": 276.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/195": {
+    "words": 62.5,
+    "characters": 284.0,
+    "sentences": 4.5
+  },
+  "gsm8k/test/384": {
+    "words": 81.5,
+    "characters": 387.0,
+    "sentences": 4.5
+  },
+  "gsm8k/test/96": {
+    "words": 31.5,
+    "characters": 132.5,
+    "sentences": 3.5
+  },
+  "gsm8k/test/1256": {
+    "words": 158.0,
+    "characters": 797.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1298": {
+    "words": 104.0,
+    "characters": 513.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/432": {
+    "words": 64.0,
+    "characters": 330.5,
+    "sentences": 4.5
+  },
+  "gsm8k/test/390": {
+    "words": 66.0,
+    "characters": 293.0,
+    "sentences": 4.5
+  },
+  "gsm8k/test/80": {
+    "words": 96.5,
+    "characters": 452.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/88": {
+    "words": 78.0,
+    "characters": 410.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/42": {
+    "words": 55.0,
+    "characters": 253.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/719": {
+    "words": 52.5,
+    "characters": 239.5,
+    "sentences": 3.5
+  },
+  "gsm8k/test/757": {
+    "words": 147.0,
+    "characters": 785.0,
+    "sentences": 13.5
+  },
+  "gsm8k/test/260": {
+    "words": 109.0,
+    "characters": 532.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/32": {
+    "words": 67.0,
+    "characters": 290.0,
+    "sentences": 3.5
+  },
+  "gsm8k/test/360": {
+    "words": 88.0,
+    "characters": 400.0,
+    "sentences": 5.5
+  },
+  "gsm8k/test/859": {
+    "words": 52.0,
+    "characters": 256.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1056": {
+    "words": 130.5,
+    "characters": 614.0,
+    "sentences": 8.0
+  },
+  "gsm8k/test/510": {
+    "words": 137.5,
+    "characters": 774.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1077": {
+    "words": 230.5,
+    "characters": 1262.5,
+    "sentences": 12.5
+  },
+  "gsm8k/test/553": {
+    "words": 76.0,
+    "characters": 346.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/60": {
+    "words": 102.0,
+    "characters": 490.5,
+    "sentences": 8.0
+  },
+  "gsm8k/test/1118": {
+    "words": 174.0,
+    "characters": 868.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/266": {
+    "words": 107.5,
+    "characters": 593.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/915": {
+    "words": 72.5,
+    "characters": 324.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/239": {
+    "words": 150.0,
+    "characters": 816.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/1235": {
+    "words": 140.5,
+    "characters": 818.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/618": {
+    "words": 117.0,
+    "characters": 602.5,
+    "sentences": 9.0
+  },
+  "gsm8k/test/243": {
+    "words": 89.5,
+    "characters": 457.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/569": {
+    "words": 36.0,
+    "characters": 166.5,
+    "sentences": 3.0
+  },
+  "gsm8k/test/1208": {
+    "words": 50.0,
+    "characters": 245.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/427": {
+    "words": 117.5,
+    "characters": 562.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/75": {
+    "words": 146.5,
+    "characters": 692.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/117": {
+    "words": 46.0,
+    "characters": 192.5,
+    "sentences": 3.0
+  },
+  "gsm8k/test/682": {
+    "words": 107.0,
+    "characters": 529.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/639": {
+    "words": 123.5,
+    "characters": 583.0,
+    "sentences": 3.5
+  },
+  "gsm8k/test/689": {
+    "words": 116.0,
+    "characters": 538.0,
+    "sentences": 8.0
+  },
+  "gsm8k/test/480": {
+    "words": 75.0,
+    "characters": 331.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/852": {
+    "words": 92.5,
+    "characters": 429.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/813": {
+    "words": 69.0,
+    "characters": 369.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/960": {
+    "words": 161.0,
+    "characters": 714.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/267": {
+    "words": 148.0,
+    "characters": 704.0,
+    "sentences": 8.0
+  },
+  "gsm8k/test/741": {
+    "words": 59.5,
+    "characters": 273.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/962": {
+    "words": 41.5,
+    "characters": 201.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/841": {
+    "words": 50.0,
+    "characters": 237.0,
+    "sentences": 4.5
+  },
+  "gsm8k/test/1253": {
+    "words": 78.5,
+    "characters": 336.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/1133": {
+    "words": 216.0,
+    "characters": 1110.0,
+    "sentences": 9.5
+  },
+  "gsm8k/test/620": {
+    "words": 83.0,
+    "characters": 426.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1139": {
+    "words": 114.0,
+    "characters": 549.5,
+    "sentences": 8.0
+  },
+  "gsm8k/test/1289": {
+    "words": 116.5,
+    "characters": 562.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/734": {
+    "words": 95.5,
+    "characters": 461.5,
+    "sentences": 6.5
+  },
+  "gsm8k/test/1154": {
+    "words": 72.0,
+    "characters": 324.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/782": {
+    "words": 92.0,
+    "characters": 396.0,
+    "sentences": 5.5
+  },
+  "gsm8k/test/1012": {
+    "words": 272.5,
+    "characters": 1511.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/269": {
+    "words": 41.0,
+    "characters": 172.5,
+    "sentences": 3.0
+  },
+  "gsm8k/test/7": {
+    "words": 158.0,
+    "characters": 891.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/421": {
+    "words": 83.0,
+    "characters": 360.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/90": {
+    "words": 117.5,
+    "characters": 576.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/54": {
+    "words": 48.5,
+    "characters": 232.5,
+    "sentences": 4.5
+  },
+  "gsm8k/test/797": {
+    "words": 53.0,
+    "characters": 280.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/900": {
+    "words": 72.0,
+    "characters": 367.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/14": {
+    "words": 104.5,
+    "characters": 532.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/521": {
+    "words": 99.0,
+    "characters": 502.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/865": {
+    "words": 126.5,
+    "characters": 580.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/225": {
+    "words": 101.0,
+    "characters": 479.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/540": {
+    "words": 99.0,
+    "characters": 446.0,
+    "sentences": 8.0
+  },
+  "gsm8k/test/888": {
+    "words": 55.5,
+    "characters": 249.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1016": {
+    "words": 135.5,
+    "characters": 657.5,
+    "sentences": 9.0
+  },
+  "gsm8k/test/837": {
+    "words": 110.0,
+    "characters": 569.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/662": {
+    "words": 84.5,
+    "characters": 388.0,
+    "sentences": 5.5
+  },
+  "gsm8k/test/444": {
+    "words": 60.5,
+    "characters": 270.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/913": {
+    "words": 117.0,
+    "characters": 557.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/555": {
+    "words": 84.5,
+    "characters": 365.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/140": {
+    "words": 88.5,
+    "characters": 461.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/866": {
+    "words": 126.5,
+    "characters": 504.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/236": {
+    "words": 126.0,
+    "characters": 590.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/856": {
+    "words": 130.5,
+    "characters": 662.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/465": {
+    "words": 114.0,
+    "characters": 549.0,
+    "sentences": 7.5
+  },
+  "gsm8k/test/388": {
+    "words": 49.0,
+    "characters": 229.0,
+    "sentences": 3.0
+  },
+  "gsm8k/test/1301": {
+    "words": 146.0,
+    "characters": 696.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/1017": {
+    "words": 95.5,
+    "characters": 459.0,
+    "sentences": 7.5
+  },
+  "gsm8k/test/688": {
+    "words": 117.0,
+    "characters": 584.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/653": {
+    "words": 128.0,
+    "characters": 755.0,
+    "sentences": 7.5
+  },
+  "gsm8k/test/334": {
+    "words": 84.5,
+    "characters": 381.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/695": {
+    "words": 61.5,
+    "characters": 264.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/313": {
+    "words": 223.5,
+    "characters": 1096.0,
+    "sentences": 11.0
+  },
+  "gsm8k/test/613": {
+    "words": 55.5,
+    "characters": 278.0,
+    "sentences": 3.5
+  },
+  "gsm8k/test/687": {
+    "words": 340.0,
+    "characters": 1547.0,
+    "sentences": 12.5
+  },
+  "gsm8k/test/415": {
+    "words": 259.5,
+    "characters": 1398.5,
+    "sentences": 10.5
+  },
+  "gsm8k/test/502": {
+    "words": 63.0,
+    "characters": 283.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/49": {
+    "words": 98.0,
+    "characters": 499.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/164": {
+    "words": 73.5,
+    "characters": 381.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/552": {
+    "words": 91.0,
+    "characters": 496.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/776": {
+    "words": 41.5,
+    "characters": 202.0,
+    "sentences": 3.5
+  },
+  "gsm8k/test/457": {
+    "words": 70.5,
+    "characters": 347.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1040": {
+    "words": 117.5,
+    "characters": 635.5,
+    "sentences": 9.5
+  },
+  "gsm8k/test/394": {
+    "words": 84.0,
+    "characters": 402.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/436": {
+    "words": 66.0,
+    "characters": 314.0,
+    "sentences": 5.5
+  },
+  "gsm8k/test/443": {
+    "words": 209.5,
+    "characters": 1011.5,
+    "sentences": 8.0
+  },
+  "gsm8k/test/575": {
+    "words": 99.5,
+    "characters": 470.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/353": {
+    "words": 144.5,
+    "characters": 714.0,
+    "sentences": 10.5
+  },
+  "gsm8k/test/742": {
+    "words": 128.5,
+    "characters": 628.5,
+    "sentences": 10.0
+  },
+  "gsm8k/test/292": {
+    "words": 91.0,
+    "characters": 434.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1089": {
+    "words": 86.5,
+    "characters": 448.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/1160": {
+    "words": 142.5,
+    "characters": 848.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/17": {
+    "words": 120.5,
+    "characters": 630.0,
+    "sentences": 7.5
+  },
+  "gsm8k/test/1192": {
+    "words": 105.5,
+    "characters": 514.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1003": {
+    "words": 123.5,
+    "characters": 616.5,
+    "sentences": 8.0
+  },
+  "gsm8k/test/1156": {
+    "words": 139.5,
+    "characters": 658.5,
+    "sentences": 9.5
+  },
+  "gsm8k/test/803": {
+    "words": 109.0,
+    "characters": 493.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/937": {
+    "words": 105.5,
+    "characters": 476.0,
+    "sentences": 8.5
+  },
+  "gsm8k/test/1190": {
+    "words": 370.0,
+    "characters": 2055.5,
+    "sentences": 13.0
+  },
+  "gsm8k/test/39": {
+    "words": 249.0,
+    "characters": 1339.0,
+    "sentences": 9.0
+  },
+  "gsm8k/test/512": {
+    "words": 75.5,
+    "characters": 358.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/1313": {
+    "words": 84.5,
+    "characters": 420.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/670": {
+    "words": 59.0,
+    "characters": 272.0,
+    "sentences": 3.5
+  },
+  "gsm8k/test/1159": {
+    "words": 156.5,
+    "characters": 759.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/228": {
+    "words": 95.5,
+    "characters": 447.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1115": {
+    "words": 118.5,
+    "characters": 517.5,
+    "sentences": 8.0
+  },
+  "gsm8k/test/751": {
+    "words": 89.5,
+    "characters": 450.0,
+    "sentences": 7.5
+  },
+  "gsm8k/test/935": {
+    "words": 179.0,
+    "characters": 1027.0,
+    "sentences": 9.0
+  },
+  "gsm8k/test/158": {
+    "words": 73.5,
+    "characters": 316.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/70": {
+    "words": 94.0,
+    "characters": 455.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/561": {
+    "words": 100.0,
+    "characters": 485.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/676": {
+    "words": 67.5,
+    "characters": 359.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/83": {
+    "words": 58.0,
+    "characters": 266.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/366": {
+    "words": 117.0,
+    "characters": 588.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1306": {
+    "words": 330.5,
+    "characters": 1839.0,
+    "sentences": 13.0
+  },
+  "gsm8k/test/979": {
+    "words": 198.0,
+    "characters": 909.0,
+    "sentences": 10.0
+  },
+  "gsm8k/test/64": {
+    "words": 114.5,
+    "characters": 641.5,
+    "sentences": 3.0
+  },
+  "gsm8k/test/516": {
+    "words": 65.0,
+    "characters": 337.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/946": {
+    "words": 73.0,
+    "characters": 353.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/943": {
+    "words": 126.5,
+    "characters": 584.5,
+    "sentences": 9.0
+  },
+  "gsm8k/test/591": {
+    "words": 80.5,
+    "characters": 426.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/306": {
+    "words": 67.0,
+    "characters": 325.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/586": {
+    "words": 125.0,
+    "characters": 637.5,
+    "sentences": 8.5
+  },
+  "gsm8k/test/500": {
+    "words": 129.0,
+    "characters": 616.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/940": {
+    "words": 63.5,
+    "characters": 308.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/371": {
+    "words": 111.0,
+    "characters": 535.0,
+    "sentences": 7.5
+  },
+  "gsm8k/test/31": {
+    "words": 119.5,
+    "characters": 593.5,
+    "sentences": 9.0
+  },
+  "gsm8k/test/804": {
+    "words": 56.5,
+    "characters": 268.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/1088": {
+    "words": 169.5,
+    "characters": 912.5,
+    "sentences": 10.0
+  },
+  "gsm8k/test/536": {
+    "words": 44.0,
+    "characters": 184.0,
+    "sentences": 3.5
+  },
+  "gsm8k/test/842": {
+    "words": 32.5,
+    "characters": 137.0,
+    "sentences": 3.0
+  },
+  "gsm8k/test/61": {
+    "words": 62.0,
+    "characters": 305.0,
+    "sentences": 5.5
+  },
+  "gsm8k/test/1045": {
+    "words": 116.5,
+    "characters": 552.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/268": {
+    "words": 79.0,
+    "characters": 386.0,
+    "sentences": 5.5
+  },
+  "gsm8k/test/1125": {
+    "words": 101.5,
+    "characters": 480.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/120": {
+    "words": 57.5,
+    "characters": 253.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/357": {
+    "words": 186.5,
+    "characters": 956.5,
+    "sentences": 9.0
+  },
+  "gsm8k/test/192": {
+    "words": 109.0,
+    "characters": 480.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/794": {
+    "words": 50.0,
+    "characters": 221.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/12": {
+    "words": 144.5,
+    "characters": 748.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/470": {
+    "words": 79.0,
+    "characters": 325.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/747": {
+    "words": 95.0,
+    "characters": 457.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1091": {
+    "words": 87.5,
+    "characters": 433.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/816": {
+    "words": 66.5,
+    "characters": 297.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1283": {
+    "words": 80.5,
+    "characters": 366.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/240": {
+    "words": 70.5,
+    "characters": 336.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/745": {
+    "words": 119.0,
+    "characters": 590.0,
+    "sentences": 9.0
+  },
+  "gsm8k/test/1086": {
+    "words": 163.0,
+    "characters": 819.0,
+    "sentences": 10.0
+  },
+  "gsm8k/test/1167": {
+    "words": 27.5,
+    "characters": 116.5,
+    "sentences": 3.0
+  },
+  "gsm8k/test/472": {
+    "words": 118.5,
+    "characters": 586.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/743": {
+    "words": 86.0,
+    "characters": 407.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1266": {
+    "words": 105.0,
+    "characters": 495.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/352": {
+    "words": 59.5,
+    "characters": 286.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/408": {
+    "words": 130.5,
+    "characters": 613.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/598": {
+    "words": 90.0,
+    "characters": 410.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/364": {
+    "words": 73.5,
+    "characters": 340.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/477": {
+    "words": 167.0,
+    "characters": 820.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/1082": {
+    "words": 112.0,
+    "characters": 575.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/411": {
+    "words": 92.5,
+    "characters": 452.0,
+    "sentences": 7.5
+  },
+  "gsm8k/test/285": {
+    "words": 42.0,
+    "characters": 170.5,
+    "sentences": 3.5
+  },
+  "gsm8k/test/548": {
+    "words": 42.0,
+    "characters": 184.5,
+    "sentences": 3.0
+  },
+  "gsm8k/test/118": {
+    "words": 111.0,
+    "characters": 588.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/315": {
+    "words": 124.0,
+    "characters": 603.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/1221": {
+    "words": 85.5,
+    "characters": 449.5,
+    "sentences": 4.5
+  },
+  "gsm8k/test/691": {
+    "words": 126.5,
+    "characters": 582.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/911": {
+    "words": 43.0,
+    "characters": 195.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/1005": {
+    "words": 90.0,
+    "characters": 431.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/986": {
+    "words": 87.0,
+    "characters": 415.0,
+    "sentences": 5.5
+  },
+  "gsm8k/test/1312": {
+    "words": 79.5,
+    "characters": 369.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/115": {
+    "words": 201.0,
+    "characters": 908.0,
+    "sentences": 11.5
+  },
+  "gsm8k/test/621": {
+    "words": 71.5,
+    "characters": 328.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/860": {
+    "words": 65.0,
+    "characters": 303.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/784": {
+    "words": 91.0,
+    "characters": 415.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/579": {
+    "words": 38.5,
+    "characters": 161.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/768": {
+    "words": 111.0,
+    "characters": 556.5,
+    "sentences": 6.5
+  },
+  "gsm8k/test/111": {
+    "words": 205.0,
+    "characters": 1096.0,
+    "sentences": 8.0
+  },
+  "gsm8k/test/417": {
+    "words": 115.0,
+    "characters": 594.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/1037": {
+    "words": 84.0,
+    "characters": 406.0,
+    "sentences": 5.5
+  },
+  "gsm8k/test/30": {
+    "words": 105.0,
+    "characters": 457.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/560": {
+    "words": 72.0,
+    "characters": 339.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/241": {
+    "words": 77.0,
+    "characters": 379.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/312": {
+    "words": 45.5,
+    "characters": 193.0,
+    "sentences": 3.0
+  },
+  "gsm8k/test/945": {
+    "words": 136.0,
+    "characters": 590.5,
+    "sentences": 8.0
+  },
+  "gsm8k/test/1187": {
+    "words": 295.5,
+    "characters": 1717.0,
+    "sentences": 12.0
+  },
+  "gsm8k/test/566": {
+    "words": 118.0,
+    "characters": 527.0,
+    "sentences": 8.0
+  },
+  "gsm8k/test/387": {
+    "words": 63.5,
+    "characters": 300.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/802": {
+    "words": 140.5,
+    "characters": 754.5,
+    "sentences": 6.5
+  },
+  "gsm8k/test/1259": {
+    "words": 65.0,
+    "characters": 306.5,
+    "sentences": 4.5
+  },
+  "gsm8k/test/183": {
+    "words": 199.0,
+    "characters": 970.0,
+    "sentences": 10.5
+  },
+  "gsm8k/test/448": {
+    "words": 91.0,
+    "characters": 424.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/806": {
+    "words": 146.0,
+    "characters": 704.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/744": {
+    "words": 86.5,
+    "characters": 403.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/822": {
+    "words": 86.0,
+    "characters": 394.5,
+    "sentences": 4.5
+  },
+  "gsm8k/test/386": {
+    "words": 98.5,
+    "characters": 495.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/200": {
+    "words": 86.0,
+    "characters": 427.0,
+    "sentences": 5.5
+  },
+  "gsm8k/test/839": {
+    "words": 77.5,
+    "characters": 343.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/442": {
+    "words": 104.5,
+    "characters": 507.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/4": {
+    "words": 150.0,
+    "characters": 759.5,
+    "sentences": 7.5
+  },
+  "gsm8k/test/1066": {
+    "words": 222.5,
+    "characters": 1190.5,
+    "sentences": 13.5
+  },
+  "gsm8k/test/74": {
+    "words": 118.0,
+    "characters": 622.0,
+    "sentences": 8.0
+  },
+  "gsm8k/test/577": {
+    "words": 139.0,
+    "characters": 675.0,
+    "sentences": 4.5
+  },
+  "gsm8k/test/259": {
+    "words": 155.5,
+    "characters": 717.0,
+    "sentences": 9.5
+  },
+  "gsm8k/test/599": {
+    "words": 72.5,
+    "characters": 277.0,
+    "sentences": 5.5
+  },
+  "gsm8k/test/372": {
+    "words": 73.5,
+    "characters": 366.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/605": {
+    "words": 87.5,
+    "characters": 388.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/969": {
+    "words": 79.0,
+    "characters": 369.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/829": {
+    "words": 103.0,
+    "characters": 540.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1229": {
+    "words": 75.5,
+    "characters": 341.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/332": {
+    "words": 58.0,
+    "characters": 288.5,
+    "sentences": 4.5
+  },
+  "gsm8k/test/1148": {
+    "words": 54.0,
+    "characters": 259.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/630": {
+    "words": 89.5,
+    "characters": 457.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/556": {
+    "words": 45.5,
+    "characters": 208.5,
+    "sentences": 3.5
+  },
+  "gsm8k/test/483": {
+    "words": 57.5,
+    "characters": 250.5,
+    "sentences": 4.5
+  },
+  "gsm8k/test/873": {
+    "words": 72.5,
+    "characters": 350.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1111": {
+    "words": 88.5,
+    "characters": 435.5,
+    "sentences": 5.5
+  },
+  "gsm8k/test/772": {
+    "words": 100.0,
+    "characters": 479.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/615": {
+    "words": 101.5,
+    "characters": 507.0,
+    "sentences": 8.5
+  },
+  "gsm8k/test/690": {
+    "words": 104.5,
+    "characters": 474.5,
+    "sentences": 8.0
+  },
+  "gsm8k/test/76": {
+    "words": 135.0,
+    "characters": 608.0,
+    "sentences": 7.0
+  },
+  "gsm8k/test/219": {
+    "words": 149.0,
+    "characters": 732.5,
+    "sentences": 9.0
+  },
+  "gsm8k/test/326": {
+    "words": 160.0,
+    "characters": 658.0,
+    "sentences": 8.5
+  },
+  "gsm8k/test/194": {
+    "words": 46.0,
+    "characters": 218.0,
+    "sentences": 4.0
+  },
+  "gsm8k/test/840": {
+    "words": 123.0,
+    "characters": 598.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/895": {
+    "words": 62.5,
+    "characters": 294.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1189": {
+    "words": 68.5,
+    "characters": 317.0,
+    "sentences": 6.0
+  },
+  "gsm8k/test/511": {
+    "words": 45.5,
+    "characters": 205.0,
+    "sentences": 3.5
+  },
+  "gsm8k/test/181": {
+    "words": 140.5,
+    "characters": 754.0,
+    "sentences": 9.5
+  },
+  "gsm8k/test/1317": {
+    "words": 193.5,
+    "characters": 824.5,
+    "sentences": 10.0
+  },
+  "gsm8k/test/544": {
+    "words": 79.0,
+    "characters": 369.0,
+    "sentences": 5.0
+  },
+  "gsm8k/test/1021": {
+    "words": 207.5,
+    "characters": 1078.5,
+    "sentences": 8.0
+  },
+  "gsm8k/test/663": {
+    "words": 89.0,
+    "characters": 466.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/124": {
+    "words": 88.5,
+    "characters": 457.0,
+    "sentences": 6.5
+  },
+  "gsm8k/test/374": {
+    "words": 77.0,
+    "characters": 324.5,
+    "sentences": 6.0
+  },
+  "gsm8k/test/1116": {
+    "words": 64.5,
+    "characters": 326.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/923": {
+    "words": 351.0,
+    "characters": 2036.0,
+    "sentences": 11.0
+  },
+  "gsm8k/test/623": {
+    "words": 63.5,
+    "characters": 288.5,
+    "sentences": 4.0
+  },
+  "gsm8k/test/929": {
+    "words": 92.0,
+    "characters": 437.5,
+    "sentences": 5.0
+  },
+  "gsm8k/test/52": {
+    "words": 128.5,
+    "characters": 634.5,
+    "sentences": 7.0
+  },
+  "gsm8k/test/1075": {
+    "words": 130.0,
+    "characters": 647.5,
+    "sentences": 9.0
+  },
+  "asdiv:train:677": {
+    "words": 75.0,
+    "characters": 365.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:1521": {
+    "words": 70.5,
+    "characters": 363.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:772": {
+    "words": 79.0,
+    "characters": 412.5,
+    "sentences": 3.5
+  },
+  "asdiv:train:688": {
+    "words": 50.5,
+    "characters": 213.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:1010": {
+    "words": 44.5,
+    "characters": 206.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:1561": {
+    "words": 151.0,
+    "characters": 834.5,
+    "sentences": 7.5
+  },
+  "asdiv:train:812": {
+    "words": 188.5,
+    "characters": 882.0,
+    "sentences": 7.0
+  },
+  "asdiv:train:899": {
+    "words": 83.5,
+    "characters": 392.0,
+    "sentences": 6.5
+  },
+  "asdiv:train:2047": {
+    "words": 106.5,
+    "characters": 520.0,
+    "sentences": 5.5
+  },
+  "asdiv:train:1454": {
+    "words": 104.5,
+    "characters": 460.5,
+    "sentences": 4.5
+  },
+  "asdiv:train:742": {
+    "words": 77.5,
+    "characters": 363.5,
+    "sentences": 4.5
+  },
+  "asdiv:train:510": {
+    "words": 96.0,
+    "characters": 515.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:1349": {
+    "words": 204.0,
+    "characters": 1102.0,
+    "sentences": 6.0
+  },
+  "asdiv:train:666": {
+    "words": 107.5,
+    "characters": 499.0,
+    "sentences": 6.0
+  },
+  "asdiv:train:1121": {
+    "words": 97.5,
+    "characters": 454.0,
+    "sentences": 4.5
+  },
+  "asdiv:train:1384": {
+    "words": 102.0,
+    "characters": 486.0,
+    "sentences": 5.5
+  },
+  "asdiv:train:161": {
+    "words": 134.5,
+    "characters": 785.0,
+    "sentences": 7.5
+  },
+  "asdiv:train:1133": {
+    "words": 72.5,
+    "characters": 393.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:562": {
+    "words": 59.5,
+    "characters": 304.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:729": {
+    "words": 25.5,
+    "characters": 117.0,
+    "sentences": 2.0
+  },
+  "asdiv:train:1239": {
+    "words": 363.5,
+    "characters": 2138.0,
+    "sentences": 12.5
+  },
+  "asdiv:train:1209": {
+    "words": 129.5,
+    "characters": 730.5,
+    "sentences": 6.5
+  },
+  "asdiv:train:1620": {
+    "words": 41.5,
+    "characters": 191.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:1180": {
+    "words": 186.5,
+    "characters": 945.0,
+    "sentences": 8.0
+  },
+  "asdiv:train:764": {
+    "words": 69.0,
+    "characters": 333.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:1537": {
+    "words": 107.5,
+    "characters": 577.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:886": {
+    "words": 89.0,
+    "characters": 414.5,
+    "sentences": 6.0
+  },
+  "asdiv:train:1916": {
+    "words": 81.5,
+    "characters": 378.0,
+    "sentences": 4.5
+  },
+  "asdiv:train:2095": {
+    "words": 67.5,
+    "characters": 302.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:402": {
+    "words": 40.0,
+    "characters": 182.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:1666": {
+    "words": 126.5,
+    "characters": 631.5,
+    "sentences": 5.5
+  },
+  "asdiv:train:822": {
+    "words": 149.5,
+    "characters": 817.0,
+    "sentences": 6.5
+  },
+  "asdiv:train:1210": {
+    "words": 179.0,
+    "characters": 1032.0,
+    "sentences": 9.5
+  },
+  "asdiv:train:1535": {
+    "words": 76.5,
+    "characters": 395.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:2050": {
+    "words": 158.0,
+    "characters": 827.0,
+    "sentences": 6.5
+  },
+  "asdiv:train:1318": {
+    "words": 101.5,
+    "characters": 510.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:1500": {
+    "words": 125.0,
+    "characters": 623.0,
+    "sentences": 3.5
+  },
+  "asdiv:train:659": {
+    "words": 81.0,
+    "characters": 361.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:1680": {
+    "words": 102.0,
+    "characters": 474.5,
+    "sentences": 6.5
+  },
+  "asdiv:train:2223": {
+    "words": 229.5,
+    "characters": 1333.0,
+    "sentences": 10.0
+  },
+  "asdiv:train:1530": {
+    "words": 62.5,
+    "characters": 292.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:1518": {
+    "words": 70.5,
+    "characters": 380.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:646": {
+    "words": 54.0,
+    "characters": 241.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:1211": {
+    "words": 189.0,
+    "characters": 997.0,
+    "sentences": 11.0
+  },
+  "asdiv:train:1607": {
+    "words": 51.5,
+    "characters": 253.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:651": {
+    "words": 69.0,
+    "characters": 298.5,
+    "sentences": 6.0
+  },
+  "asdiv:train:623": {
+    "words": 91.5,
+    "characters": 462.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:1223": {
+    "words": 119.5,
+    "characters": 616.0,
+    "sentences": 6.0
+  },
+  "asdiv:train:1487": {
+    "words": 108.5,
+    "characters": 477.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:431": {
+    "words": 77.0,
+    "characters": 473.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:1988": {
+    "words": 81.0,
+    "characters": 366.5,
+    "sentences": 2.5
+  },
+  "asdiv:train:813": {
+    "words": 96.5,
+    "characters": 464.5,
+    "sentences": 6.0
+  },
+  "asdiv:train:2231": {
+    "words": 78.5,
+    "characters": 387.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:2088": {
+    "words": 148.5,
+    "characters": 931.5,
+    "sentences": 7.0
+  },
+  "asdiv:train:862": {
+    "words": 87.5,
+    "characters": 412.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:1627": {
+    "words": 43.0,
+    "characters": 188.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:1312": {
+    "words": 55.5,
+    "characters": 231.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:1226": {
+    "words": 202.5,
+    "characters": 1162.0,
+    "sentences": 9.0
+  },
+  "asdiv:train:798": {
+    "words": 131.5,
+    "characters": 737.0,
+    "sentences": 6.5
+  },
+  "asdiv:train:2019": {
+    "words": 167.5,
+    "characters": 898.0,
+    "sentences": 6.0
+  },
+  "asdiv:train:780": {
+    "words": 162.5,
+    "characters": 906.0,
+    "sentences": 9.0
+  },
+  "asdiv:train:1199": {
+    "words": 136.0,
+    "characters": 721.0,
+    "sentences": 7.0
+  },
+  "asdiv:train:1542": {
+    "words": 51.5,
+    "characters": 272.0,
+    "sentences": 3.5
+  },
+  "asdiv:train:1195": {
+    "words": 156.5,
+    "characters": 876.5,
+    "sentences": 7.5
+  },
+  "asdiv:train:1092": {
+    "words": 80.5,
+    "characters": 391.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:1206": {
+    "words": 175.5,
+    "characters": 946.0,
+    "sentences": 9.0
+  },
+  "asdiv:train:2038": {
+    "words": 137.0,
+    "characters": 719.0,
+    "sentences": 9.0
+  },
+  "asdiv:train:1520": {
+    "words": 66.0,
+    "characters": 353.0,
+    "sentences": 3.5
+  },
+  "asdiv:train:1170": {
+    "words": 93.5,
+    "characters": 521.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:1398": {
+    "words": 89.5,
+    "characters": 378.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:2164": {
+    "words": 30.5,
+    "characters": 148.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:1386": {
+    "words": 101.5,
+    "characters": 525.0,
+    "sentences": 7.0
+  },
+  "asdiv:train:1534": {
+    "words": 106.0,
+    "characters": 522.0,
+    "sentences": 6.0
+  },
+  "asdiv:train:1989": {
+    "words": 93.0,
+    "characters": 478.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:672": {
+    "words": 151.0,
+    "characters": 942.5,
+    "sentences": 6.0
+  },
+  "asdiv:train:2087": {
+    "words": 182.0,
+    "characters": 1003.0,
+    "sentences": 8.5
+  },
+  "asdiv:train:2065": {
+    "words": 147.5,
+    "characters": 784.0,
+    "sentences": 8.5
+  },
+  "asdiv:train:2076": {
+    "words": 274.0,
+    "characters": 1552.5,
+    "sentences": 15.5
+  },
+  "asdiv:train:1236": {
+    "words": 82.5,
+    "characters": 416.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:674": {
+    "words": 99.5,
+    "characters": 491.0,
+    "sentences": 5.5
+  },
+  "asdiv:train:2040": {
+    "words": 359.5,
+    "characters": 1606.0,
+    "sentences": 10.0
+  },
+  "asdiv:train:1622": {
+    "words": 83.0,
+    "characters": 401.5,
+    "sentences": 4.5
+  },
+  "asdiv:train:1981": {
+    "words": 113.5,
+    "characters": 583.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:878": {
+    "words": 100.0,
+    "characters": 464.5,
+    "sentences": 6.0
+  },
+  "asdiv:train:1987": {
+    "words": 77.5,
+    "characters": 374.0,
+    "sentences": 2.0
+  },
+  "asdiv:train:999": {
+    "words": 64.5,
+    "characters": 290.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:164": {
+    "words": 60.0,
+    "characters": 280.0,
+    "sentences": 2.5
+  },
+  "asdiv:train:888": {
+    "words": 55.5,
+    "characters": 288.5,
+    "sentences": 4.5
+  },
+  "asdiv:train:2039": {
+    "words": 162.0,
+    "characters": 961.5,
+    "sentences": 10.0
+  },
+  "asdiv:train:1248": {
+    "words": 118.0,
+    "characters": 627.5,
+    "sentences": 7.0
+  },
+  "asdiv:train:1864": {
+    "words": 28.5,
+    "characters": 139.0,
+    "sentences": 2.0
+  },
+  "asdiv:train:213": {
+    "words": 57.0,
+    "characters": 268.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:1078": {
+    "words": 147.0,
+    "characters": 634.5,
+    "sentences": 4.5
+  },
+  "asdiv:train:1105": {
+    "words": 171.0,
+    "characters": 817.0,
+    "sentences": 9.0
+  },
+  "asdiv:train:1232": {
+    "words": 112.0,
+    "characters": 579.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:2018": {
+    "words": 277.0,
+    "characters": 1397.0,
+    "sentences": 9.0
+  },
+  "asdiv:train:818": {
+    "words": 83.5,
+    "characters": 438.5,
+    "sentences": 5.5
+  },
+  "asdiv:train:943": {
+    "words": 40.0,
+    "characters": 191.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:2055": {
+    "words": 149.0,
+    "characters": 785.5,
+    "sentences": 7.0
+  },
+  "asdiv:train:834": {
+    "words": 201.5,
+    "characters": 966.5,
+    "sentences": 8.0
+  },
+  "asdiv:train:1635": {
+    "words": 41.0,
+    "characters": 201.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:1528": {
+    "words": 92.5,
+    "characters": 400.5,
+    "sentences": 3.5
+  },
+  "asdiv:train:1268": {
+    "words": 55.0,
+    "characters": 240.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:1065": {
+    "words": 129.5,
+    "characters": 650.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:1681": {
+    "words": 82.5,
+    "characters": 409.0,
+    "sentences": 3.5
+  },
+  "asdiv:train:1113": {
+    "words": 117.5,
+    "characters": 559.0,
+    "sentences": 5.5
+  },
+  "asdiv:train:554": {
+    "words": 25.5,
+    "characters": 114.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:2263": {
+    "words": 87.0,
+    "characters": 420.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:1501": {
+    "words": 157.0,
+    "characters": 771.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:429": {
+    "words": 38.0,
+    "characters": 195.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:1095": {
+    "words": 68.0,
+    "characters": 311.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:1974": {
+    "words": 51.5,
+    "characters": 242.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:883": {
+    "words": 59.0,
+    "characters": 265.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:1004": {
+    "words": 37.5,
+    "characters": 195.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:1576": {
+    "words": 93.0,
+    "characters": 494.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:1877": {
+    "words": 24.5,
+    "characters": 104.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:1249": {
+    "words": 29.5,
+    "characters": 150.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:895": {
+    "words": 59.5,
+    "characters": 293.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:199": {
+    "words": 31.5,
+    "characters": 159.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:1197": {
+    "words": 174.0,
+    "characters": 999.0,
+    "sentences": 8.0
+  },
+  "asdiv:train:375": {
+    "words": 81.5,
+    "characters": 417.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:877": {
+    "words": 136.0,
+    "characters": 644.0,
+    "sentences": 7.0
+  },
+  "asdiv:train:945": {
+    "words": 52.0,
+    "characters": 249.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:675": {
+    "words": 362.5,
+    "characters": 2267.5,
+    "sentences": 11.5
+  },
+  "asdiv:train:1221": {
+    "words": 154.5,
+    "characters": 800.5,
+    "sentences": 10.5
+  },
+  "asdiv:train:898": {
+    "words": 43.0,
+    "characters": 192.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:1650": {
+    "words": 123.0,
+    "characters": 589.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:1639": {
+    "words": 47.0,
+    "characters": 215.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:2078": {
+    "words": 227.5,
+    "characters": 1352.5,
+    "sentences": 9.0
+  },
+  "asdiv:train:1188": {
+    "words": 130.5,
+    "characters": 653.5,
+    "sentences": 7.5
+  },
+  "asdiv:train:679": {
+    "words": 46.0,
+    "characters": 241.5,
+    "sentences": 3.5
+  },
+  "asdiv:train:1983": {
+    "words": 91.0,
+    "characters": 471.0,
+    "sentences": 4.5
+  },
+  "asdiv:train:1222": {
+    "words": 300.0,
+    "characters": 1434.5,
+    "sentences": 11.5
+  },
+  "asdiv:train:690": {
+    "words": 62.5,
+    "characters": 290.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:1152": {
+    "words": 80.0,
+    "characters": 454.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:1390": {
+    "words": 75.0,
+    "characters": 313.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:904": {
+    "words": 323.0,
+    "characters": 1448.0,
+    "sentences": 10.0
+  },
+  "asdiv:train:1979": {
+    "words": 104.5,
+    "characters": 498.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:2063": {
+    "words": 290.5,
+    "characters": 1647.0,
+    "sentences": 10.0
+  },
+  "asdiv:train:2217": {
+    "words": 39.5,
+    "characters": 168.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:735": {
+    "words": 27.0,
+    "characters": 115.0,
+    "sentences": 2.0
+  },
+  "asdiv:train:1196": {
+    "words": 112.5,
+    "characters": 602.5,
+    "sentences": 6.5
+  },
+  "asdiv:train:217": {
+    "words": 64.5,
+    "characters": 294.0,
+    "sentences": 5.5
+  },
+  "asdiv:train:911": {
+    "words": 91.5,
+    "characters": 400.0,
+    "sentences": 8.5
+  },
+  "asdiv:train:2066": {
+    "words": 325.5,
+    "characters": 1596.5,
+    "sentences": 11.5
+  },
+  "asdiv:train:2037": {
+    "words": 233.0,
+    "characters": 1180.5,
+    "sentences": 12.0
+  },
+  "asdiv:train:1225": {
+    "words": 353.5,
+    "characters": 1630.0,
+    "sentences": 14.5
+  },
+  "asdiv:train:1631": {
+    "words": 80.5,
+    "characters": 382.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:725": {
+    "words": 54.5,
+    "characters": 271.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:2015": {
+    "words": 155.5,
+    "characters": 809.5,
+    "sentences": 6.0
+  },
+  "asdiv:train:454": {
+    "words": 40.5,
+    "characters": 227.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:1324": {
+    "words": 88.0,
+    "characters": 401.0,
+    "sentences": 3.0
+  },
+  "asdiv:train:699": {
+    "words": 43.5,
+    "characters": 198.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:800": {
+    "words": 118.0,
+    "characters": 606.5,
+    "sentences": 5.5
+  },
+  "asdiv:train:820": {
+    "words": 146.0,
+    "characters": 803.5,
+    "sentences": 7.5
+  },
+  "asdiv:train:795": {
+    "words": 311.5,
+    "characters": 1355.0,
+    "sentences": 11.0
+  },
+  "asdiv:train:2091": {
+    "words": 246.5,
+    "characters": 1374.5,
+    "sentences": 7.5
+  },
+  "asdiv:train:792": {
+    "words": 309.0,
+    "characters": 1874.0,
+    "sentences": 12.5
+  },
+  "asdiv:train:760": {
+    "words": 130.5,
+    "characters": 692.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:1099": {
+    "words": 108.5,
+    "characters": 600.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:649": {
+    "words": 48.0,
+    "characters": 201.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:1876": {
+    "words": 70.5,
+    "characters": 370.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:2272": {
+    "words": 200.0,
+    "characters": 1094.0,
+    "sentences": 8.0
+  },
+  "asdiv:train:2026": {
+    "words": 247.5,
+    "characters": 1385.0,
+    "sentences": 9.5
+  },
+  "asdiv:train:1623": {
+    "words": 51.5,
+    "characters": 233.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:642": {
+    "words": 66.0,
+    "characters": 342.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:2014": {
+    "words": 167.0,
+    "characters": 910.5,
+    "sentences": 10.0
+  },
+  "asdiv:train:1177": {
+    "words": 129.0,
+    "characters": 675.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:1074": {
+    "words": 191.5,
+    "characters": 1076.0,
+    "sentences": 6.5
+  },
+  "asdiv:train:756": {
+    "words": 132.5,
+    "characters": 645.0,
+    "sentences": 5.5
+  },
+  "asdiv:train:2012": {
+    "words": 145.0,
+    "characters": 829.5,
+    "sentences": 6.5
+  },
+  "asdiv:train:668": {
+    "words": 87.5,
+    "characters": 418.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:312": {
+    "words": 50.0,
+    "characters": 253.0,
+    "sentences": 3.5
+  },
+  "asdiv:train:1097": {
+    "words": 88.5,
+    "characters": 446.0,
+    "sentences": 4.5
+  },
+  "asdiv:train:1100": {
+    "words": 43.0,
+    "characters": 208.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:671": {
+    "words": 94.5,
+    "characters": 493.0,
+    "sentences": 4.5
+  },
+  "asdiv:train:2045": {
+    "words": 172.5,
+    "characters": 887.5,
+    "sentences": 8.5
+  },
+  "asdiv:train:2060": {
+    "words": 141.5,
+    "characters": 714.0,
+    "sentences": 7.5
+  },
+  "asdiv:train:2003": {
+    "words": 32.0,
+    "characters": 136.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:630": {
+    "words": 92.0,
+    "characters": 487.5,
+    "sentences": 5.5
+  },
+  "asdiv:train:705": {
+    "words": 90.5,
+    "characters": 447.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:806": {
+    "words": 351.5,
+    "characters": 1712.5,
+    "sentences": 13.5
+  },
+  "asdiv:train:1354": {
+    "words": 50.0,
+    "characters": 223.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:1096": {
+    "words": 84.5,
+    "characters": 424.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:1394": {
+    "words": 104.0,
+    "characters": 474.0,
+    "sentences": 5.0
+  },
+  "asdiv:train:1984": {
+    "words": 75.5,
+    "characters": 315.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:1558": {
+    "words": 105.0,
+    "characters": 606.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:1663": {
+    "words": 100.0,
+    "characters": 453.5,
+    "sentences": 4.0
+  },
+  "asdiv:train:1508": {
+    "words": 170.0,
+    "characters": 871.5,
+    "sentences": 7.0
+  },
+  "asdiv:train:1084": {
+    "words": 66.0,
+    "characters": 304.5,
+    "sentences": 5.0
+  },
+  "asdiv:train:1945": {
+    "words": 40.5,
+    "characters": 185.5,
+    "sentences": 2.5
+  },
+  "asdiv:train:1571": {
+    "words": 165.5,
+    "characters": 958.0,
+    "sentences": 7.0
+  },
+  "asdiv:train:1422": {
+    "words": 320.5,
+    "characters": 1429.0,
+    "sentences": 9.5
+  },
+  "asdiv:train:1244": {
+    "words": 176.0,
+    "characters": 948.0,
+    "sentences": 7.0
+  },
+  "asdiv:train:1005": {
+    "words": 54.0,
+    "characters": 237.0,
+    "sentences": 4.0
+  },
+  "asdiv:train:2148": {
+    "words": 31.0,
+    "characters": 143.5,
+    "sentences": 3.0
+  },
+  "asdiv:train:1557": {
+    "words": 115.5,
+    "characters": 640.0,
+    "sentences": 6.0
+  },
+  "asdiv:train:832": {
+    "words": 168.0,
+    "characters": 701.0,
+    "sentences": 6.5
+  },
+  "asdiv:train:2029": {
+    "words": 146.5,
+    "characters": 730.5,
+    "sentences": 8.0
+  },
+  "asdiv:train:1492": {
+    "words": 130.0,
+    "characters": 710.5,
+    "sentences": 4.5
+  }
+}
