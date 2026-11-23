@@ -229,3 +229,6 @@ The [Stage 0d methods ledger](stage0d/METHODS.md) maps the cap analyses, constra
 Stage 0e methods and seeds for sweep, within-item, base, variant and non-length records are in [stage0e/METHODS.md](stage0e/METHODS.md).
 
 Experiment 1b Stage 0f, all replay, sweep, saved-data, paired-difference and catalog measurements: [method details and commands](stage0f/METHODS.md), [checksums and counts](stage0f/verification.json), [resume receipt](stage0f/resume.json).
+
+### 0g-cpu
+From the repository root run `source stage0d/env.sh`, `export PYTHONPATH="$PWD/stage0e:$PYTHONPATH"`, and `python stage0g/cpu.py`. The exact source and join fields are in that script. The verifier is the legacy Ai2 IFEvalVerifierOld at 65fc1b9998337bd158c88d75ab3354885f0d78c4. DPO and RLVR1 saved prompt pairs, extracted using their original identifiers, are scored before any grouping. Each question has equal weight within a source and type. Intervals are the percentile limits of 2,000 item resamples in stage0e/statistics_e.py. Intermediate scores and counts are in stage0g/*-items.jsonl.

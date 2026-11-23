@@ -1,0 +1,62 @@
+[
+  {
+    "N": 20,
+    "groups": 500,
+    "within_mixed": 152,
+    "joint_mixed": 53,
+    "metrics": {
+      "within": {
+        "value": 0.304,
+        "lo": 0.262,
+        "hi": 0.346,
+        "n": 500
+      },
+      "joint": {
+        "value": 0.106,
+        "lo": 0.08,
+        "hi": 0.13,
+        "n": 500
+      }
+    }
+  },
+  {
+    "N": 39,
+    "groups": 500,
+    "within_mixed": 363,
+    "joint_mixed": 251,
+    "metrics": {
+      "within": {
+        "value": 0.726,
+        "lo": 0.686,
+        "hi": 0.7640499999999998,
+        "n": 500
+      },
+      "joint": {
+        "value": 0.502,
+        "lo": 0.46,
+        "hi": 0.546,
+        "n": 500
+      }
+    }
+  },
+  {
+    "N": 60,
+    "groups": 500,
+    "within_mixed": 216,
+    "joint_mixed": 305,
+    "metrics": {
+      "within": {
+        "value": 0.432,
+        "lo": 0.39,
+        "hi": 0.476,
+        "n": 500
+      },
+      "joint": {
+        "value": 0.61,
+        "lo": 0.568,
+        "hi": 0.654,
+        "n": 500
+      }
+    }
+  }
+]

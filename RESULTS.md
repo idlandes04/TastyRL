@@ -1315,3 +1315,7 @@ The setup checks do not establish any training effect. The Q0 contrasts describe
 | FA-s1 | 25.08 (pass) | 0.7484 (fail) | Awaiting control seed pair |
 | FA-s2 | Pending | Pending | Awaiting control seed pair |
 | O-s1 | Pending | Not applicable | Not applicable |
+
+## Stage 0g • saved-response analyses
+
+The [CPU report](output/pdf/Taste-RL-Stage-0g-CPU.pdf) covers four truncations and paired model length and no-work measures for the 19 Stage 0d types across the available sources. Each fixed limit used 500 questions and eight saved DPO draws. At N = 20, 39, 60 the counts with mixed compliance were 152, 363, 216, and the counts with mixed joint success were 53, 251, 305. [Raw item scores](output/pdf/Taste-RL-Stage-0g-CPU-raw.zip).
