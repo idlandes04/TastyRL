@@ -4,6 +4,6 @@ test_prompts (__main__.ProtocolTests.test_prompts) ... ok
 test_reward_assignment (__main__.ProtocolTests.test_reward_assignment) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.181s
+Ran 4 tests in 0.184s
 
 OK

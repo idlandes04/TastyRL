@@ -39,7 +39,7 @@ def build():
               [[number(cells["uncapped"]["acc"])+" %",published.get(label,"No checkpoint-specific value in the cited table"),
                 "m uses the RLVR1 uncapped samples for this model size. For 1B, prior-m uses the frozen Stage 0 caps."]],[1,2,3],9)
     doc=BaseDocTemplate(str(out),pagesize=(844,650),title="Taste RL | Stage 0g | Release measurements")
-    doc.addPageTemplates([PageTemplate(id="main",frames=[Frame(26,34,792,582,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)],onPage=footer)])
+    doc.addPageTemplates([PageTemplate(id="main",frames=[Frame(26,34,792,582,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)],onPage=lambda c,d:footer(c,d,"Release inference"))])
     doc.build(story)
     raw=out.with_name("Taste-RL-Stage-0g-Release-raw.zip")
     with zipfile.ZipFile(raw,"w",zipfile.ZIP_DEFLATED) as z:

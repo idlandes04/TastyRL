@@ -16,10 +16,10 @@ def get(name):
 def number(cell, scale=100):
     return f"{cell['value']*scale:.1f}\n[{cell['lo']*scale:.1f}, {cell['hi']*scale:.1f}]"
 
-def footer(canvas, doc):
+def footer(canvas, doc, label="Saved-response analysis"):
     canvas.setFillColor(HexColor("#233947"))
     canvas.setFont("Sans", 8)
-    canvas.drawString(26, 18, "Taste RL  /  Stage 0g  /  Saved-response analysis")
+    canvas.drawString(26, 18, "Taste RL  /  Stage 0g  /  "+label)
     canvas.drawRightString(816, 18, str(doc.page))
 
 def build():
@@ -30,7 +30,7 @@ def build():
         ["Text selection", "Full text, the prefix ending at the last complete word of the first half or quarter, and the final sentence from Ai2's sentence splitter. Prefix lengths round down."],
         ["Denominator", "Each question contributes its own mean across samples. Brackets give 95% percentile intervals across 2,000 question-bootstrap resamples. No-work uses the frozen Stage 0d classifier."],
         ["Source", "Original sampled = Stage 0d inference gate. Greedy = archived evaluation. Clean sampled = prompts with revised wording. Each source has its own question count."],
-        ["Inference status", "This edition covers CPU items a and b. Item c is in progress. No Experiment 1b training results are included."],
+        ["Coverage", "Stage 0g items a and b. Inference measurements for the precision check and larger releases are reported separately."],
     ], [1,4], 10)
     rows=get("mixed.json")
     table(["Ordinary word limit", "Questions × samples", "Mixed on compliance", "Share (%)", "Mixed on JOINT", "Share (%)"],
