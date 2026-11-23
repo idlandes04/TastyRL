@@ -1327,3 +1327,14 @@ The eight-draw uncapped accuracy on 200 questions was 0.599375 for 1B DPO and 0.
 ### Experiment 1b v3.1 • step-zero reference draws
 
 The frozen RLVR1 FP32 reference set contains 300 GSM8K test items (6,047 correct of 9,600 uncapped draws) and 200 Stage 0 ASDiv items (841 of 1,600). The first eight draws define each item's word, character and sentence medians in experiment1b/inputs/frozen-references.json. These are two cells of the step-zero grid.
+
+### Stage 0g • 13B-RLVR1
+
+| Condition | Items | ACC | CON | JOINT | Mean words | No work | Natural JOINT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| uncapped | 200 | 0.89438 | — | — | 121.51875 | 0.00313 | — |
+| N20 | 200 | 0.79688 | 0.08812 | 0.05937 | 39.00187 | 0.06875 | 0.00000 |
+| N100 | 200 | 0.90938 | 0.90187 | 0.84125 | 68.93000 | 0.01312 | 0.37500 |
+| m | 200 | 0.90625 | 0.97062 | 0.89125 | 83.20812 | 0.00750 | 0.46563 |
+| 2m | 200 | 0.90563 | 0.99813 | 0.90500 | 118.20500 | 0.00250 | 0.88625 |
+| permissive | 200 | 0.91187 | 0.92188 | 0.85813 | 89.41500 | 0.01000 | 0.46563 |
