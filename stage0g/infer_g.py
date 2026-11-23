@@ -85,4 +85,7 @@ def generate(label,model_path,jobs):
 if __name__=='__main__':
     import sys
     label,model,*parts=sys.argv[1:]
-    generate(label,model,[(part.split('/')[0],int(part.split('/')[1]),int(part.split('/')[2])) for part in parts])
+    import fcntl
+    with Path(".t/gpu-1b.lock").open("a") as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        generate(label,model,[(part.split('/')[0],int(part.split('/')[1]),int(part.split('/')[2])) for part in parts])

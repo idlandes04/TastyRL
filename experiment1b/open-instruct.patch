@@ -1,0 +1,419 @@
+diff --git a/open_instruct/data_loader.py b/open_instruct/data_loader.py
+index 6391fd0..3abeedc 100644
+--- a/open_instruct/data_loader.py
++++ b/open_instruct/data_loader.py
+@@ -516,6 +516,7 @@ def add_prompt_to_generator(
+             generation_config=generation_config,
+             index=index,
+             prompt_id=f"{epoch_number}_{index}",
++            sample_stream=example.get("_taste_stream"),
+             is_eval=is_eval,
+         )
+     )
+@@ -926,30 +927,35 @@ class DataPreparationActor:
+             logger.info(f"[DataPreparationActor] Restored state: training_step={self.training_step}")
+ 
+         self._executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="DataPrepActor")
++        self.generation_ready = threading.Event()
++        if initial_state is None:
++            self.generation_ready.set()
+         self._prep_future = self._executor.submit(self._data_preparation_loop)
+ 
++    def wait_prepared(self, step):
++        from alternate_gpu import wait_prepared
++        wait_prepared(self, step)
++
++    def allow_generation(self):
++        self.generation_ready.set()
++
+     def _data_preparation_loop(self):
+         logger.info("[DataPreparationActor] Starting _data_preparation_loop")
+-        num_initial_prompts = self.config.async_steps * self.global_batch_size
+-        logger.info(f"[DataPreparationActor] Pushing {num_initial_prompts} initial prompts to param_prompt_Q")
+-        for _ in range(num_initial_prompts):
+-            add_prompt_to_generator(
+-                next(self.iter_dataloader),
+-                self.iter_dataloader._epoch,
+-                self.param_prompt_Q,
+-                self.generation_config,
+-                is_eval=False,
+-            )
+-
++        from native_hooks import enqueue_step
+         for step in range(self.training_step, self.num_training_steps):
+             if self.shutdown_requested:
+                 return
++            self.generation_ready.wait()
++            self.generation_ready.clear()
++            enqueue_step(self, step, add_prompt_to_generator)
+ 
+             logger.info(
+                 f"[DataPreparationActor] Step {step}: calling accumulate_inference_batches for {self.global_batch_size} prompts"
+             )
++            from native_hooks import OrderedResults
++            ordered_results = OrderedResults(self.inference_results_Q, step*self.global_batch_size, self.global_batch_size)
+             result, batch, reward_metrics, batch_stats = accumulate_inference_batches(
+-                self.inference_results_Q,
++                ordered_results,
+                 self.generation_config,
+                 num_prompts=self.global_batch_size,
+                 model_dims=self.model_dims,
+@@ -958,7 +964,7 @@ class DataPreparationActor:
+                 actor_manager=self.actor_manager,
+                 active_sampling=self.config.active_sampling,
+                 filter_zero_std_samples=self.config.filter_zero_std_samples,
+-                replenish_prompts=True,
++                replenish_prompts=False,
+                 no_resampling_pass_rate=self.config.no_resampling_pass_rate,
+                 iter_dataloader=self.iter_dataloader,
+                 param_prompt_Q=self.param_prompt_Q,
+@@ -1044,6 +1050,8 @@ class DataPreparationActor:
+                 for packed_mask in packed_sequences.response_masks
+             ]
+             packed_sequences.advantages = packed_advantages
++            from native_hooks import write_retained
++            write_retained(step + 1, batch.ground_truths)
+ 
+             collated_data = prepare_collated_data_for_workers(
+                 packed_sequences, self.dp_world_size, self.per_device_train_batch_size, self.tokenizer.pad_token_id
+diff --git a/open_instruct/data_types.py b/open_instruct/data_types.py
+index b6f6584..f246a46 100644
+--- a/open_instruct/data_types.py
++++ b/open_instruct/data_types.py
+@@ -74,6 +74,7 @@ class PromptRequest:
+     index: int
+     prompt_id: str
+     is_eval: bool = False
++    sample_stream: tuple[int,int,int] | None = None
+ 
+ 
+ @dataclass
+diff --git a/open_instruct/grpo_fast.py b/open_instruct/grpo_fast.py
+index 0b71f5d..10878a7 100644
+--- a/open_instruct/grpo_fast.py
++++ b/open_instruct/grpo_fast.py
+@@ -432,10 +432,12 @@ class PolicyTrainerRayProcess(RayProcess):
+             offload=args.deepspeed_offload_param,
+             adam_offload=args.deepspeed_offload_optimizer,
+             stage=args.deepspeed_stage,
+-            bf16=True,
++            bf16=False,
+             zpg=args.deepspeed_zpg,
+             sequence_parallel_size=args.sequence_parallel_size,
+         )
++        torch.backends.cuda.matmul.allow_tf32 = False
++        torch.backends.cudnn.allow_tf32 = False
+         ds_config["train_micro_batch_size_per_gpu"] = args.per_device_train_batch_size
+         ds_config["gradient_accumulation_steps"] = 1
+         # @vwxyzjn: MAGIC: it's actually needed to initialize this `dschf`, so
+@@ -460,7 +462,7 @@ class PolicyTrainerRayProcess(RayProcess):
+         self.policy: PreTrainedModel = AutoModelForCausalLM.from_pretrained(
+             model_config.model_name_or_path,
+             revision=model_config.model_revision,
+-            dtype=torch.bfloat16,
++            dtype=torch.float32,
+             attn_implementation=model_config.attn_implementation,
+             use_cache=False,
+             **({"device_map": {"": self.local_rank}} if args.deepspeed_stage != 3 else {}),
+@@ -471,7 +473,9 @@ class PolicyTrainerRayProcess(RayProcess):
+             optim_params = get_optimizer_grouped_parameters(self.policy, args.weight_decay)
+         else:
+             optim_params = self.policy.parameters()
+-        self.optimizer = torch.optim.AdamW(optim_params, lr=args.learning_rate, fused=args.fused_optimizer)
++        from bitsandbytes.optim import AdamW8bit
++        ds_config['zero_allow_untested_optimizer'] = True
++        self.optimizer = AdamW8bit(optim_params, lr=args.learning_rate, betas=(0.9, 0.999), eps=1e-8, weight_decay=0.01)
+         num_scheduler_steps = args.num_training_steps * args.num_epochs * args.num_mini_batches
+         warm_up_steps = args.warm_up_steps
+         if args.warmup_ratio > 0.0:
+@@ -512,6 +516,8 @@ class PolicyTrainerRayProcess(RayProcess):
+                 if path is None:
+                     raise ValueError(f"Failed to load checkpoint from {args.checkpoint_state_dir}")
+                 optimization_steps_done = states["training_step"]
++                from state_audit import verify
++                verify(self, states["full_state_fingerprint"], args.checkpoint_state_dir, optimization_steps_done)
+ 
+                 rng_states = states["rng_states"]
+                 torch.set_rng_state(rng_states["torch_cpu_rng_state"])
+@@ -549,7 +555,7 @@ class PolicyTrainerRayProcess(RayProcess):
+                 # inference model only has stage 3 (sharding) or stage 0 (no sharding)
+                 # stage 2 is optimizer sharding which doesn't apply to inference
+                 stage=args.deepspeed_stage if args.deepspeed_stage == 3 else 0,
+-                bf16=True,
++                bf16=False,
+                 per_device_train_batch_size=args.per_device_train_batch_size,
+             )
+ 
+@@ -620,10 +626,11 @@ class PolicyTrainerRayProcess(RayProcess):
+         padding_mask = query_response != pad_token_id
+         input_ids = torch.masked_fill(query_response, ~padding_mask, 0)
+         # NOTE: the [:-1] and [1:] are because the logits and generated tokens are off by 1 in index
++        from native_hooks import block_causal_mask
++
+         output = model(
+             input_ids=input_ids[:, :-1],
+-            # @vwxyzjn: without clamp, we get index out of bounds errors; TODO: investigate
+-            attention_mask=attention_mask[:, :-1].clamp(0, 1),
++            attention_mask=block_causal_mask(attention_mask[:, :-1]),
+             position_ids=position_ids[:, :-1],
+             return_dict=True,
+         )
+@@ -676,6 +683,13 @@ class PolicyTrainerRayProcess(RayProcess):
+             ray_get_with_progress(refs, desc="Initializing vLLM process groups", timeout=600)
+         torch.distributed.barrier()
+ 
++    def park_optimizer(self):
++        from alternate_gpu import park_optimizer
++        park_optimizer(self)
++
++    def restore_optimizer(self):
++        self.model.reload_states()
++
+     def broadcast_to_vllm(self):
+         # avoid OOM
+         torch.cuda.empty_cache()
+@@ -809,6 +823,9 @@ class PolicyTrainerRayProcess(RayProcess):
+         Returns:
+             Tuple of (metrics_list, array_metrics) from training.
+         """
++        from native_hooks import attribute, distance, loss_groups, record
++
++        self.replay_step = getattr(self, "replay_step", 0) + 1
+         batch_data = next(self.dataloader)
+         data_BT = batch_data["batch"]
+         if len(data_BT) == 0:
+@@ -822,6 +839,7 @@ class PolicyTrainerRayProcess(RayProcess):
+ 
+         for f in dataclasses.fields(data_BT):
+             to_device_inplace(getattr(data_BT, f.name), self.device)
++        type_codes = loss_groups(self.replay_step, data_BT.response_masks)
+         data_BT.response_masks = [mask.bool() for mask in data_BT.response_masks]
+         num_samples = len(data_BT)
+         accumulation_steps = max(math.ceil(num_samples / self.num_mini_batches - 0.5), 1)
+@@ -865,6 +883,8 @@ class PolicyTrainerRayProcess(RayProcess):
+                         torch.cuda.empty_cache()
+ 
+         local_step = 0
++        contributions = torch.zeros(5, dtype=torch.float64, device=self.device)
++        step_grad_norms = []
+         num_samples = len(data_BT.query_responses)
+         # Pre-compute token counts per sample (for weighted averaging across SP ranks)
+         # This only needs to be done once since response_masks don't change across epochs
+@@ -1036,6 +1056,9 @@ class PolicyTrainerRayProcess(RayProcess):
+                     else:
+                         loss = masked_mean(pg_loss_max_BT, response_mask_BT, None, loss_denominator)
+ 
++                    token_loss = pg_loss_max_BT + self.args.beta * kl_4BT[self.args.kl_estimator] if self.args.load_ref_policy else pg_loss_max_BT
++                    contributions += attribute(token_loss.detach(), type_codes[i][:, 1:], loss.detach(), loss_denominator)
++
+                     # we already took world size into account via the tokens
+                     # but deepspeed will try to average over ranks, so multiply back
+                     # up, adjusting for the sequence parallel size (adjust by dp world size).
+@@ -1046,6 +1069,7 @@ class PolicyTrainerRayProcess(RayProcess):
+                     self.model.backward(loss)
+                     if (local_step + 1) % accumulation_steps == 0:
+                         self.model.step()
++                        step_grad_norms.append(float(self.model.get_global_grad_norm()))
+                     local_step += 1
+                     with torch.no_grad():
+                         if self.args.load_ref_policy:
+@@ -1064,6 +1088,9 @@ class PolicyTrainerRayProcess(RayProcess):
+             batch_metrics = batch_data["metrics"]
+             with torch.no_grad():
+                 self._compute_loss_metrics(loss_stats_B, total_valid_tokens)
++                record("learner.jsonl", dict(step=self.replay_step, lr=self.scheduler.get_last_lr()[0],
++                    dist_l2=distance(self.model.module,self.ref_policy), grad_norms=step_grad_norms,
++                    loss_by_type=contributions.tolist(), kl=float((loss_stats_B["kl"][self.args.kl_estimator] * token_counts_per_sample).sum() / total_valid_tokens)))
+                 array_metrics = {}
+                 for key, value in batch_metrics.items():
+                     if value is None:
+@@ -1092,6 +1119,8 @@ class PolicyTrainerRayProcess(RayProcess):
+             rng_states["torch_cuda_rng_state_all"] = torch.cuda.get_rng_state_all()
+ 
+         # Add RNG states to client_state
++        from state_audit import fingerprint
++        client_state["full_state_fingerprint"] = fingerprint(self)
+         client_state["rng_states"] = rng_states
+         client_state["rank"] = self.rank
+ 
+@@ -1107,7 +1136,8 @@ class PolicyTrainerRayProcess(RayProcess):
+                 # Only rank 0 saves the model state
+                 model_to_save = self.ref_policy.module if hasattr(self.ref_policy, "module") else self.ref_policy
+                 # Save the state dict
+-                torch.save(model_to_save.state_dict(), os.path.join(ref_policy_dir, "pytorch_model.bin"))
++                from state_audit import save_reference
++                save_reference(model_to_save, os.path.join(ref_policy_dir, "pytorch_model.bin"))
+                 logger.info(f"Saved reference policy model to {ref_policy_dir}")
+ 
+             client_state["ref_policy_saved"] = True
+@@ -1396,6 +1426,9 @@ def setup_datasets(
+     tool_definitions: list[dict[str, Any]],
+ ):
+     """Set up training and evaluation datasets."""
++    from native_hooks import dataset
++    return dataset(args, tokenizer, streaming_config)
++
+     system_prompt_override = None
+     if streaming_config.system_prompt_override_file is not None:
+         logger.info(f"Loading system prompt override from {streaming_config.system_prompt_override_file}")
+@@ -1628,6 +1661,11 @@ def create_model_and_optimizer(
+         desc="Setting up model update group",
+     )
+     logger.info("======== ✅ model update group setup successfully =========")
++    if data_prep_actor_state is not None:
++        assert resume_training_step == data_prep_actor_state["training_step"] + 1
++        for refs in ray.get([m.broadcast_to_vllm.remote() for m in policy_group.models]):
++            ray.get(refs)
++        ray.get(_data_prep_actor.allow_generation.remote())
+ 
+     return (policy_group, vllm_engines, resume_training_step, episode, actor_manager, model_dims, _data_prep_actor)
+ 
+@@ -2080,18 +2118,8 @@ def run_training(
+         )
+         logger.info("Restored dataloader state from checkpoint")
+ 
+-    logger.info("======== ✅ weight sync thread starts =========")
+-    weight_sync_trigger_event = threading.Event()
+-    weight_sync_thread_future = executor.submit(
+-        weight_sync_thread,
+-        args,
+-        stop_event,
+-        weight_sync_trigger_event,
+-        policy_group,
+-        actor_manager,
+-        weight_sync_metrics_Q,
+-        resume_training_step,
+-    )
++    from alternate_gpu import before_update, next_generation
++    prep = ray.get_actor("data_prep_singleton")
+ 
+     """Run the main training loop with worker threads."""
+     ray_get_with_progress(
+@@ -2101,7 +2129,6 @@ def run_training(
+     logger.info("======== ✅ Dataloaders already initialized in actors =========")
+ 
+     def health_check_fn():
+-        [f.result() for f in [weight_sync_thread_future] if f.done()]
+         ray_get_with_progress(
+             [engine.check_background_threads.remote() for engine in vllm_engines],
+             desc="Checking vLLM engine health",
+@@ -2160,6 +2187,7 @@ def run_training(
+ 
+         data_thread_metrics["time/health_check"] = health_check_time
+ 
++        before_update(training_step, vllm_engines, policy_group.models, prep)
+         num_step_tokens = one_training_step(
+             args,
+             streaming_config,
+@@ -2212,7 +2240,8 @@ def run_training(
+                 logger.info(f"Saved checkpoint state at step {training_step} to {args.checkpoint_state_dir}")
+ 
+         logger.debug(f"[Main Thread] Triggered weight sync for step {training_step}")
+-        weight_sync_trigger_event.set()
++        if training_step < args.num_training_steps:
++            next_generation(vllm_engines, policy_group.models, prep)
+ 
+         maybe_evaluate(
+             args,
+@@ -2285,7 +2314,7 @@ def main(
+     beaker_config, wandb_url = setup_experiment_tracking(args, tc, model_config)
+ 
+     # We have to initialize ray earlier for constructing Tools (they are implemented as ray actors).
+-    ray.init(dashboard_host="0.0.0.0", runtime_env={"excludes": [".git/"], "env_vars": dict(os.environ)})
++    ray.init(dashboard_host="127.0.0.1", runtime_env={"excludes": [".git/"], "env_vars": dict(os.environ)})
+ 
+     tool_actors, tool_definitions, tool_stop_sequences = initialize_tools(tools_config, tokenizer)
+     logger.info(
+@@ -2340,10 +2369,10 @@ def main(
+     checkpoint_state = None
+     data_prep_actor_state = None
+     if args.checkpoint_state_dir and os.path.exists(args.checkpoint_state_dir):
+-        checkpoint_path = os.path.join(args.checkpoint_state_dir, "global_0", "state.pt")
+-        if os.path.exists(checkpoint_path):
+-            checkpoint_state = torch.load(checkpoint_path, map_location="cpu", weights_only=False)
+-            logger.info(f"Loaded checkpoint state from {checkpoint_path}")
++        from native_hooks import load_driver_state
++        checkpoint_state = load_driver_state(args.checkpoint_state_dir)
++        if checkpoint_state:
++            logger.info(f"Loaded native client state from {args.checkpoint_state_dir}")
+             data_prep_actor_state = checkpoint_state.get("data_prep_actor_state")
+             if data_prep_actor_state:
+                 # Use trainer's authoritative training_step for DataPreparationActor.
+diff --git a/open_instruct/model_utils.py b/open_instruct/model_utils.py
+index 9422584..31ccb41 100644
+--- a/open_instruct/model_utils.py
++++ b/open_instruct/model_utils.py
+@@ -247,7 +247,7 @@ def load_ref_policy(
+     ref_policy: transformers.PreTrainedModel = transformers.AutoModelForCausalLM.from_pretrained(
+         model_config.model_name_or_path,
+         revision=model_config.model_revision,
+-        dtype=torch.bfloat16,
++        dtype=torch.float32,
+         attn_implementation=model_config.attn_implementation,
+         use_cache=False,
+         **({"device_map": {"": local_rank}} if deepspeed_stage != 3 else {}),
+diff --git a/open_instruct/utils.py b/open_instruct/utils.py
+index 1779595..91cfa73 100644
+--- a/open_instruct/utils.py
++++ b/open_instruct/utils.py
+@@ -1740,6 +1740,7 @@ def check_oe_eval_internal():
+ # For FLOPS, we assume bf16 and ignore sparsity.
+ # Memory bandwidth values are peak theoretical bandwidth.
+ GPU_SPECS = {
++    "rtx 5090": {"flops": float("nan"), "memory_size": 32 * 2**30, "memory_bandwidth": float("nan")},
+     "a100": {"flops": 312e12, "memory_size": 80e9, "memory_bandwidth": 2.0e12},  # 2.0 TB/s HBM2e (80GB variant)
+     "b200": {"flops": 2250e12, "memory_size": 192e9, "memory_bandwidth": 8e12},  # 8 TB/s HBM3e
+     "h100": {"flops": 990e12, "memory_size": 80e9, "memory_bandwidth": 3.35e12},  # 3.35 TB/s HBM3
+diff --git a/open_instruct/vllm_utils.py b/open_instruct/vllm_utils.py
+index 5543127..03da0c3 100644
+--- a/open_instruct/vllm_utils.py
++++ b/open_instruct/vllm_utils.py
+@@ -466,6 +466,9 @@ def add_request(actor: "LLMRayActor", request: PromptRequest) -> None:
+ 
+     for j in range(request.generation_config.n):
+         seed = request.generation_config.seed + j if request.generation_config.seed is not None else None
++        if request.sample_stream is not None:
++            from sample_stream import sample_seed
++            seed = sample_seed(*request.sample_stream, j)
+         sub_sampling_params = dataclasses.replace(sampling_params, seed=seed)
+         sub_request_id = f"{request_id}_{j}"
+         actor.active_tasks[sub_request_id] = asyncio.run_coroutine_threadsafe(
+@@ -529,6 +532,10 @@ async def compute_rewards(
+     example = dataset[index_map[result.index]]
+     decoded_responses = actor.llm_engine.tokenizer.batch_decode(result.responses, skip_special_tokens=True)
+ 
++    if not is_eval and example[VERIFIER_SOURCE_KEY] == "taste":
++        from native_hooks import score_group
++        return score_group(result, example, decoded_responses)
++
+     k = len(result.responses)
+     k_ground_truths = [example[GROUND_TRUTHS_KEY]] * k
+     k_datasets = [example[VERIFIER_SOURCE_KEY]] * k
+@@ -666,6 +673,7 @@ class LLMRayActor:
+             logger.debug(f"creating LLM with bundle_indices={bundle_indices}")
+ 
+         engine_args = vllm.AsyncEngineArgs(*args, **kwargs)
++        engine_args.enable_sleep_mode = True
+         engine_args.disable_log_stats = True
+         engine_args.disable_cascade_attn = True
+ 
+@@ -816,6 +824,10 @@ class LLMRayActor:
+             )
+         )
+ 
++    def set_awake(self, awake):
++        operation = self.llm_engine.wake_up() if awake else self.llm_engine.sleep(level=1)
++        self._run_async(operation)
++
+     def reset_prefix_cache(self) -> None:
+         return self._run_async(self.llm_engine.reset_prefix_cache())
+ 
+@@ -1100,7 +1112,7 @@ def create_vllm_engines(
+                 worker_extension_cls="open_instruct.vllm_utils_workerwrap.WorkerWrap",
+                 tensor_parallel_size=tensor_parallel_size,
+                 enforce_eager=enforce_eager,
+-                dtype="bfloat16",
++                dtype="float32",
+                 seed=seed + i,
+                 distributed_executor_backend=distributed_executor_backend,
+                 enable_prefix_caching=enable_prefix_caching,

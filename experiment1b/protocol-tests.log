@@ -1,0 +1,9 @@
+test_arm_independence_and_design (__main__.ProtocolTests.test_arm_independence_and_design) ... ok
+test_draws (__main__.ProtocolTests.test_draws) ... ok
+test_prompts (__main__.ProtocolTests.test_prompts) ... ok
+test_reward_assignment (__main__.ProtocolTests.test_reward_assignment) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.181s
+
+OK
