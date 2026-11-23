@@ -1,0 +1,7 @@
+test_logged_addends_sum_to_loss (__main__.PackedCausalTests.test_logged_addends_sum_to_loss) ... ok
+test_packed_attention_matches_each_sequence (__main__.PackedCausalTests.test_packed_attention_matches_each_sequence) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.078s
+
+OK
