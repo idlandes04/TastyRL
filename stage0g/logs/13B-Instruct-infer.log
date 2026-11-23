@@ -1,0 +1,134 @@
+/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/.venv-train/lib/python3.12/site-packages/torch/backends/__init__.py:46: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  self.setter(val)
+INFO 11-23 01:31:55 [utils.py:253] non-default args: {'load_format': 'bitsandbytes', 'dtype': 'bfloat16', 'seed': 1, 'max_model_len': 4096, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.78, 'max_num_batched_tokens': 8192, 'max_num_seqs': 96, 'disable_log_stats': True, 'quantization': 'bitsandbytes', 'enforce_eager': True, 'generation_config': 'vllm', 'model': '/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-13B-Instruct'}
+INFO 11-23 01:31:55 [model.py:637] Resolved architecture: Olmo2ForCausalLM
+INFO 11-23 01:31:55 [model.py:1750] Using max model len 4096
+INFO 11-23 01:31:55 [scheduler.py:228] Chunked prefill is enabled with max_num_batched_tokens=8192.
+WARNING 11-23 01:31:55 [vllm.py:601] Enforce eager set, overriding optimization level to -O0
+INFO 11-23 01:31:55 [vllm.py:707] Cudagraph is disabled under eager mode
+INFO 11-23 01:31:55 [core.py:93] Initializing a V1 LLM engine (v0.12.0) with config: model='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-13B-Instruct', speculative_config=None, tokenizer='/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-13B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=4096, download_dir=None, load_format=bitsandbytes, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=bitsandbytes, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01), seed=1, served_model_name=/home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-13B-Instruct, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'splitting_ops': [], 'compile_mm_encoder': False, 'compile_sizes': [], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'eliminate_noops': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>}, 'local_cache_dir': None}
+INFO 11-23 01:31:57 [parallel_state.py:1200] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://192.168.50.33:56733 backend=nccl
+INFO 11-23 01:31:57 [parallel_state.py:1408] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0
+INFO 11-23 01:31:57 [gpu_model_runner.py:3467] Starting to load model /home/isaac/Documents/Archives/Research-2026-10-14/Projects/TastyRL/models/0g-13B-Instruct...
+INFO 11-23 01:31:57 [cuda.py:364] Using AttentionBackendEnum.TRITON_ATTN backend.
+INFO 11-23 01:31:58 [bitsandbytes_loader.py:791] Loading weights with BitsAndBytes quantization. May take a while ...
+Loading safetensors checkpoint shards:   0% Completed | 0/6 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  17% Completed | 1/6 [00:00<00:03,  1.31it/s]
+Loading safetensors checkpoint shards:  33% Completed | 2/6 [00:01<00:02,  1.42it/s]
+Loading safetensors checkpoint shards:  50% Completed | 3/6 [00:02<00:02,  1.49it/s]
+Loading safetensors checkpoint shards:  67% Completed | 4/6 [00:02<00:01,  1.53it/s]
+Loading safetensors checkpoint shards:  83% Completed | 5/6 [00:03<00:00,  1.57it/s]
+Loading safetensors checkpoint shards: 100% Completed | 6/6 [00:03<00:00,  1.83it/s]
+Loading safetensors checkpoint shards: 100% Completed | 6/6 [00:03<00:00,  1.64it/s]
+
+INFO 11-23 01:32:02 [gpu_model_runner.py:3549] Model loading took 8.6156 GiB memory and 4.069508 seconds
+INFO 11-23 01:32:05 [gpu_worker.py:359] Available KV cache memory: 14.65 GiB
+INFO 11-23 01:32:05 [kv_cache_utils.py:1286] GPU KV cache size: 19,200 tokens
+INFO 11-23 01:32:05 [kv_cache_utils.py:1291] Maximum concurrency for 4,096 tokens per request: 4.69x
+2026-11-23 01:32:05,632 - INFO - autotuner.py:256 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-11-23 01:32:05,776 - INFO - autotuner.py:262 - flashinfer.jit: [Autotuner]: Autotuning process ends
+INFO 11-23 01:32:06 [core.py:254] init engine (profile, create kv cache, warmup model) took 4.10 seconds
+INFO 11-23 01:32:07 [llm.py:343] Supported tasks: ('generate',)
+Resident tensor dtype counts [{'torch.uint8': 6343884800, 'torch.bfloat16': 1028428800}]
+13B-Instruct base 12 / 200 20.692
+13B-Instruct base 24 / 200 28.07
+13B-Instruct base 36 / 200 28.226
+13B-Instruct base 48 / 200 20.314
+13B-Instruct base 60 / 200 15.594
+13B-Instruct base 72 / 200 23.403
+13B-Instruct base 84 / 200 23.664
+13B-Instruct base 96 / 200 28.098
+13B-Instruct base 108 / 200 25.915
+13B-Instruct base 120 / 200 19.049
+13B-Instruct base 132 / 200 28.138
+13B-Instruct base 144 / 200 24.014
+13B-Instruct base 156 / 200 18.576
+13B-Instruct base 168 / 200 24.531
+13B-Instruct base 180 / 200 23.942
+13B-Instruct base 192 / 200 28.102
+13B-Instruct base 200 / 200 27.74
+13B-Instruct caps 12 / 998 11.017
+13B-Instruct caps 24 / 998 28.134
+13B-Instruct caps 36 / 998 10.156
+13B-Instruct caps 48 / 998 9.181
+13B-Instruct caps 60 / 998 18.957
+13B-Instruct caps 72 / 998 28.058
+13B-Instruct caps 84 / 998 27.628
+13B-Instruct caps 96 / 998 16.02
+13B-Instruct caps 108 / 998 14.526
+13B-Instruct caps 120 / 998 16.283
+13B-Instruct caps 132 / 998 27.769
+13B-Instruct caps 144 / 998 18.355
+13B-Instruct caps 156 / 998 22.013
+13B-Instruct caps 168 / 998 19.346
+13B-Instruct caps 180 / 998 21.802
+13B-Instruct caps 192 / 998 7.259
+13B-Instruct caps 204 / 998 8.437
+13B-Instruct caps 216 / 998 9.916
+13B-Instruct caps 228 / 998 16.681
+13B-Instruct caps 240 / 998 22.59
+13B-Instruct caps 252 / 998 9.553
+13B-Instruct caps 264 / 998 12.937
+13B-Instruct caps 276 / 998 10.12
+13B-Instruct caps 288 / 998 12.223
+13B-Instruct caps 300 / 998 12.664
+13B-Instruct caps 312 / 998 14.592
+13B-Instruct caps 324 / 998 10.934
+13B-Instruct caps 336 / 998 19.117
+13B-Instruct caps 348 / 998 10.164
+13B-Instruct caps 360 / 998 28.191
+13B-Instruct caps 372 / 998 17.693
+13B-Instruct caps 384 / 998 17.4
+13B-Instruct caps 396 / 998 19.672
+13B-Instruct caps 408 / 998 16.261
+13B-Instruct caps 420 / 998 21.037
+13B-Instruct caps 432 / 998 27.394
+13B-Instruct caps 444 / 998 27.883
+13B-Instruct caps 456 / 998 14.919
+13B-Instruct caps 468 / 998 19.007
+13B-Instruct caps 480 / 998 16.776
+13B-Instruct caps 492 / 998 19.286
+13B-Instruct caps 504 / 998 11.248
+13B-Instruct caps 516 / 998 9.379
+13B-Instruct caps 528 / 998 25.418
+13B-Instruct caps 540 / 998 11.014
+13B-Instruct caps 552 / 998 23.723
+13B-Instruct caps 564 / 998 18.005
+13B-Instruct caps 576 / 998 13.027
+13B-Instruct caps 588 / 998 19.331
+13B-Instruct caps 600 / 998 12.882
+13B-Instruct caps 612 / 998 19.1
+13B-Instruct caps 624 / 998 9.326
+13B-Instruct caps 636 / 998 28.029
+13B-Instruct caps 648 / 998 10.346
+13B-Instruct caps 660 / 998 10.496
+13B-Instruct caps 672 / 998 21.673
+13B-Instruct caps 684 / 998 16.841
+13B-Instruct caps 696 / 998 18.77
+13B-Instruct caps 708 / 998 27.526
+13B-Instruct caps 720 / 998 14.524
+13B-Instruct caps 732 / 998 14.22
+13B-Instruct caps 744 / 998 7.147
+13B-Instruct caps 756 / 998 10.121
+13B-Instruct caps 768 / 998 12.553
+13B-Instruct caps 780 / 998 18.609
+13B-Instruct caps 792 / 998 24.286
+13B-Instruct caps 804 / 998 15.391
+13B-Instruct caps 816 / 998 14.551
+13B-Instruct caps 828 / 998 11.76
+13B-Instruct caps 840 / 998 10.068
+13B-Instruct caps 852 / 998 17.138
+13B-Instruct caps 864 / 998 19.283
+13B-Instruct caps 876 / 998 14.376
+13B-Instruct caps 888 / 998 12.555
+13B-Instruct caps 900 / 998 17.772
+13B-Instruct caps 912 / 998 13.025
+13B-Instruct caps 924 / 998 17.193
+13B-Instruct caps 936 / 998 27.885
+13B-Instruct caps 948 / 998 8.573
+13B-Instruct caps 960 / 998 12.478
+13B-Instruct caps 972 / 998 20.144
+13B-Instruct caps 984 / 998 28.145
+13B-Instruct caps 996 / 998 26.299
+13B-Instruct caps 998 / 998 6.483
+[rank0]:[W1123 02:02:28.052523758 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
