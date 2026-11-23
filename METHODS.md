@@ -227,3 +227,5 @@ Under project disk pressure after the movement gate (or after a required resume 
 The [Stage 0d methods ledger](stage0d/METHODS.md) maps the cap analyses, constraint screening, failure coding and precision diagnostics to their scripts, seeds, model revisions and raw inputs. The [frozen design](stage0d/PROTOCOL.md) records the replacement admission rule.
 
 Stage 0e methods and seeds for sweep, within-item, base, variant and non-length records are in [stage0e/METHODS.md](stage0e/METHODS.md).
+
+Experiment 1b Stage 0f, all replay, sweep, saved-data, paired-difference and catalog measurements: [method details and commands](stage0f/METHODS.md), [checksums and counts](stage0f/verification.json), [resume receipt](stage0f/resume.json).

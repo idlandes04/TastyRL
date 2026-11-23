@@ -66,3 +66,5 @@ The released RLVR1 endpoint started the expanded sweep after Stage 0e completed.
 Stage 0f paused by the user at 19:09 CST on November 22. Ten verified checkpoint rows through step 1800 and main. Step 2000 retained 360 complete prompt groups (2,880 responses) at a fixed-batch boundary. The controller, inference worker, monitor and finalizer were stopped and the experiment released its GPU memory. On authorization, bash stage0f/run.sh resumes from the validated prefix and skips verified checkpoints. See stage0f/pause.json.
 
 User authorized resuming Stage 0f at 2026-11-23T01:54:07.019147+00:00. Verified 360 saved step 2000 prompt groups and their 2,880 responses at the original batch boundary. The released-branch controller resumes with slot 360.
+
+Stage 0f completed at 2026-11-23T03:27:17.186338+00:00. Fifteen verified checkpoint rows, 332,656 new responses, 3,895 numeric results and 16,000 per-item histograms. The final index revalidated the original 360-group step 2000 prefix against the pause checksum. The PDF has 61 rendered pages and eight embedded artifacts matching their files byte for byte.
