@@ -45,9 +45,29 @@ def grid(stage):
     (folder/"EXAMPLES.md").write_text("\n".join(raw))
     return groups
 
+def last_grid():
+    report=read(root/"stage0h_last/results.json")
+    groups=[]
+    for phase in ("sizing","main"):
+        for model, families in report[phase].items():
+            rows=[]
+            for family,conditions in families.items():
+                for cond,v in conditions.items():
+                    rows.append([family,cond,str(v["acc"]["n"]),*[f(v[k],scale) if k in v else "—" for k,scale in
+                        (("acc",100),("con",100),("joint",100),("natural",100),("words",1),("median_words_over_n",1),("no_work",100))]])
+            groups.append((f"Stage 0h · {model} · {phase}","CPU rescore of the saved NF4, 1,024-token draws. MATH uses the original level-3 cohort. Natural JOINT applies each limit to uncapped draws from the same checkpoint. 95% intervals use 2,000 whole-question resamples.",
+            ["Dataset","Condition","Questions","Accuracy %","CON %","JOINT %","Natural JOINT %","Mean words","Median words/N","No work %"],rows))
+    pairs=[]
+    for family,conditions in report["paired"].items():
+        for cond,v in conditions.items():
+            pairs.append([family,cond,*[f(v[k],100,2) for k in ("32B-DPO","32B-Instruct","Instruct_minus_DPO")]])
+    groups.append(("Stage 0h · Paired accuracy changes","Differences are percentage points. All four condition/checkpoint outcomes for a question travel together in each bootstrap resample. The original marker-scored report is separately preserved.",["Dataset","Limit","DPO limited minus uncapped","Instruct limited minus uncapped","Instruct change minus DPO change"],pairs))
+    return groups
+
+
 def pdf(stage):
-    groups=grid(stage)
-    pdfpath=Path("output/pdf")/f"Taste-RL-Experiment-2-Stage-{stage}.pdf"
+    groups=last_grid() if stage=="0h" else grid(stage)
+    pdfpath=Path("output/pdf")/("Taste-RL-Stage-0h-last-number.pdf" if stage=="0h" else f"Taste-RL-Experiment-2-Stage-{stage}.pdf")
     w,h=landscape(letter)
     doc=SimpleDocTemplate(str(pdfpath),pagesize=(w,h),leftMargin=28,rightMargin=28,topMargin=32,bottomMargin=35)
     title=ParagraphStyle("title",fontName="Helvetica-Bold",fontSize=20,leading=24,textColor=colors.HexColor("#163947"))
@@ -56,7 +76,7 @@ def pdf(stage):
     text=ParagraphStyle("text",fontSize=9,leading=12)
     story=[]
     def page(canv,doc):
-        canv.setFont("Helvetica",8);canv.drawString(28,17,f"Taste RL  /  Experiment 2  /  Stage {stage}");canv.drawRightString(w-28,17,str(doc.page))
+        canv.setFont("Helvetica",8);canv.drawString(28,17,("Taste RL  /  Stage 0h  /  CPU rescore" if stage=="0h" else f"Taste RL  /  Experiment 2  /  Stage {stage}"));canv.drawRightString(w-28,17,str(doc.page))
     for i,(name,desc,headers,rows) in enumerate(groups):
         if i:story.append(PageBreak())
         story.extend([Paragraph(name,title),Spacer(1,10),Paragraph(desc,body),Spacer(1,18)])
