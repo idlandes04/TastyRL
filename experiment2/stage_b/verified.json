@@ -1,0 +1,26 @@
+{
+  "draws_by_model": {
+    "DPO": 39712,
+    "RLVR1": 39712
+  },
+  "examples_verified": 200,
+  "cells": 20,
+  "review": {
+    "V1": {
+      "reviewed": 50,
+      "valid": 49
+    },
+    "V2": {
+      "reviewed": 50,
+      "valid": 36
+    },
+    "V3": {
+      "reviewed": 50,
+      "valid": 50
+    },
+    "V4": {
+      "reviewed": 50,
+      "valid": 50
+    }
+  }
+}

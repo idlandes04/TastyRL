@@ -1403,3 +1403,7 @@ Selected MATH level 3. Measured 200 questions per dataset. Stage 0h used 1,024 n
 Verified 16,000 new responses. [Grid](experiment2/stage_a/REPORT.md) · [Examples](experiment2/stage_a/EXAMPLES.md) · [PDF](output/pdf/Taste-RL-Experiment-2-Stage-A.pdf) · [Raw archive](output/pdf/Taste-RL-Experiment-2-Stage-A-raw.zip)
 
 [Stage 0h CPU last-number rescore](experiment2/stage0h_last/REPORT.md)
+
+## Experiment 2 · Stage B
+
+Verified 79,424 new responses. [Grid](experiment2/stage_b/REPORT.md) · [Examples](experiment2/stage_b/EXAMPLES.md) · [PDF](output/pdf/Taste-RL-Experiment-2-Stage-B.pdf) · [Raw archive](output/pdf/Taste-RL-Experiment-2-Stage-B-raw.zip)

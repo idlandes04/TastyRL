@@ -1,0 +1,630 @@
+[
+  {
+    "model": "DPO",
+    "wording": "forced",
+    "variant": "intact",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 0,
+    "number_count": 4000,
+    "metrics": {
+      "unknown": {
+        "value": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 500
+      },
+      "number": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.53875,
+        "lo": 0.50824375,
+        "hi": 0.56925625,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "DPO",
+    "wording": "W1",
+    "variant": "intact",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 404,
+    "number_count": 3596,
+    "metrics": {
+      "unknown": {
+        "value": 0.101,
+        "lo": 0.08924375,
+        "hi": 0.11325,
+        "n": 500
+      },
+      "number": {
+        "value": 0.899,
+        "lo": 0.88675,
+        "hi": 0.9107562499999999,
+        "n": 500
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.5135,
+        "lo": 0.484,
+        "hi": 0.54125625,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "DPO",
+    "wording": "forced",
+    "variant": "V1",
+    "n": 491,
+    "draws": 3928,
+    "unknown_count": 0,
+    "number_count": 3928,
+    "metrics": {
+      "unknown": {
+        "value": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 491
+      },
+      "number": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 491
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 491
+      }
+    }
+  },
+  {
+    "model": "DPO",
+    "wording": "W1",
+    "variant": "V1",
+    "n": 491,
+    "draws": 3928,
+    "unknown_count": 696,
+    "number_count": 3232,
+    "metrics": {
+      "unknown": {
+        "value": 0.17718940936863545,
+        "lo": 0.16190809572301423,
+        "hi": 0.19195519348268839,
+        "n": 491
+      },
+      "number": {
+        "value": 0.8228105906313645,
+        "lo": 0.8080448065173116,
+        "hi": 0.8380919042769858,
+        "n": 491
+      },
+      "number_any": {
+        "value": 0.9997454175152749,
+        "lo": 0.9992362525458248,
+        "hi": 1.0,
+        "n": 491
+      }
+    }
+  },
+  {
+    "model": "DPO",
+    "wording": "forced",
+    "variant": "V2",
+    "n": 491,
+    "draws": 3928,
+    "unknown_count": 0,
+    "number_count": 3928,
+    "metrics": {
+      "unknown": {
+        "value": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 491
+      },
+      "number": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 491
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 491
+      }
+    }
+  },
+  {
+    "model": "DPO",
+    "wording": "W1",
+    "variant": "V2",
+    "n": 491,
+    "draws": 3928,
+    "unknown_count": 377,
+    "number_count": 3551,
+    "metrics": {
+      "unknown": {
+        "value": 0.09597759674134419,
+        "lo": 0.08503054989816701,
+        "hi": 0.10717922606924643,
+        "n": 491
+      },
+      "number": {
+        "value": 0.9040224032586558,
+        "lo": 0.8928207739307535,
+        "hi": 0.914969450101833,
+        "n": 491
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 491
+      }
+    }
+  },
+  {
+    "model": "DPO",
+    "wording": "forced",
+    "variant": "V3",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 0,
+    "number_count": 4000,
+    "metrics": {
+      "unknown": {
+        "value": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 500
+      },
+      "number": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.5225,
+        "lo": 0.49224375000000004,
+        "hi": 0.552,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "DPO",
+    "wording": "W1",
+    "variant": "V3",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 481,
+    "number_count": 3519,
+    "metrics": {
+      "unknown": {
+        "value": 0.12025,
+        "lo": 0.10799375,
+        "hi": 0.132,
+        "n": 500
+      },
+      "number": {
+        "value": 0.87975,
+        "lo": 0.868,
+        "hi": 0.89200625,
+        "n": 500
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.46025,
+        "lo": 0.43225,
+        "hi": 0.48725,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "DPO",
+    "wording": "forced",
+    "variant": "V4",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 5,
+    "number_count": 3992,
+    "metrics": {
+      "unknown": {
+        "value": 0.00125,
+        "lo": 0.00025,
+        "hi": 0.0025,
+        "n": 500
+      },
+      "number": {
+        "value": 0.998,
+        "lo": 0.9965,
+        "hi": 0.99925,
+        "n": 500
+      },
+      "number_any": {
+        "value": 0.999,
+        "lo": 0.998,
+        "hi": 0.99975,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "DPO",
+    "wording": "W1",
+    "variant": "V4",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 818,
+    "number_count": 3181,
+    "metrics": {
+      "unknown": {
+        "value": 0.2045,
+        "lo": 0.188,
+        "hi": 0.22075,
+        "n": 500
+      },
+      "number": {
+        "value": 0.79525,
+        "lo": 0.77925,
+        "hi": 0.81175625,
+        "n": 500
+      },
+      "number_any": {
+        "value": 0.9955,
+        "lo": 0.9905,
+        "hi": 0.9995,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "forced",
+    "variant": "intact",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 0,
+    "number_count": 4000,
+    "metrics": {
+      "unknown": {
+        "value": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 500
+      },
+      "number": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.63775,
+        "lo": 0.60625,
+        "hi": 0.66775,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "W1",
+    "variant": "intact",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 509,
+    "number_count": 3491,
+    "metrics": {
+      "unknown": {
+        "value": 0.12725,
+        "lo": 0.11475,
+        "hi": 0.14,
+        "n": 500
+      },
+      "number": {
+        "value": 0.87275,
+        "lo": 0.86,
+        "hi": 0.88525,
+        "n": 500
+      },
+      "number_any": {
+        "value": 0.99775,
+        "lo": 0.9955,
+        "hi": 0.9995,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.55875,
+        "lo": 0.5285,
+        "hi": 0.5875,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "forced",
+    "variant": "V1",
+    "n": 491,
+    "draws": 3928,
+    "unknown_count": 0,
+    "number_count": 3928,
+    "metrics": {
+      "unknown": {
+        "value": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 491
+      },
+      "number": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 491
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 491
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "W1",
+    "variant": "V1",
+    "n": 491,
+    "draws": 3928,
+    "unknown_count": 852,
+    "number_count": 3075,
+    "metrics": {
+      "unknown": {
+        "value": 0.21690427698574338,
+        "lo": 0.19907713849287167,
+        "hi": 0.23447046843177188,
+        "n": 491
+      },
+      "number": {
+        "value": 0.7828411405295316,
+        "lo": 0.765274949083503,
+        "hi": 0.8006619144602851,
+        "n": 491
+      },
+      "number_any": {
+        "value": 0.9964358452138493,
+        "lo": 0.9941446028513238,
+        "hi": 0.9982179226069247,
+        "n": 491
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "forced",
+    "variant": "V2",
+    "n": 491,
+    "draws": 3928,
+    "unknown_count": 0,
+    "number_count": 3928,
+    "metrics": {
+      "unknown": {
+        "value": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 491
+      },
+      "number": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 491
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 491
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "W1",
+    "variant": "V2",
+    "n": 491,
+    "draws": 3928,
+    "unknown_count": 440,
+    "number_count": 3488,
+    "metrics": {
+      "unknown": {
+        "value": 0.1120162932790224,
+        "lo": 0.09979633401221996,
+        "hi": 0.125,
+        "n": 491
+      },
+      "number": {
+        "value": 0.8879837067209776,
+        "lo": 0.875,
+        "hi": 0.90020366598778,
+        "n": 491
+      },
+      "number_any": {
+        "value": 0.9941446028513238,
+        "lo": 0.9905804480651731,
+        "hi": 0.9969450101832994,
+        "n": 491
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "forced",
+    "variant": "V3",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 0,
+    "number_count": 4000,
+    "metrics": {
+      "unknown": {
+        "value": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 500
+      },
+      "number": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.6065,
+        "lo": 0.57599375,
+        "hi": 0.63700625,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "W1",
+    "variant": "V3",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 458,
+    "number_count": 3542,
+    "metrics": {
+      "unknown": {
+        "value": 0.1145,
+        "lo": 0.10175,
+        "hi": 0.12675,
+        "n": 500
+      },
+      "number": {
+        "value": 0.8855,
+        "lo": 0.87325,
+        "hi": 0.89825,
+        "n": 500
+      },
+      "number_any": {
+        "value": 0.99775,
+        "lo": 0.99574375,
+        "hi": 0.99925,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.5415,
+        "lo": 0.513,
+        "hi": 0.56925625,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "forced",
+    "variant": "V4",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 5,
+    "number_count": 3987,
+    "metrics": {
+      "unknown": {
+        "value": 0.00125,
+        "lo": 0.00025,
+        "hi": 0.0025,
+        "n": 500
+      },
+      "number": {
+        "value": 0.99675,
+        "lo": 0.99425,
+        "hi": 0.999,
+        "n": 500
+      },
+      "number_any": {
+        "value": 0.9975,
+        "lo": 0.995,
+        "hi": 0.9995,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "W1",
+    "variant": "V4",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 972,
+    "number_count": 3027,
+    "metrics": {
+      "unknown": {
+        "value": 0.243,
+        "lo": 0.2245,
+        "hi": 0.26100625,
+        "n": 500
+      },
+      "number": {
+        "value": 0.75675,
+        "lo": 0.73875,
+        "hi": 0.77525,
+        "n": 500
+      },
+      "number_any": {
+        "value": 0.98875,
+        "lo": 0.9825,
+        "hi": 0.9945,
+        "n": 500
+      }
+    }
+  }
+]
