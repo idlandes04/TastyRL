@@ -1,0 +1,7 @@
+{
+  "method": "CPU-only; raw-to-item extraction and paired question bootstrap",
+  "records": 4300,
+  "unique_draws": 33440,
+  "accuracy_contrasts": 24,
+  "intervals_verified": 24
+}
