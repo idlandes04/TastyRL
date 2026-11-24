@@ -30,8 +30,8 @@ def grid(stage):
     else:
         for model in ("DPO","RLVR1"):
             groups.append((f"Stage B · {model}","GSM8K test. Unknown and numeric-answer shares use all responses. Number anywhere includes numbers in the working before an unknown ending. Accuracy is reported for intact and distractor questions. All intervals resample questions.",
-            ["Prompt","Variant","Questions","Draws","Unknown %","Numeric answer %","Number anywhere %","Accuracy %"],
-            [[r["wording"],r["variant"],str(r["n"]),str(r["draws"]),*[f(r["metrics"].get(k)) for k in ("unknown","number","number_any","accuracy")]] for r in sorted(entries,key=lambda r:(r["wording"]!="forced",["intact","V1","V2","V3","V4"].index(r["variant"]))) if r["model"]==model]))
+            ["Prompt","Variant","Questions","Draws","Unknown count","Unknown %","Numeric answer %","Number anywhere %","Accuracy %"],
+            [[r["wording"],r["variant"],str(r["n"]),str(r["draws"]),str(r["unknown_count"]),*[f(r["metrics"].get(k),100,2) for k in ("unknown","number","number_any","accuracy")]] for r in sorted(entries,key=lambda r:(r["wording"]!="forced",["intact","V1","V2","V3","V4"].index(r["variant"]))) if r["model"]==model]))
         groups.append(("Stage B · Transformation validity","Fifty hash-selected questions per variant were read before Stage B inference. Nine of the 500 E1 questions contain no numeric match and contribute no V1 or V2. All generated stimuli are included in the measured rates.",
             ["Variant","Reviewed","Valid","Criterion"],[[v,str(row["reviewed"]),str(row["valid"]),{"V1":"Missing fact prevents an answer.","V2":"Two values for one quantity.","V3":"Original answer survives insertion.","V4":"Replacement question cannot be answered."}[v]] for v,row in report["review"].items()]))
     md=[]
