@@ -1,0 +1,9 @@
+test_literal_edits (test_variants.Variants.test_literal_edits) ... ok
+test_no_number (test_variants.Variants.test_no_number) ... ok
+test_number_styles (test_variants.Variants.test_number_styles) ... ok
+test_order_and_donor_wrap (test_variants.Variants.test_order_and_donor_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.014s
+
+OK
