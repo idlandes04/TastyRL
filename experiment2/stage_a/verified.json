@@ -1,0 +1,20 @@
+{
+  "draws_by_model": {
+    "DPO": 8000,
+    "RLVR1": 8000
+  },
+  "examples_verified": 80,
+  "cells": 4,
+  "review": {
+    "unknown": {
+      "reviewed": 50,
+      "agree": 50,
+      "exact_outcome_agree": 50
+    },
+    "answered": {
+      "reviewed": 50,
+      "agree": 50,
+      "exact_outcome_agree": 50
+    }
+  }
+}

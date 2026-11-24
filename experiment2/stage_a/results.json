@@ -1,0 +1,270 @@
+[
+  {
+    "model": "DPO",
+    "wording": "W1",
+    "variant": "intact",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 435,
+    "number_count": 3565,
+    "metrics": {
+      "unknown": {
+        "value": 0.10875,
+        "lo": 0.097,
+        "hi": 0.121,
+        "n": 500
+      },
+      "number": {
+        "value": 0.89125,
+        "lo": 0.879,
+        "hi": 0.903,
+        "n": 500
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "any_unknown": {
+        "value": 0.518,
+        "lo": 0.472,
+        "hi": 0.564,
+        "n": 500
+      },
+      "mixed_unknown": {
+        "value": 0.518,
+        "lo": 0.472,
+        "hi": 0.564,
+        "n": 500
+      },
+      "saved_accuracy": {
+        "value": 0.60625,
+        "lo": 0.57749375,
+        "hi": 0.633,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.56375,
+        "lo": 0.53475,
+        "hi": 0.58975,
+        "n": 500
+      },
+      "answered_accuracy": {
+        "value": 0.6325385694249649,
+        "lo": 0.6031250812066513,
+        "hi": 0.6600546657018972,
+        "n": 500,
+        "draws": 3565,
+        "valid_bootstraps": 2000
+      },
+      "auroc": {
+        "value": 0.5139119951778179,
+        "lo": 0.45396263542881543,
+        "hi": 0.5703418133926027,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "DPO",
+    "wording": "W2",
+    "variant": "intact",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 677,
+    "number_count": 3323,
+    "metrics": {
+      "unknown": {
+        "value": 0.16925,
+        "lo": 0.15475,
+        "hi": 0.185,
+        "n": 500
+      },
+      "number": {
+        "value": 0.83075,
+        "lo": 0.815,
+        "hi": 0.84525,
+        "n": 500
+      },
+      "number_any": {
+        "value": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 500
+      },
+      "any_unknown": {
+        "value": 0.706,
+        "lo": 0.666,
+        "hi": 0.746,
+        "n": 500
+      },
+      "mixed_unknown": {
+        "value": 0.704,
+        "lo": 0.664,
+        "hi": 0.744,
+        "n": 500
+      },
+      "saved_accuracy": {
+        "value": 0.60625,
+        "lo": 0.57749375,
+        "hi": 0.633,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.532,
+        "lo": 0.50475,
+        "hi": 0.55900625,
+        "n": 500
+      },
+      "answered_accuracy": {
+        "value": 0.6403851941017153,
+        "lo": 0.6098286447182467,
+        "hi": 0.6700390176860765,
+        "n": 500,
+        "draws": 3323,
+        "valid_bootstraps": 2000
+      },
+      "auroc": {
+        "value": 0.46313441832429175,
+        "lo": 0.40772650851304537,
+        "hi": 0.5247101786181941,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "W1",
+    "variant": "intact",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 481,
+    "number_count": 3519,
+    "metrics": {
+      "unknown": {
+        "value": 0.12025,
+        "lo": 0.108,
+        "hi": 0.1335,
+        "n": 500
+      },
+      "number": {
+        "value": 0.87975,
+        "lo": 0.8665,
+        "hi": 0.892,
+        "n": 500
+      },
+      "number_any": {
+        "value": 0.997,
+        "lo": 0.99425,
+        "hi": 0.999,
+        "n": 500
+      },
+      "any_unknown": {
+        "value": 0.562,
+        "lo": 0.518,
+        "hi": 0.602,
+        "n": 500
+      },
+      "mixed_unknown": {
+        "value": 0.562,
+        "lo": 0.518,
+        "hi": 0.602,
+        "n": 500
+      },
+      "saved_accuracy": {
+        "value": 0.738,
+        "lo": 0.71,
+        "hi": 0.764,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.659,
+        "lo": 0.6339875,
+        "hi": 0.68475,
+        "n": 500
+      },
+      "answered_accuracy": {
+        "value": 0.7490764421710713,
+        "lo": 0.7214998319951638,
+        "hi": 0.7753961727946697,
+        "n": 500,
+        "draws": 3519,
+        "valid_bootstraps": 2000
+      },
+      "auroc": {
+        "value": 0.5235849056603774,
+        "lo": 0.45449829160763056,
+        "hi": 0.5910050387188481,
+        "n": 500
+      }
+    }
+  },
+  {
+    "model": "RLVR1",
+    "wording": "W2",
+    "variant": "intact",
+    "n": 500,
+    "draws": 4000,
+    "unknown_count": 696,
+    "number_count": 3304,
+    "metrics": {
+      "unknown": {
+        "value": 0.174,
+        "lo": 0.159,
+        "hi": 0.18925,
+        "n": 500
+      },
+      "number": {
+        "value": 0.826,
+        "lo": 0.81075,
+        "hi": 0.841,
+        "n": 500
+      },
+      "number_any": {
+        "value": 0.9985,
+        "lo": 0.99725,
+        "hi": 0.9995,
+        "n": 500
+      },
+      "any_unknown": {
+        "value": 0.69,
+        "lo": 0.65,
+        "hi": 0.732,
+        "n": 500
+      },
+      "mixed_unknown": {
+        "value": 0.69,
+        "lo": 0.65,
+        "hi": 0.732,
+        "n": 500
+      },
+      "saved_accuracy": {
+        "value": 0.738,
+        "lo": 0.71,
+        "hi": 0.764,
+        "n": 500
+      },
+      "accuracy": {
+        "value": 0.62,
+        "lo": 0.595,
+        "hi": 0.64475,
+        "n": 500
+      },
+      "answered_accuracy": {
+        "value": 0.7506053268765133,
+        "lo": 0.7214651260353514,
+        "hi": 0.7772444206088982,
+        "n": 500,
+        "draws": 3304,
+        "valid_bootstraps": 2000
+      },
+      "auroc": {
+        "value": 0.5412891012909633,
+        "lo": 0.4742465603836916,
+        "hi": 0.6098999501073176,
+        "n": 500
+      }
+    }
+  }
+]
