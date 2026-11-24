@@ -10,8 +10,19 @@ NUMBER = re.compile(r"\$?\d[\d,]*(\.\d+)?%?")
 DISTRACTOR = "Separately, a nearby shelf holds 7 old magazines."
 
 params = PunktParameters()
-params.abbrev_types.update("mr mrs ms dr jr sr st e.g i.e a.m p.m u.s".split())
+params.abbrev_types.update("mr mrs ms dr jr sr st e.g i.e a.m p.m u.s vs lbs".split())
 SENTENCES = PunktSentenceTokenizer(params)
+
+
+def sentence_spans(text):
+    # Punkt treats named letter identifiers as initials even at a sentence end.
+    boundaries = re.compile(r"(?<=[A-Z]\.)\s+(?=How\b|Movie\b)|(?<=a\.m\.)\s+(?=She\b)")
+    for left, right in SENTENCES.span_tokenize(text):
+        start = left
+        for m in boundaries.finditer(text, left, right):
+            yield start, m.start()
+            start = m.end()
+        yield start, right
 
 
 def increased(token):
@@ -28,8 +39,8 @@ def increased(token):
 
 def make_variants(question, next_question):
     """Keep original offsets and whitespace outside of each requested change."""
-    spans = list(SENTENCES.span_tokenize(question))
-    donor_spans = list(SENTENCES.span_tokenize(next_question))
+    spans = list(sentence_spans(question))
+    donor_spans = list(sentence_spans(next_question))
     if not spans or not donor_spans:
         raise ValueError("Both questions must contain text")
     final_start, final_end = spans[-1]

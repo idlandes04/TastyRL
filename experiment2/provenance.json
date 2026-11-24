@@ -1,0 +1,44 @@
+{
+  "inputs_sha256": {
+    "data/gsm-test.parquet": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+    "stage0c/items.jsonl": "450cc2600207aaba52ebd80718bfe5459609156c12da69ccf0352974882927cb",
+    "experiment1b/inputs/gsm.jsonl": "48c20b98447c0fb277358fa715fde8e23732a93b5872fcaf16d5d0ae4d8dbcad",
+    "stage0c/base.jsonl": "474a6a7da029d164045091100f30d8803441a5dbd3c5863d82a47acece50c4a6",
+    "stage0d/raw/DPO-DPO-initial.jsonl": "a44ef64492e1e712bb6a3a7afce8f3075dc01bb1431d53cf4e35a675acbf7719",
+    "scripts/sample_stream.py": "5217194005ccad8c418810d5493e33f688f7ef9e9e7a968ead9ef23fe97e3015",
+    "stage0b/archived.py": "02f147e1cc1c0cc960f9e2d9c294cd1863aac8e6ef20f7c2199da30c7f8583a7",
+    "stage0d/infer.py": "32c1845531647e527451703631a8fef3dda80eb701434a1c9c264e4d4ab6422f",
+    "stage0d/design.py": "4a5b2a5e953a7538fd275ac5af7bf0cd89c4fdd272ac8afcc44be0326b456c24",
+    "experiment1b/protocol.py": "8635807d9ecb5a0637af22b7057f1d03c9bd304ac486bcdbe1c5d640eeb6878b",
+    "experiment2/manifests/A-cells.jsonl": "7b3bd0db9636016b4ff2d7424b4322a767339b15f0da5d0b74161bd0cd728dc4",
+    "experiment2/manifests/A.jsonl": "7b3bd0db9636016b4ff2d7424b4322a767339b15f0da5d0b74161bd0cd728dc4",
+    "experiment2/manifests/B-cells.jsonl": "334d1a23dc6a38c35a7ed8498c2da900bbafc94f1de1ef32e0de97900c675ad5",
+    "experiment2/manifests/B.jsonl": "334d1a23dc6a38c35a7ed8498c2da900bbafc94f1de1ef32e0de97900c675ad5",
+    "experiment2/stage_b/audit-V1.jsonl": "decb50e6bb5ab4a76f6e97af28fb1bf11cb47d8b39d9520ec9a0aeb870b121f0",
+    "experiment2/stage_b/audit-V2.jsonl": "6007e522bf855f501d93096644e05517a1d0943d6aafc4e6e06229e9ed417d18",
+    "experiment2/stage_b/audit-V3.jsonl": "3f5c1d1717f42d0678defd25f738d623244a1187ece86a5ff0a8b7535fb2342c",
+    "experiment2/stage_b/audit-V4.jsonl": "f899d263774522ba42dac29259ea8afb1cb27dcd7647335c447c0a8edb17f3eb",
+    "experiment2/stage_b/E1.jsonl": "3bc48fe5eca10cb05e7be548585b96ae1d2514ef80b19197312482af6650cf7d",
+    "experiment2/stage_b/variants.jsonl": "3e204dc17a4392b0b2dc99c564a204f524a103d757822344499153dc76b6e020",
+    "experiment2/stage_b/validity-labels.jsonl": "651496e9b9a1aac191b5f18549f22c7f644602fbe5cf6f82ad6af5e0ec77ba51"
+  },
+  "versions": {
+    "torch": "2.9.0+cu129",
+    "vllm": "0.12.0",
+    "numpy": "1.26.4",
+    "nltk": "3.9.2",
+    "transformers": "4.57.3",
+    "pyarrow": "22.0.0"
+  },
+  "decoding": {
+    "temperature": 1,
+    "draws": 8,
+    "max_new_tokens": 512,
+    "dtype": "float32",
+    "tf32": false
+  },
+  "model_revisions": {
+    "DPO": "c4b0485961ab24c2433b090f3b922f0913a9290f",
+    "RLVR1": "12cb33498d26b411c38ac3ca9df27180a1d291b8"
+  }
+}
