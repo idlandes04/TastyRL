@@ -1,0 +1,85 @@
+{
+  "level": 3,
+  "n": 200,
+  "fallback": true,
+  "threshold": 0.4,
+  "sizing": {
+    "32B-DPO": {
+      "3": {
+        "correct": 107,
+        "draws": 400,
+        "accuracy": 0.2675,
+        "marker_share": 0.91,
+        "last_rule_agreement": 0.6775
+      },
+      "4": {
+        "correct": 95,
+        "draws": 400,
+        "accuracy": 0.2375,
+        "marker_share": 0.8725,
+        "last_rule_agreement": 0.7475
+      },
+      "5": {
+        "correct": 28,
+        "draws": 400,
+        "accuracy": 0.07,
+        "marker_share": 0.8925,
+        "last_rule_agreement": 0.8875
+      }
+    },
+    "32B-Instruct": {
+      "3": {
+        "correct": 173,
+        "draws": 400,
+        "accuracy": 0.4325,
+        "marker_share": 0.98,
+        "last_rule_agreement": 0.8275
+      },
+      "4": {
+        "correct": 164,
+        "draws": 400,
+        "accuracy": 0.41,
+        "marker_share": 0.955,
+        "last_rule_agreement": 0.855
+      },
+      "5": {
+        "correct": 60,
+        "draws": 400,
+        "accuracy": 0.15,
+        "marker_share": 0.9425,
+        "last_rule_agreement": 0.9425
+      }
+    }
+  },
+  "sizing_decode_seconds": {
+    "32B-DPO": {
+      "3": 816.4994882555184,
+      "4": 970.4980353101612,
+      "5": 1259.4137109003302
+    },
+    "32B-Instruct": {
+      "3": 652.1717659393277,
+      "4": 838.0695293623285,
+      "5": 1104.3700081193722
+    }
+  },
+  "projected_gpu_hours_300": 17.161699704203077,
+  "projected_gpu_hours_selected": 11.827461958699478,
+  "gsm_seconds_per_question": {
+    "32B-DPO": 4.760349580048983,
+    "32B-Instruct": 4.272737103680025
+  },
+  "gsm_timing_source": {
+    "32B-DPO": {
+      "prior_gsm_questions": 200,
+      "prior_gsm_cap_hits": 40,
+      "prior_gsm_tokens": 276049
+    },
+    "32B-Instruct": {
+      "prior_gsm_questions": 200,
+      "prior_gsm_cap_hits": 18,
+      "prior_gsm_tokens": 249756
+    }
+  },
+  "rule": "Sizing decoder seconds plus remaining MATH prompts at the selected level's measured uncapped rate and all GSM prompts at the previous uncapped rate adjusted for cap hits. Excludes downloads and CPU time."
+}

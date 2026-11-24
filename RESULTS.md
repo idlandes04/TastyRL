@@ -1393,3 +1393,7 @@ The frozen RLVR1 FP32 reference set contains 300 GSM8K test items (6,047 correct
 | m | 200 | 0.92063 | 0.98500 | 0.91625 | 72.42125 | 0.02375 | 0.67250 |
 | 2m | 200 | 0.92000 | 0.99625 | 0.91687 | 110.53187 | 0.00813 | 0.91438 |
 | permissive | 200 | 0.92000 | 0.97688 | 0.90812 | 80.22000 | 0.02687 | 0.67250 |
+
+## Stage 0h • Marked final-number accuracy under word limits
+
+Selected MATH level 3. Measured 200 questions per dataset. Stage 0h used 1,024 new tokens per draw, and Stage 0g used 512. [PDF](output/pdf/Taste-RL-Stage-0h.pdf) and [raw archive](output/pdf/Taste-RL-Stage-0h-raw.zip).

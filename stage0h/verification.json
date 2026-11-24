@@ -1,0 +1,14 @@
+{
+  "scored_records": 4300,
+  "unique_prompts": {
+    "32B-DPO": 2090,
+    "32B-Instruct": 2090
+  },
+  "bootstrap_repetitions": 2000,
+  "checks": [
+    "raw bytes and prompt seeds",
+    "primary and comparator scores",
+    "all reported point estimates and question intervals",
+    "paired differences of changes"
+  ]
+}
