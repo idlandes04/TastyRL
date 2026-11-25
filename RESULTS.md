@@ -1411,3 +1411,8 @@ Verified 79,424 new responses. [Grid](experiment2/stage_b/REPORT.md) · [Example
 ## Experiment 2 · Stage C purpose panel
 
 60,480 draws from six released checkpoints. [Results CSV](output/Taste-RL-Experiment-2-Stage-C.csv) · [Raw draws](experiment2/stage_c/raw) · [Methods](experiment2/stage_c/METHODS.md).
+
+## Experiment 2 · Stage D purpose panel
+
+[Stage C draw labels](output/Taste-RL-Experiment-2-Stage-C-draws.csv), 60,480 responses verified on CPU. Stage D inference in progress.
+<!-- end stage d -->
