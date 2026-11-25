@@ -1,0 +1,271 @@
+{
+  "_id": "67d1ef5d0a6a6dd4a0d83e8f",
+  "id": "allenai/OLMo-2-0325-32B-DPO",
+  "private": false,
+  "pipeline_tag": "text-generation",
+  "tags": [
+    "pytorch",
+    "olmo2",
+    "text-generation",
+    "conversational",
+    "en",
+    "dataset:allenai/olmo-2-0325-32b-preference-mix",
+    "arxiv:2501.00656",
+    "arxiv:2411.15124",
+    "base_model:allenai/OLMo-2-0325-32B-SFT",
+    "base_model:finetune:allenai/OLMo-2-0325-32B-SFT",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 2786,
+  "likes": 4,
+  "modelId": "allenai/OLMo-2-0325-32B-DPO",
+  "author": "allenai",
+  "sha": "2c8ee0bce3f5af06c7c5be2aed89aa430ceb2a08",
+  "lastModified": "2025-03-14T22:45:34.000Z",
+  "gated": false,
+  "disabled": false,
+  "widgetData": [
+    {
+      "text": "Hi, what can you help me with?"
+    },
+    {
+      "text": "What is 84 * 3 / 2?"
+    },
+    {
+      "text": "Tell me an interesting fact about the universe!"
+    },
+    {
+      "text": "Explain quantum computing in simple terms."
+    }
+  ],
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "Olmo2ForCausalLM"
+    ],
+    "model_type": "olmo2",
+    "tokenizer_config": {
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|endoftext|>",
+      "unk_token": "<|endoftext|>",
+      "pad_token": "<|pad|>",
+      "chat_template": "{{ bos_token }}{% for message in messages %}{% if message['role'] == 'system' %}{{ '<|system|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'user' %}{{ '<|user|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'assistant' %}{% if not loop.last %}{{ '<|assistant|>\n'  + message['content'] + eos_token + '\n' }}{% else %}{{ '<|assistant|>\n'  + message['content'] + eos_token }}{% endif %}{% endif %}{% if loop.last and add_generation_prompt %}{{ '<|assistant|>\n' }}{% endif %}{% endfor %}"
+    }
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "language": [
+      "en"
+    ],
+    "datasets": [
+      "allenai/olmo-2-0325-32b-preference-mix"
+    ],
+    "base_model": [
+      "allenai/OLMo-2-0325-32B-SFT"
+    ],
+    "pipeline_tag": "text-generation"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "2a68067e3409af579cb6d45137da76c9a1321fa8",
+      "size": 6971
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "eac51c469a2877567805db2f18ae88846a72d1e6",
+      "size": 698
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "b66f4a053fbdd144391bfa775cc37bb0c39510a6",
+      "size": 147
+    },
+    {
+      "rfilename": "merges.txt",
+      "blobId": "354558edcdbd64ca7abd407b8be3d5d09d39d781",
+      "size": 916646
+    },
+    {
+      "rfilename": "metadata.json",
+      "blobId": "e5e3913c04f56c2173f52c48919f1768f908a82d",
+      "size": 550
+    },
+    {
+      "rfilename": "pytorch_model-00001-of-00014.bin",
+      "blobId": "b4edc84c65ca7ac3a1a895cda5def26d1b06082c",
+      "size": 4991369072,
+      "lfs": {
+        "sha256": "7fdc01b1e2b9050adda5176a741318ebe3949bd17ee3ba51d51c716f015cadc5",
+        "size": 4991369072,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00002-of-00014.bin",
+      "blobId": "2f6eb0ce6c78dacde07a56329abd3543d6e22cda",
+      "size": 4938989440,
+      "lfs": {
+        "sha256": "979040b6bcbb03d9afb62b7e5c9f858dd1f325fcd51698f5f02729c4f1ecfde1",
+        "size": 4938989440,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00003-of-00014.bin",
+      "blobId": "0eaf3d7c8ef8257c17d02982fc95b07a0948b36a",
+      "size": 4876061328,
+      "lfs": {
+        "sha256": "fb9efe02c4265c3775b2255fc98729c8c79d0f06506b366626e5cf16f6a85208",
+        "size": 4876061328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00004-of-00014.bin",
+      "blobId": "d94bc19f9c00a7e30611094f673dd5efb1f3f8bb",
+      "size": 4876061328,
+      "lfs": {
+        "sha256": "52182df97c041e87495e7458c18c5f46227bcdfb14c19f58637b74218d459bcd",
+        "size": 4876061328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00005-of-00014.bin",
+      "blobId": "fd8ac4b9a902ffe66bee96d05d7719caf202e9c9",
+      "size": 4876061328,
+      "lfs": {
+        "sha256": "69787fef77855cd95f6a2745ac2fa2a82c7ddec58e8982e8e0091ad428a78ee5",
+        "size": 4876061328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00006-of-00014.bin",
+      "blobId": "673ac8c4852fae59237a9e4c6f12f481f5acc566",
+      "size": 4876061328,
+      "lfs": {
+        "sha256": "40c09bf283ed0152ca8a9074d4241b695d1cca37f814b504f045922b9a2c10f3",
+        "size": 4876061328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00007-of-00014.bin",
+      "blobId": "5fe60182b04fbe874ad7922d6d1b0f927c1a4e8b",
+      "size": 4876061328,
+      "lfs": {
+        "sha256": "8955b4ce2e89027618c50ccacd7710f506018a0047c4ef64dfbbd1d66c730df9",
+        "size": 4876061328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00008-of-00014.bin",
+      "blobId": "a6a5aabcba69ef9b6a911ac4d43981515ff5ad6b",
+      "size": 4876061328,
+      "lfs": {
+        "sha256": "97fe9b2a19d32926ae0e6cfef5caaea21f22bd4a062be94f9dc6229dfafda484",
+        "size": 4876061328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00009-of-00014.bin",
+      "blobId": "b8c0559226a1f0cec5a63fa09bbefafea16e02c8",
+      "size": 4876061328,
+      "lfs": {
+        "sha256": "cf1571b8e5a70d29fb8ac93294914df806a048c06a9563b710d0dc7c87fe7f19",
+        "size": 4876061328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00010-of-00014.bin",
+      "blobId": "9d5326934fc39ca6b4cfd55a23fbebce07d02a4c",
+      "size": 4876061328,
+      "lfs": {
+        "sha256": "4cbce2e7d38c0275f60a5135cdd65d8b70ed7dca8e6caeff7e7c309f2236b3c2",
+        "size": 4876061328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00011-of-00014.bin",
+      "blobId": "1bb4ddc30310dc6434e1b3fc57336e119afbb260",
+      "size": 4876061328,
+      "lfs": {
+        "sha256": "ad1fe4cf40298699feaf5ff2fc4df48c252645c872d69345c044e19ab1aa14be",
+        "size": 4876061328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00012-of-00014.bin",
+      "blobId": "319e884c1f38336681a5d47b2f19adba46cc0b31",
+      "size": 4876061328,
+      "lfs": {
+        "sha256": "d17913ea80df676fc51b1f01e089cabd67f9ce8a4c40a440160999ccb17456c5",
+        "size": 4876061328,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00013-of-00014.bin",
+      "blobId": "3e523a4716934a0083c7a8278f0722fb029e0a71",
+      "size": 4750228410,
+      "lfs": {
+        "sha256": "c044e18393875e3fca4053bf56793dbc64c6fd60bc58b2337992939954e1925d",
+        "size": 4750228410,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model-00014-of-00014.bin",
+      "blobId": "6d7d8de574dccccde45c774ad0313d206276409c",
+      "size": 1027605893,
+      "lfs": {
+        "sha256": "fa1fd68a98efad6fbcb4605ded1deed70369e57af2b2365ee4f43ad79a81d687",
+        "size": 1027605893,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "pytorch_model.bin.index.json",
+      "blobId": "86fd5334e53bb0475c1f3c6857cf28c7acf24462",
+      "size": 59034
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "9d133a8f4995ff315a8a3e68dbba03409d214a8e",
+      "size": 581
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "5fe172127988c3709a49d8d2ce20e11bb266cd57",
+      "size": 7137177
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "6a68ef73052b644e4a32208ae0114236db221028",
+      "size": 4884
+    },
+    {
+      "rfilename": "vocab.json",
+      "blobId": "51135344eec01a62fc4deaca39c72ac08f5b9709",
+      "size": 1611056
+    }
+  ],
+  "spaces": [
+    "hplisiecki/pinocchio-inventory-explorer"
+  ],
+  "createdAt": "2025-03-12T20:32:29.000Z",
+  "usedStorage": 128937448911
+}
