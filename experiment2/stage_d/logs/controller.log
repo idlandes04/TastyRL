@@ -1,0 +1,110 @@
+Starting 32B-DPO 2c8ee0bce3f5af06c7c5be2aed89aa430ceb2a08
+Verified 32B-DPO pytorch_model-00001-of-00014.bin 4991369072
+Verified 32B-DPO pytorch_model-00002-of-00014.bin 4938989440
+Verified 32B-DPO pytorch_model-00003-of-00014.bin 4876061328
+Verified 32B-DPO pytorch_model-00004-of-00014.bin 4876061328
+Verified 32B-DPO pytorch_model-00005-of-00014.bin 4876061328
+Verified 32B-DPO pytorch_model-00006-of-00014.bin 4876061328
+Verified 32B-DPO pytorch_model-00007-of-00014.bin 4876061328
+Verified 32B-DPO pytorch_model-00008-of-00014.bin 4876061328
+Verified 32B-DPO pytorch_model-00009-of-00014.bin 4876061328
+Verified 32B-DPO pytorch_model-00010-of-00014.bin 4876061328
+Verified 32B-DPO pytorch_model-00011-of-00014.bin 4876061328
+Verified 32B-DPO pytorch_model-00012-of-00014.bin 4876061328
+Verified 32B-DPO pytorch_model-00013-of-00014.bin 4750228410
+Verified 32B-DPO pytorch_model-00014-of-00014.bin 1027605893
+Completed 32B-DPO
+Starting 32B-Instruct 6be039a1d9a088cf7f1b835cf1f570d0eac956f8
+Verified 32B-Instruct model-00001-of-00014.safetensors 4991358312
+Verified 32B-Instruct model-00002-of-00014.safetensors 4938975944
+Verified 32B-Instruct model-00003-of-00014.safetensors 4876048688
+Verified 32B-Instruct model-00004-of-00014.safetensors 4876048704
+Verified 32B-Instruct model-00005-of-00014.safetensors 4876048704
+Verified 32B-Instruct model-00006-of-00014.safetensors 4876048704
+Verified 32B-Instruct model-00007-of-00014.safetensors 4876048704
+Verified 32B-Instruct model-00008-of-00014.safetensors 4876048704
+Verified 32B-Instruct model-00009-of-00014.safetensors 4876048704
+Verified 32B-Instruct model-00010-of-00014.safetensors 4876048704
+Verified 32B-Instruct model-00011-of-00014.safetensors 4876048704
+Verified 32B-Instruct model-00012-of-00014.safetensors 4876048704
+Verified 32B-Instruct model-00013-of-00014.safetensors 4750216928
+Verified 32B-Instruct model-00014-of-00014.safetensors 1027604608
+Completed 32B-Instruct
+Starting 13B-RLVR1 324c0d1cca33d7c7330dbdab5f11f4ed1435a0c2
+Verified 13B-RLVR1 model-00001-of-00006.safetensors 4991475672
+Verified 13B-RLVR1 model-00002-of-00006.safetensors 4970587952
+Verified 13B-RLVR1 model-00003-of-00006.safetensors 4881438320
+Verified 13B-RLVR1 model-00004-of-00006.safetensors 4933887952
+Verified 13B-RLVR1 model-00005-of-00006.safetensors 4933887952
+Verified 13B-RLVR1 model-00006-of-00006.safetensors 2721170744
+Completed 13B-RLVR1
+Starting 13B-RLVR2 8a35571aa508b8171fc47434073a5b26013c9d80
+Verified 13B-RLVR2 model-00001-of-00006.safetensors 4991475672
+Verified 13B-RLVR2 model-00002-of-00006.safetensors 4970587952
+Verified 13B-RLVR2 model-00003-of-00006.safetensors 4881438320
+Verified 13B-RLVR2 model-00004-of-00006.safetensors 4933887952
+Verified 13B-RLVR2 model-00005-of-00006.safetensors 4933887952
+Verified 13B-RLVR2 model-00006-of-00006.safetensors 2721170744
+Completed 13B-RLVR2
+Starting 7B-DPO e34ea60adff2e575f4fe7569eaffd1b28509b6fd
+Verified 7B-DPO pytorch_model-00001-of-00003.bin 4970616924
+Verified 7B-DPO pytorch_model-00002-of-00003.bin 4981192226
+Verified 7B-DPO pytorch_model-00003-of-00003.bin 4645547125
+Completed 7B-DPO
+Starting 7B-Instruct 470b1fba1ae01581f270116362ee4aa1b97f4c84
+Verified 7B-Instruct model-00001-of-00003.safetensors 4970591184
+Verified 7B-Instruct model-00002-of-00003.safetensors 4981161496
+Verified 7B-Instruct model-00003-of-00003.safetensors 4645523448
+Completed 7B-Instruct
+Starting 1B-DPO c4b0485961ab24c2433b090f3b922f0913a9290f
+Completed 1B-DPO
+Starting 1B-RLVR1 12cb33498d26b411c38ac3ca9df27180a1d291b8
+Completed 1B-RLVR1
+Starting 32B-step_80 9c6bcebf61ec4c0adfd36b40a9dc97ad51bc7633
+Verified 32B-step_80 model-00001-of-00014.safetensors 4991358312
+Verified 32B-step_80 model-00002-of-00014.safetensors 4938975944
+Verified 32B-step_80 model-00003-of-00014.safetensors 4876048688
+Verified 32B-step_80 model-00004-of-00014.safetensors 4876048704
+Verified 32B-step_80 model-00005-of-00014.safetensors 4876048704
+Verified 32B-step_80 model-00006-of-00014.safetensors 4876048704
+Verified 32B-step_80 model-00007-of-00014.safetensors 4876048704
+Verified 32B-step_80 model-00008-of-00014.safetensors 4876048704
+Verified 32B-step_80 model-00009-of-00014.safetensors 4876048704
+Verified 32B-step_80 model-00010-of-00014.safetensors 4876048704
+Verified 32B-step_80 model-00011-of-00014.safetensors 4876048704
+Verified 32B-step_80 model-00012-of-00014.safetensors 4876048704
+Verified 32B-step_80 model-00013-of-00014.safetensors 4750216928
+Verified 32B-step_80 model-00014-of-00014.safetensors 1027604608
+Completed 32B-step_80
+Starting 32B-step_180 6c2ebd32733dac543019bb0adf8901c353320a83
+Verified 32B-step_180 model-00001-of-00014.safetensors 4991358312
+Verified 32B-step_180 model-00002-of-00014.safetensors 4938975944
+Verified 32B-step_180 model-00003-of-00014.safetensors 4876048688
+Verified 32B-step_180 model-00004-of-00014.safetensors 4876048704
+Verified 32B-step_180 model-00005-of-00014.safetensors 4876048704
+Verified 32B-step_180 model-00006-of-00014.safetensors 4876048704
+Verified 32B-step_180 model-00007-of-00014.safetensors 4876048704
+Verified 32B-step_180 model-00008-of-00014.safetensors 4876048704
+Verified 32B-step_180 model-00009-of-00014.safetensors 4876048704
+Verified 32B-step_180 model-00010-of-00014.safetensors 4876048704
+Verified 32B-step_180 model-00011-of-00014.safetensors 4876048704
+Verified 32B-step_180 model-00012-of-00014.safetensors 4876048704
+Verified 32B-step_180 model-00013-of-00014.safetensors 4750216928
+Verified 32B-step_180 model-00014-of-00014.safetensors 1027604608
+Completed 32B-step_180
+Starting 32B-step_260 53558e7267e6518a926bd324d6523c302da18dc2
+Verified 32B-step_260 model-00001-of-00014.safetensors 4991358312
+Verified 32B-step_260 model-00002-of-00014.safetensors 4938975944
+Verified 32B-step_260 model-00003-of-00014.safetensors 4876048688
+Verified 32B-step_260 model-00004-of-00014.safetensors 4876048704
+Verified 32B-step_260 model-00005-of-00014.safetensors 4876048704
+Verified 32B-step_260 model-00006-of-00014.safetensors 4876048704
+Verified 32B-step_260 model-00007-of-00014.safetensors 4876048704
+Verified 32B-step_260 model-00008-of-00014.safetensors 4876048704
+Verified 32B-step_260 model-00009-of-00014.safetensors 4876048704
+Verified 32B-step_260 model-00010-of-00014.safetensors 4876048704
+Verified 32B-step_260 model-00011-of-00014.safetensors 4876048704
+Verified 32B-step_260 model-00012-of-00014.safetensors 4876048704
+Verified 32B-step_260 model-00013-of-00014.safetensors 4750216928
+Verified 32B-step_260 model-00014-of-00014.safetensors 1027604608
+Completed 32B-step_260

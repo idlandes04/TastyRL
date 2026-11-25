@@ -7,8 +7,11 @@
     "7B-DPO": 1920,
     "7B-Instruct": 1920,
     "1B-DPO": 1920,
-    "1B-RLVR1": 1920
+    "1B-RLVR1": 1920,
+    "32B-step_80": 960,
+    "32B-step_180": 960,
+    "32B-step_260": 960
   },
   "reused_stage_c_draws": 3840,
-  "sha256": "3f034018f1a9577327553ae501622de6105186ea426b130f0cad141f0717d6a3"
+  "sha256": "80e1484741e01adc08eb0c89a2f6b8d3d5e9abda8822a142aeea0bc76e740fa5"
 }

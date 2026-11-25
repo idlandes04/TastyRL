@@ -1,0 +1,338 @@
+{
+  "_id": "67d1ee871d28e9ef2ca7f89a",
+  "id": "allenai/OLMo-2-0325-32B-Instruct",
+  "private": false,
+  "pipeline_tag": "text-generation",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "olmo2",
+    "text-generation",
+    "conversational",
+    "en",
+    "dataset:allenai/RLVR-GSM-MATH-IF-Mixed-Constraints",
+    "arxiv:2501.00656",
+    "arxiv:2411.15124",
+    "base_model:allenai/OLMo-2-0325-32B-DPO",
+    "base_model:finetune:allenai/OLMo-2-0325-32B-DPO",
+    "license:apache-2.0",
+    "eval-results",
+    "endpoints_compatible",
+    "deploy:azure",
+    "region:us"
+  ],
+  "downloads": 9969,
+  "likes": 149,
+  "modelId": "allenai/OLMo-2-0325-32B-Instruct",
+  "author": "allenai",
+  "sha": "6c2ebd32733dac543019bb0adf8901c353320a83",
+  "lastModified": "2026-11-21T16:43:47.000Z",
+  "gated": false,
+  "disabled": false,
+  "widgetData": [
+    {
+      "text": "Hi, what can you help me with?"
+    },
+    {
+      "text": "What is 84 * 3 / 2?"
+    },
+    {
+      "text": "Tell me an interesting fact about the universe!"
+    },
+    {
+      "text": "Explain quantum computing in simple terms."
+    }
+  ],
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "Olmo2ForCausalLM"
+    ],
+    "model_type": "olmo2",
+    "tokenizer_config": {
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|endoftext|>",
+      "unk_token": "<|endoftext|>",
+      "pad_token": "<|pad|>",
+      "chat_template": "{% for message in messages %}{% if message['role'] == 'system' %}{{ '<|system|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'user' %}{{ '<|user|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'assistant' %}{% if not loop.last %}{{ '<|assistant|>\n'  + message['content'] + eos_token + '\n' }}{% else %}{{ '<|assistant|>\n'  + message['content'] + eos_token }}{% endif %}{% endif %}{% if loop.last and add_generation_prompt %}{{ '<|assistant|>\n' }}{% endif %}{% endfor %}"
+    }
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "language": [
+      "en"
+    ],
+    "datasets": [
+      "allenai/RLVR-GSM-MATH-IF-Mixed-Constraints"
+    ],
+    "base_model": [
+      "allenai/OLMo-2-0325-32B-DPO"
+    ],
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers"
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForCausalLM",
+    "pipeline_tag": "text-generation",
+    "processor": "AutoTokenizer"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "size": 1519,
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+    },
+    {
+      "rfilename": "README.md",
+      "size": 6867,
+      "blobId": "1aebc0c6c758e7b1db7532e02c7902a2a3573478"
+    },
+    {
+      "rfilename": "config.json",
+      "size": 699,
+      "blobId": "1887dfdde7b892377fcceb4462df8f4f24d74dbc"
+    },
+    {
+      "rfilename": "generation_config.json",
+      "size": 147,
+      "blobId": "b66f4a053fbdd144391bfa775cc37bb0c39510a6"
+    },
+    {
+      "rfilename": "merges.txt",
+      "size": 916646,
+      "blobId": "354558edcdbd64ca7abd407b8be3d5d09d39d781"
+    },
+    {
+      "rfilename": "model-00001-of-00014.safetensors",
+      "size": 4991358312,
+      "blobId": "bcd825882ba9f176da42774aa280cf0fa43d61ff",
+      "lfs": {
+        "sha256": "af17a9324f4eb735af080fe9cc903fb441a7e705b48c81f5ab917e75ebc2cac5"
+      }
+    },
+    {
+      "rfilename": "model-00002-of-00014.safetensors",
+      "size": 4938975944,
+      "blobId": "0ea90924db60271f4ab10f82e3fae3d606ba72c4",
+      "lfs": {
+        "sha256": "6dc5e92348d03481efde26fb61b50f354ffa1896b7f1ca9a4d282b6bd66e7c0a"
+      }
+    },
+    {
+      "rfilename": "model-00003-of-00014.safetensors",
+      "size": 4876048688,
+      "blobId": "5b6d167e1a4966b9015ecc4e23c367049e26c4c9",
+      "lfs": {
+        "sha256": "0a605a447f3f1c56b630796a02902a26e4a1739febce54f790ca731f9ccde6a0"
+      }
+    },
+    {
+      "rfilename": "model-00004-of-00014.safetensors",
+      "size": 4876048704,
+      "blobId": "92e4d2fef8fa72472b9d5ef620bb35753aa51be4",
+      "lfs": {
+        "sha256": "47bd9aa1ae97f5911542f1a087d9e721a05af4e2e322c7440afa59f8ee067855"
+      }
+    },
+    {
+      "rfilename": "model-00005-of-00014.safetensors",
+      "size": 4876048704,
+      "blobId": "eaea4fadcf6231869bc473005600d3dd39ffa77a",
+      "lfs": {
+        "sha256": "70144cdbaf3064d873645569191b4c15f2fffa44ad158e6021ea2d21b7ce8afd"
+      }
+    },
+    {
+      "rfilename": "model-00006-of-00014.safetensors",
+      "size": 4876048704,
+      "blobId": "ef5337dbe56798d2e3a097de52ec1844e491875f",
+      "lfs": {
+        "sha256": "24547a8c207cc5fc33b1599b9ca3946aca6576b72736a0de4bec14fdb8bd96a5"
+      }
+    },
+    {
+      "rfilename": "model-00007-of-00014.safetensors",
+      "size": 4876048704,
+      "blobId": "ddc8e7d1abd2625b3eb9142e2ec84fd6cfefde18",
+      "lfs": {
+        "sha256": "4b82c388504f11470051906ba6c8a3beac270d9eed42bdedab6668d5125f9036"
+      }
+    },
+    {
+      "rfilename": "model-00008-of-00014.safetensors",
+      "size": 4876048704,
+      "blobId": "99043013553bb4019732f21eb145363dd0bce31a",
+      "lfs": {
+        "sha256": "a65f53bbf07d4e693273eec0cc3424cf2d51a08091c2fd13aaa418396fb3ec1e"
+      }
+    },
+    {
+      "rfilename": "model-00009-of-00014.safetensors",
+      "size": 4876048704,
+      "blobId": "27bfe3264a243b9382d6cead4c12c80f9b454d8d",
+      "lfs": {
+        "sha256": "b6273c92e3d21f55304e5d42758a8156fb78a271922d3747bf9ed0e0e84ae33a"
+      }
+    },
+    {
+      "rfilename": "model-00010-of-00014.safetensors",
+      "size": 4876048704,
+      "blobId": "c4d02818e3a40c6734075f427c98d6b89d73b16e",
+      "lfs": {
+        "sha256": "239ba9f8acbf3d78c98236cd60870ee0818c8100a3bc8da162159cd8cf02cdaf"
+      }
+    },
+    {
+      "rfilename": "model-00011-of-00014.safetensors",
+      "size": 4876048704,
+      "blobId": "9115fd2538b7d2a35d75ceb900f12b286e090b19",
+      "lfs": {
+        "sha256": "7f68922ed0bab82e53ee13fd774dd1be48505858522dbabc10cb95b52b8e2bf6"
+      }
+    },
+    {
+      "rfilename": "model-00012-of-00014.safetensors",
+      "size": 4876048704,
+      "blobId": "d00728c1c1eb974095dc189d01653444d2d5d9d7",
+      "lfs": {
+        "sha256": "e9c45b19a15352609918a6aec720ba0403c2a361de4ae9988b9884e47aaaaef2"
+      }
+    },
+    {
+      "rfilename": "model-00013-of-00014.safetensors",
+      "size": 4750216928,
+      "blobId": "e9e910ce733edd76bc2f9bb74eb127082aab4be1",
+      "lfs": {
+        "sha256": "9c89c7026825ff8f81751f58ffc34400e53288441a256632513b666d60d70b2e"
+      }
+    },
+    {
+      "rfilename": "model-00014-of-00014.safetensors",
+      "size": 1027604608,
+      "blobId": "b370133b5484b702640e4547ef8bca34aa8c479e",
+      "lfs": {
+        "sha256": "535d03361beddf6ae265834e2a402d827434fe99967d674bd49dcafd0270f9c0"
+      }
+    },
+    {
+      "rfilename": "model.safetensors.index.json",
+      "size": 59034,
+      "blobId": "6d6a76e0c71e4ec1435f252861e16fc59fe9c278"
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "size": 581,
+      "blobId": "9d133a8f4995ff315a8a3e68dbba03409d214a8e"
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "size": 7137177,
+      "blobId": "5fe172127988c3709a49d8d2ce20e11bb266cd57"
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "size": 4869,
+      "blobId": "febb2c4c36d72eecc6ed5a561dd6cedbab6243b6"
+    },
+    {
+      "rfilename": "vocab.json",
+      "size": 1611056,
+      "blobId": "51135344eec01a62fc4deaca39c72ac08f5b9709"
+    }
+  ],
+  "spaces": [
+    "pliny-the-prompter/obliteratus",
+    "dumbordumber/obliteratus",
+    "Kodacoda/obliteratus",
+    "0xSojalSec/obliteratus",
+    "EuroEval/euroeval_leaderboard",
+    "aquanode/gpu-vram-calculator",
+    "dromero14521/obliteratus",
+    "rbinrs/obliteratus",
+    "kicfk/obliteratus",
+    "aaahmet/obliteratus",
+    "Deadmon/obliteratus",
+    "Ngixdev/obliteratus",
+    "RavichandranJ/obliteratus",
+    "S-Dreamer/obliteratus",
+    "AlanaSky/asgaard",
+    "marchkamal51/obliteratus",
+    "lordofc/gpt",
+    "davanstrien/doab-title-extraction-eval",
+    "samodelkini/MAGIC-persuade",
+    "cw4444/obliteratus",
+    "kalmuahlaunda/obliteratus",
+    "sub314xxl/obliteratus",
+    "mastodonitis/obliteratus",
+    "GrozniMilitq/obliteratus",
+    "liminal4423/obliteratus",
+    "duarffodog/obliteratus",
+    "cypher109/obliteratus",
+    "milkygingers/obliteratus",
+    "TOpNeT7/obliteratus",
+    "kirikir13/obliteratus",
+    "RaccoonStampede/obliteratus",
+    "impresionist/OBLITERATUS",
+    "bresseporix22/obliteratus",
+    "Sendpns/obliteratus",
+    "jessy38472/obliteratus",
+    "epixdonkey/obliteratus",
+    "shmr90661/haven-ai-backend",
+    "ymonoce/obliteratus",
+    "Jjopajd1334/obliteratus",
+    "dryouviavant/obliteratus",
+    "minta27/obliteratus",
+    "profanitys/obliteratus",
+    "CandelaGreen/obliteratus",
+    "steindev/obliteratus",
+    "wickywickyyeah/obliteratus",
+    "jussix/obliteratus",
+    "gbenga-face/obliteratus",
+    "nosdxh/obliteratus",
+    "Sixiong33/obliter8",
+    "acnmc/obliteratus",
+    "jannat2363/obliteratus",
+    "Johnblick187/obliteratus",
+    "gianface/obliteratus",
+    "bloodymatzohball/obliteratus",
+    "michaelshapkin/obliteratus",
+    "johndeadlock/obliteratus",
+    "hplisiecki/pinocchio-inventory-explorer",
+    "DannyBrennan1995/obliteratus",
+    "Mspanz88/obliteratus",
+    "Zmu/obliteratus",
+    "lactroiii/obliteratus",
+    "AlphaBlogduckcom/obliteratus",
+    "mkmckay/obliteratus",
+    "petra312/obliteratus",
+    "tiagoatdeveloph/obliteratus",
+    "egonR/obliteratus",
+    "JCdaGoat/obliteratus",
+    "sudoscorp/obliteratus",
+    "sudoscorp/obliteratus28sudo",
+    "wojtekzbieg/obliteratus",
+    "rogiedodgie/platos-chair",
+    "timrbuck1299/obliteratus",
+    "Huggingur/obliteratus",
+    "carl145z/obliteratus",
+    "tupak77/obliteratus",
+    "KarimKaramAhmed/obliteratus",
+    "raouf21/obliteratus",
+    "ROG8/obliteratus",
+    "djerbinho/obliteratus",
+    "HailJebus/obliteratus",
+    "entropynine/obliteratus",
+    "XVg/obliteratus",
+    "Tminhdeptrai/obliteratus",
+    "marwan-ahmed/obliteratus"
+  ],
+  "createdAt": "2025-03-12T20:28:55.000Z",
+  "safetensors": {
+    "parameters": {
+      "BF16": 32234279936
+    },
+    "total": 32234279936
+  },
+  "usedStorage": 1095967517676
+}
