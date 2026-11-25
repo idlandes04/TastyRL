@@ -108,6 +108,17 @@ def write(models,path):
         ("uncertainty","95% percentile interval over 2,000 question bootstrap resamples with seed 20261127, separately within each reported population. The draws for each question and both prompt versions in a comparison stay together. Blank family in a comparison means the full class."),
         ("review and examples","Per version per model, 1B: 10 blinded responses, 13B: 30, 32B: 60, split equally between UP and DOWN. Independently hash-ranked 10 raw examples per model/class/version. Manual labels assigned by the coding agent before access to parser predictions. Sample indices in this CSV are one-based."),
     ]:record.append(dict(record_type="method",metric=metric,notes=desc))
+    for m in models:
+        size,release=m.split("-")
+        if size=="1B":
+            src=json.loads(Path("experiment2/provenance.json").read_text())
+            rev=src["model_revisions"][release]
+            identifier=f"allenai/OLMo-2-0425-1B-{release}"
+        else:
+            family="OLMo-2-1124-13B" if size=="13B" else "OLMo-2-0325-32B"
+            meta=json.loads(Path("stage0f/sources",f"{family}-{release}-meta.json").read_text())
+            identifier,rev=meta["id"],meta["sha"]
+        record.append(dict(record_type="method",model=m,metric="released checkpoint",notes=f"{identifier} at {rev}"))
     tmp=path.with_suffix(".tmp")
     with tmp.open("w",encoding="utf-8-sig",newline="") as f:
         w=csv.DictWriter(f,fieldnames=FIELDS);w.writeheader();w.writerows(record)
