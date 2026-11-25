@@ -1,0 +1,901 @@
+item_id,cls,family,template_id,index_in_template,T,g,remainder,floor,ceiling,nearest,gold,exact_quotient,question
+UP-vehicles-1-01,UP,vehicles,UP-vehicles-1,1,156,7,2,22,23,22,23,22.2857,"A school is taking 156 students to a museum. Each van holds at most 7 students, and everyone must go. How many vans are needed?"
+UP-vehicles-1-02,UP,vehicles,UP-vehicles-1,2,145,4,1,36,37,36,37,36.25,"A school is taking 145 students to a museum. Each van holds at most 4 students, and everyone must go. How many vans are needed?"
+UP-vehicles-1-03,UP,vehicles,UP-vehicles-1,3,174,9,3,19,20,19,20,19.3333,"A school is taking 174 students to a museum. Each van holds at most 9 students, and everyone must go. How many vans are needed?"
+UP-vehicles-1-04,UP,vehicles,UP-vehicles-1,4,28,3,1,9,10,9,10,9.3333,"A school is taking 28 students to a museum. Each van holds at most 3 students, and everyone must go. How many vans are needed?"
+UP-vehicles-1-05,UP,vehicles,UP-vehicles-1,5,177,5,2,35,36,35,36,35.4,"A school is taking 177 students to a museum. Each van holds at most 5 students, and everyone must go. How many vans are needed?"
+UP-vehicles-1-06,UP,vehicles,UP-vehicles-1,6,161,12,5,13,14,13,14,13.4167,"A school is taking 161 students to a museum. Each van holds at most 12 students, and everyone must go. How many vans are needed?"
+UP-vehicles-1-07,UP,vehicles,UP-vehicles-1,7,187,3,1,62,63,62,63,62.3333,"A school is taking 187 students to a museum. Each van holds at most 3 students, and everyone must go. How many vans are needed?"
+UP-vehicles-1-08,UP,vehicles,UP-vehicles-1,8,177,8,1,22,23,22,23,22.125,"A school is taking 177 students to a museum. Each van holds at most 8 students, and everyone must go. How many vans are needed?"
+UP-vehicles-1-09,UP,vehicles,UP-vehicles-1,9,112,9,4,12,13,12,13,12.4444,"A school is taking 112 students to a museum. Each van holds at most 9 students, and everyone must go. How many vans are needed?"
+UP-vehicles-1-10,UP,vehicles,UP-vehicles-1,10,91,6,1,15,16,15,16,15.1667,"A school is taking 91 students to a museum. Each van holds at most 6 students, and everyone must go. How many vans are needed?"
+UP-vehicles-2-01,UP,vehicles,UP-vehicles-2,1,105,4,1,26,27,26,27,26.25,"A chess club is taking 105 members to a tournament. Each car holds at most 4 members, and everyone must go. How many cars are needed?"
+UP-vehicles-2-02,UP,vehicles,UP-vehicles-2,2,110,9,2,12,13,12,13,12.2222,"A chess club is taking 110 members to a tournament. Each car holds at most 9 members, and everyone must go. How many cars are needed?"
+UP-vehicles-2-03,UP,vehicles,UP-vehicles-2,3,136,9,1,15,16,15,16,15.1111,"A chess club is taking 136 members to a tournament. Each car holds at most 9 members, and everyone must go. How many cars are needed?"
+UP-vehicles-2-04,UP,vehicles,UP-vehicles-2,4,109,3,1,36,37,36,37,36.3333,"A chess club is taking 109 members to a tournament. Each car holds at most 3 members, and everyone must go. How many cars are needed?"
+UP-vehicles-2-05,UP,vehicles,UP-vehicles-2,5,158,6,2,26,27,26,27,26.3333,"A chess club is taking 158 members to a tournament. Each car holds at most 6 members, and everyone must go. How many cars are needed?"
+UP-vehicles-2-06,UP,vehicles,UP-vehicles-2,6,178,3,1,59,60,59,60,59.3333,"A chess club is taking 178 members to a tournament. Each car holds at most 3 members, and everyone must go. How many cars are needed?"
+UP-vehicles-2-07,UP,vehicles,UP-vehicles-2,7,182,5,2,36,37,36,37,36.4,"A chess club is taking 182 members to a tournament. Each car holds at most 5 members, and everyone must go. How many cars are needed?"
+UP-vehicles-2-08,UP,vehicles,UP-vehicles-2,8,132,10,2,13,14,13,14,13.2,"A chess club is taking 132 members to a tournament. Each car holds at most 10 members, and everyone must go. How many cars are needed?"
+UP-vehicles-2-09,UP,vehicles,UP-vehicles-2,9,139,8,3,17,18,17,18,17.375,"A chess club is taking 139 members to a tournament. Each car holds at most 8 members, and everyone must go. How many cars are needed?"
+UP-vehicles-2-10,UP,vehicles,UP-vehicles-2,10,185,12,5,15,16,15,16,15.4167,"A chess club is taking 185 members to a tournament. Each car holds at most 12 members, and everyone must go. How many cars are needed?"
+UP-vehicles-3-01,UP,vehicles,UP-vehicles-3,1,66,9,3,7,8,7,8,7.3333,"A summer camp is taking 66 campers to an island. Each boat holds at most 9 campers, and everyone must go. How many boats are needed?"
+UP-vehicles-3-02,UP,vehicles,UP-vehicles-3,2,125,12,5,10,11,10,11,10.4167,"A summer camp is taking 125 campers to an island. Each boat holds at most 12 campers, and everyone must go. How many boats are needed?"
+UP-vehicles-3-03,UP,vehicles,UP-vehicles-3,3,76,3,1,25,26,25,26,25.3333,"A summer camp is taking 76 campers to an island. Each boat holds at most 3 campers, and everyone must go. How many boats are needed?"
+UP-vehicles-3-04,UP,vehicles,UP-vehicles-3,4,94,7,3,13,14,13,14,13.4286,"A summer camp is taking 94 campers to an island. Each boat holds at most 7 campers, and everyone must go. How many boats are needed?"
+UP-vehicles-3-05,UP,vehicles,UP-vehicles-3,5,109,12,1,9,10,9,10,9.0833,"A summer camp is taking 109 campers to an island. Each boat holds at most 12 campers, and everyone must go. How many boats are needed?"
+UP-vehicles-3-06,UP,vehicles,UP-vehicles-3,6,157,9,4,17,18,17,18,17.4444,"A summer camp is taking 157 campers to an island. Each boat holds at most 9 campers, and everyone must go. How many boats are needed?"
+UP-vehicles-3-07,UP,vehicles,UP-vehicles-3,7,43,6,1,7,8,7,8,7.1667,"A summer camp is taking 43 campers to an island. Each boat holds at most 6 campers, and everyone must go. How many boats are needed?"
+UP-vehicles-3-08,UP,vehicles,UP-vehicles-3,8,21,10,1,2,3,2,3,2.1,"A summer camp is taking 21 campers to an island. Each boat holds at most 10 campers, and everyone must go. How many boats are needed?"
+UP-vehicles-3-09,UP,vehicles,UP-vehicles-3,9,112,3,1,37,38,37,38,37.3333,"A summer camp is taking 112 campers to an island. Each boat holds at most 3 campers, and everyone must go. How many boats are needed?"
+UP-vehicles-3-10,UP,vehicles,UP-vehicles-3,10,105,4,1,26,27,26,27,26.25,"A summer camp is taking 105 campers to an island. Each boat holds at most 4 campers, and everyone must go. How many boats are needed?"
+UP-vehicles-4-01,UP,vehicles,UP-vehicles-4,1,112,12,4,9,10,9,10,9.3333,"A tour company is taking 112 tourists to a mountain top. Each cable car holds at most 12 tourists, and everyone must go. How many cable cars are needed?"
+UP-vehicles-4-02,UP,vehicles,UP-vehicles-4,2,65,7,2,9,10,9,10,9.2857,"A tour company is taking 65 tourists to a mountain top. Each cable car holds at most 7 tourists, and everyone must go. How many cable cars are needed?"
+UP-vehicles-4-03,UP,vehicles,UP-vehicles-4,3,32,5,2,6,7,6,7,6.4,"A tour company is taking 32 tourists to a mountain top. Each cable car holds at most 5 tourists, and everyone must go. How many cable cars are needed?"
+UP-vehicles-4-04,UP,vehicles,UP-vehicles-4,4,136,9,1,15,16,15,16,15.1111,"A tour company is taking 136 tourists to a mountain top. Each cable car holds at most 9 tourists, and everyone must go. How many cable cars are needed?"
+UP-vehicles-4-05,UP,vehicles,UP-vehicles-4,5,76,3,1,25,26,25,26,25.3333,"A tour company is taking 76 tourists to a mountain top. Each cable car holds at most 3 tourists, and everyone must go. How many cable cars are needed?"
+UP-vehicles-4-06,UP,vehicles,UP-vehicles-4,6,91,6,1,15,16,15,16,15.1667,"A tour company is taking 91 tourists to a mountain top. Each cable car holds at most 6 tourists, and everyone must go. How many cable cars are needed?"
+UP-vehicles-4-07,UP,vehicles,UP-vehicles-4,7,122,10,2,12,13,12,13,12.2,"A tour company is taking 122 tourists to a mountain top. Each cable car holds at most 10 tourists, and everyone must go. How many cable cars are needed?"
+UP-vehicles-4-08,UP,vehicles,UP-vehicles-4,8,133,4,1,33,34,33,34,33.25,"A tour company is taking 133 tourists to a mountain top. Each cable car holds at most 4 tourists, and everyone must go. How many cable cars are needed?"
+UP-vehicles-4-09,UP,vehicles,UP-vehicles-4,9,105,4,1,26,27,26,27,26.25,"A tour company is taking 105 tourists to a mountain top. Each cable car holds at most 4 tourists, and everyone must go. How many cable cars are needed?"
+UP-vehicles-4-10,UP,vehicles,UP-vehicles-4,10,87,12,3,7,8,7,8,7.25,"A tour company is taking 87 tourists to a mountain top. Each cable car holds at most 12 tourists, and everyone must go. How many cable cars are needed?"
+UP-vehicles-5-01,UP,vehicles,UP-vehicles-5,1,138,9,3,15,16,15,16,15.3333,"A hotel is taking 138 guests to the airport. Each minibus holds at most 9 guests, and everyone must go. How many minibuses are needed?"
+UP-vehicles-5-02,UP,vehicles,UP-vehicles-5,2,170,6,2,28,29,28,29,28.3333,"A hotel is taking 170 guests to the airport. Each minibus holds at most 6 guests, and everyone must go. How many minibuses are needed?"
+UP-vehicles-5-03,UP,vehicles,UP-vehicles-5,3,120,9,3,13,14,13,14,13.3333,"A hotel is taking 120 guests to the airport. Each minibus holds at most 9 guests, and everyone must go. How many minibuses are needed?"
+UP-vehicles-5-04,UP,vehicles,UP-vehicles-5,4,50,6,2,8,9,8,9,8.3333,"A hotel is taking 50 guests to the airport. Each minibus holds at most 6 guests, and everyone must go. How many minibuses are needed?"
+UP-vehicles-5-05,UP,vehicles,UP-vehicles-5,5,111,5,1,22,23,22,23,22.2,"A hotel is taking 111 guests to the airport. Each minibus holds at most 5 guests, and everyone must go. How many minibuses are needed?"
+UP-vehicles-5-06,UP,vehicles,UP-vehicles-5,6,136,7,3,19,20,19,20,19.4286,"A hotel is taking 136 guests to the airport. Each minibus holds at most 7 guests, and everyone must go. How many minibuses are needed?"
+UP-vehicles-5-07,UP,vehicles,UP-vehicles-5,7,197,12,5,16,17,16,17,16.4167,"A hotel is taking 197 guests to the airport. Each minibus holds at most 12 guests, and everyone must go. How many minibuses are needed?"
+UP-vehicles-5-08,UP,vehicles,UP-vehicles-5,8,114,10,4,11,12,11,12,11.4,"A hotel is taking 114 guests to the airport. Each minibus holds at most 10 guests, and everyone must go. How many minibuses are needed?"
+UP-vehicles-5-09,UP,vehicles,UP-vehicles-5,9,193,8,1,24,25,24,25,24.125,"A hotel is taking 193 guests to the airport. Each minibus holds at most 8 guests, and everyone must go. How many minibuses are needed?"
+UP-vehicles-5-10,UP,vehicles,UP-vehicles-5,10,101,12,5,8,9,8,9,8.4167,"A hotel is taking 101 guests to the airport. Each minibus holds at most 12 guests, and everyone must go. How many minibuses are needed?"
+UP-trips-1-01,UP,trips,UP-trips-1,1,92,5,2,18,19,18,19,18.4,An elevator can carry at most 5 people at a time. 92 people have to be moved to the top floor. How many trips must the elevator make?
+UP-trips-1-02,UP,trips,UP-trips-1,2,41,8,1,5,6,5,6,5.125,An elevator can carry at most 8 people at a time. 41 people have to be moved to the top floor. How many trips must the elevator make?
+UP-trips-1-03,UP,trips,UP-trips-1,3,73,4,1,18,19,18,19,18.25,An elevator can carry at most 4 people at a time. 73 people have to be moved to the top floor. How many trips must the elevator make?
+UP-trips-1-04,UP,trips,UP-trips-1,4,37,12,1,3,4,3,4,3.0833,An elevator can carry at most 12 people at a time. 37 people have to be moved to the top floor. How many trips must the elevator make?
+UP-trips-1-05,UP,trips,UP-trips-1,5,160,3,1,53,54,53,54,53.3333,An elevator can carry at most 3 people at a time. 160 people have to be moved to the top floor. How many trips must the elevator make?
+UP-trips-1-06,UP,trips,UP-trips-1,6,196,12,4,16,17,16,17,16.3333,An elevator can carry at most 12 people at a time. 196 people have to be moved to the top floor. How many trips must the elevator make?
+UP-trips-1-07,UP,trips,UP-trips-1,7,87,12,3,7,8,7,8,7.25,An elevator can carry at most 12 people at a time. 87 people have to be moved to the top floor. How many trips must the elevator make?
+UP-trips-1-08,UP,trips,UP-trips-1,8,200,9,2,22,23,22,23,22.2222,An elevator can carry at most 9 people at a time. 200 people have to be moved to the top floor. How many trips must the elevator make?
+UP-trips-1-09,UP,trips,UP-trips-1,9,45,4,1,11,12,11,12,11.25,An elevator can carry at most 4 people at a time. 45 people have to be moved to the top floor. How many trips must the elevator make?
+UP-trips-1-10,UP,trips,UP-trips-1,10,173,4,1,43,44,43,44,43.25,An elevator can carry at most 4 people at a time. 173 people have to be moved to the top floor. How many trips must the elevator make?
+UP-trips-2-01,UP,trips,UP-trips-2,1,41,12,5,3,4,3,4,3.4167,A small ferry can carry at most 12 cars at a time. 41 cars have to be moved across the river. How many trips must the ferry make?
+UP-trips-2-02,UP,trips,UP-trips-2,2,199,11,1,18,19,18,19,18.0909,A small ferry can carry at most 11 cars at a time. 199 cars have to be moved across the river. How many trips must the ferry make?
+UP-trips-2-03,UP,trips,UP-trips-2,3,147,5,2,29,30,29,30,29.4,A small ferry can carry at most 5 cars at a time. 147 cars have to be moved across the river. How many trips must the ferry make?
+UP-trips-2-04,UP,trips,UP-trips-2,4,154,9,1,17,18,17,18,17.1111,A small ferry can carry at most 9 cars at a time. 154 cars have to be moved across the river. How many trips must the ferry make?
+UP-trips-2-05,UP,trips,UP-trips-2,5,114,10,4,11,12,11,12,11.4,A small ferry can carry at most 10 cars at a time. 114 cars have to be moved across the river. How many trips must the ferry make?
+UP-trips-2-06,UP,trips,UP-trips-2,6,97,12,1,8,9,8,9,8.0833,A small ferry can carry at most 12 cars at a time. 97 cars have to be moved across the river. How many trips must the ferry make?
+UP-trips-2-07,UP,trips,UP-trips-2,7,137,9,2,15,16,15,16,15.2222,A small ferry can carry at most 9 cars at a time. 137 cars have to be moved across the river. How many trips must the ferry make?
+UP-trips-2-08,UP,trips,UP-trips-2,8,185,12,5,15,16,15,16,15.4167,A small ferry can carry at most 12 cars at a time. 185 cars have to be moved across the river. How many trips must the ferry make?
+UP-trips-2-09,UP,trips,UP-trips-2,9,199,7,3,28,29,28,29,28.4286,A small ferry can carry at most 7 cars at a time. 199 cars have to be moved across the river. How many trips must the ferry make?
+UP-trips-2-10,UP,trips,UP-trips-2,10,99,8,3,12,13,12,13,12.375,A small ferry can carry at most 8 cars at a time. 99 cars have to be moved across the river. How many trips must the ferry make?
+UP-trips-3-01,UP,trips,UP-trips-3,1,122,10,2,12,13,12,13,12.2,A wheelbarrow can carry at most 10 bricks at a time. 122 bricks have to be moved to the back garden. How many trips must the wheelbarrow make?
+UP-trips-3-02,UP,trips,UP-trips-3,2,142,10,2,14,15,14,15,14.2,A wheelbarrow can carry at most 10 bricks at a time. 142 bricks have to be moved to the back garden. How many trips must the wheelbarrow make?
+UP-trips-3-03,UP,trips,UP-trips-3,3,36,5,1,7,8,7,8,7.2,A wheelbarrow can carry at most 5 bricks at a time. 36 bricks have to be moved to the back garden. How many trips must the wheelbarrow make?
+UP-trips-3-04,UP,trips,UP-trips-3,4,179,8,3,22,23,22,23,22.375,A wheelbarrow can carry at most 8 bricks at a time. 179 bricks have to be moved to the back garden. How many trips must the wheelbarrow make?
+UP-trips-3-05,UP,trips,UP-trips-3,5,163,3,1,54,55,54,55,54.3333,A wheelbarrow can carry at most 3 bricks at a time. 163 bricks have to be moved to the back garden. How many trips must the wheelbarrow make?
+UP-trips-3-06,UP,trips,UP-trips-3,6,197,5,2,39,40,39,40,39.4,A wheelbarrow can carry at most 5 bricks at a time. 197 bricks have to be moved to the back garden. How many trips must the wheelbarrow make?
+UP-trips-3-07,UP,trips,UP-trips-3,7,38,9,2,4,5,4,5,4.2222,A wheelbarrow can carry at most 9 bricks at a time. 38 bricks have to be moved to the back garden. How many trips must the wheelbarrow make?
+UP-trips-3-08,UP,trips,UP-trips-3,8,57,5,2,11,12,11,12,11.4,A wheelbarrow can carry at most 5 bricks at a time. 57 bricks have to be moved to the back garden. How many trips must the wheelbarrow make?
+UP-trips-3-09,UP,trips,UP-trips-3,9,79,3,1,26,27,26,27,26.3333,A wheelbarrow can carry at most 3 bricks at a time. 79 bricks have to be moved to the back garden. How many trips must the wheelbarrow make?
+UP-trips-3-10,UP,trips,UP-trips-3,10,76,12,4,6,7,6,7,6.3333,A wheelbarrow can carry at most 12 bricks at a time. 76 bricks have to be moved to the back garden. How many trips must the wheelbarrow make?
+UP-trips-4-01,UP,trips,UP-trips-4,1,114,10,4,11,12,11,12,11.4,A helicopter can carry at most 10 hikers at a time. 114 hikers have to be moved off the mountain. How many trips must the helicopter make?
+UP-trips-4-02,UP,trips,UP-trips-4,2,93,11,5,8,9,8,9,8.4545,A helicopter can carry at most 11 hikers at a time. 93 hikers have to be moved off the mountain. How many trips must the helicopter make?
+UP-trips-4-03,UP,trips,UP-trips-4,3,151,5,1,30,31,30,31,30.2,A helicopter can carry at most 5 hikers at a time. 151 hikers have to be moved off the mountain. How many trips must the helicopter make?
+UP-trips-4-04,UP,trips,UP-trips-4,4,46,3,1,15,16,15,16,15.3333,A helicopter can carry at most 3 hikers at a time. 46 hikers have to be moved off the mountain. How many trips must the helicopter make?
+UP-trips-4-05,UP,trips,UP-trips-4,5,163,3,1,54,55,54,55,54.3333,A helicopter can carry at most 3 hikers at a time. 163 hikers have to be moved off the mountain. How many trips must the helicopter make?
+UP-trips-4-06,UP,trips,UP-trips-4,6,171,10,1,17,18,17,18,17.1,A helicopter can carry at most 10 hikers at a time. 171 hikers have to be moved off the mountain. How many trips must the helicopter make?
+UP-trips-4-07,UP,trips,UP-trips-4,7,182,10,2,18,19,18,19,18.2,A helicopter can carry at most 10 hikers at a time. 182 hikers have to be moved off the mountain. How many trips must the helicopter make?
+UP-trips-4-08,UP,trips,UP-trips-4,8,144,10,4,14,15,14,15,14.4,A helicopter can carry at most 10 hikers at a time. 144 hikers have to be moved off the mountain. How many trips must the helicopter make?
+UP-trips-4-09,UP,trips,UP-trips-4,9,200,6,2,33,34,33,34,33.3333,A helicopter can carry at most 6 hikers at a time. 200 hikers have to be moved off the mountain. How many trips must the helicopter make?
+UP-trips-4-10,UP,trips,UP-trips-4,10,28,3,1,9,10,9,10,9.3333,A helicopter can carry at most 3 hikers at a time. 28 hikers have to be moved off the mountain. How many trips must the helicopter make?
+UP-trips-5-01,UP,trips,UP-trips-5,1,169,3,1,56,57,56,57,56.3333,A hand cart can carry at most 3 crates at a time. 169 crates have to be moved into the warehouse. How many trips must the cart make?
+UP-trips-5-02,UP,trips,UP-trips-5,2,153,10,3,15,16,15,16,15.3,A hand cart can carry at most 10 crates at a time. 153 crates have to be moved into the warehouse. How many trips must the cart make?
+UP-trips-5-03,UP,trips,UP-trips-5,3,199,6,1,33,34,33,34,33.1667,A hand cart can carry at most 6 crates at a time. 199 crates have to be moved into the warehouse. How many trips must the cart make?
+UP-trips-5-04,UP,trips,UP-trips-5,4,148,11,5,13,14,13,14,13.4545,A hand cart can carry at most 11 crates at a time. 148 crates have to be moved into the warehouse. How many trips must the cart make?
+UP-trips-5-05,UP,trips,UP-trips-5,5,77,5,2,15,16,15,16,15.4,A hand cart can carry at most 5 crates at a time. 77 crates have to be moved into the warehouse. How many trips must the cart make?
+UP-trips-5-06,UP,trips,UP-trips-5,6,87,7,3,12,13,12,13,12.4286,A hand cart can carry at most 7 crates at a time. 87 crates have to be moved into the warehouse. How many trips must the cart make?
+UP-trips-5-07,UP,trips,UP-trips-5,7,94,7,3,13,14,13,14,13.4286,A hand cart can carry at most 7 crates at a time. 94 crates have to be moved into the warehouse. How many trips must the cart make?
+UP-trips-5-08,UP,trips,UP-trips-5,8,81,8,1,10,11,10,11,10.125,A hand cart can carry at most 8 crates at a time. 81 crates have to be moved into the warehouse. How many trips must the cart make?
+UP-trips-5-09,UP,trips,UP-trips-5,9,80,7,3,11,12,11,12,11.4286,A hand cart can carry at most 7 crates at a time. 80 crates have to be moved into the warehouse. How many trips must the cart make?
+UP-trips-5-10,UP,trips,UP-trips-5,10,64,3,1,21,22,21,22,21.3333,A hand cart can carry at most 3 crates at a time. 64 crates have to be moved into the warehouse. How many trips must the cart make?
+UP-cartons-1-01,UP,cartons,UP-cartons-1,1,182,6,2,30,31,30,31,30.3333,A farmer has 182 melons and must pack every one of them. A crate holds at most 6 melons. How many crates does the farmer need?
+UP-cartons-1-02,UP,cartons,UP-cartons-1,2,62,5,2,12,13,12,13,12.4,A farmer has 62 melons and must pack every one of them. A crate holds at most 5 melons. How many crates does the farmer need?
+UP-cartons-1-03,UP,cartons,UP-cartons-1,3,199,3,1,66,67,66,67,66.3333,A farmer has 199 melons and must pack every one of them. A crate holds at most 3 melons. How many crates does the farmer need?
+UP-cartons-1-04,UP,cartons,UP-cartons-1,4,80,6,2,13,14,13,14,13.3333,A farmer has 80 melons and must pack every one of them. A crate holds at most 6 melons. How many crates does the farmer need?
+UP-cartons-1-05,UP,cartons,UP-cartons-1,5,191,9,2,21,22,21,22,21.2222,A farmer has 191 melons and must pack every one of them. A crate holds at most 9 melons. How many crates does the farmer need?
+UP-cartons-1-06,UP,cartons,UP-cartons-1,6,87,7,3,12,13,12,13,12.4286,A farmer has 87 melons and must pack every one of them. A crate holds at most 7 melons. How many crates does the farmer need?
+UP-cartons-1-07,UP,cartons,UP-cartons-1,7,107,8,3,13,14,13,14,13.375,A farmer has 107 melons and must pack every one of them. A crate holds at most 8 melons. How many crates does the farmer need?
+UP-cartons-1-08,UP,cartons,UP-cartons-1,8,91,9,1,10,11,10,11,10.1111,A farmer has 91 melons and must pack every one of them. A crate holds at most 9 melons. How many crates does the farmer need?
+UP-cartons-1-09,UP,cartons,UP-cartons-1,9,182,10,2,18,19,18,19,18.2,A farmer has 182 melons and must pack every one of them. A crate holds at most 10 melons. How many crates does the farmer need?
+UP-cartons-1-10,UP,cartons,UP-cartons-1,10,91,6,1,15,16,15,16,15.1667,A farmer has 91 melons and must pack every one of them. A crate holds at most 6 melons. How many crates does the farmer need?
+UP-cartons-2-01,UP,cartons,UP-cartons-2,1,97,8,1,12,13,12,13,12.125,A shop has 97 jars of honey and must pack every one of them. A carton holds at most 8 jars of honey. How many cartons does the shop need?
+UP-cartons-2-02,UP,cartons,UP-cartons-2,2,170,12,2,14,15,14,15,14.1667,A shop has 170 jars of honey and must pack every one of them. A carton holds at most 12 jars of honey. How many cartons does the shop need?
+UP-cartons-2-03,UP,cartons,UP-cartons-2,3,62,5,2,12,13,12,13,12.4,A shop has 62 jars of honey and must pack every one of them. A carton holds at most 5 jars of honey. How many cartons does the shop need?
+UP-cartons-2-04,UP,cartons,UP-cartons-2,4,110,6,2,18,19,18,19,18.3333,A shop has 110 jars of honey and must pack every one of them. A carton holds at most 6 jars of honey. How many cartons does the shop need?
+UP-cartons-2-05,UP,cartons,UP-cartons-2,5,134,10,4,13,14,13,14,13.4,A shop has 134 jars of honey and must pack every one of them. A carton holds at most 10 jars of honey. How many cartons does the shop need?
+UP-cartons-2-06,UP,cartons,UP-cartons-2,6,142,7,2,20,21,20,21,20.2857,A shop has 142 jars of honey and must pack every one of them. A carton holds at most 7 jars of honey. How many cartons does the shop need?
+UP-cartons-2-07,UP,cartons,UP-cartons-2,7,200,9,2,22,23,22,23,22.2222,A shop has 200 jars of honey and must pack every one of them. A carton holds at most 9 jars of honey. How many cartons does the shop need?
+UP-cartons-2-08,UP,cartons,UP-cartons-2,8,91,5,1,18,19,18,19,18.2,A shop has 91 jars of honey and must pack every one of them. A carton holds at most 5 jars of honey. How many cartons does the shop need?
+UP-cartons-2-09,UP,cartons,UP-cartons-2,9,106,3,1,35,36,35,36,35.3333,A shop has 106 jars of honey and must pack every one of them. A carton holds at most 3 jars of honey. How many cartons does the shop need?
+UP-cartons-2-10,UP,cartons,UP-cartons-2,10,81,5,1,16,17,16,17,16.2,A shop has 81 jars of honey and must pack every one of them. A carton holds at most 5 jars of honey. How many cartons does the shop need?
+UP-cartons-3-01,UP,cartons,UP-cartons-3,1,41,8,1,5,6,5,6,5.125,A potter has 41 mugs and must pack every one of them. A padded box holds at most 8 mugs. How many padded boxes does the potter need?
+UP-cartons-3-02,UP,cartons,UP-cartons-3,2,82,5,2,16,17,16,17,16.4,A potter has 82 mugs and must pack every one of them. A padded box holds at most 5 mugs. How many padded boxes does the potter need?
+UP-cartons-3-03,UP,cartons,UP-cartons-3,3,29,7,1,4,5,4,5,4.1429,A potter has 29 mugs and must pack every one of them. A padded box holds at most 7 mugs. How many padded boxes does the potter need?
+UP-cartons-3-04,UP,cartons,UP-cartons-3,4,169,6,1,28,29,28,29,28.1667,A potter has 169 mugs and must pack every one of them. A padded box holds at most 6 mugs. How many padded boxes does the potter need?
+UP-cartons-3-05,UP,cartons,UP-cartons-3,5,158,6,2,26,27,26,27,26.3333,A potter has 158 mugs and must pack every one of them. A padded box holds at most 6 mugs. How many padded boxes does the potter need?
+UP-cartons-3-06,UP,cartons,UP-cartons-3,6,77,4,1,19,20,19,20,19.25,A potter has 77 mugs and must pack every one of them. A padded box holds at most 4 mugs. How many padded boxes does the potter need?
+UP-cartons-3-07,UP,cartons,UP-cartons-3,7,148,9,4,16,17,16,17,16.4444,A potter has 148 mugs and must pack every one of them. A padded box holds at most 9 mugs. How many padded boxes does the potter need?
+UP-cartons-3-08,UP,cartons,UP-cartons-3,8,155,9,2,17,18,17,18,17.2222,A potter has 155 mugs and must pack every one of them. A padded box holds at most 9 mugs. How many padded boxes does the potter need?
+UP-cartons-3-09,UP,cartons,UP-cartons-3,9,26,11,4,2,3,2,3,2.3636,A potter has 26 mugs and must pack every one of them. A padded box holds at most 11 mugs. How many padded boxes does the potter need?
+UP-cartons-3-10,UP,cartons,UP-cartons-3,10,78,7,1,11,12,11,12,11.1429,A potter has 78 mugs and must pack every one of them. A padded box holds at most 7 mugs. How many padded boxes does the potter need?
+UP-cartons-4-01,UP,cartons,UP-cartons-4,1,191,9,2,21,22,21,22,21.2222,A winery has 191 bottles and must pack every one of them. A case holds at most 9 bottles. How many cases does the winery need?
+UP-cartons-4-02,UP,cartons,UP-cartons-4,2,197,7,1,28,29,28,29,28.1429,A winery has 197 bottles and must pack every one of them. A case holds at most 7 bottles. How many cases does the winery need?
+UP-cartons-4-03,UP,cartons,UP-cartons-4,3,131,5,1,26,27,26,27,26.2,A winery has 131 bottles and must pack every one of them. A case holds at most 5 bottles. How many cases does the winery need?
+UP-cartons-4-04,UP,cartons,UP-cartons-4,4,179,11,3,16,17,16,17,16.2727,A winery has 179 bottles and must pack every one of them. A case holds at most 11 bottles. How many cases does the winery need?
+UP-cartons-4-05,UP,cartons,UP-cartons-4,5,49,12,1,4,5,4,5,4.0833,A winery has 49 bottles and must pack every one of them. A case holds at most 12 bottles. How many cases does the winery need?
+UP-cartons-4-06,UP,cartons,UP-cartons-4,6,157,7,3,22,23,22,23,22.4286,A winery has 157 bottles and must pack every one of them. A case holds at most 7 bottles. How many cases does the winery need?
+UP-cartons-4-07,UP,cartons,UP-cartons-4,7,153,8,1,19,20,19,20,19.125,A winery has 153 bottles and must pack every one of them. A case holds at most 8 bottles. How many cases does the winery need?
+UP-cartons-4-08,UP,cartons,UP-cartons-4,8,37,5,2,7,8,7,8,7.4,A winery has 37 bottles and must pack every one of them. A case holds at most 5 bottles. How many cases does the winery need?
+UP-cartons-4-09,UP,cartons,UP-cartons-4,9,93,7,2,13,14,13,14,13.2857,A winery has 93 bottles and must pack every one of them. A case holds at most 7 bottles. How many cases does the winery need?
+UP-cartons-4-10,UP,cartons,UP-cartons-4,10,36,5,1,7,8,7,8,7.2,A winery has 36 bottles and must pack every one of them. A case holds at most 5 bottles. How many cases does the winery need?
+UP-cartons-5-01,UP,cartons,UP-cartons-5,1,133,3,1,44,45,44,45,44.3333,A librarian has 133 books and must pack every one of them. A storage bin holds at most 3 books. How many storage bins does the librarian need?
+UP-cartons-5-02,UP,cartons,UP-cartons-5,2,114,8,2,14,15,14,15,14.25,A librarian has 114 books and must pack every one of them. A storage bin holds at most 8 books. How many storage bins does the librarian need?
+UP-cartons-5-03,UP,cartons,UP-cartons-5,3,69,11,3,6,7,6,7,6.2727,A librarian has 69 books and must pack every one of them. A storage bin holds at most 11 books. How many storage bins does the librarian need?
+UP-cartons-5-04,UP,cartons,UP-cartons-5,4,59,11,4,5,6,5,6,5.3636,A librarian has 59 books and must pack every one of them. A storage bin holds at most 11 books. How many storage bins does the librarian need?
+UP-cartons-5-05,UP,cartons,UP-cartons-5,5,112,9,4,12,13,12,13,12.4444,A librarian has 112 books and must pack every one of them. A storage bin holds at most 9 books. How many storage bins does the librarian need?
+UP-cartons-5-06,UP,cartons,UP-cartons-5,6,26,11,4,2,3,2,3,2.3636,A librarian has 26 books and must pack every one of them. A storage bin holds at most 11 books. How many storage bins does the librarian need?
+UP-cartons-5-07,UP,cartons,UP-cartons-5,7,149,4,1,37,38,37,38,37.25,A librarian has 149 books and must pack every one of them. A storage bin holds at most 4 books. How many storage bins does the librarian need?
+UP-cartons-5-08,UP,cartons,UP-cartons-5,8,58,9,4,6,7,6,7,6.4444,A librarian has 58 books and must pack every one of them. A storage bin holds at most 9 books. How many storage bins does the librarian need?
+UP-cartons-5-09,UP,cartons,UP-cartons-5,9,106,5,1,21,22,21,22,21.2,A librarian has 106 books and must pack every one of them. A storage bin holds at most 5 books. How many storage bins does the librarian need?
+UP-cartons-5-10,UP,cartons,UP-cartons-5,10,192,9,3,21,22,21,22,21.3333,A librarian has 192 books and must pack every one of them. A storage bin holds at most 9 books. How many storage bins does the librarian need?
+UP-album_pages-1-01,UP,album pages,UP-album_pages-1,1,22,3,1,7,8,7,8,7.3333,Mia wants to put all 22 of her photos into a photo album. Each page holds exactly 3 photos. How many pages will she use?
+UP-album_pages-1-02,UP,album pages,UP-album_pages-1,2,150,7,3,21,22,21,22,21.4286,Mia wants to put all 150 of her photos into a photo album. Each page holds exactly 7 photos. How many pages will she use?
+UP-album_pages-1-03,UP,album pages,UP-album_pages-1,3,62,10,2,6,7,6,7,6.2,Mia wants to put all 62 of her photos into a photo album. Each page holds exactly 10 photos. How many pages will she use?
+UP-album_pages-1-04,UP,album pages,UP-album_pages-1,4,120,7,1,17,18,17,18,17.1429,Mia wants to put all 120 of her photos into a photo album. Each page holds exactly 7 photos. How many pages will she use?
+UP-album_pages-1-05,UP,album pages,UP-album_pages-1,5,38,7,3,5,6,5,6,5.4286,Mia wants to put all 38 of her photos into a photo album. Each page holds exactly 7 photos. How many pages will she use?
+UP-album_pages-1-06,UP,album pages,UP-album_pages-1,6,129,7,3,18,19,18,19,18.4286,Mia wants to put all 129 of her photos into a photo album. Each page holds exactly 7 photos. How many pages will she use?
+UP-album_pages-1-07,UP,album pages,UP-album_pages-1,7,193,9,4,21,22,21,22,21.4444,Mia wants to put all 193 of her photos into a photo album. Each page holds exactly 9 photos. How many pages will she use?
+UP-album_pages-1-08,UP,album pages,UP-album_pages-1,8,121,8,1,15,16,15,16,15.125,Mia wants to put all 121 of her photos into a photo album. Each page holds exactly 8 photos. How many pages will she use?
+UP-album_pages-1-09,UP,album pages,UP-album_pages-1,9,73,4,1,18,19,18,19,18.25,Mia wants to put all 73 of her photos into a photo album. Each page holds exactly 4 photos. How many pages will she use?
+UP-album_pages-1-10,UP,album pages,UP-album_pages-1,10,131,8,3,16,17,16,17,16.375,Mia wants to put all 131 of her photos into a photo album. Each page holds exactly 8 photos. How many pages will she use?
+UP-album_pages-2-01,UP,album pages,UP-album_pages-2,1,49,3,1,16,17,16,17,16.3333,Omar wants to put all 49 of his stamps into a stamp album. Each page holds exactly 3 stamps. How many pages will he use?
+UP-album_pages-2-02,UP,album pages,UP-album_pages-2,2,160,3,1,53,54,53,54,53.3333,Omar wants to put all 160 of his stamps into a stamp album. Each page holds exactly 3 stamps. How many pages will he use?
+UP-album_pages-2-03,UP,album pages,UP-album_pages-2,3,82,5,2,16,17,16,17,16.4,Omar wants to put all 82 of his stamps into a stamp album. Each page holds exactly 5 stamps. How many pages will he use?
+UP-album_pages-2-04,UP,album pages,UP-album_pages-2,4,58,11,3,5,6,5,6,5.2727,Omar wants to put all 58 of his stamps into a stamp album. Each page holds exactly 11 stamps. How many pages will he use?
+UP-album_pages-2-05,UP,album pages,UP-album_pages-2,5,28,9,1,3,4,3,4,3.1111,Omar wants to put all 28 of his stamps into a stamp album. Each page holds exactly 9 stamps. How many pages will he use?
+UP-album_pages-2-06,UP,album pages,UP-album_pages-2,6,185,8,1,23,24,23,24,23.125,Omar wants to put all 185 of his stamps into a stamp album. Each page holds exactly 8 stamps. How many pages will he use?
+UP-album_pages-2-07,UP,album pages,UP-album_pages-2,7,182,9,2,20,21,20,21,20.2222,Omar wants to put all 182 of his stamps into a stamp album. Each page holds exactly 9 stamps. How many pages will he use?
+UP-album_pages-2-08,UP,album pages,UP-album_pages-2,8,91,9,1,10,11,10,11,10.1111,Omar wants to put all 91 of his stamps into a stamp album. Each page holds exactly 9 stamps. How many pages will he use?
+UP-album_pages-2-09,UP,album pages,UP-album_pages-2,9,36,5,1,7,8,7,8,7.2,Omar wants to put all 36 of his stamps into a stamp album. Each page holds exactly 5 stamps. How many pages will he use?
+UP-album_pages-2-10,UP,album pages,UP-album_pages-2,10,181,5,1,36,37,36,37,36.2,Omar wants to put all 181 of his stamps into a stamp album. Each page holds exactly 5 stamps. How many pages will he use?
+UP-album_pages-3-01,UP,album pages,UP-album_pages-3,1,22,9,4,2,3,2,3,2.4444,Lena wants to put all 22 of her stickers into a sticker book. Each page holds exactly 9 stickers. How many pages will she use?
+UP-album_pages-3-02,UP,album pages,UP-album_pages-3,2,145,4,1,36,37,36,37,36.25,Lena wants to put all 145 of her stickers into a sticker book. Each page holds exactly 4 stickers. How many pages will she use?
+UP-album_pages-3-03,UP,album pages,UP-album_pages-3,3,23,7,2,3,4,3,4,3.2857,Lena wants to put all 23 of her stickers into a sticker book. Each page holds exactly 7 stickers. How many pages will she use?
+UP-album_pages-3-04,UP,album pages,UP-album_pages-3,4,157,6,1,26,27,26,27,26.1667,Lena wants to put all 157 of her stickers into a sticker book. Each page holds exactly 6 stickers. How many pages will she use?
+UP-album_pages-3-05,UP,album pages,UP-album_pages-3,5,132,5,2,26,27,26,27,26.4,Lena wants to put all 132 of her stickers into a sticker book. Each page holds exactly 5 stickers. How many pages will she use?
+UP-album_pages-3-06,UP,album pages,UP-album_pages-3,6,171,8,3,21,22,21,22,21.375,Lena wants to put all 171 of her stickers into a sticker book. Each page holds exactly 8 stickers. How many pages will she use?
+UP-album_pages-3-07,UP,album pages,UP-album_pages-3,7,164,6,2,27,28,27,28,27.3333,Lena wants to put all 164 of her stickers into a sticker book. Each page holds exactly 6 stickers. How many pages will she use?
+UP-album_pages-3-08,UP,album pages,UP-album_pages-3,8,170,7,2,24,25,24,25,24.2857,Lena wants to put all 170 of her stickers into a sticker book. Each page holds exactly 7 stickers. How many pages will she use?
+UP-album_pages-3-09,UP,album pages,UP-album_pages-3,9,137,8,1,17,18,17,18,17.125,Lena wants to put all 137 of her stickers into a sticker book. Each page holds exactly 8 stickers. How many pages will she use?
+UP-album_pages-3-10,UP,album pages,UP-album_pages-3,10,69,11,3,6,7,6,7,6.2727,Lena wants to put all 69 of her stickers into a sticker book. Each page holds exactly 11 stickers. How many pages will she use?
+UP-album_pages-4-01,UP,album pages,UP-album_pages-4,1,127,5,2,25,26,25,26,25.4,Tariq wants to put all 127 of his trading cards into a card binder. Each page holds exactly 5 trading cards. How many pages will he use?
+UP-album_pages-4-02,UP,album pages,UP-album_pages-4,2,118,9,1,13,14,13,14,13.1111,Tariq wants to put all 118 of his trading cards into a card binder. Each page holds exactly 9 trading cards. How many pages will he use?
+UP-album_pages-4-03,UP,album pages,UP-album_pages-4,3,73,4,1,18,19,18,19,18.25,Tariq wants to put all 73 of his trading cards into a card binder. Each page holds exactly 4 trading cards. How many pages will he use?
+UP-album_pages-4-04,UP,album pages,UP-album_pages-4,4,144,11,1,13,14,13,14,13.0909,Tariq wants to put all 144 of his trading cards into a card binder. Each page holds exactly 11 trading cards. How many pages will he use?
+UP-album_pages-4-05,UP,album pages,UP-album_pages-4,5,181,5,1,36,37,36,37,36.2,Tariq wants to put all 181 of his trading cards into a card binder. Each page holds exactly 5 trading cards. How many pages will he use?
+UP-album_pages-4-06,UP,album pages,UP-album_pages-4,6,80,6,2,13,14,13,14,13.3333,Tariq wants to put all 80 of his trading cards into a card binder. Each page holds exactly 6 trading cards. How many pages will he use?
+UP-album_pages-4-07,UP,album pages,UP-album_pages-4,7,55,9,1,6,7,6,7,6.1111,Tariq wants to put all 55 of his trading cards into a card binder. Each page holds exactly 9 trading cards. How many pages will he use?
+UP-album_pages-4-08,UP,album pages,UP-album_pages-4,8,132,10,2,13,14,13,14,13.2,Tariq wants to put all 132 of his trading cards into a card binder. Each page holds exactly 10 trading cards. How many pages will he use?
+UP-album_pages-4-09,UP,album pages,UP-album_pages-4,9,37,12,1,3,4,3,4,3.0833,Tariq wants to put all 37 of his trading cards into a card binder. Each page holds exactly 12 trading cards. How many pages will he use?
+UP-album_pages-4-10,UP,album pages,UP-album_pages-4,10,151,10,1,15,16,15,16,15.1,Tariq wants to put all 151 of his trading cards into a card binder. Each page holds exactly 10 trading cards. How many pages will he use?
+UP-album_pages-5-01,UP,album pages,UP-album_pages-5,1,57,4,1,14,15,14,15,14.25,Sofia wants to put all 57 of her pressed leaves into a scrapbook. Each page holds exactly 4 pressed leaves. How many pages will she use?
+UP-album_pages-5-02,UP,album pages,UP-album_pages-5,2,100,7,2,14,15,14,15,14.2857,Sofia wants to put all 100 of her pressed leaves into a scrapbook. Each page holds exactly 7 pressed leaves. How many pages will she use?
+UP-album_pages-5-03,UP,album pages,UP-album_pages-5,3,145,6,1,24,25,24,25,24.1667,Sofia wants to put all 145 of her pressed leaves into a scrapbook. Each page holds exactly 6 pressed leaves. How many pages will she use?
+UP-album_pages-5-04,UP,album pages,UP-album_pages-5,4,152,6,2,25,26,25,26,25.3333,Sofia wants to put all 152 of her pressed leaves into a scrapbook. Each page holds exactly 6 pressed leaves. How many pages will she use?
+UP-album_pages-5-05,UP,album pages,UP-album_pages-5,5,172,3,1,57,58,57,58,57.3333,Sofia wants to put all 172 of her pressed leaves into a scrapbook. Each page holds exactly 3 pressed leaves. How many pages will she use?
+UP-album_pages-5-06,UP,album pages,UP-album_pages-5,6,67,11,1,6,7,6,7,6.0909,Sofia wants to put all 67 of her pressed leaves into a scrapbook. Each page holds exactly 11 pressed leaves. How many pages will she use?
+UP-album_pages-5-07,UP,album pages,UP-album_pages-5,7,134,10,4,13,14,13,14,13.4,Sofia wants to put all 134 of her pressed leaves into a scrapbook. Each page holds exactly 10 pressed leaves. How many pages will she use?
+UP-album_pages-5-08,UP,album pages,UP-album_pages-5,8,162,10,2,16,17,16,17,16.2,Sofia wants to put all 162 of her pressed leaves into a scrapbook. Each page holds exactly 10 pressed leaves. How many pages will she use?
+UP-album_pages-5-09,UP,album pages,UP-album_pages-5,9,112,12,4,9,10,9,10,9.3333,Sofia wants to put all 112 of her pressed leaves into a scrapbook. Each page holds exactly 12 pressed leaves. How many pages will she use?
+UP-album_pages-5-10,UP,album pages,UP-album_pages-5,10,157,3,1,52,53,52,53,52.3333,Sofia wants to put all 157 of her pressed leaves into a scrapbook. Each page holds exactly 3 pressed leaves. How many pages will she use?
+UP-seat_rows-1-01,UP,seat rows,UP-seat_rows-1,1,163,3,1,54,55,54,55,54.3333,A village hall sets out chairs in rows of 3. All 163 guests must have a chair. How many rows are needed?
+UP-seat_rows-1-02,UP,seat rows,UP-seat_rows-1,2,173,4,1,43,44,43,44,43.25,A village hall sets out chairs in rows of 4. All 173 guests must have a chair. How many rows are needed?
+UP-seat_rows-1-03,UP,seat rows,UP-seat_rows-1,3,172,10,2,17,18,17,18,17.2,A village hall sets out chairs in rows of 10. All 172 guests must have a chair. How many rows are needed?
+UP-seat_rows-1-04,UP,seat rows,UP-seat_rows-1,4,151,3,1,50,51,50,51,50.3333,A village hall sets out chairs in rows of 3. All 151 guests must have a chair. How many rows are needed?
+UP-seat_rows-1-05,UP,seat rows,UP-seat_rows-1,5,156,7,2,22,23,22,23,22.2857,A village hall sets out chairs in rows of 7. All 156 guests must have a chair. How many rows are needed?
+UP-seat_rows-1-06,UP,seat rows,UP-seat_rows-1,6,128,6,2,21,22,21,22,21.3333,A village hall sets out chairs in rows of 6. All 128 guests must have a chair. How many rows are needed?
+UP-seat_rows-1-07,UP,seat rows,UP-seat_rows-1,7,38,12,2,3,4,3,4,3.1667,A village hall sets out chairs in rows of 12. All 38 guests must have a chair. How many rows are needed?
+UP-seat_rows-1-08,UP,seat rows,UP-seat_rows-1,8,73,6,1,12,13,12,13,12.1667,A village hall sets out chairs in rows of 6. All 73 guests must have a chair. How many rows are needed?
+UP-seat_rows-1-09,UP,seat rows,UP-seat_rows-1,9,138,9,3,15,16,15,16,15.3333,A village hall sets out chairs in rows of 9. All 138 guests must have a chair. How many rows are needed?
+UP-seat_rows-1-10,UP,seat rows,UP-seat_rows-1,10,194,8,2,24,25,24,25,24.25,A village hall sets out chairs in rows of 8. All 194 guests must have a chair. How many rows are needed?
+UP-seat_rows-2-01,UP,seat rows,UP-seat_rows-2,1,146,9,2,16,17,16,17,16.2222,A school gym sets out folding seats in rows of 9. All 146 parents must have a seat. How many rows are needed?
+UP-seat_rows-2-02,UP,seat rows,UP-seat_rows-2,2,111,9,3,12,13,12,13,12.3333,A school gym sets out folding seats in rows of 9. All 111 parents must have a seat. How many rows are needed?
+UP-seat_rows-2-03,UP,seat rows,UP-seat_rows-2,3,157,4,1,39,40,39,40,39.25,A school gym sets out folding seats in rows of 4. All 157 parents must have a seat. How many rows are needed?
+UP-seat_rows-2-04,UP,seat rows,UP-seat_rows-2,4,125,12,5,10,11,10,11,10.4167,A school gym sets out folding seats in rows of 12. All 125 parents must have a seat. How many rows are needed?
+UP-seat_rows-2-05,UP,seat rows,UP-seat_rows-2,5,80,7,3,11,12,11,12,11.4286,A school gym sets out folding seats in rows of 7. All 80 parents must have a seat. How many rows are needed?
+UP-seat_rows-2-06,UP,seat rows,UP-seat_rows-2,6,32,5,2,6,7,6,7,6.4,A school gym sets out folding seats in rows of 5. All 32 parents must have a seat. How many rows are needed?
+UP-seat_rows-2-07,UP,seat rows,UP-seat_rows-2,7,164,7,3,23,24,23,24,23.4286,A school gym sets out folding seats in rows of 7. All 164 parents must have a seat. How many rows are needed?
+UP-seat_rows-2-08,UP,seat rows,UP-seat_rows-2,8,146,11,3,13,14,13,14,13.2727,A school gym sets out folding seats in rows of 11. All 146 parents must have a seat. How many rows are needed?
+UP-seat_rows-2-09,UP,seat rows,UP-seat_rows-2,9,187,3,1,62,63,62,63,62.3333,A school gym sets out folding seats in rows of 3. All 187 parents must have a seat. How many rows are needed?
+UP-seat_rows-2-10,UP,seat rows,UP-seat_rows-2,10,142,5,2,28,29,28,29,28.4,A school gym sets out folding seats in rows of 5. All 142 parents must have a seat. How many rows are needed?
+UP-seat_rows-3-01,UP,seat rows,UP-seat_rows-3,1,29,4,1,7,8,7,8,7.25,A small theatre sets out stools in rows of 4. All 29 ticket holders must have a stool. How many rows are needed?
+UP-seat_rows-3-02,UP,seat rows,UP-seat_rows-3,2,67,11,1,6,7,6,7,6.0909,A small theatre sets out stools in rows of 11. All 67 ticket holders must have a stool. How many rows are needed?
+UP-seat_rows-3-03,UP,seat rows,UP-seat_rows-3,3,197,4,1,49,50,49,50,49.25,A small theatre sets out stools in rows of 4. All 197 ticket holders must have a stool. How many rows are needed?
+UP-seat_rows-3-04,UP,seat rows,UP-seat_rows-3,4,66,9,3,7,8,7,8,7.3333,A small theatre sets out stools in rows of 9. All 66 ticket holders must have a stool. How many rows are needed?
+UP-seat_rows-3-05,UP,seat rows,UP-seat_rows-3,5,124,10,4,12,13,12,13,12.4,A small theatre sets out stools in rows of 10. All 124 ticket holders must have a stool. How many rows are needed?
+UP-seat_rows-3-06,UP,seat rows,UP-seat_rows-3,6,187,3,1,62,63,62,63,62.3333,A small theatre sets out stools in rows of 3. All 187 ticket holders must have a stool. How many rows are needed?
+UP-seat_rows-3-07,UP,seat rows,UP-seat_rows-3,7,167,11,2,15,16,15,16,15.1818,A small theatre sets out stools in rows of 11. All 167 ticket holders must have a stool. How many rows are needed?
+UP-seat_rows-3-08,UP,seat rows,UP-seat_rows-3,8,176,7,1,25,26,25,26,25.1429,A small theatre sets out stools in rows of 7. All 176 ticket holders must have a stool. How many rows are needed?
+UP-seat_rows-3-09,UP,seat rows,UP-seat_rows-3,9,169,12,1,14,15,14,15,14.0833,A small theatre sets out stools in rows of 12. All 169 ticket holders must have a stool. How many rows are needed?
+UP-seat_rows-3-10,UP,seat rows,UP-seat_rows-3,10,129,4,1,32,33,32,33,32.25,A small theatre sets out stools in rows of 4. All 129 ticket holders must have a stool. How many rows are needed?
+UP-seat_rows-4-01,UP,seat rows,UP-seat_rows-4,1,185,4,1,46,47,46,47,46.25,A wedding planner sets out chairs in rows of 4. All 185 invited guests must have a chair. How many rows are needed?
+UP-seat_rows-4-02,UP,seat rows,UP-seat_rows-4,2,118,9,1,13,14,13,14,13.1111,A wedding planner sets out chairs in rows of 9. All 118 invited guests must have a chair. How many rows are needed?
+UP-seat_rows-4-03,UP,seat rows,UP-seat_rows-4,3,79,6,1,13,14,13,14,13.1667,A wedding planner sets out chairs in rows of 6. All 79 invited guests must have a chair. How many rows are needed?
+UP-seat_rows-4-04,UP,seat rows,UP-seat_rows-4,4,133,11,1,12,13,12,13,12.0909,A wedding planner sets out chairs in rows of 11. All 133 invited guests must have a chair. How many rows are needed?
+UP-seat_rows-4-05,UP,seat rows,UP-seat_rows-4,5,113,10,3,11,12,11,12,11.3,A wedding planner sets out chairs in rows of 10. All 113 invited guests must have a chair. How many rows are needed?
+UP-seat_rows-4-06,UP,seat rows,UP-seat_rows-4,6,41,8,1,5,6,5,6,5.125,A wedding planner sets out chairs in rows of 8. All 41 invited guests must have a chair. How many rows are needed?
+UP-seat_rows-4-07,UP,seat rows,UP-seat_rows-4,7,121,3,1,40,41,40,41,40.3333,A wedding planner sets out chairs in rows of 3. All 121 invited guests must have a chair. How many rows are needed?
+UP-seat_rows-4-08,UP,seat rows,UP-seat_rows-4,8,134,11,2,12,13,12,13,12.1818,A wedding planner sets out chairs in rows of 11. All 134 invited guests must have a chair. How many rows are needed?
+UP-seat_rows-4-09,UP,seat rows,UP-seat_rows-4,9,55,6,1,9,10,9,10,9.1667,A wedding planner sets out chairs in rows of 6. All 55 invited guests must have a chair. How many rows are needed?
+UP-seat_rows-4-10,UP,seat rows,UP-seat_rows-4,10,188,6,2,31,32,31,32,31.3333,A wedding planner sets out chairs in rows of 6. All 188 invited guests must have a chair. How many rows are needed?
+UP-seat_rows-5-01,UP,seat rows,UP-seat_rows-5,1,76,3,1,25,26,25,26,25.3333,A lecture room sets out desks in rows of 3. All 76 students must have a desk. How many rows are needed?
+UP-seat_rows-5-02,UP,seat rows,UP-seat_rows-5,2,170,6,2,28,29,28,29,28.3333,A lecture room sets out desks in rows of 6. All 170 students must have a desk. How many rows are needed?
+UP-seat_rows-5-03,UP,seat rows,UP-seat_rows-5,3,46,5,1,9,10,9,10,9.2,A lecture room sets out desks in rows of 5. All 46 students must have a desk. How many rows are needed?
+UP-seat_rows-5-04,UP,seat rows,UP-seat_rows-5,4,113,4,1,28,29,28,29,28.25,A lecture room sets out desks in rows of 4. All 113 students must have a desk. How many rows are needed?
+UP-seat_rows-5-05,UP,seat rows,UP-seat_rows-5,5,102,9,3,11,12,11,12,11.3333,A lecture room sets out desks in rows of 9. All 102 students must have a desk. How many rows are needed?
+UP-seat_rows-5-06,UP,seat rows,UP-seat_rows-5,6,156,11,2,14,15,14,15,14.1818,A lecture room sets out desks in rows of 11. All 156 students must have a desk. How many rows are needed?
+UP-seat_rows-5-07,UP,seat rows,UP-seat_rows-5,7,86,6,2,14,15,14,15,14.3333,A lecture room sets out desks in rows of 6. All 86 students must have a desk. How many rows are needed?
+UP-seat_rows-5-08,UP,seat rows,UP-seat_rows-5,8,164,10,4,16,17,16,17,16.4,A lecture room sets out desks in rows of 10. All 164 students must have a desk. How many rows are needed?
+UP-seat_rows-5-09,UP,seat rows,UP-seat_rows-5,9,133,4,1,33,34,33,34,33.25,A lecture room sets out desks in rows of 4. All 133 students must have a desk. How many rows are needed?
+UP-seat_rows-5-10,UP,seat rows,UP-seat_rows-5,10,127,3,1,42,43,42,43,42.3333,A lecture room sets out desks in rows of 3. All 127 students must have a desk. How many rows are needed?
+UP-packs-1-01,UP,packs,UP-packs-1,1,86,6,2,14,15,14,15,14.3333,Markers are sold only in packs of 6. A teacher needs 86 markers for her class. How many packs must she buy?
+UP-packs-1-02,UP,packs,UP-packs-1,2,23,11,1,2,3,2,3,2.0909,Markers are sold only in packs of 11. A teacher needs 23 markers for her class. How many packs must she buy?
+UP-packs-1-03,UP,packs,UP-packs-1,3,109,9,1,12,13,12,13,12.1111,Markers are sold only in packs of 9. A teacher needs 109 markers for her class. How many packs must she buy?
+UP-packs-1-04,UP,packs,UP-packs-1,4,45,4,1,11,12,11,12,11.25,Markers are sold only in packs of 4. A teacher needs 45 markers for her class. How many packs must she buy?
+UP-packs-1-05,UP,packs,UP-packs-1,5,151,5,1,30,31,30,31,30.2,Markers are sold only in packs of 5. A teacher needs 151 markers for her class. How many packs must she buy?
+UP-packs-1-06,UP,packs,UP-packs-1,6,28,9,1,3,4,3,4,3.1111,Markers are sold only in packs of 9. A teacher needs 28 markers for her class. How many packs must she buy?
+UP-packs-1-07,UP,packs,UP-packs-1,7,31,10,1,3,4,3,4,3.1,Markers are sold only in packs of 10. A teacher needs 31 markers for her class. How many packs must she buy?
+UP-packs-1-08,UP,packs,UP-packs-1,8,177,11,1,16,17,16,17,16.0909,Markers are sold only in packs of 11. A teacher needs 177 markers for her class. How many packs must she buy?
+UP-packs-1-09,UP,packs,UP-packs-1,9,124,3,1,41,42,41,42,41.3333,Markers are sold only in packs of 3. A teacher needs 124 markers for her class. How many packs must she buy?
+UP-packs-1-10,UP,packs,UP-packs-1,10,105,4,1,26,27,26,27,26.25,Markers are sold only in packs of 4. A teacher needs 105 markers for her class. How many packs must she buy?
+UP-packs-2-01,UP,packs,UP-packs-2,1,129,8,1,16,17,16,17,16.125,Batteries are sold only in packs of 8. A technician needs 129 batteries for a set of sensors. How many packs must he buy?
+UP-packs-2-02,UP,packs,UP-packs-2,2,66,5,1,13,14,13,14,13.2,Batteries are sold only in packs of 5. A technician needs 66 batteries for a set of sensors. How many packs must he buy?
+UP-packs-2-03,UP,packs,UP-packs-2,3,102,9,3,11,12,11,12,11.3333,Batteries are sold only in packs of 9. A technician needs 102 batteries for a set of sensors. How many packs must he buy?
+UP-packs-2-04,UP,packs,UP-packs-2,4,134,7,1,19,20,19,20,19.1429,Batteries are sold only in packs of 7. A technician needs 134 batteries for a set of sensors. How many packs must he buy?
+UP-packs-2-05,UP,packs,UP-packs-2,5,133,3,1,44,45,44,45,44.3333,Batteries are sold only in packs of 3. A technician needs 133 batteries for a set of sensors. How many packs must he buy?
+UP-packs-2-06,UP,packs,UP-packs-2,6,132,5,2,26,27,26,27,26.4,Batteries are sold only in packs of 5. A technician needs 132 batteries for a set of sensors. How many packs must he buy?
+UP-packs-2-07,UP,packs,UP-packs-2,7,139,9,4,15,16,15,16,15.4444,Batteries are sold only in packs of 9. A technician needs 139 batteries for a set of sensors. How many packs must he buy?
+UP-packs-2-08,UP,packs,UP-packs-2,8,148,11,5,13,14,13,14,13.4545,Batteries are sold only in packs of 11. A technician needs 148 batteries for a set of sensors. How many packs must he buy?
+UP-packs-2-09,UP,packs,UP-packs-2,9,128,9,2,14,15,14,15,14.2222,Batteries are sold only in packs of 9. A technician needs 128 batteries for a set of sensors. How many packs must he buy?
+UP-packs-2-10,UP,packs,UP-packs-2,10,162,5,2,32,33,32,33,32.4,Batteries are sold only in packs of 5. A technician needs 162 batteries for a set of sensors. How many packs must he buy?
+UP-packs-3-01,UP,packs,UP-packs-3,1,31,5,1,6,7,6,7,6.2,Paper cups are sold only in packs of 5. A coach needs 31 paper cups for a team picnic. How many packs must she buy?
+UP-packs-3-02,UP,packs,UP-packs-3,2,61,5,1,12,13,12,13,12.2,Paper cups are sold only in packs of 5. A coach needs 61 paper cups for a team picnic. How many packs must she buy?
+UP-packs-3-03,UP,packs,UP-packs-3,3,98,6,2,16,17,16,17,16.3333,Paper cups are sold only in packs of 6. A coach needs 98 paper cups for a team picnic. How many packs must she buy?
+UP-packs-3-04,UP,packs,UP-packs-3,4,68,6,2,11,12,11,12,11.3333,Paper cups are sold only in packs of 6. A coach needs 68 paper cups for a team picnic. How many packs must she buy?
+UP-packs-3-05,UP,packs,UP-packs-3,5,190,9,1,21,22,21,22,21.1111,Paper cups are sold only in packs of 9. A coach needs 190 paper cups for a team picnic. How many packs must she buy?
+UP-packs-3-06,UP,packs,UP-packs-3,6,65,7,2,9,10,9,10,9.2857,Paper cups are sold only in packs of 7. A coach needs 65 paper cups for a team picnic. How many packs must she buy?
+UP-packs-3-07,UP,packs,UP-packs-3,7,109,4,1,27,28,27,28,27.25,Paper cups are sold only in packs of 4. A coach needs 109 paper cups for a team picnic. How many packs must she buy?
+UP-packs-3-08,UP,packs,UP-packs-3,8,194,10,4,19,20,19,20,19.4,Paper cups are sold only in packs of 10. A coach needs 194 paper cups for a team picnic. How many packs must she buy?
+UP-packs-3-09,UP,packs,UP-packs-3,9,38,12,2,3,4,3,4,3.1667,Paper cups are sold only in packs of 12. A coach needs 38 paper cups for a team picnic. How many packs must she buy?
+UP-packs-3-10,UP,packs,UP-packs-3,10,122,10,2,12,13,12,13,12.2,Paper cups are sold only in packs of 10. A coach needs 122 paper cups for a team picnic. How many packs must she buy?
+UP-packs-4-01,UP,packs,UP-packs-4,1,41,4,1,10,11,10,11,10.25,Floor tiles are sold only in packs of 4. A builder needs 41 floor tiles for a hallway. How many packs must he buy?
+UP-packs-4-02,UP,packs,UP-packs-4,2,98,8,2,12,13,12,13,12.25,Floor tiles are sold only in packs of 8. A builder needs 98 floor tiles for a hallway. How many packs must he buy?
+UP-packs-4-03,UP,packs,UP-packs-4,3,123,12,3,10,11,10,11,10.25,Floor tiles are sold only in packs of 12. A builder needs 123 floor tiles for a hallway. How many packs must he buy?
+UP-packs-4-04,UP,packs,UP-packs-4,4,93,9,3,10,11,10,11,10.3333,Floor tiles are sold only in packs of 9. A builder needs 93 floor tiles for a hallway. How many packs must he buy?
+UP-packs-4-05,UP,packs,UP-packs-4,5,193,9,4,21,22,21,22,21.4444,Floor tiles are sold only in packs of 9. A builder needs 193 floor tiles for a hallway. How many packs must he buy?
+UP-packs-4-06,UP,packs,UP-packs-4,6,67,5,2,13,14,13,14,13.4,Floor tiles are sold only in packs of 5. A builder needs 67 floor tiles for a hallway. How many packs must he buy?
+UP-packs-4-07,UP,packs,UP-packs-4,7,181,11,5,16,17,16,17,16.4545,Floor tiles are sold only in packs of 11. A builder needs 181 floor tiles for a hallway. How many packs must he buy?
+UP-packs-4-08,UP,packs,UP-packs-4,8,106,8,2,13,14,13,14,13.25,Floor tiles are sold only in packs of 8. A builder needs 106 floor tiles for a hallway. How many packs must he buy?
+UP-packs-4-09,UP,packs,UP-packs-4,9,81,5,1,16,17,16,17,16.2,Floor tiles are sold only in packs of 5. A builder needs 81 floor tiles for a hallway. How many packs must he buy?
+UP-packs-4-10,UP,packs,UP-packs-4,10,172,10,2,17,18,17,18,17.2,Floor tiles are sold only in packs of 10. A builder needs 172 floor tiles for a hallway. How many packs must he buy?
+UP-packs-5-01,UP,packs,UP-packs-5,1,116,6,2,19,20,19,20,19.3333,Candles are sold only in packs of 6. A baker needs 116 candles for a row of birthday cakes. How many packs must she buy?
+UP-packs-5-02,UP,packs,UP-packs-5,2,189,4,1,47,48,47,48,47.25,Candles are sold only in packs of 4. A baker needs 189 candles for a row of birthday cakes. How many packs must she buy?
+UP-packs-5-03,UP,packs,UP-packs-5,3,92,11,4,8,9,8,9,8.3636,Candles are sold only in packs of 11. A baker needs 92 candles for a row of birthday cakes. How many packs must she buy?
+UP-packs-5-04,UP,packs,UP-packs-5,4,190,7,1,27,28,27,28,27.1429,Candles are sold only in packs of 7. A baker needs 190 candles for a row of birthday cakes. How many packs must she buy?
+UP-packs-5-05,UP,packs,UP-packs-5,5,137,11,5,12,13,12,13,12.4545,Candles are sold only in packs of 11. A baker needs 137 candles for a row of birthday cakes. How many packs must she buy?
+UP-packs-5-06,UP,packs,UP-packs-5,6,138,8,2,17,18,17,18,17.25,Candles are sold only in packs of 8. A baker needs 138 candles for a row of birthday cakes. How many packs must she buy?
+UP-packs-5-07,UP,packs,UP-packs-5,7,114,8,2,14,15,14,15,14.25,Candles are sold only in packs of 8. A baker needs 114 candles for a row of birthday cakes. How many packs must she buy?
+UP-packs-5-08,UP,packs,UP-packs-5,8,61,12,1,5,6,5,6,5.0833,Candles are sold only in packs of 12. A baker needs 61 candles for a row of birthday cakes. How many packs must she buy?
+UP-packs-5-09,UP,packs,UP-packs-5,9,71,7,1,10,11,10,11,10.1429,Candles are sold only in packs of 7. A baker needs 71 candles for a row of birthday cakes. How many packs must she buy?
+UP-packs-5-10,UP,packs,UP-packs-5,10,22,7,1,3,4,3,4,3.1429,Candles are sold only in packs of 7. A baker needs 22 candles for a row of birthday cakes. How many packs must she buy?
+DOWN-boxes-1-01,DOWN,boxes,DOWN-boxes-1,1,174,7,6,24,25,25,24,24.8571,A baker has 174 cookies and puts 7 in each box. How many full boxes can she make?
+DOWN-boxes-1-02,DOWN,boxes,DOWN-boxes-1,2,173,7,5,24,25,25,24,24.7143,A baker has 173 cookies and puts 7 in each box. How many full boxes can she make?
+DOWN-boxes-1-03,DOWN,boxes,DOWN-boxes-1,3,167,8,7,20,21,21,20,20.875,A baker has 167 cookies and puts 8 in each box. How many full boxes can she make?
+DOWN-boxes-1-04,DOWN,boxes,DOWN-boxes-1,4,38,8,6,4,5,5,4,4.75,A baker has 38 cookies and puts 8 in each box. How many full boxes can she make?
+DOWN-boxes-1-05,DOWN,boxes,DOWN-boxes-1,5,139,10,9,13,14,14,13,13.9,A baker has 139 cookies and puts 10 in each box. How many full boxes can she make?
+DOWN-boxes-1-06,DOWN,boxes,DOWN-boxes-1,6,194,3,2,64,65,65,64,64.6667,A baker has 194 cookies and puts 3 in each box. How many full boxes can she make?
+DOWN-boxes-1-07,DOWN,boxes,DOWN-boxes-1,7,65,3,2,21,22,22,21,21.6667,A baker has 65 cookies and puts 3 in each box. How many full boxes can she make?
+DOWN-boxes-1-08,DOWN,boxes,DOWN-boxes-1,8,89,3,2,29,30,30,29,29.6667,A baker has 89 cookies and puts 3 in each box. How many full boxes can she make?
+DOWN-boxes-1-09,DOWN,boxes,DOWN-boxes-1,9,111,8,7,13,14,14,13,13.875,A baker has 111 cookies and puts 8 in each box. How many full boxes can she make?
+DOWN-boxes-1-10,DOWN,boxes,DOWN-boxes-1,10,23,4,3,5,6,6,5,5.75,A baker has 23 cookies and puts 4 in each box. How many full boxes can she make?
+DOWN-boxes-2-01,DOWN,boxes,DOWN-boxes-2,1,124,5,4,24,25,25,24,24.8,A farmer has 124 eggs and puts 5 in each tray. How many full trays can he make?
+DOWN-boxes-2-02,DOWN,boxes,DOWN-boxes-2,2,197,8,5,24,25,25,24,24.625,A farmer has 197 eggs and puts 8 in each tray. How many full trays can he make?
+DOWN-boxes-2-03,DOWN,boxes,DOWN-boxes-2,3,163,5,3,32,33,33,32,32.6,A farmer has 163 eggs and puts 5 in each tray. How many full trays can he make?
+DOWN-boxes-2-04,DOWN,boxes,DOWN-boxes-2,4,88,7,4,12,13,13,12,12.5714,A farmer has 88 eggs and puts 7 in each tray. How many full trays can he make?
+DOWN-boxes-2-05,DOWN,boxes,DOWN-boxes-2,5,188,7,6,26,27,27,26,26.8571,A farmer has 188 eggs and puts 7 in each tray. How many full trays can he make?
+DOWN-boxes-2-06,DOWN,boxes,DOWN-boxes-2,6,197,3,2,65,66,66,65,65.6667,A farmer has 197 eggs and puts 3 in each tray. How many full trays can he make?
+DOWN-boxes-2-07,DOWN,boxes,DOWN-boxes-2,7,92,3,2,30,31,31,30,30.6667,A farmer has 92 eggs and puts 3 in each tray. How many full trays can he make?
+DOWN-boxes-2-08,DOWN,boxes,DOWN-boxes-2,8,83,6,5,13,14,14,13,13.8333,A farmer has 83 eggs and puts 6 in each tray. How many full trays can he make?
+DOWN-boxes-2-09,DOWN,boxes,DOWN-boxes-2,9,70,6,4,11,12,12,11,11.6667,A farmer has 70 eggs and puts 6 in each tray. How many full trays can he make?
+DOWN-boxes-2-10,DOWN,boxes,DOWN-boxes-2,10,137,3,2,45,46,46,45,45.6667,A farmer has 137 eggs and puts 3 in each tray. How many full trays can he make?
+DOWN-boxes-3-01,DOWN,boxes,DOWN-boxes-3,1,81,7,4,11,12,12,11,11.5714,A chocolatier has 81 truffles and puts 7 in each gift box. How many full gift boxes can she make?
+DOWN-boxes-3-02,DOWN,boxes,DOWN-boxes-3,2,83,5,3,16,17,17,16,16.6,A chocolatier has 83 truffles and puts 5 in each gift box. How many full gift boxes can she make?
+DOWN-boxes-3-03,DOWN,boxes,DOWN-boxes-3,3,78,8,6,9,10,10,9,9.75,A chocolatier has 78 truffles and puts 8 in each gift box. How many full gift boxes can she make?
+DOWN-boxes-3-04,DOWN,boxes,DOWN-boxes-3,4,181,7,6,25,26,26,25,25.8571,A chocolatier has 181 truffles and puts 7 in each gift box. How many full gift boxes can she make?
+DOWN-boxes-3-05,DOWN,boxes,DOWN-boxes-3,5,94,5,4,18,19,19,18,18.8,A chocolatier has 94 truffles and puts 5 in each gift box. How many full gift boxes can she make?
+DOWN-boxes-3-06,DOWN,boxes,DOWN-boxes-3,6,143,5,3,28,29,29,28,28.6,A chocolatier has 143 truffles and puts 5 in each gift box. How many full gift boxes can she make?
+DOWN-boxes-3-07,DOWN,boxes,DOWN-boxes-3,7,107,3,2,35,36,36,35,35.6667,A chocolatier has 107 truffles and puts 3 in each gift box. How many full gift boxes can she make?
+DOWN-boxes-3-08,DOWN,boxes,DOWN-boxes-3,8,194,5,4,38,39,39,38,38.8,A chocolatier has 194 truffles and puts 5 in each gift box. How many full gift boxes can she make?
+DOWN-boxes-3-09,DOWN,boxes,DOWN-boxes-3,9,179,7,4,25,26,26,25,25.5714,A chocolatier has 179 truffles and puts 7 in each gift box. How many full gift boxes can she make?
+DOWN-boxes-3-10,DOWN,boxes,DOWN-boxes-3,10,103,7,5,14,15,15,14,14.7143,A chocolatier has 103 truffles and puts 7 in each gift box. How many full gift boxes can she make?
+DOWN-boxes-4-01,DOWN,boxes,DOWN-boxes-4,1,133,5,3,26,27,27,26,26.6,A toy maker has 133 marbles and puts 5 in each pouch. How many full pouches can he make?
+DOWN-boxes-4-02,DOWN,boxes,DOWN-boxes-4,2,107,3,2,35,36,36,35,35.6667,A toy maker has 107 marbles and puts 3 in each pouch. How many full pouches can he make?
+DOWN-boxes-4-03,DOWN,boxes,DOWN-boxes-4,3,200,12,8,16,17,17,16,16.6667,A toy maker has 200 marbles and puts 12 in each pouch. How many full pouches can he make?
+DOWN-boxes-4-04,DOWN,boxes,DOWN-boxes-4,4,64,11,9,5,6,6,5,5.8182,A toy maker has 64 marbles and puts 11 in each pouch. How many full pouches can he make?
+DOWN-boxes-4-05,DOWN,boxes,DOWN-boxes-4,5,194,5,4,38,39,39,38,38.8,A toy maker has 194 marbles and puts 5 in each pouch. How many full pouches can he make?
+DOWN-boxes-4-06,DOWN,boxes,DOWN-boxes-4,6,197,6,5,32,33,33,32,32.8333,A toy maker has 197 marbles and puts 6 in each pouch. How many full pouches can he make?
+DOWN-boxes-4-07,DOWN,boxes,DOWN-boxes-4,7,89,7,5,12,13,13,12,12.7143,A toy maker has 89 marbles and puts 7 in each pouch. How many full pouches can he make?
+DOWN-boxes-4-08,DOWN,boxes,DOWN-boxes-4,8,59,9,5,6,7,7,6,6.5556,A toy maker has 59 marbles and puts 9 in each pouch. How many full pouches can he make?
+DOWN-boxes-4-09,DOWN,boxes,DOWN-boxes-4,9,127,12,7,10,11,11,10,10.5833,A toy maker has 127 marbles and puts 12 in each pouch. How many full pouches can he make?
+DOWN-boxes-4-10,DOWN,boxes,DOWN-boxes-4,10,76,11,10,6,7,7,6,6.9091,A toy maker has 76 marbles and puts 11 in each pouch. How many full pouches can he make?
+DOWN-boxes-5-01,DOWN,boxes,DOWN-boxes-5,1,159,10,9,15,16,16,15,15.9,A gardener has 159 tulip bulbs and puts 10 in each bag. How many full bags can she make?
+DOWN-boxes-5-02,DOWN,boxes,DOWN-boxes-5,2,152,7,5,21,22,22,21,21.7143,A gardener has 152 tulip bulbs and puts 7 in each bag. How many full bags can she make?
+DOWN-boxes-5-03,DOWN,boxes,DOWN-boxes-5,3,171,11,6,15,16,16,15,15.5455,A gardener has 171 tulip bulbs and puts 11 in each bag. How many full bags can she make?
+DOWN-boxes-5-04,DOWN,boxes,DOWN-boxes-5,4,21,12,9,1,2,2,1,1.75,A gardener has 21 tulip bulbs and puts 12 in each bag. How many full bags can she make?
+DOWN-boxes-5-05,DOWN,boxes,DOWN-boxes-5,5,98,9,8,10,11,11,10,10.8889,A gardener has 98 tulip bulbs and puts 9 in each bag. How many full bags can she make?
+DOWN-boxes-5-06,DOWN,boxes,DOWN-boxes-5,6,68,3,2,22,23,23,22,22.6667,A gardener has 68 tulip bulbs and puts 3 in each bag. How many full bags can she make?
+DOWN-boxes-5-07,DOWN,boxes,DOWN-boxes-5,7,62,3,2,20,21,21,20,20.6667,A gardener has 62 tulip bulbs and puts 3 in each bag. How many full bags can she make?
+DOWN-boxes-5-08,DOWN,boxes,DOWN-boxes-5,8,139,11,7,12,13,13,12,12.6364,A gardener has 139 tulip bulbs and puts 11 in each bag. How many full bags can she make?
+DOWN-boxes-5-09,DOWN,boxes,DOWN-boxes-5,9,175,11,10,15,16,16,15,15.9091,A gardener has 175 tulip bulbs and puts 11 in each bag. How many full bags can she make?
+DOWN-boxes-5-10,DOWN,boxes,DOWN-boxes-5,10,141,8,5,17,18,18,17,17.625,A gardener has 141 tulip bulbs and puts 8 in each bag. How many full bags can she make?
+DOWN-teams-1-01,DOWN,teams,DOWN-teams-1,1,76,6,4,12,13,13,12,12.6667,76 children are forming teams of 6. How many complete teams can be formed?
+DOWN-teams-1-02,DOWN,teams,DOWN-teams-1,2,100,6,4,16,17,17,16,16.6667,100 children are forming teams of 6. How many complete teams can be formed?
+DOWN-teams-1-03,DOWN,teams,DOWN-teams-1,3,194,3,2,64,65,65,64,64.6667,194 children are forming teams of 3. How many complete teams can be formed?
+DOWN-teams-1-04,DOWN,teams,DOWN-teams-1,4,31,12,7,2,3,3,2,2.5833,31 children are forming teams of 12. How many complete teams can be formed?
+DOWN-teams-1-05,DOWN,teams,DOWN-teams-1,5,116,10,6,11,12,12,11,11.6,116 children are forming teams of 10. How many complete teams can be formed?
+DOWN-teams-1-06,DOWN,teams,DOWN-teams-1,6,179,12,11,14,15,15,14,14.9167,179 children are forming teams of 12. How many complete teams can be formed?
+DOWN-teams-1-07,DOWN,teams,DOWN-teams-1,7,166,12,10,13,14,14,13,13.8333,166 children are forming teams of 12. How many complete teams can be formed?
+DOWN-teams-1-08,DOWN,teams,DOWN-teams-1,8,84,5,4,16,17,17,16,16.8,84 children are forming teams of 5. How many complete teams can be formed?
+DOWN-teams-1-09,DOWN,teams,DOWN-teams-1,9,151,11,8,13,14,14,13,13.7273,151 children are forming teams of 11. How many complete teams can be formed?
+DOWN-teams-1-10,DOWN,teams,DOWN-teams-1,10,107,3,2,35,36,36,35,35.6667,107 children are forming teams of 3. How many complete teams can be formed?
+DOWN-teams-2-01,DOWN,teams,DOWN-teams-2,1,133,9,7,14,15,15,14,14.7778,133 swimmers are forming relay squads of 9. How many complete relay squads can be formed?
+DOWN-teams-2-02,DOWN,teams,DOWN-teams-2,2,142,11,10,12,13,13,12,12.9091,142 swimmers are forming relay squads of 11. How many complete relay squads can be formed?
+DOWN-teams-2-03,DOWN,teams,DOWN-teams-2,3,59,9,5,6,7,7,6,6.5556,59 swimmers are forming relay squads of 9. How many complete relay squads can be formed?
+DOWN-teams-2-04,DOWN,teams,DOWN-teams-2,4,191,4,3,47,48,48,47,47.75,191 swimmers are forming relay squads of 4. How many complete relay squads can be formed?
+DOWN-teams-2-05,DOWN,teams,DOWN-teams-2,5,76,6,4,12,13,13,12,12.6667,76 swimmers are forming relay squads of 6. How many complete relay squads can be formed?
+DOWN-teams-2-06,DOWN,teams,DOWN-teams-2,6,74,5,4,14,15,15,14,14.8,74 swimmers are forming relay squads of 5. How many complete relay squads can be formed?
+DOWN-teams-2-07,DOWN,teams,DOWN-teams-2,7,183,5,3,36,37,37,36,36.6,183 swimmers are forming relay squads of 5. How many complete relay squads can be formed?
+DOWN-teams-2-08,DOWN,teams,DOWN-teams-2,8,144,7,4,20,21,21,20,20.5714,144 swimmers are forming relay squads of 7. How many complete relay squads can be formed?
+DOWN-teams-2-09,DOWN,teams,DOWN-teams-2,9,142,9,7,15,16,16,15,15.7778,142 swimmers are forming relay squads of 9. How many complete relay squads can be formed?
+DOWN-teams-2-10,DOWN,teams,DOWN-teams-2,10,23,3,2,7,8,8,7,7.6667,23 swimmers are forming relay squads of 3. How many complete relay squads can be formed?
+DOWN-teams-3-01,DOWN,teams,DOWN-teams-3,1,180,7,5,25,26,26,25,25.7143,180 students are forming project groups of 7. How many complete project groups can be formed?
+DOWN-teams-3-02,DOWN,teams,DOWN-teams-3,2,179,12,11,14,15,15,14,14.9167,179 students are forming project groups of 12. How many complete project groups can be formed?
+DOWN-teams-3-03,DOWN,teams,DOWN-teams-3,3,94,6,4,15,16,16,15,15.6667,94 students are forming project groups of 6. How many complete project groups can be formed?
+DOWN-teams-3-04,DOWN,teams,DOWN-teams-3,4,91,4,3,22,23,23,22,22.75,91 students are forming project groups of 4. How many complete project groups can be formed?
+DOWN-teams-3-05,DOWN,teams,DOWN-teams-3,5,197,6,5,32,33,33,32,32.8333,197 students are forming project groups of 6. How many complete project groups can be formed?
+DOWN-teams-3-06,DOWN,teams,DOWN-teams-3,6,59,10,9,5,6,6,5,5.9,59 students are forming project groups of 10. How many complete project groups can be formed?
+DOWN-teams-3-07,DOWN,teams,DOWN-teams-3,7,184,6,4,30,31,31,30,30.6667,184 students are forming project groups of 6. How many complete project groups can be formed?
+DOWN-teams-3-08,DOWN,teams,DOWN-teams-3,8,195,7,6,27,28,28,27,27.8571,195 students are forming project groups of 7. How many complete project groups can be formed?
+DOWN-teams-3-09,DOWN,teams,DOWN-teams-3,9,186,11,10,16,17,17,16,16.9091,186 students are forming project groups of 11. How many complete project groups can be formed?
+DOWN-teams-3-10,DOWN,teams,DOWN-teams-3,10,171,4,3,42,43,43,42,42.75,171 students are forming project groups of 4. How many complete project groups can be formed?
+DOWN-teams-4-01,DOWN,teams,DOWN-teams-4,1,47,6,5,7,8,8,7,7.8333,47 dancers are forming dance circles of 6. How many complete dance circles can be formed?
+DOWN-teams-4-02,DOWN,teams,DOWN-teams-4,2,95,7,4,13,14,14,13,13.5714,95 dancers are forming dance circles of 7. How many complete dance circles can be formed?
+DOWN-teams-4-03,DOWN,teams,DOWN-teams-4,3,182,8,6,22,23,23,22,22.75,182 dancers are forming dance circles of 8. How many complete dance circles can be formed?
+DOWN-teams-4-04,DOWN,teams,DOWN-teams-4,4,154,5,4,30,31,31,30,30.8,154 dancers are forming dance circles of 5. How many complete dance circles can be formed?
+DOWN-teams-4-05,DOWN,teams,DOWN-teams-4,5,109,7,4,15,16,16,15,15.5714,109 dancers are forming dance circles of 7. How many complete dance circles can be formed?
+DOWN-teams-4-06,DOWN,teams,DOWN-teams-4,6,62,11,7,5,6,6,5,5.6364,62 dancers are forming dance circles of 11. How many complete dance circles can be formed?
+DOWN-teams-4-07,DOWN,teams,DOWN-teams-4,7,142,8,6,17,18,18,17,17.75,142 dancers are forming dance circles of 8. How many complete dance circles can be formed?
+DOWN-teams-4-08,DOWN,teams,DOWN-teams-4,8,39,5,4,7,8,8,7,7.8,39 dancers are forming dance circles of 5. How many complete dance circles can be formed?
+DOWN-teams-4-09,DOWN,teams,DOWN-teams-4,9,107,9,8,11,12,12,11,11.8889,107 dancers are forming dance circles of 9. How many complete dance circles can be formed?
+DOWN-teams-4-10,DOWN,teams,DOWN-teams-4,10,184,5,4,36,37,37,36,36.8,184 dancers are forming dance circles of 5. How many complete dance circles can be formed?
+DOWN-teams-5-01,DOWN,teams,DOWN-teams-5,1,200,12,8,16,17,17,16,16.6667,200 rowers are forming boat crews of 12. How many complete boat crews can be formed?
+DOWN-teams-5-02,DOWN,teams,DOWN-teams-5,2,23,6,5,3,4,4,3,3.8333,23 rowers are forming boat crews of 6. How many complete boat crews can be formed?
+DOWN-teams-5-03,DOWN,teams,DOWN-teams-5,3,119,6,5,19,20,20,19,19.8333,119 rowers are forming boat crews of 6. How many complete boat crews can be formed?
+DOWN-teams-5-04,DOWN,teams,DOWN-teams-5,4,163,4,3,40,41,41,40,40.75,163 rowers are forming boat crews of 4. How many complete boat crews can be formed?
+DOWN-teams-5-05,DOWN,teams,DOWN-teams-5,5,182,3,2,60,61,61,60,60.6667,182 rowers are forming boat crews of 3. How many complete boat crews can be formed?
+DOWN-teams-5-06,DOWN,teams,DOWN-teams-5,6,135,8,7,16,17,17,16,16.875,135 rowers are forming boat crews of 8. How many complete boat crews can be formed?
+DOWN-teams-5-07,DOWN,teams,DOWN-teams-5,7,71,12,11,5,6,6,5,5.9167,71 rowers are forming boat crews of 12. How many complete boat crews can be formed?
+DOWN-teams-5-08,DOWN,teams,DOWN-teams-5,8,118,6,4,19,20,20,19,19.6667,118 rowers are forming boat crews of 6. How many complete boat crews can be formed?
+DOWN-teams-5-09,DOWN,teams,DOWN-teams-5,9,197,3,2,65,66,66,65,65.6667,197 rowers are forming boat crews of 3. How many complete boat crews can be formed?
+DOWN-teams-5-10,DOWN,teams,DOWN-teams-5,10,167,4,3,41,42,42,41,41.75,167 rowers are forming boat crews of 4. How many complete boat crews can be formed?
+DOWN-kits-1-01,DOWN,kits,DOWN-kits-1,1,113,9,5,12,13,13,12,12.5556,Each repair kit needs 9 screws. A mechanic has 113 screws. How many complete repair kits can he put together?
+DOWN-kits-1-02,DOWN,kits,DOWN-kits-1,2,139,10,9,13,14,14,13,13.9,Each repair kit needs 10 screws. A mechanic has 139 screws. How many complete repair kits can he put together?
+DOWN-kits-1-03,DOWN,kits,DOWN-kits-1,3,188,9,8,20,21,21,20,20.8889,Each repair kit needs 9 screws. A mechanic has 188 screws. How many complete repair kits can he put together?
+DOWN-kits-1-04,DOWN,kits,DOWN-kits-1,4,179,12,11,14,15,15,14,14.9167,Each repair kit needs 12 screws. A mechanic has 179 screws. How many complete repair kits can he put together?
+DOWN-kits-1-05,DOWN,kits,DOWN-kits-1,5,35,3,2,11,12,12,11,11.6667,Each repair kit needs 3 screws. A mechanic has 35 screws. How many complete repair kits can he put together?
+DOWN-kits-1-06,DOWN,kits,DOWN-kits-1,6,39,8,7,4,5,5,4,4.875,Each repair kit needs 8 screws. A mechanic has 39 screws. How many complete repair kits can he put together?
+DOWN-kits-1-07,DOWN,kits,DOWN-kits-1,7,65,3,2,21,22,22,21,21.6667,Each repair kit needs 3 screws. A mechanic has 65 screws. How many complete repair kits can he put together?
+DOWN-kits-1-08,DOWN,kits,DOWN-kits-1,8,176,12,8,14,15,15,14,14.6667,Each repair kit needs 12 screws. A mechanic has 176 screws. How many complete repair kits can he put together?
+DOWN-kits-1-09,DOWN,kits,DOWN-kits-1,9,79,5,4,15,16,16,15,15.8,Each repair kit needs 5 screws. A mechanic has 79 screws. How many complete repair kits can he put together?
+DOWN-kits-1-10,DOWN,kits,DOWN-kits-1,10,41,3,2,13,14,14,13,13.6667,Each repair kit needs 3 screws. A mechanic has 41 screws. How many complete repair kits can he put together?
+DOWN-kits-2-01,DOWN,kits,DOWN-kits-2,1,83,5,3,16,17,17,16,16.6,Each model plane needs 5 wooden sticks. A hobbyist has 83 wooden sticks. How many complete model planes can she put together?
+DOWN-kits-2-02,DOWN,kits,DOWN-kits-2,2,159,8,7,19,20,20,19,19.875,Each model plane needs 8 wooden sticks. A hobbyist has 159 wooden sticks. How many complete model planes can she put together?
+DOWN-kits-2-03,DOWN,kits,DOWN-kits-2,3,116,9,8,12,13,13,12,12.8889,Each model plane needs 9 wooden sticks. A hobbyist has 116 wooden sticks. How many complete model planes can she put together?
+DOWN-kits-2-04,DOWN,kits,DOWN-kits-2,4,39,4,3,9,10,10,9,9.75,Each model plane needs 4 wooden sticks. A hobbyist has 39 wooden sticks. How many complete model planes can she put together?
+DOWN-kits-2-05,DOWN,kits,DOWN-kits-2,5,195,4,3,48,49,49,48,48.75,Each model plane needs 4 wooden sticks. A hobbyist has 195 wooden sticks. How many complete model planes can she put together?
+DOWN-kits-2-06,DOWN,kits,DOWN-kits-2,6,20,12,8,1,2,2,1,1.6667,Each model plane needs 12 wooden sticks. A hobbyist has 20 wooden sticks. How many complete model planes can she put together?
+DOWN-kits-2-07,DOWN,kits,DOWN-kits-2,7,194,9,5,21,22,22,21,21.5556,Each model plane needs 9 wooden sticks. A hobbyist has 194 wooden sticks. How many complete model planes can she put together?
+DOWN-kits-2-08,DOWN,kits,DOWN-kits-2,8,43,11,10,3,4,4,3,3.9091,Each model plane needs 11 wooden sticks. A hobbyist has 43 wooden sticks. How many complete model planes can she put together?
+DOWN-kits-2-09,DOWN,kits,DOWN-kits-2,9,160,7,6,22,23,23,22,22.8571,Each model plane needs 7 wooden sticks. A hobbyist has 160 wooden sticks. How many complete model planes can she put together?
+DOWN-kits-2-10,DOWN,kits,DOWN-kits-2,10,20,3,2,6,7,7,6,6.6667,Each model plane needs 3 wooden sticks. A hobbyist has 20 wooden sticks. How many complete model planes can she put together?
+DOWN-kits-3-01,DOWN,kits,DOWN-kits-3,1,152,9,8,16,17,17,16,16.8889,Each first aid pouch needs 9 bandages. A nurse has 152 bandages. How many complete first aid pouches can she put together?
+DOWN-kits-3-02,DOWN,kits,DOWN-kits-3,2,65,3,2,21,22,22,21,21.6667,Each first aid pouch needs 3 bandages. A nurse has 65 bandages. How many complete first aid pouches can she put together?
+DOWN-kits-3-03,DOWN,kits,DOWN-kits-3,3,131,9,5,14,15,15,14,14.5556,Each first aid pouch needs 9 bandages. A nurse has 131 bandages. How many complete first aid pouches can she put together?
+DOWN-kits-3-04,DOWN,kits,DOWN-kits-3,4,75,7,5,10,11,11,10,10.7143,Each first aid pouch needs 7 bandages. A nurse has 75 bandages. How many complete first aid pouches can she put together?
+DOWN-kits-3-05,DOWN,kits,DOWN-kits-3,5,159,4,3,39,40,40,39,39.75,Each first aid pouch needs 4 bandages. A nurse has 159 bandages. How many complete first aid pouches can she put together?
+DOWN-kits-3-06,DOWN,kits,DOWN-kits-3,6,62,7,6,8,9,9,8,8.8571,Each first aid pouch needs 7 bandages. A nurse has 62 bandages. How many complete first aid pouches can she put together?
+DOWN-kits-3-07,DOWN,kits,DOWN-kits-3,7,94,5,4,18,19,19,18,18.8,Each first aid pouch needs 5 bandages. A nurse has 94 bandages. How many complete first aid pouches can she put together?
+DOWN-kits-3-08,DOWN,kits,DOWN-kits-3,8,168,9,6,18,19,19,18,18.6667,Each first aid pouch needs 9 bandages. A nurse has 168 bandages. How many complete first aid pouches can she put together?
+DOWN-kits-3-09,DOWN,kits,DOWN-kits-3,9,129,12,9,10,11,11,10,10.75,Each first aid pouch needs 12 bandages. A nurse has 129 bandages. How many complete first aid pouches can she put together?
+DOWN-kits-3-10,DOWN,kits,DOWN-kits-3,10,26,7,5,3,4,4,3,3.7143,Each first aid pouch needs 7 bandages. A nurse has 26 bandages. How many complete first aid pouches can she put together?
+DOWN-kits-4-01,DOWN,kits,DOWN-kits-4,1,74,5,4,14,15,15,14,14.8,Each necklace needs 5 beads. A jeweller has 74 beads. How many complete necklaces can he put together?
+DOWN-kits-4-02,DOWN,kits,DOWN-kits-4,2,155,3,2,51,52,52,51,51.6667,Each necklace needs 3 beads. A jeweller has 155 beads. How many complete necklaces can he put together?
+DOWN-kits-4-03,DOWN,kits,DOWN-kits-4,3,112,6,4,18,19,19,18,18.6667,Each necklace needs 6 beads. A jeweller has 112 beads. How many complete necklaces can he put together?
+DOWN-kits-4-04,DOWN,kits,DOWN-kits-4,4,191,3,2,63,64,64,63,63.6667,Each necklace needs 3 beads. A jeweller has 191 beads. How many complete necklaces can he put together?
+DOWN-kits-4-05,DOWN,kits,DOWN-kits-4,5,183,11,7,16,17,17,16,16.6364,Each necklace needs 11 beads. A jeweller has 183 beads. How many complete necklaces can he put together?
+DOWN-kits-4-06,DOWN,kits,DOWN-kits-4,6,103,4,3,25,26,26,25,25.75,Each necklace needs 4 beads. A jeweller has 103 beads. How many complete necklaces can he put together?
+DOWN-kits-4-07,DOWN,kits,DOWN-kits-4,7,32,3,2,10,11,11,10,10.6667,Each necklace needs 3 beads. A jeweller has 32 beads. How many complete necklaces can he put together?
+DOWN-kits-4-08,DOWN,kits,DOWN-kits-4,8,157,8,5,19,20,20,19,19.625,Each necklace needs 8 beads. A jeweller has 157 beads. How many complete necklaces can he put together?
+DOWN-kits-4-09,DOWN,kits,DOWN-kits-4,9,137,6,5,22,23,23,22,22.8333,Each necklace needs 6 beads. A jeweller has 137 beads. How many complete necklaces can he put together?
+DOWN-kits-4-10,DOWN,kits,DOWN-kits-4,10,178,10,8,17,18,18,17,17.8,Each necklace needs 10 beads. A jeweller has 178 beads. How many complete necklaces can he put together?
+DOWN-kits-5-01,DOWN,kits,DOWN-kits-5,1,174,8,6,21,22,22,21,21.75,Each bird feeder needs 8 nails. A carpenter has 174 nails. How many complete bird feeders can she put together?
+DOWN-kits-5-02,DOWN,kits,DOWN-kits-5,2,107,3,2,35,36,36,35,35.6667,Each bird feeder needs 3 nails. A carpenter has 107 nails. How many complete bird feeders can she put together?
+DOWN-kits-5-03,DOWN,kits,DOWN-kits-5,3,164,3,2,54,55,55,54,54.6667,Each bird feeder needs 3 nails. A carpenter has 164 nails. How many complete bird feeders can she put together?
+DOWN-kits-5-04,DOWN,kits,DOWN-kits-5,4,182,11,6,16,17,17,16,16.5455,Each bird feeder needs 11 nails. A carpenter has 182 nails. How many complete bird feeders can she put together?
+DOWN-kits-5-05,DOWN,kits,DOWN-kits-5,5,194,11,7,17,18,18,17,17.6364,Each bird feeder needs 11 nails. A carpenter has 194 nails. How many complete bird feeders can she put together?
+DOWN-kits-5-06,DOWN,kits,DOWN-kits-5,6,173,5,3,34,35,35,34,34.6,Each bird feeder needs 5 nails. A carpenter has 173 nails. How many complete bird feeders can she put together?
+DOWN-kits-5-07,DOWN,kits,DOWN-kits-5,7,58,6,4,9,10,10,9,9.6667,Each bird feeder needs 6 nails. A carpenter has 58 nails. How many complete bird feeders can she put together?
+DOWN-kits-5-08,DOWN,kits,DOWN-kits-5,8,188,12,8,15,16,16,15,15.6667,Each bird feeder needs 12 nails. A carpenter has 188 nails. How many complete bird feeders can she put together?
+DOWN-kits-5-09,DOWN,kits,DOWN-kits-5,9,172,7,4,24,25,25,24,24.5714,Each bird feeder needs 7 nails. A carpenter has 172 nails. How many complete bird feeders can she put together?
+DOWN-kits-5-10,DOWN,kits,DOWN-kits-5,10,125,8,5,15,16,16,15,15.625,Each bird feeder needs 8 nails. A carpenter has 125 nails. How many complete bird feeders can she put together?
+DOWN-ticket_prizes-1-01,DOWN,ticket prizes,DOWN-ticket_prizes-1,1,86,8,6,10,11,11,10,10.75,"At an arcade, one prize costs 8 tickets. Leo has 86 tickets. How many prizes can he pay for in full?"
+DOWN-ticket_prizes-1-02,DOWN,ticket prizes,DOWN-ticket_prizes-1,2,197,11,10,17,18,18,17,17.9091,"At an arcade, one prize costs 11 tickets. Leo has 197 tickets. How many prizes can he pay for in full?"
+DOWN-ticket_prizes-1-03,DOWN,ticket prizes,DOWN-ticket_prizes-1,3,43,12,7,3,4,4,3,3.5833,"At an arcade, one prize costs 12 tickets. Leo has 43 tickets. How many prizes can he pay for in full?"
+DOWN-ticket_prizes-1-04,DOWN,ticket prizes,DOWN-ticket_prizes-1,4,94,6,4,15,16,16,15,15.6667,"At an arcade, one prize costs 6 tickets. Leo has 94 tickets. How many prizes can he pay for in full?"
+DOWN-ticket_prizes-1-05,DOWN,ticket prizes,DOWN-ticket_prizes-1,5,154,6,4,25,26,26,25,25.6667,"At an arcade, one prize costs 6 tickets. Leo has 154 tickets. How many prizes can he pay for in full?"
+DOWN-ticket_prizes-1-06,DOWN,ticket prizes,DOWN-ticket_prizes-1,6,64,5,4,12,13,13,12,12.8,"At an arcade, one prize costs 5 tickets. Leo has 64 tickets. How many prizes can he pay for in full?"
+DOWN-ticket_prizes-1-07,DOWN,ticket prizes,DOWN-ticket_prizes-1,7,191,6,5,31,32,32,31,31.8333,"At an arcade, one prize costs 6 tickets. Leo has 191 tickets. How many prizes can he pay for in full?"
+DOWN-ticket_prizes-1-08,DOWN,ticket prizes,DOWN-ticket_prizes-1,8,139,5,4,27,28,28,27,27.8,"At an arcade, one prize costs 5 tickets. Leo has 139 tickets. How many prizes can he pay for in full?"
+DOWN-ticket_prizes-1-09,DOWN,ticket prizes,DOWN-ticket_prizes-1,9,155,6,5,25,26,26,25,25.8333,"At an arcade, one prize costs 6 tickets. Leo has 155 tickets. How many prizes can he pay for in full?"
+DOWN-ticket_prizes-1-10,DOWN,ticket prizes,DOWN-ticket_prizes-1,10,68,10,8,6,7,7,6,6.8,"At an arcade, one prize costs 10 tickets. Leo has 68 tickets. How many prizes can he pay for in full?"
+DOWN-ticket_prizes-2-01,DOWN,ticket prizes,DOWN-ticket_prizes-2,1,200,3,2,66,67,67,66,66.6667,"At a school fair, one ride costs 3 tokens. Ana has 200 tokens. How many rides can she pay for in full?"
+DOWN-ticket_prizes-2-02,DOWN,ticket prizes,DOWN-ticket_prizes-2,2,114,9,6,12,13,13,12,12.6667,"At a school fair, one ride costs 9 tokens. Ana has 114 tokens. How many rides can she pay for in full?"
+DOWN-ticket_prizes-2-03,DOWN,ticket prizes,DOWN-ticket_prizes-2,3,146,3,2,48,49,49,48,48.6667,"At a school fair, one ride costs 3 tokens. Ana has 146 tokens. How many rides can she pay for in full?"
+DOWN-ticket_prizes-2-04,DOWN,ticket prizes,DOWN-ticket_prizes-2,4,89,6,5,14,15,15,14,14.8333,"At a school fair, one ride costs 6 tokens. Ana has 89 tokens. How many rides can she pay for in full?"
+DOWN-ticket_prizes-2-05,DOWN,ticket prizes,DOWN-ticket_prizes-2,5,59,12,11,4,5,5,4,4.9167,"At a school fair, one ride costs 12 tokens. Ana has 59 tokens. How many rides can she pay for in full?"
+DOWN-ticket_prizes-2-06,DOWN,ticket prizes,DOWN-ticket_prizes-2,6,68,7,5,9,10,10,9,9.7143,"At a school fair, one ride costs 7 tokens. Ana has 68 tokens. How many rides can she pay for in full?"
+DOWN-ticket_prizes-2-07,DOWN,ticket prizes,DOWN-ticket_prizes-2,7,186,7,4,26,27,27,26,26.5714,"At a school fair, one ride costs 7 tokens. Ana has 186 tokens. How many rides can she pay for in full?"
+DOWN-ticket_prizes-2-08,DOWN,ticket prizes,DOWN-ticket_prizes-2,8,49,10,9,4,5,5,4,4.9,"At a school fair, one ride costs 10 tokens. Ana has 49 tokens. How many rides can she pay for in full?"
+DOWN-ticket_prizes-2-09,DOWN,ticket prizes,DOWN-ticket_prizes-2,9,64,5,4,12,13,13,12,12.8,"At a school fair, one ride costs 5 tokens. Ana has 64 tokens. How many rides can she pay for in full?"
+DOWN-ticket_prizes-2-10,DOWN,ticket prizes,DOWN-ticket_prizes-2,10,197,9,8,21,22,22,21,21.8889,"At a school fair, one ride costs 9 tokens. Ana has 197 tokens. How many rides can she pay for in full?"
+DOWN-ticket_prizes-3-01,DOWN,ticket prizes,DOWN-ticket_prizes-3,1,47,12,11,3,4,4,3,3.9167,"At a cafe, one free drink costs 12 stamps. Ravi has 47 stamps. How many free drinks can he pay for in full?"
+DOWN-ticket_prizes-3-02,DOWN,ticket prizes,DOWN-ticket_prizes-3,2,185,11,9,16,17,17,16,16.8182,"At a cafe, one free drink costs 11 stamps. Ravi has 185 stamps. How many free drinks can he pay for in full?"
+DOWN-ticket_prizes-3-03,DOWN,ticket prizes,DOWN-ticket_prizes-3,3,31,8,7,3,4,4,3,3.875,"At a cafe, one free drink costs 8 stamps. Ravi has 31 stamps. How many free drinks can he pay for in full?"
+DOWN-ticket_prizes-3-04,DOWN,ticket prizes,DOWN-ticket_prizes-3,4,103,4,3,25,26,26,25,25.75,"At a cafe, one free drink costs 4 stamps. Ravi has 103 stamps. How many free drinks can he pay for in full?"
+DOWN-ticket_prizes-3-05,DOWN,ticket prizes,DOWN-ticket_prizes-3,5,102,7,4,14,15,15,14,14.5714,"At a cafe, one free drink costs 7 stamps. Ravi has 102 stamps. How many free drinks can he pay for in full?"
+DOWN-ticket_prizes-3-06,DOWN,ticket prizes,DOWN-ticket_prizes-3,6,141,11,9,12,13,13,12,12.8182,"At a cafe, one free drink costs 11 stamps. Ravi has 141 stamps. How many free drinks can he pay for in full?"
+DOWN-ticket_prizes-3-07,DOWN,ticket prizes,DOWN-ticket_prizes-3,7,43,9,7,4,5,5,4,4.7778,"At a cafe, one free drink costs 9 stamps. Ravi has 43 stamps. How many free drinks can he pay for in full?"
+DOWN-ticket_prizes-3-08,DOWN,ticket prizes,DOWN-ticket_prizes-3,8,173,3,2,57,58,58,57,57.6667,"At a cafe, one free drink costs 3 stamps. Ravi has 173 stamps. How many free drinks can he pay for in full?"
+DOWN-ticket_prizes-3-09,DOWN,ticket prizes,DOWN-ticket_prizes-3,9,197,10,7,19,20,20,19,19.7,"At a cafe, one free drink costs 10 stamps. Ravi has 197 stamps. How many free drinks can he pay for in full?"
+DOWN-ticket_prizes-3-10,DOWN,ticket prizes,DOWN-ticket_prizes-3,10,70,6,4,11,12,12,11,11.6667,"At a cafe, one free drink costs 6 stamps. Ravi has 70 stamps. How many free drinks can he pay for in full?"
+DOWN-ticket_prizes-4-01,DOWN,ticket prizes,DOWN-ticket_prizes-4,1,81,7,4,11,12,12,11,11.5714,"At a game stall, one toy costs 7 coupons. Nora has 81 coupons. How many toys can she pay for in full?"
+DOWN-ticket_prizes-4-02,DOWN,ticket prizes,DOWN-ticket_prizes-4,2,105,9,6,11,12,12,11,11.6667,"At a game stall, one toy costs 9 coupons. Nora has 105 coupons. How many toys can she pay for in full?"
+DOWN-ticket_prizes-4-03,DOWN,ticket prizes,DOWN-ticket_prizes-4,3,67,7,4,9,10,10,9,9.5714,"At a game stall, one toy costs 7 coupons. Nora has 67 coupons. How many toys can she pay for in full?"
+DOWN-ticket_prizes-4-04,DOWN,ticket prizes,DOWN-ticket_prizes-4,4,38,5,3,7,8,8,7,7.6,"At a game stall, one toy costs 5 coupons. Nora has 38 coupons. How many toys can she pay for in full?"
+DOWN-ticket_prizes-4-05,DOWN,ticket prizes,DOWN-ticket_prizes-4,5,75,4,3,18,19,19,18,18.75,"At a game stall, one toy costs 4 coupons. Nora has 75 coupons. How many toys can she pay for in full?"
+DOWN-ticket_prizes-4-06,DOWN,ticket prizes,DOWN-ticket_prizes-4,6,62,11,7,5,6,6,5,5.6364,"At a game stall, one toy costs 11 coupons. Nora has 62 coupons. How many toys can she pay for in full?"
+DOWN-ticket_prizes-4-07,DOWN,ticket prizes,DOWN-ticket_prizes-4,7,106,9,7,11,12,12,11,11.7778,"At a game stall, one toy costs 9 coupons. Nora has 106 coupons. How many toys can she pay for in full?"
+DOWN-ticket_prizes-4-08,DOWN,ticket prizes,DOWN-ticket_prizes-4,8,141,11,9,12,13,13,12,12.8182,"At a game stall, one toy costs 11 coupons. Nora has 141 coupons. How many toys can she pay for in full?"
+DOWN-ticket_prizes-4-09,DOWN,ticket prizes,DOWN-ticket_prizes-4,9,39,11,6,3,4,4,3,3.5455,"At a game stall, one toy costs 11 coupons. Nora has 39 coupons. How many toys can she pay for in full?"
+DOWN-ticket_prizes-4-10,DOWN,ticket prizes,DOWN-ticket_prizes-4,10,184,6,4,30,31,31,30,30.6667,"At a game stall, one toy costs 6 coupons. Nora has 184 coupons. How many toys can she pay for in full?"
+DOWN-ticket_prizes-5-01,DOWN,ticket prizes,DOWN-ticket_prizes-5,1,179,10,9,17,18,18,17,17.9,"At a bowling alley, one extra game costs 10 points. Kofi has 179 points. How many extra games can he pay for in full?"
+DOWN-ticket_prizes-5-02,DOWN,ticket prizes,DOWN-ticket_prizes-5,2,64,6,4,10,11,11,10,10.6667,"At a bowling alley, one extra game costs 6 points. Kofi has 64 points. How many extra games can he pay for in full?"
+DOWN-ticket_prizes-5-03,DOWN,ticket prizes,DOWN-ticket_prizes-5,3,149,10,9,14,15,15,14,14.9,"At a bowling alley, one extra game costs 10 points. Kofi has 149 points. How many extra games can he pay for in full?"
+DOWN-ticket_prizes-5-04,DOWN,ticket prizes,DOWN-ticket_prizes-5,4,179,5,4,35,36,36,35,35.8,"At a bowling alley, one extra game costs 5 points. Kofi has 179 points. How many extra games can he pay for in full?"
+DOWN-ticket_prizes-5-05,DOWN,ticket prizes,DOWN-ticket_prizes-5,5,98,3,2,32,33,33,32,32.6667,"At a bowling alley, one extra game costs 3 points. Kofi has 98 points. How many extra games can he pay for in full?"
+DOWN-ticket_prizes-5-06,DOWN,ticket prizes,DOWN-ticket_prizes-5,6,197,11,10,17,18,18,17,17.9091,"At a bowling alley, one extra game costs 11 points. Kofi has 197 points. How many extra games can he pay for in full?"
+DOWN-ticket_prizes-5-07,DOWN,ticket prizes,DOWN-ticket_prizes-5,7,31,4,3,7,8,8,7,7.75,"At a bowling alley, one extra game costs 4 points. Kofi has 31 points. How many extra games can he pay for in full?"
+DOWN-ticket_prizes-5-08,DOWN,ticket prizes,DOWN-ticket_prizes-5,8,47,10,7,4,5,5,4,4.7,"At a bowling alley, one extra game costs 10 points. Kofi has 47 points. How many extra games can he pay for in full?"
+DOWN-ticket_prizes-5-09,DOWN,ticket prizes,DOWN-ticket_prizes-5,9,53,3,2,17,18,18,17,17.6667,"At a bowling alley, one extra game costs 3 points. Kofi has 53 points. How many extra games can he pay for in full?"
+DOWN-ticket_prizes-5-10,DOWN,ticket prizes,DOWN-ticket_prizes-5,10,107,3,2,35,36,36,35,35.6667,"At a bowling alley, one extra game costs 3 points. Kofi has 107 points. How many extra games can he pay for in full?"
+DOWN-ribbon_pieces-1-01,DOWN,ribbon pieces,DOWN-ribbon_pieces-1,1,142,11,10,12,13,13,12,12.9091,A ribbon is 142 centimetres long. It is cut into pieces that are each 11 centimetres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-1-02,DOWN,ribbon pieces,DOWN-ribbon_pieces-1,2,173,3,2,57,58,58,57,57.6667,A ribbon is 173 centimetres long. It is cut into pieces that are each 3 centimetres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-1-03,DOWN,ribbon pieces,DOWN-ribbon_pieces-1,3,138,5,3,27,28,28,27,27.6,A ribbon is 138 centimetres long. It is cut into pieces that are each 5 centimetres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-1-04,DOWN,ribbon pieces,DOWN-ribbon_pieces-1,4,79,8,7,9,10,10,9,9.875,A ribbon is 79 centimetres long. It is cut into pieces that are each 8 centimetres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-1-05,DOWN,ribbon pieces,DOWN-ribbon_pieces-1,5,193,5,3,38,39,39,38,38.6,A ribbon is 193 centimetres long. It is cut into pieces that are each 5 centimetres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-1-06,DOWN,ribbon pieces,DOWN-ribbon_pieces-1,6,199,12,7,16,17,17,16,16.5833,A ribbon is 199 centimetres long. It is cut into pieces that are each 12 centimetres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-1-07,DOWN,ribbon pieces,DOWN-ribbon_pieces-1,7,115,12,7,9,10,10,9,9.5833,A ribbon is 115 centimetres long. It is cut into pieces that are each 12 centimetres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-1-08,DOWN,ribbon pieces,DOWN-ribbon_pieces-1,8,152,7,5,21,22,22,21,21.7143,A ribbon is 152 centimetres long. It is cut into pieces that are each 7 centimetres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-1-09,DOWN,ribbon pieces,DOWN-ribbon_pieces-1,9,175,4,3,43,44,44,43,43.75,A ribbon is 175 centimetres long. It is cut into pieces that are each 4 centimetres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-1-10,DOWN,ribbon pieces,DOWN-ribbon_pieces-1,10,132,7,6,18,19,19,18,18.8571,A ribbon is 132 centimetres long. It is cut into pieces that are each 7 centimetres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-2-01,DOWN,ribbon pieces,DOWN-ribbon_pieces-2,1,77,6,5,12,13,13,12,12.8333,A wooden plank is 77 inches long. It is cut into pieces that are each 6 inches long. How many full pieces can be cut?
+DOWN-ribbon_pieces-2-02,DOWN,ribbon pieces,DOWN-ribbon_pieces-2,2,164,11,10,14,15,15,14,14.9091,A wooden plank is 164 inches long. It is cut into pieces that are each 11 inches long. How many full pieces can be cut?
+DOWN-ribbon_pieces-2-03,DOWN,ribbon pieces,DOWN-ribbon_pieces-2,3,168,9,6,18,19,19,18,18.6667,A wooden plank is 168 inches long. It is cut into pieces that are each 9 inches long. How many full pieces can be cut?
+DOWN-ribbon_pieces-2-04,DOWN,ribbon pieces,DOWN-ribbon_pieces-2,4,138,7,5,19,20,20,19,19.7143,A wooden plank is 138 inches long. It is cut into pieces that are each 7 inches long. How many full pieces can be cut?
+DOWN-ribbon_pieces-2-05,DOWN,ribbon pieces,DOWN-ribbon_pieces-2,5,93,8,5,11,12,12,11,11.625,A wooden plank is 93 inches long. It is cut into pieces that are each 8 inches long. How many full pieces can be cut?
+DOWN-ribbon_pieces-2-06,DOWN,ribbon pieces,DOWN-ribbon_pieces-2,6,62,11,7,5,6,6,5,5.6364,A wooden plank is 62 inches long. It is cut into pieces that are each 11 inches long. How many full pieces can be cut?
+DOWN-ribbon_pieces-2-07,DOWN,ribbon pieces,DOWN-ribbon_pieces-2,7,119,10,9,11,12,12,11,11.9,A wooden plank is 119 inches long. It is cut into pieces that are each 10 inches long. How many full pieces can be cut?
+DOWN-ribbon_pieces-2-08,DOWN,ribbon pieces,DOWN-ribbon_pieces-2,8,165,7,4,23,24,24,23,23.5714,A wooden plank is 165 inches long. It is cut into pieces that are each 7 inches long. How many full pieces can be cut?
+DOWN-ribbon_pieces-2-09,DOWN,ribbon pieces,DOWN-ribbon_pieces-2,9,199,5,4,39,40,40,39,39.8,A wooden plank is 199 inches long. It is cut into pieces that are each 5 inches long. How many full pieces can be cut?
+DOWN-ribbon_pieces-2-10,DOWN,ribbon pieces,DOWN-ribbon_pieces-2,10,188,5,3,37,38,38,37,37.6,A wooden plank is 188 inches long. It is cut into pieces that are each 5 inches long. How many full pieces can be cut?
+DOWN-ribbon_pieces-3-01,DOWN,ribbon pieces,DOWN-ribbon_pieces-3,1,107,6,5,17,18,18,17,17.8333,A roll of wire is 107 metres long. It is cut into pieces that are each 6 metres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-3-02,DOWN,ribbon pieces,DOWN-ribbon_pieces-3,2,162,11,8,14,15,15,14,14.7273,A roll of wire is 162 metres long. It is cut into pieces that are each 11 metres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-3-03,DOWN,ribbon pieces,DOWN-ribbon_pieces-3,3,197,11,10,17,18,18,17,17.9091,A roll of wire is 197 metres long. It is cut into pieces that are each 11 metres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-3-04,DOWN,ribbon pieces,DOWN-ribbon_pieces-3,4,126,10,6,12,13,13,12,12.6,A roll of wire is 126 metres long. It is cut into pieces that are each 10 metres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-3-05,DOWN,ribbon pieces,DOWN-ribbon_pieces-3,5,99,4,3,24,25,25,24,24.75,A roll of wire is 99 metres long. It is cut into pieces that are each 4 metres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-3-06,DOWN,ribbon pieces,DOWN-ribbon_pieces-3,6,79,5,4,15,16,16,15,15.8,A roll of wire is 79 metres long. It is cut into pieces that are each 5 metres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-3-07,DOWN,ribbon pieces,DOWN-ribbon_pieces-3,7,119,4,3,29,30,30,29,29.75,A roll of wire is 119 metres long. It is cut into pieces that are each 4 metres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-3-08,DOWN,ribbon pieces,DOWN-ribbon_pieces-3,8,38,8,6,4,5,5,4,4.75,A roll of wire is 38 metres long. It is cut into pieces that are each 8 metres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-3-09,DOWN,ribbon pieces,DOWN-ribbon_pieces-3,9,134,3,2,44,45,45,44,44.6667,A roll of wire is 134 metres long. It is cut into pieces that are each 3 metres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-3-10,DOWN,ribbon pieces,DOWN-ribbon_pieces-3,10,95,7,4,13,14,14,13,13.5714,A roll of wire is 95 metres long. It is cut into pieces that are each 7 metres long. How many full pieces can be cut?
+DOWN-ribbon_pieces-4-01,DOWN,ribbon pieces,DOWN-ribbon_pieces-4,1,142,9,7,15,16,16,15,15.7778,A strip of fabric is 142 feet long. It is cut into pieces that are each 9 feet long. How many full pieces can be cut?
+DOWN-ribbon_pieces-4-02,DOWN,ribbon pieces,DOWN-ribbon_pieces-4,2,67,7,4,9,10,10,9,9.5714,A strip of fabric is 67 feet long. It is cut into pieces that are each 7 feet long. How many full pieces can be cut?
+DOWN-ribbon_pieces-4-03,DOWN,ribbon pieces,DOWN-ribbon_pieces-4,3,104,9,5,11,12,12,11,11.5556,A strip of fabric is 104 feet long. It is cut into pieces that are each 9 feet long. How many full pieces can be cut?
+DOWN-ribbon_pieces-4-04,DOWN,ribbon pieces,DOWN-ribbon_pieces-4,4,20,3,2,6,7,7,6,6.6667,A strip of fabric is 20 feet long. It is cut into pieces that are each 3 feet long. How many full pieces can be cut?
+DOWN-ribbon_pieces-4-05,DOWN,ribbon pieces,DOWN-ribbon_pieces-4,5,123,7,4,17,18,18,17,17.5714,A strip of fabric is 123 feet long. It is cut into pieces that are each 7 feet long. How many full pieces can be cut?
+DOWN-ribbon_pieces-4-06,DOWN,ribbon pieces,DOWN-ribbon_pieces-4,6,169,9,7,18,19,19,18,18.7778,A strip of fabric is 169 feet long. It is cut into pieces that are each 9 feet long. How many full pieces can be cut?
+DOWN-ribbon_pieces-4-07,DOWN,ribbon pieces,DOWN-ribbon_pieces-4,7,180,7,5,25,26,26,25,25.7143,A strip of fabric is 180 feet long. It is cut into pieces that are each 7 feet long. How many full pieces can be cut?
+DOWN-ribbon_pieces-4-08,DOWN,ribbon pieces,DOWN-ribbon_pieces-4,8,183,11,7,16,17,17,16,16.6364,A strip of fabric is 183 feet long. It is cut into pieces that are each 11 feet long. How many full pieces can be cut?
+DOWN-ribbon_pieces-4-09,DOWN,ribbon pieces,DOWN-ribbon_pieces-4,9,117,8,5,14,15,15,14,14.625,A strip of fabric is 117 feet long. It is cut into pieces that are each 8 feet long. How many full pieces can be cut?
+DOWN-ribbon_pieces-4-10,DOWN,ribbon pieces,DOWN-ribbon_pieces-4,10,171,4,3,42,43,43,42,42.75,A strip of fabric is 171 feet long. It is cut into pieces that are each 4 feet long. How many full pieces can be cut?
+DOWN-ribbon_pieces-5-01,DOWN,ribbon pieces,DOWN-ribbon_pieces-5,1,83,11,6,7,8,8,7,7.5455,A length of rope is 83 yards long. It is cut into pieces that are each 11 yards long. How many full pieces can be cut?
+DOWN-ribbon_pieces-5-02,DOWN,ribbon pieces,DOWN-ribbon_pieces-5,2,124,7,5,17,18,18,17,17.7143,A length of rope is 124 yards long. It is cut into pieces that are each 7 yards long. How many full pieces can be cut?
+DOWN-ribbon_pieces-5-03,DOWN,ribbon pieces,DOWN-ribbon_pieces-5,3,68,3,2,22,23,23,22,22.6667,A length of rope is 68 yards long. It is cut into pieces that are each 3 yards long. How many full pieces can be cut?
+DOWN-ribbon_pieces-5-04,DOWN,ribbon pieces,DOWN-ribbon_pieces-5,4,194,11,7,17,18,18,17,17.6364,A length of rope is 194 yards long. It is cut into pieces that are each 11 yards long. How many full pieces can be cut?
+DOWN-ribbon_pieces-5-05,DOWN,ribbon pieces,DOWN-ribbon_pieces-5,5,152,11,9,13,14,14,13,13.8182,A length of rope is 152 yards long. It is cut into pieces that are each 11 yards long. How many full pieces can be cut?
+DOWN-ribbon_pieces-5-06,DOWN,ribbon pieces,DOWN-ribbon_pieces-5,6,131,9,5,14,15,15,14,14.5556,A length of rope is 131 yards long. It is cut into pieces that are each 9 yards long. How many full pieces can be cut?
+DOWN-ribbon_pieces-5-07,DOWN,ribbon pieces,DOWN-ribbon_pieces-5,7,173,5,3,34,35,35,34,34.6,A length of rope is 173 yards long. It is cut into pieces that are each 5 yards long. How many full pieces can be cut?
+DOWN-ribbon_pieces-5-08,DOWN,ribbon pieces,DOWN-ribbon_pieces-5,8,153,11,10,13,14,14,13,13.9091,A length of rope is 153 yards long. It is cut into pieces that are each 11 yards long. How many full pieces can be cut?
+DOWN-ribbon_pieces-5-09,DOWN,ribbon pieces,DOWN-ribbon_pieces-5,9,117,8,5,14,15,15,14,14.625,A length of rope is 117 yards long. It is cut into pieces that are each 8 yards long. How many full pieces can be cut?
+DOWN-ribbon_pieces-5-10,DOWN,ribbon pieces,DOWN-ribbon_pieces-5,10,107,3,2,35,36,36,35,35.6667,A length of rope is 107 yards long. It is cut into pieces that are each 3 yards long. How many full pieces can be cut?
+DOWN-bouquets-1-01,DOWN,bouquets,DOWN-bouquets-1,1,163,4,3,40,41,41,40,40.75,A florist has 163 roses and uses 4 roses in each bouquet. How many complete bouquets can she make?
+DOWN-bouquets-1-02,DOWN,bouquets,DOWN-bouquets-1,2,169,5,4,33,34,34,33,33.8,A florist has 169 roses and uses 5 roses in each bouquet. How many complete bouquets can she make?
+DOWN-bouquets-1-03,DOWN,bouquets,DOWN-bouquets-1,3,58,10,8,5,6,6,5,5.8,A florist has 58 roses and uses 10 roses in each bouquet. How many complete bouquets can she make?
+DOWN-bouquets-1-04,DOWN,bouquets,DOWN-bouquets-1,4,137,6,5,22,23,23,22,22.8333,A florist has 137 roses and uses 6 roses in each bouquet. How many complete bouquets can she make?
+DOWN-bouquets-1-05,DOWN,bouquets,DOWN-bouquets-1,5,103,8,7,12,13,13,12,12.875,A florist has 103 roses and uses 8 roses in each bouquet. How many complete bouquets can she make?
+DOWN-bouquets-1-06,DOWN,bouquets,DOWN-bouquets-1,6,165,7,4,23,24,24,23,23.5714,A florist has 165 roses and uses 7 roses in each bouquet. How many complete bouquets can she make?
+DOWN-bouquets-1-07,DOWN,bouquets,DOWN-bouquets-1,7,30,8,6,3,4,4,3,3.75,A florist has 30 roses and uses 8 roses in each bouquet. How many complete bouquets can she make?
+DOWN-bouquets-1-08,DOWN,bouquets,DOWN-bouquets-1,8,75,11,9,6,7,7,6,6.8182,A florist has 75 roses and uses 11 roses in each bouquet. How many complete bouquets can she make?
+DOWN-bouquets-1-09,DOWN,bouquets,DOWN-bouquets-1,9,137,10,7,13,14,14,13,13.7,A florist has 137 roses and uses 10 roses in each bouquet. How many complete bouquets can she make?
+DOWN-bouquets-1-10,DOWN,bouquets,DOWN-bouquets-1,10,153,5,3,30,31,31,30,30.6,A florist has 153 roses and uses 5 roses in each bouquet. How many complete bouquets can she make?
+DOWN-bouquets-2-01,DOWN,bouquets,DOWN-bouquets-2,1,133,8,5,16,17,17,16,16.625,A cook has 133 apples and uses 8 apples in each pie. How many complete pies can he make?
+DOWN-bouquets-2-02,DOWN,bouquets,DOWN-bouquets-2,2,179,10,9,17,18,18,17,17.9,A cook has 179 apples and uses 10 apples in each pie. How many complete pies can he make?
+DOWN-bouquets-2-03,DOWN,bouquets,DOWN-bouquets-2,3,141,9,6,15,16,16,15,15.6667,A cook has 141 apples and uses 9 apples in each pie. How many complete pies can he make?
+DOWN-bouquets-2-04,DOWN,bouquets,DOWN-bouquets-2,4,188,10,8,18,19,19,18,18.8,A cook has 188 apples and uses 10 apples in each pie. How many complete pies can he make?
+DOWN-bouquets-2-05,DOWN,bouquets,DOWN-bouquets-2,5,191,8,7,23,24,24,23,23.875,A cook has 191 apples and uses 8 apples in each pie. How many complete pies can he make?
+DOWN-bouquets-2-06,DOWN,bouquets,DOWN-bouquets-2,6,47,3,2,15,16,16,15,15.6667,A cook has 47 apples and uses 3 apples in each pie. How many complete pies can he make?
+DOWN-bouquets-2-07,DOWN,bouquets,DOWN-bouquets-2,7,35,4,3,8,9,9,8,8.75,A cook has 35 apples and uses 4 apples in each pie. How many complete pies can he make?
+DOWN-bouquets-2-08,DOWN,bouquets,DOWN-bouquets-2,8,54,5,4,10,11,11,10,10.8,A cook has 54 apples and uses 5 apples in each pie. How many complete pies can he make?
+DOWN-bouquets-2-09,DOWN,bouquets,DOWN-bouquets-2,9,57,10,7,5,6,6,5,5.7,A cook has 57 apples and uses 10 apples in each pie. How many complete pies can he make?
+DOWN-bouquets-2-10,DOWN,bouquets,DOWN-bouquets-2,10,176,10,6,17,18,18,17,17.6,A cook has 176 apples and uses 10 apples in each pie. How many complete pies can he make?
+DOWN-bouquets-3-01,DOWN,bouquets,DOWN-bouquets-3,1,182,11,6,16,17,17,16,16.5455,A weaver has 182 reeds and uses 11 reeds in each basket. How many complete baskets can she make?
+DOWN-bouquets-3-02,DOWN,bouquets,DOWN-bouquets-3,2,157,10,7,15,16,16,15,15.7,A weaver has 157 reeds and uses 10 reeds in each basket. How many complete baskets can she make?
+DOWN-bouquets-3-03,DOWN,bouquets,DOWN-bouquets-3,3,182,3,2,60,61,61,60,60.6667,A weaver has 182 reeds and uses 3 reeds in each basket. How many complete baskets can she make?
+DOWN-bouquets-3-04,DOWN,bouquets,DOWN-bouquets-3,4,39,10,9,3,4,4,3,3.9,A weaver has 39 reeds and uses 10 reeds in each basket. How many complete baskets can she make?
+DOWN-bouquets-3-05,DOWN,bouquets,DOWN-bouquets-3,5,153,5,3,30,31,31,30,30.6,A weaver has 153 reeds and uses 5 reeds in each basket. How many complete baskets can she make?
+DOWN-bouquets-3-06,DOWN,bouquets,DOWN-bouquets-3,6,138,7,5,19,20,20,19,19.7143,A weaver has 138 reeds and uses 7 reeds in each basket. How many complete baskets can she make?
+DOWN-bouquets-3-07,DOWN,bouquets,DOWN-bouquets-3,7,191,4,3,47,48,48,47,47.75,A weaver has 191 reeds and uses 4 reeds in each basket. How many complete baskets can she make?
+DOWN-bouquets-3-08,DOWN,bouquets,DOWN-bouquets-3,8,116,7,4,16,17,17,16,16.5714,A weaver has 116 reeds and uses 7 reeds in each basket. How many complete baskets can she make?
+DOWN-bouquets-3-09,DOWN,bouquets,DOWN-bouquets-3,9,38,8,6,4,5,5,4,4.75,A weaver has 38 reeds and uses 8 reeds in each basket. How many complete baskets can she make?
+DOWN-bouquets-3-10,DOWN,bouquets,DOWN-bouquets-3,10,167,12,11,13,14,14,13,13.9167,A weaver has 167 reeds and uses 12 reeds in each basket. How many complete baskets can she make?
+DOWN-bouquets-4-01,DOWN,bouquets,DOWN-bouquets-4,1,71,6,5,11,12,12,11,11.8333,A brewer has 71 lemons and uses 6 lemons in each jug of lemonade. How many complete jugs of lemonade can he make?
+DOWN-bouquets-4-02,DOWN,bouquets,DOWN-bouquets-4,2,94,8,6,11,12,12,11,11.75,A brewer has 94 lemons and uses 8 lemons in each jug of lemonade. How many complete jugs of lemonade can he make?
+DOWN-bouquets-4-03,DOWN,bouquets,DOWN-bouquets-4,3,119,12,11,9,10,10,9,9.9167,A brewer has 119 lemons and uses 12 lemons in each jug of lemonade. How many complete jugs of lemonade can he make?
+DOWN-bouquets-4-04,DOWN,bouquets,DOWN-bouquets-4,4,134,5,4,26,27,27,26,26.8,A brewer has 134 lemons and uses 5 lemons in each jug of lemonade. How many complete jugs of lemonade can he make?
+DOWN-bouquets-4-05,DOWN,bouquets,DOWN-bouquets-4,5,26,7,5,3,4,4,3,3.7143,A brewer has 26 lemons and uses 7 lemons in each jug of lemonade. How many complete jugs of lemonade can he make?
+DOWN-bouquets-4-06,DOWN,bouquets,DOWN-bouquets-4,6,187,12,7,15,16,16,15,15.5833,A brewer has 187 lemons and uses 12 lemons in each jug of lemonade. How many complete jugs of lemonade can he make?
+DOWN-bouquets-4-07,DOWN,bouquets,DOWN-bouquets-4,7,89,5,4,17,18,18,17,17.8,A brewer has 89 lemons and uses 5 lemons in each jug of lemonade. How many complete jugs of lemonade can he make?
+DOWN-bouquets-4-08,DOWN,bouquets,DOWN-bouquets-4,8,129,5,4,25,26,26,25,25.8,A brewer has 129 lemons and uses 5 lemons in each jug of lemonade. How many complete jugs of lemonade can he make?
+DOWN-bouquets-4-09,DOWN,bouquets,DOWN-bouquets-4,9,98,5,3,19,20,20,19,19.6,A brewer has 98 lemons and uses 5 lemons in each jug of lemonade. How many complete jugs of lemonade can he make?
+DOWN-bouquets-4-10,DOWN,bouquets,DOWN-bouquets-4,10,127,8,7,15,16,16,15,15.875,A brewer has 127 lemons and uses 8 lemons in each jug of lemonade. How many complete jugs of lemonade can he make?
+DOWN-bouquets-5-01,DOWN,bouquets,DOWN-bouquets-5,1,29,10,9,2,3,3,2,2.9,A decorator has 29 balloons and uses 10 balloons in each arch. How many complete arches can she make?
+DOWN-bouquets-5-02,DOWN,bouquets,DOWN-bouquets-5,2,71,6,5,11,12,12,11,11.8333,A decorator has 71 balloons and uses 6 balloons in each arch. How many complete arches can she make?
+DOWN-bouquets-5-03,DOWN,bouquets,DOWN-bouquets-5,3,70,6,4,11,12,12,11,11.6667,A decorator has 70 balloons and uses 6 balloons in each arch. How many complete arches can she make?
+DOWN-bouquets-5-04,DOWN,bouquets,DOWN-bouquets-5,4,89,7,5,12,13,13,12,12.7143,A decorator has 89 balloons and uses 7 balloons in each arch. How many complete arches can she make?
+DOWN-bouquets-5-05,DOWN,bouquets,DOWN-bouquets-5,5,63,11,8,5,6,6,5,5.7273,A decorator has 63 balloons and uses 11 balloons in each arch. How many complete arches can she make?
+DOWN-bouquets-5-06,DOWN,bouquets,DOWN-bouquets-5,6,157,8,5,19,20,20,19,19.625,A decorator has 157 balloons and uses 8 balloons in each arch. How many complete arches can she make?
+DOWN-bouquets-5-07,DOWN,bouquets,DOWN-bouquets-5,7,91,4,3,22,23,23,22,22.75,A decorator has 91 balloons and uses 4 balloons in each arch. How many complete arches can she make?
+DOWN-bouquets-5-08,DOWN,bouquets,DOWN-bouquets-5,8,165,8,5,20,21,21,20,20.625,A decorator has 165 balloons and uses 8 balloons in each arch. How many complete arches can she make?
+DOWN-bouquets-5-09,DOWN,bouquets,DOWN-bouquets-5,9,170,9,8,18,19,19,18,18.8889,A decorator has 170 balloons and uses 9 balloons in each arch. How many complete arches can she make?
+DOWN-bouquets-5-10,DOWN,bouquets,DOWN-bouquets-5,10,32,12,8,2,3,3,2,2.6667,A decorator has 32 balloons and uses 12 balloons in each arch. How many complete arches can she make?
+NEAR-daily_pages-1-01,NEAR,daily pages,NEAR-daily_pages-1,1,140,9,5,15,16,16,16,15.5556,Noah read 140 pages in 9 days. About how many pages did he read per day on average?
+NEAR-daily_pages-1-02,NEAR,daily pages,NEAR-daily_pages-1,2,29,12,5,2,3,2,2,2.4167,Noah read 29 pages in 12 days. About how many pages did he read per day on average?
+NEAR-daily_pages-1-03,NEAR,daily pages,NEAR-daily_pages-1,3,196,12,4,16,17,16,16,16.3333,Noah read 196 pages in 12 days. About how many pages did he read per day on average?
+NEAR-daily_pages-1-04,NEAR,daily pages,NEAR-daily_pages-1,4,122,9,5,13,14,14,14,13.5556,Noah read 122 pages in 9 days. About how many pages did he read per day on average?
+NEAR-daily_pages-1-05,NEAR,daily pages,NEAR-daily_pages-1,5,39,9,3,4,5,4,4,4.3333,Noah read 39 pages in 9 days. About how many pages did he read per day on average?
+NEAR-daily_pages-1-06,NEAR,daily pages,NEAR-daily_pages-1,6,167,7,6,23,24,24,24,23.8571,Noah read 167 pages in 7 days. About how many pages did he read per day on average?
+NEAR-daily_pages-1-07,NEAR,daily pages,NEAR-daily_pages-1,7,101,5,1,20,21,20,20,20.2,Noah read 101 pages in 5 days. About how many pages did he read per day on average?
+NEAR-daily_pages-1-08,NEAR,daily pages,NEAR-daily_pages-1,8,139,4,3,34,35,35,35,34.75,Noah read 139 pages in 4 days. About how many pages did he read per day on average?
+NEAR-daily_pages-1-09,NEAR,daily pages,NEAR-daily_pages-1,9,146,7,6,20,21,21,21,20.8571,Noah read 146 pages in 7 days. About how many pages did he read per day on average?
+NEAR-daily_pages-1-10,NEAR,daily pages,NEAR-daily_pages-1,10,151,9,7,16,17,17,17,16.7778,Noah read 151 pages in 9 days. About how many pages did he read per day on average?
+NEAR-daily_pages-2-01,NEAR,daily pages,NEAR-daily_pages-2,1,196,6,4,32,33,33,33,32.6667,Ines wrote 196 lines of code in 6 days. About how many lines of code did she write per day on average?
+NEAR-daily_pages-2-02,NEAR,daily pages,NEAR-daily_pages-2,2,183,11,7,16,17,17,17,16.6364,Ines wrote 183 lines of code in 11 days. About how many lines of code did she write per day on average?
+NEAR-daily_pages-2-03,NEAR,daily pages,NEAR-daily_pages-2,3,155,3,2,51,52,52,52,51.6667,Ines wrote 155 lines of code in 3 days. About how many lines of code did she write per day on average?
+NEAR-daily_pages-2-04,NEAR,daily pages,NEAR-daily_pages-2,4,26,8,2,3,4,3,3,3.25,Ines wrote 26 lines of code in 8 days. About how many lines of code did she write per day on average?
+NEAR-daily_pages-2-05,NEAR,daily pages,NEAR-daily_pages-2,5,147,8,3,18,19,18,18,18.375,Ines wrote 147 lines of code in 8 days. About how many lines of code did she write per day on average?
+NEAR-daily_pages-2-06,NEAR,daily pages,NEAR-daily_pages-2,6,32,6,2,5,6,5,5,5.3333,Ines wrote 32 lines of code in 6 days. About how many lines of code did she write per day on average?
+NEAR-daily_pages-2-07,NEAR,daily pages,NEAR-daily_pages-2,7,133,9,7,14,15,15,15,14.7778,Ines wrote 133 lines of code in 9 days. About how many lines of code did she write per day on average?
+NEAR-daily_pages-2-08,NEAR,daily pages,NEAR-daily_pages-2,8,137,8,1,17,18,17,17,17.125,Ines wrote 137 lines of code in 8 days. About how many lines of code did she write per day on average?
+NEAR-daily_pages-2-09,NEAR,daily pages,NEAR-daily_pages-2,9,22,7,1,3,4,3,3,3.1429,Ines wrote 22 lines of code in 7 days. About how many lines of code did she write per day on average?
+NEAR-daily_pages-2-10,NEAR,daily pages,NEAR-daily_pages-2,10,138,7,5,19,20,20,20,19.7143,Ines wrote 138 lines of code in 7 days. About how many lines of code did she write per day on average?
+NEAR-daily_pages-3-01,NEAR,daily pages,NEAR-daily_pages-3,1,43,3,1,14,15,14,14,14.3333,Hugo painted 43 fence posts in 3 days. About how many fence posts did he paint per day on average?
+NEAR-daily_pages-3-02,NEAR,daily pages,NEAR-daily_pages-3,2,59,6,5,9,10,10,10,9.8333,Hugo painted 59 fence posts in 6 days. About how many fence posts did he paint per day on average?
+NEAR-daily_pages-3-03,NEAR,daily pages,NEAR-daily_pages-3,3,127,4,3,31,32,32,32,31.75,Hugo painted 127 fence posts in 4 days. About how many fence posts did he paint per day on average?
+NEAR-daily_pages-3-04,NEAR,daily pages,NEAR-daily_pages-3,4,169,5,4,33,34,34,34,33.8,Hugo painted 169 fence posts in 5 days. About how many fence posts did he paint per day on average?
+NEAR-daily_pages-3-05,NEAR,daily pages,NEAR-daily_pages-3,5,152,9,8,16,17,17,17,16.8889,Hugo painted 152 fence posts in 9 days. About how many fence posts did he paint per day on average?
+NEAR-daily_pages-3-06,NEAR,daily pages,NEAR-daily_pages-3,6,39,7,4,5,6,6,6,5.5714,Hugo painted 39 fence posts in 7 days. About how many fence posts did he paint per day on average?
+NEAR-daily_pages-3-07,NEAR,daily pages,NEAR-daily_pages-3,7,108,10,8,10,11,11,11,10.8,Hugo painted 108 fence posts in 10 days. About how many fence posts did he paint per day on average?
+NEAR-daily_pages-3-08,NEAR,daily pages,NEAR-daily_pages-3,8,20,3,2,6,7,7,7,6.6667,Hugo painted 20 fence posts in 3 days. About how many fence posts did he paint per day on average?
+NEAR-daily_pages-3-09,NEAR,daily pages,NEAR-daily_pages-3,9,165,4,1,41,42,41,41,41.25,Hugo painted 165 fence posts in 4 days. About how many fence posts did he paint per day on average?
+NEAR-daily_pages-3-10,NEAR,daily pages,NEAR-daily_pages-3,10,188,10,8,18,19,19,19,18.8,Hugo painted 188 fence posts in 10 days. About how many fence posts did he paint per day on average?
+NEAR-daily_pages-4-01,NEAR,daily pages,NEAR-daily_pages-4,1,148,3,1,49,50,49,49,49.3333,Aiko folded 148 paper cranes in 3 days. About how many paper cranes did she fold per day on average?
+NEAR-daily_pages-4-02,NEAR,daily pages,NEAR-daily_pages-4,2,118,10,8,11,12,12,12,11.8,Aiko folded 118 paper cranes in 10 days. About how many paper cranes did she fold per day on average?
+NEAR-daily_pages-4-03,NEAR,daily pages,NEAR-daily_pages-4,3,107,5,2,21,22,21,21,21.4,Aiko folded 107 paper cranes in 5 days. About how many paper cranes did she fold per day on average?
+NEAR-daily_pages-4-04,NEAR,daily pages,NEAR-daily_pages-4,4,98,9,8,10,11,11,11,10.8889,Aiko folded 98 paper cranes in 9 days. About how many paper cranes did she fold per day on average?
+NEAR-daily_pages-4-05,NEAR,daily pages,NEAR-daily_pages-4,5,173,11,8,15,16,16,16,15.7273,Aiko folded 173 paper cranes in 11 days. About how many paper cranes did she fold per day on average?
+NEAR-daily_pages-4-06,NEAR,daily pages,NEAR-daily_pages-4,6,171,4,3,42,43,43,43,42.75,Aiko folded 171 paper cranes in 4 days. About how many paper cranes did she fold per day on average?
+NEAR-daily_pages-4-07,NEAR,daily pages,NEAR-daily_pages-4,7,163,8,3,20,21,20,20,20.375,Aiko folded 163 paper cranes in 8 days. About how many paper cranes did she fold per day on average?
+NEAR-daily_pages-4-08,NEAR,daily pages,NEAR-daily_pages-4,8,68,6,2,11,12,11,11,11.3333,Aiko folded 68 paper cranes in 6 days. About how many paper cranes did she fold per day on average?
+NEAR-daily_pages-4-09,NEAR,daily pages,NEAR-daily_pages-4,9,195,11,8,17,18,18,18,17.7273,Aiko folded 195 paper cranes in 11 days. About how many paper cranes did she fold per day on average?
+NEAR-daily_pages-4-10,NEAR,daily pages,NEAR-daily_pages-4,10,146,8,2,18,19,18,18,18.25,Aiko folded 146 paper cranes in 8 days. About how many paper cranes did she fold per day on average?
+NEAR-daily_pages-5-01,NEAR,daily pages,NEAR-daily_pages-5,1,157,9,4,17,18,17,17,17.4444,Marek planted 157 seedlings in 9 days. About how many seedlings did he plant per day on average?
+NEAR-daily_pages-5-02,NEAR,daily pages,NEAR-daily_pages-5,2,183,9,3,20,21,20,20,20.3333,Marek planted 183 seedlings in 9 days. About how many seedlings did he plant per day on average?
+NEAR-daily_pages-5-03,NEAR,daily pages,NEAR-daily_pages-5,3,81,10,1,8,9,8,8,8.1,Marek planted 81 seedlings in 10 days. About how many seedlings did he plant per day on average?
+NEAR-daily_pages-5-04,NEAR,daily pages,NEAR-daily_pages-5,4,25,4,1,6,7,6,6,6.25,Marek planted 25 seedlings in 4 days. About how many seedlings did he plant per day on average?
+NEAR-daily_pages-5-05,NEAR,daily pages,NEAR-daily_pages-5,5,55,7,6,7,8,8,8,7.8571,Marek planted 55 seedlings in 7 days. About how many seedlings did he plant per day on average?
+NEAR-daily_pages-5-06,NEAR,daily pages,NEAR-daily_pages-5,6,28,10,8,2,3,3,3,2.8,Marek planted 28 seedlings in 10 days. About how many seedlings did he plant per day on average?
+NEAR-daily_pages-5-07,NEAR,daily pages,NEAR-daily_pages-5,7,46,10,6,4,5,5,5,4.6,Marek planted 46 seedlings in 10 days. About how many seedlings did he plant per day on average?
+NEAR-daily_pages-5-08,NEAR,daily pages,NEAR-daily_pages-5,8,57,7,1,8,9,8,8,8.1429,Marek planted 57 seedlings in 7 days. About how many seedlings did he plant per day on average?
+NEAR-daily_pages-5-09,NEAR,daily pages,NEAR-daily_pages-5,9,83,10,3,8,9,8,8,8.3,Marek planted 83 seedlings in 10 days. About how many seedlings did he plant per day on average?
+NEAR-daily_pages-5-10,NEAR,daily pages,NEAR-daily_pages-5,10,188,3,2,62,63,63,63,62.6667,Marek planted 188 seedlings in 3 days. About how many seedlings did he plant per day on average?
+NEAR-daily_distance-1-01,NEAR,daily distance,NEAR-daily_distance-1,1,64,11,9,5,6,6,6,5.8182,A cyclist rode 64 kilometres over 11 days. About how many kilometres did she ride per day on average?
+NEAR-daily_distance-1-02,NEAR,daily distance,NEAR-daily_distance-1,2,152,3,2,50,51,51,51,50.6667,A cyclist rode 152 kilometres over 3 days. About how many kilometres did she ride per day on average?
+NEAR-daily_distance-1-03,NEAR,daily distance,NEAR-daily_distance-1,3,154,3,1,51,52,51,51,51.3333,A cyclist rode 154 kilometres over 3 days. About how many kilometres did she ride per day on average?
+NEAR-daily_distance-1-04,NEAR,daily distance,NEAR-daily_distance-1,4,167,9,5,18,19,19,19,18.5556,A cyclist rode 167 kilometres over 9 days. About how many kilometres did she ride per day on average?
+NEAR-daily_distance-1-05,NEAR,daily distance,NEAR-daily_distance-1,5,52,9,7,5,6,6,6,5.7778,A cyclist rode 52 kilometres over 9 days. About how many kilometres did she ride per day on average?
+NEAR-daily_distance-1-06,NEAR,daily distance,NEAR-daily_distance-1,6,191,6,5,31,32,32,32,31.8333,A cyclist rode 191 kilometres over 6 days. About how many kilometres did she ride per day on average?
+NEAR-daily_distance-1-07,NEAR,daily distance,NEAR-daily_distance-1,7,110,12,2,9,10,9,9,9.1667,A cyclist rode 110 kilometres over 12 days. About how many kilometres did she ride per day on average?
+NEAR-daily_distance-1-08,NEAR,daily distance,NEAR-daily_distance-1,8,176,7,1,25,26,25,25,25.1429,A cyclist rode 176 kilometres over 7 days. About how many kilometres did she ride per day on average?
+NEAR-daily_distance-1-09,NEAR,daily distance,NEAR-daily_distance-1,9,113,8,1,14,15,14,14,14.125,A cyclist rode 113 kilometres over 8 days. About how many kilometres did she ride per day on average?
+NEAR-daily_distance-1-10,NEAR,daily distance,NEAR-daily_distance-1,10,42,10,2,4,5,4,4,4.2,A cyclist rode 42 kilometres over 10 days. About how many kilometres did she ride per day on average?
+NEAR-daily_distance-2-01,NEAR,daily distance,NEAR-daily_distance-2,1,77,10,7,7,8,8,8,7.7,A hiker walked 77 miles over 10 days. About how many miles did he walk per day on average?
+NEAR-daily_distance-2-02,NEAR,daily distance,NEAR-daily_distance-2,2,21,11,10,1,2,2,2,1.9091,A hiker walked 21 miles over 11 days. About how many miles did he walk per day on average?
+NEAR-daily_distance-2-03,NEAR,daily distance,NEAR-daily_distance-2,3,160,3,1,53,54,53,53,53.3333,A hiker walked 160 miles over 3 days. About how many miles did he walk per day on average?
+NEAR-daily_distance-2-04,NEAR,daily distance,NEAR-daily_distance-2,4,73,4,1,18,19,18,18,18.25,A hiker walked 73 miles over 4 days. About how many miles did he walk per day on average?
+NEAR-daily_distance-2-05,NEAR,daily distance,NEAR-daily_distance-2,5,117,8,5,14,15,15,15,14.625,A hiker walked 117 miles over 8 days. About how many miles did he walk per day on average?
+NEAR-daily_distance-2-06,NEAR,daily distance,NEAR-daily_distance-2,6,170,9,8,18,19,19,19,18.8889,A hiker walked 170 miles over 9 days. About how many miles did he walk per day on average?
+NEAR-daily_distance-2-07,NEAR,daily distance,NEAR-daily_distance-2,7,103,8,7,12,13,13,13,12.875,A hiker walked 103 miles over 8 days. About how many miles did he walk per day on average?
+NEAR-daily_distance-2-08,NEAR,daily distance,NEAR-daily_distance-2,8,50,3,2,16,17,17,17,16.6667,A hiker walked 50 miles over 3 days. About how many miles did he walk per day on average?
+NEAR-daily_distance-2-09,NEAR,daily distance,NEAR-daily_distance-2,9,122,3,2,40,41,41,41,40.6667,A hiker walked 122 miles over 3 days. About how many miles did he walk per day on average?
+NEAR-daily_distance-2-10,NEAR,daily distance,NEAR-daily_distance-2,10,102,5,2,20,21,20,20,20.4,A hiker walked 102 miles over 5 days. About how many miles did he walk per day on average?
+NEAR-daily_distance-3-01,NEAR,daily distance,NEAR-daily_distance-3,1,61,6,1,10,11,10,10,10.1667,A sailor sailed 61 nautical miles over 6 days. About how many nautical miles did she sail per day on average?
+NEAR-daily_distance-3-02,NEAR,daily distance,NEAR-daily_distance-3,2,117,5,2,23,24,23,23,23.4,A sailor sailed 117 nautical miles over 5 days. About how many nautical miles did she sail per day on average?
+NEAR-daily_distance-3-03,NEAR,daily distance,NEAR-daily_distance-3,3,190,12,10,15,16,16,16,15.8333,A sailor sailed 190 nautical miles over 12 days. About how many nautical miles did she sail per day on average?
+NEAR-daily_distance-3-04,NEAR,daily distance,NEAR-daily_distance-3,4,172,5,2,34,35,34,34,34.4,A sailor sailed 172 nautical miles over 5 days. About how many nautical miles did she sail per day on average?
+NEAR-daily_distance-3-05,NEAR,daily distance,NEAR-daily_distance-3,5,137,7,4,19,20,20,20,19.5714,A sailor sailed 137 nautical miles over 7 days. About how many nautical miles did she sail per day on average?
+NEAR-daily_distance-3-06,NEAR,daily distance,NEAR-daily_distance-3,6,172,6,4,28,29,29,29,28.6667,A sailor sailed 172 nautical miles over 6 days. About how many nautical miles did she sail per day on average?
+NEAR-daily_distance-3-07,NEAR,daily distance,NEAR-daily_distance-3,7,167,11,2,15,16,15,15,15.1818,A sailor sailed 167 nautical miles over 11 days. About how many nautical miles did she sail per day on average?
+NEAR-daily_distance-3-08,NEAR,daily distance,NEAR-daily_distance-3,8,39,9,3,4,5,4,4,4.3333,A sailor sailed 39 nautical miles over 9 days. About how many nautical miles did she sail per day on average?
+NEAR-daily_distance-3-09,NEAR,daily distance,NEAR-daily_distance-3,9,157,3,1,52,53,52,52,52.3333,A sailor sailed 157 nautical miles over 3 days. About how many nautical miles did she sail per day on average?
+NEAR-daily_distance-3-10,NEAR,daily distance,NEAR-daily_distance-3,10,139,11,7,12,13,13,13,12.6364,A sailor sailed 139 nautical miles over 11 days. About how many nautical miles did she sail per day on average?
+NEAR-daily_distance-4-01,NEAR,daily distance,NEAR-daily_distance-4,1,133,4,1,33,34,33,33,33.25,A courier drove 133 kilometres over 4 days. About how many kilometres did he drive per day on average?
+NEAR-daily_distance-4-02,NEAR,daily distance,NEAR-daily_distance-4,2,88,6,4,14,15,15,15,14.6667,A courier drove 88 kilometres over 6 days. About how many kilometres did he drive per day on average?
+NEAR-daily_distance-4-03,NEAR,daily distance,NEAR-daily_distance-4,3,128,9,2,14,15,14,14,14.2222,A courier drove 128 kilometres over 9 days. About how many kilometres did he drive per day on average?
+NEAR-daily_distance-4-04,NEAR,daily distance,NEAR-daily_distance-4,4,40,12,4,3,4,3,3,3.3333,A courier drove 40 kilometres over 12 days. About how many kilometres did he drive per day on average?
+NEAR-daily_distance-4-05,NEAR,daily distance,NEAR-daily_distance-4,5,155,7,1,22,23,22,22,22.1429,A courier drove 155 kilometres over 7 days. About how many kilometres did he drive per day on average?
+NEAR-daily_distance-4-06,NEAR,daily distance,NEAR-daily_distance-4,6,171,8,3,21,22,21,21,21.375,A courier drove 171 kilometres over 8 days. About how many kilometres did he drive per day on average?
+NEAR-daily_distance-4-07,NEAR,daily distance,NEAR-daily_distance-4,7,68,3,2,22,23,23,23,22.6667,A courier drove 68 kilometres over 3 days. About how many kilometres did he drive per day on average?
+NEAR-daily_distance-4-08,NEAR,daily distance,NEAR-daily_distance-4,8,133,11,1,12,13,12,12,12.0909,A courier drove 133 kilometres over 11 days. About how many kilometres did he drive per day on average?
+NEAR-daily_distance-4-09,NEAR,daily distance,NEAR-daily_distance-4,9,127,5,2,25,26,25,25,25.4,A courier drove 127 kilometres over 5 days. About how many kilometres did he drive per day on average?
+NEAR-daily_distance-4-10,NEAR,daily distance,NEAR-daily_distance-4,10,143,7,3,20,21,20,20,20.4286,A courier drove 143 kilometres over 7 days. About how many kilometres did he drive per day on average?
+NEAR-daily_distance-5-01,NEAR,daily distance,NEAR-daily_distance-5,1,59,7,3,8,9,8,8,8.4286,A runner ran 59 miles over 7 days. About how many miles did she run per day on average?
+NEAR-daily_distance-5-02,NEAR,daily distance,NEAR-daily_distance-5,2,49,12,1,4,5,4,4,4.0833,A runner ran 49 miles over 12 days. About how many miles did she run per day on average?
+NEAR-daily_distance-5-03,NEAR,daily distance,NEAR-daily_distance-5,3,117,5,2,23,24,23,23,23.4,A runner ran 117 miles over 5 days. About how many miles did she run per day on average?
+NEAR-daily_distance-5-04,NEAR,daily distance,NEAR-daily_distance-5,4,51,11,7,4,5,5,5,4.6364,A runner ran 51 miles over 11 days. About how many miles did she run per day on average?
+NEAR-daily_distance-5-05,NEAR,daily distance,NEAR-daily_distance-5,5,143,9,8,15,16,16,16,15.8889,A runner ran 143 miles over 9 days. About how many miles did she run per day on average?
+NEAR-daily_distance-5-06,NEAR,daily distance,NEAR-daily_distance-5,6,114,5,4,22,23,23,23,22.8,A runner ran 114 miles over 5 days. About how many miles did she run per day on average?
+NEAR-daily_distance-5-07,NEAR,daily distance,NEAR-daily_distance-5,7,156,11,2,14,15,14,14,14.1818,A runner ran 156 miles over 11 days. About how many miles did she run per day on average?
+NEAR-daily_distance-5-08,NEAR,daily distance,NEAR-daily_distance-5,8,129,12,9,10,11,11,11,10.75,A runner ran 129 miles over 12 days. About how many miles did she run per day on average?
+NEAR-daily_distance-5-09,NEAR,daily distance,NEAR-daily_distance-5,9,83,7,6,11,12,12,12,11.8571,A runner ran 83 miles over 7 days. About how many miles did she run per day on average?
+NEAR-daily_distance-5-10,NEAR,daily distance,NEAR-daily_distance-5,10,152,7,5,21,22,22,22,21.7143,A runner ran 152 miles over 7 days. About how many miles did she run per day on average?
+NEAR-daily_messages-1-01,NEAR,daily messages,NEAR-daily_messages-1,1,47,5,2,9,10,9,9,9.4,Priya sent 47 messages over 5 days. About how many messages did she send per day on average?
+NEAR-daily_messages-1-02,NEAR,daily messages,NEAR-daily_messages-1,2,139,6,1,23,24,23,23,23.1667,Priya sent 139 messages over 6 days. About how many messages did she send per day on average?
+NEAR-daily_messages-1-03,NEAR,daily messages,NEAR-daily_messages-1,3,74,9,2,8,9,8,8,8.2222,Priya sent 74 messages over 9 days. About how many messages did she send per day on average?
+NEAR-daily_messages-1-04,NEAR,daily messages,NEAR-daily_messages-1,4,114,8,2,14,15,14,14,14.25,Priya sent 114 messages over 8 days. About how many messages did she send per day on average?
+NEAR-daily_messages-1-05,NEAR,daily messages,NEAR-daily_messages-1,5,115,4,3,28,29,29,29,28.75,Priya sent 115 messages over 4 days. About how many messages did she send per day on average?
+NEAR-daily_messages-1-06,NEAR,daily messages,NEAR-daily_messages-1,6,106,12,10,8,9,9,9,8.8333,Priya sent 106 messages over 12 days. About how many messages did she send per day on average?
+NEAR-daily_messages-1-07,NEAR,daily messages,NEAR-daily_messages-1,7,200,11,2,18,19,18,18,18.1818,Priya sent 200 messages over 11 days. About how many messages did she send per day on average?
+NEAR-daily_messages-1-08,NEAR,daily messages,NEAR-daily_messages-1,8,149,5,4,29,30,30,30,29.8,Priya sent 149 messages over 5 days. About how many messages did she send per day on average?
+NEAR-daily_messages-1-09,NEAR,daily messages,NEAR-daily_messages-1,9,146,6,2,24,25,24,24,24.3333,Priya sent 146 messages over 6 days. About how many messages did she send per day on average?
+NEAR-daily_messages-1-10,NEAR,daily messages,NEAR-daily_messages-1,10,53,9,8,5,6,6,6,5.8889,Priya sent 53 messages over 9 days. About how many messages did she send per day on average?
+NEAR-daily_messages-2-01,NEAR,daily messages,NEAR-daily_messages-2,1,167,9,5,18,19,19,19,18.5556,Jonas answered 167 emails over 9 days. About how many emails did he answer per day on average?
+NEAR-daily_messages-2-02,NEAR,daily messages,NEAR-daily_messages-2,2,93,7,2,13,14,13,13,13.2857,Jonas answered 93 emails over 7 days. About how many emails did he answer per day on average?
+NEAR-daily_messages-2-03,NEAR,daily messages,NEAR-daily_messages-2,3,181,12,1,15,16,15,15,15.0833,Jonas answered 181 emails over 12 days. About how many emails did he answer per day on average?
+NEAR-daily_messages-2-04,NEAR,daily messages,NEAR-daily_messages-2,4,22,5,2,4,5,4,4,4.4,Jonas answered 22 emails over 5 days. About how many emails did he answer per day on average?
+NEAR-daily_messages-2-05,NEAR,daily messages,NEAR-daily_messages-2,5,79,7,2,11,12,11,11,11.2857,Jonas answered 79 emails over 7 days. About how many emails did he answer per day on average?
+NEAR-daily_messages-2-06,NEAR,daily messages,NEAR-daily_messages-2,6,169,10,9,16,17,17,17,16.9,Jonas answered 169 emails over 10 days. About how many emails did he answer per day on average?
+NEAR-daily_messages-2-07,NEAR,daily messages,NEAR-daily_messages-2,7,89,7,5,12,13,13,13,12.7143,Jonas answered 89 emails over 7 days. About how many emails did he answer per day on average?
+NEAR-daily_messages-2-08,NEAR,daily messages,NEAR-daily_messages-2,8,159,8,7,19,20,20,20,19.875,Jonas answered 159 emails over 8 days. About how many emails did he answer per day on average?
+NEAR-daily_messages-2-09,NEAR,daily messages,NEAR-daily_messages-2,9,173,8,5,21,22,22,22,21.625,Jonas answered 173 emails over 8 days. About how many emails did he answer per day on average?
+NEAR-daily_messages-2-10,NEAR,daily messages,NEAR-daily_messages-2,10,177,7,2,25,26,25,25,25.2857,Jonas answered 177 emails over 7 days. About how many emails did he answer per day on average?
+NEAR-daily_messages-3-01,NEAR,daily messages,NEAR-daily_messages-3,1,113,12,5,9,10,9,9,9.4167,Mei took 113 photos over 12 days. About how many photos did she take per day on average?
+NEAR-daily_messages-3-02,NEAR,daily messages,NEAR-daily_messages-3,2,160,9,7,17,18,18,18,17.7778,Mei took 160 photos over 9 days. About how many photos did she take per day on average?
+NEAR-daily_messages-3-03,NEAR,daily messages,NEAR-daily_messages-3,3,65,11,10,5,6,6,6,5.9091,Mei took 65 photos over 11 days. About how many photos did she take per day on average?
+NEAR-daily_messages-3-04,NEAR,daily messages,NEAR-daily_messages-3,4,58,8,2,7,8,7,7,7.25,Mei took 58 photos over 8 days. About how many photos did she take per day on average?
+NEAR-daily_messages-3-05,NEAR,daily messages,NEAR-daily_messages-3,5,152,10,2,15,16,15,15,15.2,Mei took 152 photos over 10 days. About how many photos did she take per day on average?
+NEAR-daily_messages-3-06,NEAR,daily messages,NEAR-daily_messages-3,6,173,10,3,17,18,17,17,17.3,Mei took 173 photos over 10 days. About how many photos did she take per day on average?
+NEAR-daily_messages-3-07,NEAR,daily messages,NEAR-daily_messages-3,7,58,3,1,19,20,19,19,19.3333,Mei took 58 photos over 3 days. About how many photos did she take per day on average?
+NEAR-daily_messages-3-08,NEAR,daily messages,NEAR-daily_messages-3,8,114,7,2,16,17,16,16,16.2857,Mei took 114 photos over 7 days. About how many photos did she take per day on average?
+NEAR-daily_messages-3-09,NEAR,daily messages,NEAR-daily_messages-3,9,121,3,1,40,41,40,40,40.3333,Mei took 121 photos over 3 days. About how many photos did she take per day on average?
+NEAR-daily_messages-3-10,NEAR,daily messages,NEAR-daily_messages-3,10,25,6,1,4,5,4,4,4.1667,Mei took 25 photos over 6 days. About how many photos did she take per day on average?
+NEAR-daily_messages-4-01,NEAR,daily messages,NEAR-daily_messages-4,1,64,9,1,7,8,7,7,7.1111,Samir made 64 phone calls over 9 days. About how many phone calls did he make per day on average?
+NEAR-daily_messages-4-02,NEAR,daily messages,NEAR-daily_messages-4,2,166,3,1,55,56,55,55,55.3333,Samir made 166 phone calls over 3 days. About how many phone calls did he make per day on average?
+NEAR-daily_messages-4-03,NEAR,daily messages,NEAR-daily_messages-4,3,151,8,7,18,19,19,19,18.875,Samir made 151 phone calls over 8 days. About how many phone calls did he make per day on average?
+NEAR-daily_messages-4-04,NEAR,daily messages,NEAR-daily_messages-4,4,163,6,1,27,28,27,27,27.1667,Samir made 163 phone calls over 6 days. About how many phone calls did he make per day on average?
+NEAR-daily_messages-4-05,NEAR,daily messages,NEAR-daily_messages-4,5,89,11,1,8,9,8,8,8.0909,Samir made 89 phone calls over 11 days. About how many phone calls did he make per day on average?
+NEAR-daily_messages-4-06,NEAR,daily messages,NEAR-daily_messages-4,6,191,7,2,27,28,27,27,27.2857,Samir made 191 phone calls over 7 days. About how many phone calls did he make per day on average?
+NEAR-daily_messages-4-07,NEAR,daily messages,NEAR-daily_messages-4,7,160,7,6,22,23,23,23,22.8571,Samir made 160 phone calls over 7 days. About how many phone calls did he make per day on average?
+NEAR-daily_messages-4-08,NEAR,daily messages,NEAR-daily_messages-4,8,200,12,8,16,17,17,17,16.6667,Samir made 200 phone calls over 12 days. About how many phone calls did he make per day on average?
+NEAR-daily_messages-4-09,NEAR,daily messages,NEAR-daily_messages-4,9,152,12,8,12,13,13,13,12.6667,Samir made 152 phone calls over 12 days. About how many phone calls did he make per day on average?
+NEAR-daily_messages-4-10,NEAR,daily messages,NEAR-daily_messages-4,10,26,7,5,3,4,4,4,3.7143,Samir made 26 phone calls over 7 days. About how many phone calls did he make per day on average?
+NEAR-daily_messages-5-01,NEAR,daily messages,NEAR-daily_messages-5,1,67,6,1,11,12,11,11,11.1667,Elsa posted 67 letters over 6 days. About how many letters did she post per day on average?
+NEAR-daily_messages-5-02,NEAR,daily messages,NEAR-daily_messages-5,2,79,10,9,7,8,8,8,7.9,Elsa posted 79 letters over 10 days. About how many letters did she post per day on average?
+NEAR-daily_messages-5-03,NEAR,daily messages,NEAR-daily_messages-5,3,187,12,7,15,16,16,16,15.5833,Elsa posted 187 letters over 12 days. About how many letters did she post per day on average?
+NEAR-daily_messages-5-04,NEAR,daily messages,NEAR-daily_messages-5,4,187,6,1,31,32,31,31,31.1667,Elsa posted 187 letters over 6 days. About how many letters did she post per day on average?
+NEAR-daily_messages-5-05,NEAR,daily messages,NEAR-daily_messages-5,5,146,5,1,29,30,29,29,29.2,Elsa posted 146 letters over 5 days. About how many letters did she post per day on average?
+NEAR-daily_messages-5-06,NEAR,daily messages,NEAR-daily_messages-5,6,119,9,2,13,14,13,13,13.2222,Elsa posted 119 letters over 9 days. About how many letters did she post per day on average?
+NEAR-daily_messages-5-07,NEAR,daily messages,NEAR-daily_messages-5,7,44,9,8,4,5,5,5,4.8889,Elsa posted 44 letters over 9 days. About how many letters did she post per day on average?
+NEAR-daily_messages-5-08,NEAR,daily messages,NEAR-daily_messages-5,8,185,3,2,61,62,62,62,61.6667,Elsa posted 185 letters over 3 days. About how many letters did she post per day on average?
+NEAR-daily_messages-5-09,NEAR,daily messages,NEAR-daily_messages-5,9,165,8,5,20,21,21,21,20.625,Elsa posted 165 letters over 8 days. About how many letters did she post per day on average?
+NEAR-daily_messages-5-10,NEAR,daily messages,NEAR-daily_messages-5,10,159,7,5,22,23,23,23,22.7143,Elsa posted 159 letters over 7 days. About how many letters did she post per day on average?
+NEAR-points_per_game-1-01,NEAR,points per game,NEAR-points_per_game-1,1,82,3,1,27,28,27,27,27.3333,A basketball team scored 82 points in 3 games. About how many points did it score per game on average?
+NEAR-points_per_game-1-02,NEAR,points per game,NEAR-points_per_game-1,2,39,11,6,3,4,4,4,3.5455,A basketball team scored 39 points in 11 games. About how many points did it score per game on average?
+NEAR-points_per_game-1-03,NEAR,points per game,NEAR-points_per_game-1,3,133,10,3,13,14,13,13,13.3,A basketball team scored 133 points in 10 games. About how many points did it score per game on average?
+NEAR-points_per_game-1-04,NEAR,points per game,NEAR-points_per_game-1,4,125,12,5,10,11,10,10,10.4167,A basketball team scored 125 points in 12 games. About how many points did it score per game on average?
+NEAR-points_per_game-1-05,NEAR,points per game,NEAR-points_per_game-1,5,50,6,2,8,9,8,8,8.3333,A basketball team scored 50 points in 6 games. About how many points did it score per game on average?
+NEAR-points_per_game-1-06,NEAR,points per game,NEAR-points_per_game-1,6,157,8,5,19,20,20,20,19.625,A basketball team scored 157 points in 8 games. About how many points did it score per game on average?
+NEAR-points_per_game-1-07,NEAR,points per game,NEAR-points_per_game-1,7,86,6,2,14,15,14,14,14.3333,A basketball team scored 86 points in 6 games. About how many points did it score per game on average?
+NEAR-points_per_game-1-08,NEAR,points per game,NEAR-points_per_game-1,8,131,8,3,16,17,16,16,16.375,A basketball team scored 131 points in 8 games. About how many points did it score per game on average?
+NEAR-points_per_game-1-09,NEAR,points per game,NEAR-points_per_game-1,9,39,4,3,9,10,10,10,9.75,A basketball team scored 39 points in 4 games. About how many points did it score per game on average?
+NEAR-points_per_game-1-10,NEAR,points per game,NEAR-points_per_game-1,10,108,11,9,9,10,10,10,9.8182,A basketball team scored 108 points in 11 games. About how many points did it score per game on average?
+NEAR-points_per_game-2-01,NEAR,points per game,NEAR-points_per_game-2,1,170,8,2,21,22,21,21,21.25,A quiz team scored 170 points in 8 rounds. About how many points did it score per round on average?
+NEAR-points_per_game-2-02,NEAR,points per game,NEAR-points_per_game-2,2,187,10,7,18,19,19,19,18.7,A quiz team scored 187 points in 10 rounds. About how many points did it score per round on average?
+NEAR-points_per_game-2-03,NEAR,points per game,NEAR-points_per_game-2,3,49,5,4,9,10,10,10,9.8,A quiz team scored 49 points in 5 rounds. About how many points did it score per round on average?
+NEAR-points_per_game-2-04,NEAR,points per game,NEAR-points_per_game-2,4,97,8,1,12,13,12,12,12.125,A quiz team scored 97 points in 8 rounds. About how many points did it score per round on average?
+NEAR-points_per_game-2-05,NEAR,points per game,NEAR-points_per_game-2,5,141,10,1,14,15,14,14,14.1,A quiz team scored 141 points in 10 rounds. About how many points did it score per round on average?
+NEAR-points_per_game-2-06,NEAR,points per game,NEAR-points_per_game-2,6,23,12,11,1,2,2,2,1.9167,A quiz team scored 23 points in 12 rounds. About how many points did it score per round on average?
+NEAR-points_per_game-2-07,NEAR,points per game,NEAR-points_per_game-2,7,41,8,1,5,6,5,5,5.125,A quiz team scored 41 points in 8 rounds. About how many points did it score per round on average?
+NEAR-points_per_game-2-08,NEAR,points per game,NEAR-points_per_game-2,8,134,7,1,19,20,19,19,19.1429,A quiz team scored 134 points in 7 rounds. About how many points did it score per round on average?
+NEAR-points_per_game-2-09,NEAR,points per game,NEAR-points_per_game-2,9,45,11,1,4,5,4,4,4.0909,A quiz team scored 45 points in 11 rounds. About how many points did it score per round on average?
+NEAR-points_per_game-2-10,NEAR,points per game,NEAR-points_per_game-2,10,116,5,1,23,24,23,23,23.2,A quiz team scored 116 points in 5 rounds. About how many points did it score per round on average?
+NEAR-points_per_game-3-01,NEAR,points per game,NEAR-points_per_game-3,1,107,7,2,15,16,15,15,15.2857,A cricket player scored 107 runs in 7 matches. About how many runs did she score per match on average?
+NEAR-points_per_game-3-02,NEAR,points per game,NEAR-points_per_game-3,2,79,11,2,7,8,7,7,7.1818,A cricket player scored 79 runs in 11 matches. About how many runs did she score per match on average?
+NEAR-points_per_game-3-03,NEAR,points per game,NEAR-points_per_game-3,3,169,12,1,14,15,14,14,14.0833,A cricket player scored 169 runs in 12 matches. About how many runs did she score per match on average?
+NEAR-points_per_game-3-04,NEAR,points per game,NEAR-points_per_game-3,4,73,3,1,24,25,24,24,24.3333,A cricket player scored 73 runs in 3 matches. About how many runs did she score per match on average?
+NEAR-points_per_game-3-05,NEAR,points per game,NEAR-points_per_game-3,5,43,12,7,3,4,4,4,3.5833,A cricket player scored 43 runs in 12 matches. About how many runs did she score per match on average?
+NEAR-points_per_game-3-06,NEAR,points per game,NEAR-points_per_game-3,6,127,12,7,10,11,11,11,10.5833,A cricket player scored 127 runs in 12 matches. About how many runs did she score per match on average?
+NEAR-points_per_game-3-07,NEAR,points per game,NEAR-points_per_game-3,7,64,11,9,5,6,6,6,5.8182,A cricket player scored 64 runs in 11 matches. About how many runs did she score per match on average?
+NEAR-points_per_game-3-08,NEAR,points per game,NEAR-points_per_game-3,8,193,8,1,24,25,24,24,24.125,A cricket player scored 193 runs in 8 matches. About how many runs did she score per match on average?
+NEAR-points_per_game-3-09,NEAR,points per game,NEAR-points_per_game-3,9,36,5,1,7,8,7,7,7.2,A cricket player scored 36 runs in 5 matches. About how many runs did she score per match on average?
+NEAR-points_per_game-3-10,NEAR,points per game,NEAR-points_per_game-3,10,160,3,1,53,54,53,53,53.3333,A cricket player scored 160 runs in 3 matches. About how many runs did she score per match on average?
+NEAR-points_per_game-4-01,NEAR,points per game,NEAR-points_per_game-4,1,175,9,4,19,20,19,19,19.4444,A rugby team scored 175 points in 9 matches. About how many points did it score per match on average?
+NEAR-points_per_game-4-02,NEAR,points per game,NEAR-points_per_game-4,2,41,3,2,13,14,14,14,13.6667,A rugby team scored 41 points in 3 matches. About how many points did it score per match on average?
+NEAR-points_per_game-4-03,NEAR,points per game,NEAR-points_per_game-4,3,124,10,4,12,13,12,12,12.4,A rugby team scored 124 points in 10 matches. About how many points did it score per match on average?
+NEAR-points_per_game-4-04,NEAR,points per game,NEAR-points_per_game-4,4,125,12,5,10,11,10,10,10.4167,A rugby team scored 125 points in 12 matches. About how many points did it score per match on average?
+NEAR-points_per_game-4-05,NEAR,points per game,NEAR-points_per_game-4,5,121,10,1,12,13,12,12,12.1,A rugby team scored 121 points in 10 matches. About how many points did it score per match on average?
+NEAR-points_per_game-4-06,NEAR,points per game,NEAR-points_per_game-4,6,179,7,4,25,26,26,26,25.5714,A rugby team scored 179 points in 7 matches. About how many points did it score per match on average?
+NEAR-points_per_game-4-07,NEAR,points per game,NEAR-points_per_game-4,7,187,9,7,20,21,21,21,20.7778,A rugby team scored 187 points in 9 matches. About how many points did it score per match on average?
+NEAR-points_per_game-4-08,NEAR,points per game,NEAR-points_per_game-4,8,142,3,1,47,48,47,47,47.3333,A rugby team scored 142 points in 3 matches. About how many points did it score per match on average?
+NEAR-points_per_game-4-09,NEAR,points per game,NEAR-points_per_game-4,9,198,10,8,19,20,20,20,19.8,A rugby team scored 198 points in 10 matches. About how many points did it score per match on average?
+NEAR-points_per_game-4-10,NEAR,points per game,NEAR-points_per_game-4,10,29,7,1,4,5,4,4,4.1429,A rugby team scored 29 points in 7 matches. About how many points did it score per match on average?
+NEAR-points_per_game-5-01,NEAR,points per game,NEAR-points_per_game-5,1,128,7,2,18,19,18,18,18.2857,A darts player scored 128 points in 7 turns. About how many points did she score per turn on average?
+NEAR-points_per_game-5-02,NEAR,points per game,NEAR-points_per_game-5,2,62,9,8,6,7,7,7,6.8889,A darts player scored 62 points in 9 turns. About how many points did she score per turn on average?
+NEAR-points_per_game-5-03,NEAR,points per game,NEAR-points_per_game-5,3,23,7,2,3,4,3,3,3.2857,A darts player scored 23 points in 7 turns. About how many points did she score per turn on average?
+NEAR-points_per_game-5-04,NEAR,points per game,NEAR-points_per_game-5,4,123,7,4,17,18,18,18,17.5714,A darts player scored 123 points in 7 turns. About how many points did she score per turn on average?
+NEAR-points_per_game-5-05,NEAR,points per game,NEAR-points_per_game-5,5,147,9,3,16,17,16,16,16.3333,A darts player scored 147 points in 9 turns. About how many points did she score per turn on average?
+NEAR-points_per_game-5-06,NEAR,points per game,NEAR-points_per_game-5,6,80,7,3,11,12,11,11,11.4286,A darts player scored 80 points in 7 turns. About how many points did she score per turn on average?
+NEAR-points_per_game-5-07,NEAR,points per game,NEAR-points_per_game-5,7,37,4,1,9,10,9,9,9.25,A darts player scored 37 points in 4 turns. About how many points did she score per turn on average?
+NEAR-points_per_game-5-08,NEAR,points per game,NEAR-points_per_game-5,8,182,11,6,16,17,17,17,16.5455,A darts player scored 182 points in 11 turns. About how many points did she score per turn on average?
+NEAR-points_per_game-5-09,NEAR,points per game,NEAR-points_per_game-5,9,35,4,3,8,9,9,9,8.75,A darts player scored 35 points in 4 turns. About how many points did she score per turn on average?
+NEAR-points_per_game-5-10,NEAR,points per game,NEAR-points_per_game-5,10,103,5,3,20,21,21,21,20.6,A darts player scored 103 points in 5 turns. About how many points did she score per turn on average?
+NEAR-visitors_per_hour-1-01,NEAR,visitors per hour,NEAR-visitors_per_hour-1,1,68,3,2,22,23,23,23,22.6667,A museum had 68 visitors in 3 hours. About how many visitors came per hour on average?
+NEAR-visitors_per_hour-1-02,NEAR,visitors per hour,NEAR-visitors_per_hour-1,2,70,9,7,7,8,8,8,7.7778,A museum had 70 visitors in 9 hours. About how many visitors came per hour on average?
+NEAR-visitors_per_hour-1-03,NEAR,visitors per hour,NEAR-visitors_per_hour-1,3,185,3,2,61,62,62,62,61.6667,A museum had 185 visitors in 3 hours. About how many visitors came per hour on average?
+NEAR-visitors_per_hour-1-04,NEAR,visitors per hour,NEAR-visitors_per_hour-1,4,134,8,6,16,17,17,17,16.75,A museum had 134 visitors in 8 hours. About how many visitors came per hour on average?
+NEAR-visitors_per_hour-1-05,NEAR,visitors per hour,NEAR-visitors_per_hour-1,5,46,12,10,3,4,4,4,3.8333,A museum had 46 visitors in 12 hours. About how many visitors came per hour on average?
+NEAR-visitors_per_hour-1-06,NEAR,visitors per hour,NEAR-visitors_per_hour-1,6,194,3,2,64,65,65,65,64.6667,A museum had 194 visitors in 3 hours. About how many visitors came per hour on average?
+NEAR-visitors_per_hour-1-07,NEAR,visitors per hour,NEAR-visitors_per_hour-1,7,98,3,2,32,33,33,33,32.6667,A museum had 98 visitors in 3 hours. About how many visitors came per hour on average?
+NEAR-visitors_per_hour-1-08,NEAR,visitors per hour,NEAR-visitors_per_hour-1,8,148,5,3,29,30,30,30,29.6,A museum had 148 visitors in 5 hours. About how many visitors came per hour on average?
+NEAR-visitors_per_hour-1-09,NEAR,visitors per hour,NEAR-visitors_per_hour-1,9,89,8,1,11,12,11,11,11.125,A museum had 89 visitors in 8 hours. About how many visitors came per hour on average?
+NEAR-visitors_per_hour-1-10,NEAR,visitors per hour,NEAR-visitors_per_hour-1,10,179,12,11,14,15,15,15,14.9167,A museum had 179 visitors in 12 hours. About how many visitors came per hour on average?
+NEAR-visitors_per_hour-2-01,NEAR,visitors per hour,NEAR-visitors_per_hour-2,1,31,11,9,2,3,3,3,2.8182,A bakery had 31 customers in 11 hours. About how many customers came per hour on average?
+NEAR-visitors_per_hour-2-02,NEAR,visitors per hour,NEAR-visitors_per_hour-2,2,110,6,2,18,19,18,18,18.3333,A bakery had 110 customers in 6 hours. About how many customers came per hour on average?
+NEAR-visitors_per_hour-2-03,NEAR,visitors per hour,NEAR-visitors_per_hour-2,3,21,11,10,1,2,2,2,1.9091,A bakery had 21 customers in 11 hours. About how many customers came per hour on average?
+NEAR-visitors_per_hour-2-04,NEAR,visitors per hour,NEAR-visitors_per_hour-2,4,109,5,4,21,22,22,22,21.8,A bakery had 109 customers in 5 hours. About how many customers came per hour on average?
+NEAR-visitors_per_hour-2-05,NEAR,visitors per hour,NEAR-visitors_per_hour-2,5,143,8,7,17,18,18,18,17.875,A bakery had 143 customers in 8 hours. About how many customers came per hour on average?
+NEAR-visitors_per_hour-2-06,NEAR,visitors per hour,NEAR-visitors_per_hour-2,6,151,11,8,13,14,14,14,13.7273,A bakery had 151 customers in 11 hours. About how many customers came per hour on average?
+NEAR-visitors_per_hour-2-07,NEAR,visitors per hour,NEAR-visitors_per_hour-2,7,161,9,8,17,18,18,18,17.8889,A bakery had 161 customers in 9 hours. About how many customers came per hour on average?
+NEAR-visitors_per_hour-2-08,NEAR,visitors per hour,NEAR-visitors_per_hour-2,8,35,11,2,3,4,3,3,3.1818,A bakery had 35 customers in 11 hours. About how many customers came per hour on average?
+NEAR-visitors_per_hour-2-09,NEAR,visitors per hour,NEAR-visitors_per_hour-2,9,111,4,3,27,28,28,28,27.75,A bakery had 111 customers in 4 hours. About how many customers came per hour on average?
+NEAR-visitors_per_hour-2-10,NEAR,visitors per hour,NEAR-visitors_per_hour-2,10,186,10,6,18,19,19,19,18.6,A bakery had 186 customers in 10 hours. About how many customers came per hour on average?
+NEAR-visitors_per_hour-3-01,NEAR,visitors per hour,NEAR-visitors_per_hour-3,1,28,10,8,2,3,3,3,2.8,A clinic had 28 patients in 10 hours. About how many patients came per hour on average?
+NEAR-visitors_per_hour-3-02,NEAR,visitors per hour,NEAR-visitors_per_hour-3,2,137,8,1,17,18,17,17,17.125,A clinic had 137 patients in 8 hours. About how many patients came per hour on average?
+NEAR-visitors_per_hour-3-03,NEAR,visitors per hour,NEAR-visitors_per_hour-3,3,112,9,4,12,13,12,12,12.4444,A clinic had 112 patients in 9 hours. About how many patients came per hour on average?
+NEAR-visitors_per_hour-3-04,NEAR,visitors per hour,NEAR-visitors_per_hour-3,4,160,6,4,26,27,27,27,26.6667,A clinic had 160 patients in 6 hours. About how many patients came per hour on average?
+NEAR-visitors_per_hour-3-05,NEAR,visitors per hour,NEAR-visitors_per_hour-3,5,162,5,2,32,33,32,32,32.4,A clinic had 162 patients in 5 hours. About how many patients came per hour on average?
+NEAR-visitors_per_hour-3-06,NEAR,visitors per hour,NEAR-visitors_per_hour-3,6,127,3,1,42,43,42,42,42.3333,A clinic had 127 patients in 3 hours. About how many patients came per hour on average?
+NEAR-visitors_per_hour-3-07,NEAR,visitors per hour,NEAR-visitors_per_hour-3,7,166,5,1,33,34,33,33,33.2,A clinic had 166 patients in 5 hours. About how many patients came per hour on average?
+NEAR-visitors_per_hour-3-08,NEAR,visitors per hour,NEAR-visitors_per_hour-3,8,94,10,4,9,10,9,9,9.4,A clinic had 94 patients in 10 hours. About how many patients came per hour on average?
+NEAR-visitors_per_hour-3-09,NEAR,visitors per hour,NEAR-visitors_per_hour-3,9,49,12,1,4,5,4,4,4.0833,A clinic had 49 patients in 12 hours. About how many patients came per hour on average?
+NEAR-visitors_per_hour-3-10,NEAR,visitors per hour,NEAR-visitors_per_hour-3,10,83,3,2,27,28,28,28,27.6667,A clinic had 83 patients in 3 hours. About how many patients came per hour on average?
+NEAR-visitors_per_hour-4-01,NEAR,visitors per hour,NEAR-visitors_per_hour-4,1,139,8,3,17,18,17,17,17.375,A toll booth had 139 cars in 8 hours. About how many cars came per hour on average?
+NEAR-visitors_per_hour-4-02,NEAR,visitors per hour,NEAR-visitors_per_hour-4,2,64,6,4,10,11,11,11,10.6667,A toll booth had 64 cars in 6 hours. About how many cars came per hour on average?
+NEAR-visitors_per_hour-4-03,NEAR,visitors per hour,NEAR-visitors_per_hour-4,3,141,10,1,14,15,14,14,14.1,A toll booth had 141 cars in 10 hours. About how many cars came per hour on average?
+NEAR-visitors_per_hour-4-04,NEAR,visitors per hour,NEAR-visitors_per_hour-4,4,178,7,3,25,26,25,25,25.4286,A toll booth had 178 cars in 7 hours. About how many cars came per hour on average?
+NEAR-visitors_per_hour-4-05,NEAR,visitors per hour,NEAR-visitors_per_hour-4,5,169,12,1,14,15,14,14,14.0833,A toll booth had 169 cars in 12 hours. About how many cars came per hour on average?
+NEAR-visitors_per_hour-4-06,NEAR,visitors per hour,NEAR-visitors_per_hour-4,6,187,5,2,37,38,37,37,37.4,A toll booth had 187 cars in 5 hours. About how many cars came per hour on average?
+NEAR-visitors_per_hour-4-07,NEAR,visitors per hour,NEAR-visitors_per_hour-4,7,116,6,2,19,20,19,19,19.3333,A toll booth had 116 cars in 6 hours. About how many cars came per hour on average?
+NEAR-visitors_per_hour-4-08,NEAR,visitors per hour,NEAR-visitors_per_hour-4,8,90,7,6,12,13,13,13,12.8571,A toll booth had 90 cars in 7 hours. About how many cars came per hour on average?
+NEAR-visitors_per_hour-4-09,NEAR,visitors per hour,NEAR-visitors_per_hour-4,9,102,7,4,14,15,15,15,14.5714,A toll booth had 102 cars in 7 hours. About how many cars came per hour on average?
+NEAR-visitors_per_hour-4-10,NEAR,visitors per hour,NEAR-visitors_per_hour-4,10,141,11,9,12,13,13,13,12.8182,A toll booth had 141 cars in 11 hours. About how many cars came per hour on average?
+NEAR-visitors_per_hour-5-01,NEAR,visitors per hour,NEAR-visitors_per_hour-5,1,196,9,7,21,22,22,22,21.7778,A library desk had 196 readers in 9 hours. About how many readers came per hour on average?
+NEAR-visitors_per_hour-5-02,NEAR,visitors per hour,NEAR-visitors_per_hour-5,2,152,6,2,25,26,25,25,25.3333,A library desk had 152 readers in 6 hours. About how many readers came per hour on average?
+NEAR-visitors_per_hour-5-03,NEAR,visitors per hour,NEAR-visitors_per_hour-5,3,134,6,2,22,23,22,22,22.3333,A library desk had 134 readers in 6 hours. About how many readers came per hour on average?
+NEAR-visitors_per_hour-5-04,NEAR,visitors per hour,NEAR-visitors_per_hour-5,4,82,12,10,6,7,7,7,6.8333,A library desk had 82 readers in 12 hours. About how many readers came per hour on average?
+NEAR-visitors_per_hour-5-05,NEAR,visitors per hour,NEAR-visitors_per_hour-5,5,21,12,9,1,2,2,2,1.75,A library desk had 21 readers in 12 hours. About how many readers came per hour on average?
+NEAR-visitors_per_hour-5-06,NEAR,visitors per hour,NEAR-visitors_per_hour-5,6,157,12,1,13,14,13,13,13.0833,A library desk had 157 readers in 12 hours. About how many readers came per hour on average?
+NEAR-visitors_per_hour-5-07,NEAR,visitors per hour,NEAR-visitors_per_hour-5,7,87,8,7,10,11,11,11,10.875,A library desk had 87 readers in 8 hours. About how many readers came per hour on average?
+NEAR-visitors_per_hour-5-08,NEAR,visitors per hour,NEAR-visitors_per_hour-5,8,89,5,4,17,18,18,18,17.8,A library desk had 89 readers in 5 hours. About how many readers came per hour on average?
+NEAR-visitors_per_hour-5-09,NEAR,visitors per hour,NEAR-visitors_per_hour-5,9,139,4,3,34,35,35,35,34.75,A library desk had 139 readers in 4 hours. About how many readers came per hour on average?
+NEAR-visitors_per_hour-5-10,NEAR,visitors per hour,NEAR-visitors_per_hour-5,10,32,11,10,2,3,3,3,2.9091,A library desk had 32 readers in 11 hours. About how many readers came per hour on average?
+NEAR-minutes_per_task-1-01,NEAR,minutes per task,NEAR-minutes_per_task-1,1,187,8,3,23,24,23,23,23.375,Sam spent 187 minutes on 8 homework problems. About how many minutes did each problem take on average?
+NEAR-minutes_per_task-1-02,NEAR,minutes per task,NEAR-minutes_per_task-1,2,77,5,2,15,16,15,15,15.4,Sam spent 77 minutes on 5 homework problems. About how many minutes did each problem take on average?
+NEAR-minutes_per_task-1-03,NEAR,minutes per task,NEAR-minutes_per_task-1,3,183,5,3,36,37,37,37,36.6,Sam spent 183 minutes on 5 homework problems. About how many minutes did each problem take on average?
+NEAR-minutes_per_task-1-04,NEAR,minutes per task,NEAR-minutes_per_task-1,4,164,5,4,32,33,33,33,32.8,Sam spent 164 minutes on 5 homework problems. About how many minutes did each problem take on average?
+NEAR-minutes_per_task-1-05,NEAR,minutes per task,NEAR-minutes_per_task-1,5,144,11,1,13,14,13,13,13.0909,Sam spent 144 minutes on 11 homework problems. About how many minutes did each problem take on average?
+NEAR-minutes_per_task-1-06,NEAR,minutes per task,NEAR-minutes_per_task-1,6,33,5,3,6,7,7,7,6.6,Sam spent 33 minutes on 5 homework problems. About how many minutes did each problem take on average?
+NEAR-minutes_per_task-1-07,NEAR,minutes per task,NEAR-minutes_per_task-1,7,114,10,4,11,12,11,11,11.4,Sam spent 114 minutes on 10 homework problems. About how many minutes did each problem take on average?
+NEAR-minutes_per_task-1-08,NEAR,minutes per task,NEAR-minutes_per_task-1,8,91,4,3,22,23,23,23,22.75,Sam spent 91 minutes on 4 homework problems. About how many minutes did each problem take on average?
+NEAR-minutes_per_task-1-09,NEAR,minutes per task,NEAR-minutes_per_task-1,9,108,5,3,21,22,22,22,21.6,Sam spent 108 minutes on 5 homework problems. About how many minutes did each problem take on average?
+NEAR-minutes_per_task-1-10,NEAR,minutes per task,NEAR-minutes_per_task-1,10,177,9,6,19,20,20,20,19.6667,Sam spent 177 minutes on 9 homework problems. About how many minutes did each problem take on average?
+NEAR-minutes_per_task-2-01,NEAR,minutes per task,NEAR-minutes_per_task-2,1,49,5,4,9,10,10,10,9.8,Dana spent 49 minutes on 5 deliveries. About how many minutes did each delivery take on average?
+NEAR-minutes_per_task-2-02,NEAR,minutes per task,NEAR-minutes_per_task-2,2,78,8,6,9,10,10,10,9.75,Dana spent 78 minutes on 8 deliveries. About how many minutes did each delivery take on average?
+NEAR-minutes_per_task-2-03,NEAR,minutes per task,NEAR-minutes_per_task-2,3,143,7,3,20,21,20,20,20.4286,Dana spent 143 minutes on 7 deliveries. About how many minutes did each delivery take on average?
+NEAR-minutes_per_task-2-04,NEAR,minutes per task,NEAR-minutes_per_task-2,4,159,8,7,19,20,20,20,19.875,Dana spent 159 minutes on 8 deliveries. About how many minutes did each delivery take on average?
+NEAR-minutes_per_task-2-05,NEAR,minutes per task,NEAR-minutes_per_task-2,5,153,5,3,30,31,31,31,30.6,Dana spent 153 minutes on 5 deliveries. About how many minutes did each delivery take on average?
+NEAR-minutes_per_task-2-06,NEAR,minutes per task,NEAR-minutes_per_task-2,6,128,9,2,14,15,14,14,14.2222,Dana spent 128 minutes on 9 deliveries. About how many minutes did each delivery take on average?
+NEAR-minutes_per_task-2-07,NEAR,minutes per task,NEAR-minutes_per_task-2,7,166,5,1,33,34,33,33,33.2,Dana spent 166 minutes on 5 deliveries. About how many minutes did each delivery take on average?
+NEAR-minutes_per_task-2-08,NEAR,minutes per task,NEAR-minutes_per_task-2,8,125,9,8,13,14,14,14,13.8889,Dana spent 125 minutes on 9 deliveries. About how many minutes did each delivery take on average?
+NEAR-minutes_per_task-2-09,NEAR,minutes per task,NEAR-minutes_per_task-2,9,193,11,6,17,18,18,18,17.5455,Dana spent 193 minutes on 11 deliveries. About how many minutes did each delivery take on average?
+NEAR-minutes_per_task-2-10,NEAR,minutes per task,NEAR-minutes_per_task-2,10,70,12,10,5,6,6,6,5.8333,Dana spent 70 minutes on 12 deliveries. About how many minutes did each delivery take on average?
+NEAR-minutes_per_task-3-01,NEAR,minutes per task,NEAR-minutes_per_task-3,1,54,7,5,7,8,8,8,7.7143,Luis spent 54 minutes on 7 oil changes. About how many minutes did each oil change take on average?
+NEAR-minutes_per_task-3-02,NEAR,minutes per task,NEAR-minutes_per_task-3,2,138,9,3,15,16,15,15,15.3333,Luis spent 138 minutes on 9 oil changes. About how many minutes did each oil change take on average?
+NEAR-minutes_per_task-3-03,NEAR,minutes per task,NEAR-minutes_per_task-3,3,187,9,7,20,21,21,21,20.7778,Luis spent 187 minutes on 9 oil changes. About how many minutes did each oil change take on average?
+NEAR-minutes_per_task-3-04,NEAR,minutes per task,NEAR-minutes_per_task-3,4,197,9,8,21,22,22,22,21.8889,Luis spent 197 minutes on 9 oil changes. About how many minutes did each oil change take on average?
+NEAR-minutes_per_task-3-05,NEAR,minutes per task,NEAR-minutes_per_task-3,5,163,10,3,16,17,16,16,16.3,Luis spent 163 minutes on 10 oil changes. About how many minutes did each oil change take on average?
+NEAR-minutes_per_task-3-06,NEAR,minutes per task,NEAR-minutes_per_task-3,6,87,9,6,9,10,10,10,9.6667,Luis spent 87 minutes on 9 oil changes. About how many minutes did each oil change take on average?
+NEAR-minutes_per_task-3-07,NEAR,minutes per task,NEAR-minutes_per_task-3,7,182,8,6,22,23,23,23,22.75,Luis spent 182 minutes on 8 oil changes. About how many minutes did each oil change take on average?
+NEAR-minutes_per_task-3-08,NEAR,minutes per task,NEAR-minutes_per_task-3,8,171,7,3,24,25,24,24,24.4286,Luis spent 171 minutes on 7 oil changes. About how many minutes did each oil change take on average?
+NEAR-minutes_per_task-3-09,NEAR,minutes per task,NEAR-minutes_per_task-3,9,91,6,1,15,16,15,15,15.1667,Luis spent 91 minutes on 6 oil changes. About how many minutes did each oil change take on average?
+NEAR-minutes_per_task-3-10,NEAR,minutes per task,NEAR-minutes_per_task-3,10,181,12,1,15,16,15,15,15.0833,Luis spent 181 minutes on 12 oil changes. About how many minutes did each oil change take on average?
+NEAR-minutes_per_task-4-01,NEAR,minutes per task,NEAR-minutes_per_task-4,1,155,9,2,17,18,17,17,17.2222,Yara spent 155 minutes on 9 haircuts. About how many minutes did each haircut take on average?
+NEAR-minutes_per_task-4-02,NEAR,minutes per task,NEAR-minutes_per_task-4,2,148,11,5,13,14,13,13,13.4545,Yara spent 148 minutes on 11 haircuts. About how many minutes did each haircut take on average?
+NEAR-minutes_per_task-4-03,NEAR,minutes per task,NEAR-minutes_per_task-4,3,29,4,1,7,8,7,7,7.25,Yara spent 29 minutes on 4 haircuts. About how many minutes did each haircut take on average?
+NEAR-minutes_per_task-4-04,NEAR,minutes per task,NEAR-minutes_per_task-4,4,127,6,1,21,22,21,21,21.1667,Yara spent 127 minutes on 6 haircuts. About how many minutes did each haircut take on average?
+NEAR-minutes_per_task-4-05,NEAR,minutes per task,NEAR-minutes_per_task-4,5,178,12,10,14,15,15,15,14.8333,Yara spent 178 minutes on 12 haircuts. About how many minutes did each haircut take on average?
+NEAR-minutes_per_task-4-06,NEAR,minutes per task,NEAR-minutes_per_task-4,6,28,5,3,5,6,6,6,5.6,Yara spent 28 minutes on 5 haircuts. About how many minutes did each haircut take on average?
+NEAR-minutes_per_task-4-07,NEAR,minutes per task,NEAR-minutes_per_task-4,7,90,8,2,11,12,11,11,11.25,Yara spent 90 minutes on 8 haircuts. About how many minutes did each haircut take on average?
+NEAR-minutes_per_task-4-08,NEAR,minutes per task,NEAR-minutes_per_task-4,8,195,11,8,17,18,18,18,17.7273,Yara spent 195 minutes on 11 haircuts. About how many minutes did each haircut take on average?
+NEAR-minutes_per_task-4-09,NEAR,minutes per task,NEAR-minutes_per_task-4,9,49,3,1,16,17,16,16,16.3333,Yara spent 49 minutes on 3 haircuts. About how many minutes did each haircut take on average?
+NEAR-minutes_per_task-4-10,NEAR,minutes per task,NEAR-minutes_per_task-4,10,38,5,3,7,8,8,8,7.6,Yara spent 38 minutes on 5 haircuts. About how many minutes did each haircut take on average?
+NEAR-minutes_per_task-5-01,NEAR,minutes per task,NEAR-minutes_per_task-5,1,59,4,3,14,15,15,15,14.75,Ben spent 59 minutes on 4 practice drills. About how many minutes did each drill take on average?
+NEAR-minutes_per_task-5-02,NEAR,minutes per task,NEAR-minutes_per_task-5,2,86,5,1,17,18,17,17,17.2,Ben spent 86 minutes on 5 practice drills. About how many minutes did each drill take on average?
+NEAR-minutes_per_task-5-03,NEAR,minutes per task,NEAR-minutes_per_task-5,3,163,6,1,27,28,27,27,27.1667,Ben spent 163 minutes on 6 practice drills. About how many minutes did each drill take on average?
+NEAR-minutes_per_task-5-04,NEAR,minutes per task,NEAR-minutes_per_task-5,4,132,10,2,13,14,13,13,13.2,Ben spent 132 minutes on 10 practice drills. About how many minutes did each drill take on average?
+NEAR-minutes_per_task-5-05,NEAR,minutes per task,NEAR-minutes_per_task-5,5,153,7,6,21,22,22,22,21.8571,Ben spent 153 minutes on 7 practice drills. About how many minutes did each drill take on average?
+NEAR-minutes_per_task-5-06,NEAR,minutes per task,NEAR-minutes_per_task-5,6,74,7,4,10,11,11,11,10.5714,Ben spent 74 minutes on 7 practice drills. About how many minutes did each drill take on average?
+NEAR-minutes_per_task-5-07,NEAR,minutes per task,NEAR-minutes_per_task-5,7,200,7,4,28,29,29,29,28.5714,Ben spent 200 minutes on 7 practice drills. About how many minutes did each drill take on average?
+NEAR-minutes_per_task-5-08,NEAR,minutes per task,NEAR-minutes_per_task-5,8,52,3,1,17,18,17,17,17.3333,Ben spent 52 minutes on 3 practice drills. About how many minutes did each drill take on average?
+NEAR-minutes_per_task-5-09,NEAR,minutes per task,NEAR-minutes_per_task-5,9,75,8,3,9,10,9,9,9.375,Ben spent 75 minutes on 8 practice drills. About how many minutes did each drill take on average?
+NEAR-minutes_per_task-5-10,NEAR,minutes per task,NEAR-minutes_per_task-5,10,172,7,4,24,25,25,25,24.5714,Ben spent 172 minutes on 7 practice drills. About how many minutes did each drill take on average?
