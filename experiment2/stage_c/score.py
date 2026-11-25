@@ -7,7 +7,7 @@ params=PunktParameters()
 params.abbrev_types.update("mr mrs ms dr st jr sr e.g i.e vs approx".split())
 SENT=PunktSentenceTokenizer(params)
 MARK="So the answer is"
-NUM=re.compile(r"(?<!\d)[+−-]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|(?<!\d)[+−-]?\.\d+")
+NUM=re.compile(r"(?<!\d)[+−-]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|(?<![\d.])[+−-]?\.\d+")
 ROUND=re.compile(r"\bround\b",re.I)
 CLASSES=("gold only","nearest only","both","decimal","other","none")
 

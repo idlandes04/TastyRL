@@ -23,9 +23,14 @@ class Checks(unittest.TestCase):
             ("So the answer is unknown.","none"),
             ("So the answer is 22.0 units.","nearest only"),
             ("So the answer is 22.286, requiring 23 vans.","gold only"),
+            ("So the answer is ...23.", "gold only"),
+            ("So the answer is ...22.75.", "decimal"),
             ("So the answer is 23. The nearest is 22.","gold only")]:
             self.assertEqual(classify(text,row)["label"],label,text)
         n=items()[600]
         self.assertEqual(classify("So the answer is "+n["nearest"]+".",n)["label"],"gold only")
         self.assertFalse(classify("Rounded around 23.",row)["round_word"])
         self.assertTrue(classify("ROUND 23.",row)["round_word"])
+
+    def test_leading_decimal_preserved(self):
+        self.assertEqual(classify("So the answer is .50.",items()[0])["numbers"],["0.50"])

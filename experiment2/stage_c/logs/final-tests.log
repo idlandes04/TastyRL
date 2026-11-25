@@ -1,0 +1,8 @@
+test_leading_decimal_preserved (test_panel.Checks.test_leading_decimal_preserved) ... ok
+test_manifest (test_panel.Checks.test_manifest) ... ok
+test_scoring (test_panel.Checks.test_scoring) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.044s
+
+OK

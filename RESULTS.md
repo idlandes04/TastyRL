@@ -1407,3 +1407,7 @@ Verified 16,000 new responses. [Grid](experiment2/stage_a/REPORT.md) · [Example
 ## Experiment 2 · Stage B
 
 Verified 79,424 new responses. [Grid](experiment2/stage_b/REPORT.md) · [Examples](experiment2/stage_b/EXAMPLES.md) · [PDF](output/pdf/Taste-RL-Experiment-2-Stage-B.pdf) · [Raw archive](output/pdf/Taste-RL-Experiment-2-Stage-B-raw.zip)
+
+## Experiment 2 · Stage C purpose panel
+
+60,480 draws from six released checkpoints. [Results CSV](output/Taste-RL-Experiment-2-Stage-C.csv) · [Raw draws](experiment2/stage_c/raw) · [Methods](experiment2/stage_c/METHODS.md).

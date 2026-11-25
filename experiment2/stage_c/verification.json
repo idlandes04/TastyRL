@@ -1,0 +1,20 @@
+{
+  "input_sha256": "ba40abc07679602bab649c3c454a81ff6e913b7ce80a08a885ff62e435d0c41b",
+  "csv_rows": {
+    "share": 378,
+    "paired_change": 252,
+    "audit_agreement": 18,
+    "random_response": 540,
+    "blind_review": 600,
+    "method": 15
+  },
+  "draws_by_model": {
+    "1B-DPO": 21600,
+    "1B-RLVR1": 21600,
+    "13B-DPO": 4320,
+    "13B-Instruct": 4320,
+    "32B-DPO": 4320,
+    "32B-Instruct": 4320
+  },
+  "total_draws": 60480
+}

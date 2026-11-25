@@ -17,7 +17,8 @@ FIELDS=("record_type","model","precision","panel_class","family","prompt_version
         "draws_per_question","item_id","template_id","index_in_template","sample_index","sample_seed",
         "T","g","remainder","floor","ceiling","nearest","gold","exact_quotient",
         "parser_class","manual_class","selected_sentence","round_word","finish","tokens",
-        "question","rendered_prompt","raw_response","notes")
+        "question","rendered_prompt","raw_response","notes",
+        "original_value","original_ci_low","original_ci_high","original_numerator","original_parser_class")
 TARGET=Path("output/Taste-RL-Experiment-2-Stage-C.csv")
 
 
@@ -119,6 +120,17 @@ def write(models,path):
             meta=json.loads(Path("stage0f/sources",f"{family}-{release}-meta.json").read_text())
             identifier,rev=meta["id"],meta["sha"]
         record.append(dict(record_type="method",model=m,metric="released checkpoint",notes=f"{identifier} at {rev}"))
+    if tuple(models)==MODELS:
+        baseline=ROOT/"audit"/"original-report.csv"
+        assert hashlib.sha256(baseline.read_bytes()).hexdigest()=="1925c958dc399367141def6dbd55695541d246bbc983d2f33dd49437e166c997"
+        with baseline.open(encoding="utf-8-sig",newline="") as f:
+            for r,old in zip(record,csv.DictReader(f),strict=True):
+                for key in ("record_type","model","panel_class","family","prompt_version","comparison","metric","item_id","sample_index","raw_response"):
+                    assert str(r.get(key,""))==old[key],key
+                for key in ("value","ci_low","ci_high","numerator","parser_class"):
+                    r["original_"+key]=old[key]
+        record.append(dict(record_type="method",metric="ellipsis correction after blind review",
+            notes="An integer written immediately after an ellipsis, e.g. ...10, was initially read as a leading-dot decimal. Across 60,480 draws, correcting the parsed number changed the extracted numerals for 36 draws and the scoring class for 25. Primary values include the correction. Original columns preserve the frozen first analysis including its intervals, parser labels and agreement. All inputs, selections and blind judgments are unchanged."))
     tmp=path.with_suffix(".tmp")
     with tmp.open("w",encoding="utf-8-sig",newline="") as f:
         w=csv.DictWriter(f,fieldnames=FIELDS);w.writeheader();w.writerows(record)
