@@ -9,13 +9,13 @@ import time
 from panel import ROOT, manifest, load_lines, write_json
 
 
-def run(label, folder):
+def run(label, folder, *, rows=None, root=ROOT, force_nf4=False):
     import torch
     from sweep import inventory
     from vllm import LLM, SamplingParams
 
-    rows=manifest(label)
-    path=ROOT/"raw"/f"{label}.jsonl"
+    rows=manifest(label) if rows is None else rows
+    path=root/"raw"/f"{label}.jsonl"
     path.touch(exist_ok=True)
     with path.open("rb+") as f:
         end=0
@@ -32,7 +32,7 @@ def run(label, folder):
         assert all(s["tokens"]<=512 and isinstance(s["text"],str) for s in g["samples"])
     for g,r in zip(done,rows): check(g,r)
     assert len(done)<=len(rows)
-    fp=label.startswith("1B-")
+    fp=label.startswith("1B-") and not force_nf4
     torch.backends.cuda.matmul.allow_tf32=False
     torch.backends.cudnn.allow_tf32=False
     if len(done)<len(rows):
@@ -73,7 +73,7 @@ def run(label, folder):
                 print(label,j+len(group),"/",len(rows),flush=True)
     archive=load_lines(path)
     for g,r in zip(archive,rows,strict=True):check(g,r)
-    write_json(ROOT/f"{label}.done",dict(groups=len(archive),draws=sum(len(g["samples"]) for g in archive),
+    write_json(root/f"{label}.done",dict(groups=len(archive),draws=sum(len(g["samples"]) for g in archive),
                decoding_seconds=sum(g["batch_seconds"]/g["batch_groups"] for g in archive)))
 
 

@@ -23,9 +23,10 @@ def fetch(url,headers=None):
             time.sleep(2**retry)
 
 @contextlib.contextmanager
-def staged(label):
-    arch,stage=label.split('-');model=ARCH[arch]+'-'+SUFFIX[stage]
-    meta=json.loads(Path('stage0f/sources',model+'-meta.json').read_text())
+def staged(label, meta=None):
+    if meta is None:
+        arch,stage=label.split('-');model=ARCH[arch]+'-'+SUFFIX[stage]
+        meta=json.loads(Path('stage0f/sources',model+'-meta.json').read_text())
     base=f"https://huggingface.co/{meta['id']}/resolve/{meta['sha']}/"
     folder=Path('models')/('0g-'+label);folder.mkdir(exist_ok=True)
     weights=[r for r in meta['siblings'] if r['rfilename'].endswith('.safetensors') and '/' not in r['rfilename']]

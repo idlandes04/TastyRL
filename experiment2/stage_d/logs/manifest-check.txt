@@ -1,0 +1,11 @@
+32B-DPO 5280 manifest draws verified
+32B-Instruct 5280 manifest draws verified
+13B-RLVR1 1920 manifest draws verified
+13B-RLVR2 1920 manifest draws verified
+7B-DPO 1920 manifest draws verified
+7B-Instruct 1920 manifest draws verified
+1B-DPO 1920 manifest draws verified
+1B-RLVR1 1920 manifest draws verified
+32B-step_80 960 manifest draws verified
+32B-step_180 960 manifest draws verified
+32B-step_260 960 manifest draws verified
